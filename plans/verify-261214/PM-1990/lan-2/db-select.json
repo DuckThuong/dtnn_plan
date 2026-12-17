@@ -1,0 +1,27 @@
+{
+  "ngay": "2026-12-14",
+  "nguon": "MCP oracle DEV (dtnn_business), CHỈ SELECT",
+  "BBDC_DaDuyet_theo_nhanh": "DOC_TYPE_CODE=BBDC, STATUS=1, APPROVAL_STATUS=DaDuyet: 210 bản; nhánh CC-KV2/CC-KV3 (BRANCH_KEY :90070/:90055) chỉ 1 bản = 37537; 206 bản CC-HN (:6)",
+  "37537": {
+    "DOC_NO": "BBDC/0002/2026/CC-KV3", "BRANCH_KEY": "37331:90055", "SIGN_SUBMIT_MODE": "INTERNAL",
+    "chu_ky": "1 BBDC_k1 thukho_kv3 SIGNED 12-10 11:03 | 2 BBDC_k2 luong_thuky SIGNED 12-10 11:04",
+    "nguoi_duoc_huy": "luong_thuky STATUS=1, quyền kho 100001 (DK6.KV2, cha 90070 CC-KV2) STATUS=1 = DELIVERER_WAREHOUSE_ID",
+    "API_luong_chicuc3": "cancelLocked=true (nhánh 03/QĐ-CC-KV3 Hoàn thành) ⇒ canChangeCancelUser=false; options 400 notApproved",
+    "API_luong_chicuc2": "400 không thấy chứng từ (không phải QTK CC-KV3)"
+  },
+  "KV2_KV3_mọi_chứng_từ_nhập_Đã_duyệt": "17 bản; người ký cuối đều STATUS=1 và còn quyền kho (luong_thutruong, luong_thuky, thuong_test, thukho_kv3, thukho_luong) ⇒ không có ca khoá/rời đơn vị nào ở KV2/KV3",
+  "quyen_kho_tai_khoan_phong": {
+    "admin_dtnn": "5 CUC-TEST STATUS=1; 6 CC-HN STATUS=0 và 9 DK-HN-01 STATUS=0 từ 2026-12-11 16:27",
+    "luong_chicuc2": "90070 CC-KV2 + 100001 DK6.KV2",
+    "luong_chicuc3": "90055 CC-KV3",
+    "co_quyen_nhanh_CC-HN_(6)_nhung_phong_khong_co_mat_khau": "luong_chicuc1, luong_thutruong, qa9.hn.thukho, thuong_testkho"
+  },
+  "ung_vien_CC-HN_cho_lan_kiem_sau (API admin, lan-2)": [
+    { "id": 936, "docNo": "BBDC/0021/2026/CC-HN", "method": "NHAP_DCNB", "cancelUser": "truongdiemkho.phucly", "userStatus": 0, "quyen": "9/1", "cancelLocked": false, "ky_vong_QTK_CC-HN": "CÓ nút (khoá tài khoản)" },
+    { "id": 36393, "docNo": "BBDC/1022/2026/CC-HN", "method": "NHAP_DCNB", "cancelUser": "qa1201.lt2a.tdkgiao", "userStatus": 1, "quyen": "không có dòng quyền kho", "DELIVERER_WAREHOUSE_ID": 91846, "cancelLocked": false, "ky_vong_QTK_CC-HN": "CÓ nút (rời đơn vị — không còn quyền Xem kho bước giao 91846)" },
+    { "id": 23441, "docNo": "BBDC/0881/2026/CC-HN", "method": "NHAP_DCNB", "cancelUser": "linhdt101", "userStatus": 1, "quyen": "10/1", "DELIVERER_WAREHOUSE_ID": 10, "cancelLocked": false, "ky_vong_QTK_CC-HN": "KHÔNG nút (bên giao còn quyền điểm kho giao — tương tự ca lỗi gốc)" },
+    { "id": 6447, "docNo": "BBDC/0299/2026/CC-HN", "method": "NHAP_DTHAU", "cancelUser": "admin_dtnn", "userStatus": 1, "quyen": "5/1, 6/0, 9/0", "cancelLocked": false, "ky_vong_QTK_CC-HN": "chưa chắc — phụ thuộc quyền cấp Cục có tính là còn Xem kho hay không (không thuộc ĐCNB)" },
+    { "id": 19685, "docNo": "BBDC/0807/2026/CC-HN", "cancelLocked": true, "ghi_chu": "khoá Hủy — không dùng được" },
+    { "id": 23383, "docNo": "BBDC/0871/2026/CC-HN", "cancelLocked": true, "ghi_chu": "khoá Hủy — không dùng được" }
+  ]
+}

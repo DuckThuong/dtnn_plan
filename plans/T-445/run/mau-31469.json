@@ -1,0 +1,142 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 31469,
+ "direction": "IMPORT",
+ "docNo": "LNK/2902/2026/CC-HN/QLHDT",
+ "approvedDate": "2026-11-29",
+ "planYear": 2026,
+ "orgUnitId": 2,
+ "warehouseId": 16,
+ "signSubmitMode": "INTERNAL",
+ "method": "NHAP_DCNB",
+ "contractSignDate": "2026-11-22",
+ "deadlineDate": "2026-12-07",
+ "approvalStatus": "DaDuyet",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canChangeCancelUser": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": true,
+ "cancelUser": "qa9.hn.cct",
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "LNK",
+ "processKey": "NHAP_VT_DCNB",
+ "createdBy": "qa9.hn.lap",
+ "createdAt": "2026-11-29T21:26:57+07:00",
+ "updatedBy": "qa9.hn.cct",
+ "updatedAt": "2026-11-29T21:31:42+07:00",
+ "status": 1,
+ "signatures": [
+  {
+   "id": 23524,
+   "signRole": "LNK_k1",
+   "signOrder": 1,
+   "signerName": "QA9 Chuyên viên KHQLHDT HN lap",
+   "position": "Chuyên viên",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-29T21:27:22.848068+07:00"
+  },
+  {
+   "id": 23538,
+   "signRole": "LNK_k2",
+   "signOrder": 2,
+   "signerName": "QA9 Kế toán trưởng HN",
+   "position": "Kế toán trưởng",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-29T21:29:05.55036+07:00"
+  },
+  {
+   "id": 23547,
+   "signRole": "LNK_k3",
+   "signOrder": 3,
+   "signerName": "QA9 Trưởng phòng KHQLHDT HN",
+   "position": "Trưởng phòng KH&QLHDT (demo)",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-29T21:30:16.924654+07:00"
+  },
+  {
+   "id": 23550,
+   "signRole": "LNK_k4",
+   "signOrder": 4,
+   "signerName": "QA9 Trưởng phòng KTBQ HN",
+   "position": "Trưởng phòng Kỹ thuật bảo quản",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-29T21:30:52.164814+07:00"
+  },
+  {
+   "id": 23555,
+   "signRole": "LNK_k5",
+   "signOrder": 5,
+   "signerName": "QA9 Chi cục trưởng HN",
+   "position": "Chi cục trưởng",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-29T21:31:42.135398+07:00"
+  }
+ ],
+ "crossRefs": [
+  {
+   "crossRefId": 38701,
+   "docHeaderId": 31469,
+   "linkDocHeaderId": 31388,
+   "linkDocNo": "1360/QĐ-CC-HN",
+   "linkType": "DECISION",
+   "seqNo": 1,
+   "createdAt": "2026-11-29T21:26:57+07:00",
+   "createdBy": "qa9.hn.lap"
+  }
+ ],
+ "attrs": {
+  "DECISION_NO": "1360/QĐ-CC-HN",
+  "DECISION_SIGN_DATE": "2026-11-29",
+  "CONTRACT_NO": "QA1129-NHAP-VT2-DCNB-01/HĐVC",
+  "CONTRACT_SIGN_DATE": "2026-11-22",
+  "SIGN_DATE": "2026-11-29",
+  "DEADLINE_DATE": "2026-12-07",
+  "NH_DECISION_SITE_KEY": "1360/QĐ-CC-HN#16",
+  "NH_TRANSFER_SITE_KEY": "1360/QĐ-CC-HN#9",
+  "BASIS_CONTENT": "[QA1129-NHAP-VT2] Căn cứ QĐ nhập kho 1360/QĐ-CC-HN, HĐ",
+  "STOREHOUSE_ID": "16",
+  "SUPPLIER_NAME": "Công ty CP Thiết bị cứu hộ QA1129",
+  "SUPPLIER_ADDRESS": "Số nhà 19/385 phố Bắc Cầu, Phường Bồ Đề, Thành phố Hà Nội",
+  "GOODS_ITEM_COUNT_TEXT": "1",
+  "TOTAL_QTY": "100",
+  "TOTAL_AMOUNT": "150000000",
+  "GOODS_CATEGORY_CODE": "VT",
+  "DOC_NO": "LNK/2902/2026/CC-HN/QLHDT",
+  "ORG_UNIT_ID": "2",
+  "DOC_DATE": "2026-11-29",
+  "SIGN_SUBMIT_MODE": "INTERNAL",
+  "WAREHOUSE_ID": "16"
+ },
+ "gridAttrs": {
+  "GOODS": [
+   {
+    "AMOUNT": "150000000",
+    "CONTRACT_QTY": "100",
+    "DOC_QTY": "100",
+    "GOODS_ID": "1506",
+    "GOODS_NAME": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước",
+    "TRANSFER_PRICE": "1500000",
+    "TRANSFER_QUOTA_QTY": "100",
+    "TRANSFER_REMAIN_QTY": "100",
+    "UNIT_PRICE": "1500000",
+    "UOM": "15"
+   }
+  ]
+ }
+}

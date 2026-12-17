@@ -1,0 +1,111 @@
+{
+  "step": "s5-qd-cuc-write",
+  "user": "DEV_ACC_GIAMSAT_LUONG_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T05:09:28.655Z",
+      "k": "loai-hang",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Lương thực",
+          "Muối",
+          "Vật tư"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:31.430Z",
+      "k": "hinh-thuc",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Điều chuyển nội bộ",
+          "Nhập theo kế hoạch",
+          "Nhập khác"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:34.343Z",
+      "k": "ngay",
+      "dm": {
+        "ok": true,
+        "tagName": "P-DATEPICKER",
+        "cls": "p-component p-datepicker p-inputwrapper ng-untouched ng-pristine ng-valid"
+      },
+      "v": "14/12/2026"
+    },
+    {
+      "at": "2026-12-14T05:09:34.869Z",
+      "k": "trich-yeu",
+      "r": {
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:35.398Z",
+      "k": "ly-do",
+      "r": {
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:40.592Z",
+      "k": "chi-cuc",
+      "r": {
+        "ok": true,
+        "n": 33
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:45.729Z",
+      "k": "ten-hang",
+      "r": {
+        "ok": true,
+        "n": 1
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:50.462Z",
+      "k": "sau-bam",
+      "toasts": [
+        "Lưu chứng từ thành công."
+      ],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T05:09:53.481Z",
+      "k": "cuoi",
+      "url": "http://10.15.24.72:8095/document-management/38008",
+      "toasts": [
+        "Lưu chứng từ thành công."
+      ]
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T05:09:47.152Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"QDNH\",\"menuCode\":\"NHAP_HANG_QT\",\"entrySource\":\"QLVB\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"DOC_NO\":\"\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ nhập hàng (hình thức khác)\",\"DOC_DATE\":\"2026-12-14\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"FUND_SOURCE\":\"\",\"IMPORT_ROUND\":\"\",\"DEADLINE_DATE\":\"\",\"BID_OPEN_DATE\":\"\",\"BID_CLOSE_DATE\":\"\",\"STOCKTAKE_KIND\":\"\",\"PROCESSING_CONTENT\":\"\",\"IMPORT_REASON\":\"E2E-261214 kiểm thử PM-2064\",\"DECISION_NO\":\"\",\"PARENT_DECISION_LEVEL\":\"\",\"DECISION_SIGN_DATE\":\"\",\"REPLACED_DOC_NO\":\"\",\"LEGAL_BASIS\":\"\",\"PRACTICAL_BASIS\":\"\",\"CURRENT_CONDITION\":\"\",\"IMPLEMENTATION_PROPOSAL\":\"\",\"WAREHOUSE_ASSESSMENT\":\"\",\"OTHER_CONTENT\":\"\"},\"gridAttrs\":{\"ALLOCATION\":[],\"IMPORT_PACKAGE\":[],\"WH_ASSIGN\":[],\"OTHER_IMPORT\":[{\"BRANCH_UNIT_ID\":\"90055\",\"GOODS_ID\":\"28\",\"DOC_QTY\":\"10\",\"UOM\":\"2\"}],\"TRANSFER_ALLOCATION\":[],\"STOCKTAKE_ALLOCATION\":[],\"ADJUST_ALLOCATION\":[],\"INTERNAL_TRANSFER\":[],\"PERIODIC_STOCKTAKE\":[],\"IMPORT_EXTRA_FILES\":[],\"CV_ALLOCATION\":[]}}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T05:09:48.917Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38008,\"direction\":\"IMPORT\",\"docNo\":\"396/QĐ-CDTNN\",\"planYear\":2026,\"method\":\"NHAP_KHAC\",\"abstractText\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"approvalStatus\":\"DuThao\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"giamsat_luong\",\"createdAt\":\"2026-12-14T12:10:20.052297603+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[],\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ nhập hàng (hình thức khác)\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"IMPORT_REASON\":\"E2E-261214 kiểm thử PM-2064\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"396/QĐ-CDTNN\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"OTHER_IMPORT\":[{\"BRANCH_UNIT_ID\":\"90055\",\"DOC_QTY\":\"10\",\"GOODS_ID\":\"28\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"59765238-2ea4-424c-aec6-9631f2dfc809\",\"timestamp\":\"2026-12-14T12:10:21.105674591+07:00\",\"duration\":1696,\"path\":\"/api/business-minutes/create\"}}"
+    }
+  ]
+}

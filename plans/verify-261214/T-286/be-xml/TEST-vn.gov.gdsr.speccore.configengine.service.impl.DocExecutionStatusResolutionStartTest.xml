@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:21.091Z" hostname="ES-THUONGTD6" time="0.033">
+  <properties/>
+  <testcase name="ac2_onlyTheStocktakeResolutionKindIsAResolutionDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.004"/>
+  <testcase name="ac2_resolutionNotApprovedCannotStart()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.004"/>
+  <testcase name="ac3_aDecisionOfAnotherKindIsRejectedByTheResolutionStart()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.009"/>
+  <testcase name="ac2_startingTwiceIsIgnored()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.005"/>
+  <testcase name="ac2_chiCucOutsideTheResolutionCannotStart()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.004"/>
+  <testcase name="ac2_approvedResolutionStartRecordsTheChiCucOnTheResolutionItself()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusResolutionStartTest" time="0.004"/>
+  <system-out><![CDATA[11:42:21.124 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ xử lý chênh lệch docHeaderId=7, Chi cục=10
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

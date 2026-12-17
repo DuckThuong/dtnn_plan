@@ -1,0 +1,43 @@
+{
+  "warehouseId": 91889,
+  "attrs": {
+    "NH_SUM_RECONCILE_LINES_BAG_QTY": "0",
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "15/QĐ-CC-KV3",
+    "CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+    "CONTRACT_SIGN_DATE": "2026-12-11",
+    "DELIVERER_UNIT_NAME": "DK6.KV2 - ĐK6.KV2",
+    "DELIVERER_WAREHOUSE_ID": "100001",
+    "STOREHOUSE_ID": "91889",
+    "START_DATE": "2026-12-11",
+    "END_DATE": "2026-12-15",
+    "RECEIVER_NAME": "Thủ kho chi cục 3",
+    "RECEIVER_POSITION": "Thủ kho",
+    "DELIVERER_REP_USER": "luong_thuky",
+    "DELIVERER_POSITION": "Thủ kho",
+    "INTRO_LETTER_NO": "01",
+    "INTRO_LETTER_DATE": "2026-12-10",
+    "INTRO_LETTER_SIGNER_NAME": "Phan bích hoàng",
+    "INTRO_LETTER_SIGNER_POSITION": "GĐ",
+    "CONTRACT_GOODS_ID": "4508",
+    "GOODS_NAME": "Máy phát điện 30kVA",
+    "UOM": "2",
+    "NH_SUM_RECONCILE_LINES_CONTRACT_QTY": "5000",
+    "TOTAL_QTY": "5000",
+    "NH_SUM_RECONCILE_LINES_QTY_INCREASE": "0",
+    "NH_SUM_RECONCILE_LINES_QTY_DECREASE": "0",
+    "GOODS_ID": "28",
+    "UNIT_PRICE": "15000000",
+    "AMOUNT": "75000000000",
+    "GOODS_CATEGORY_CODE": "VT",
+    "DELIVERER_NAME": "Nguyễn Văn Vận",
+    "RECEIVER_WAREHOUSE_ID": "90056",
+    "ORG_UNIT_ID": "12",
+    "NH_RECONCILE_DIFF": "0",
+    "WAREHOUSE_ID": "91889",
+    "DOC_DATE": "2026-12-15"
+  },
+  "gridKeys": [
+    "RECONCILE_LINES"
+  ]
+}

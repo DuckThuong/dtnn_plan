@@ -1,0 +1,140 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ điều chuyển giữa các Chi cục
+(390/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+Đang thực hiện
+1
+Lệnh nhập kho
+2
+Thông báo giao hàng
+Đã gửi
+3
+Phiếu nhập kho
+4
+Nhập hàng vào kho
+Hoàn thành
+5
+KNCL sau khi nhập kho
+6
+BB giao nhận
+7
+BB đối chiếu
+8
+BB xác nhận KL CVHT
+9
+Bảng kê phiếu nhập kho
+9.1
+Bảng kê phiếu nhập kho
+(BKPN/0003/2026/CC-KV3)
+Chờ duyệt
+10
+Kết thúc nhập hàng
+11
+Báo cáo kết quả
+Bảng kê phiếu nhập kho
+Chờ duyệt
+Đổi người ký
+Xem văn bản
+Thông tin chung
+Số bảng kê
+Số QĐ tham chiếu
+15/QĐ-CC-KV3
+Số hợp đồng
+TEST_390-QĐ-CDTNN/HĐVC
+Ngày hợp đồng
+11/12/2026
+Nhà cung cấp
+CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO
+Đơn vị/Điểm kho
+Điểm kho Vũ Thư
+Tên hàng
+Máy phát điện 30kVA
+Ngày lập
+Từ ngày
+11/12/2026
+Đến hết ngày
+11/12/2026
+Danh sách phiếu nhập kho
+STT	
+Phiếu nhập kho — Số
+	
+Phiếu nhập kho — Ngày tháng
+	
+Tên hàng
+	
+Tên kho, địa điểm
+	
+ĐVT
+	
+Số lượng
+	
+Đơn giá đã bao gồm VAT
+	
+Thành tiền (đồng)
+	
+
+1	
+PNK/0008/2026/CC-KV3
+	
+11/12/2026
+	
+Máy phát điện 30kVA
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2
+	
+Cái
+	
+2.500
+	
+15.000.000
+	
+37.500.000.000
+	
+2	
+PNK/0014/2026/CC-KV3
+	
+11/12/2026
+	
+Máy phát điện 30kVA
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2
+	
+Cái
+	
+2.500
+	
+15.000.000
+	
+37.500.000.000
+	
+TỔNG CỘNG						5.000		75.000.000.000	

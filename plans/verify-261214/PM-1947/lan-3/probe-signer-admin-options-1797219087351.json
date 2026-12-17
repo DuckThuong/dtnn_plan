@@ -1,0 +1,425 @@
+{
+  "out": {
+    "845": {
+      "http": 200,
+      "stepKey": "LNK_k5",
+      "stepName": "Thủ trưởng",
+      "current": "demo.lanhdao.hn",
+      "candidates": 23,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "1126": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "1236": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 35,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "1238": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "1694": {
+      "http": 200,
+      "stepKey": "PNK_k4",
+      "stepName": "KẾ TOÁN TRƯỞNG",
+      "current": "linhdt101",
+      "candidates": 37,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "2330": {
+      "http": 200,
+      "stepKey": "BKCH_k2",
+      "stepName": "THỦ KHO",
+      "current": "phamvanthu",
+      "candidates": 46,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "2593": {
+      "http": 200,
+      "stepKey": "LNK_k5",
+      "stepName": "Thủ trưởng",
+      "current": "demo.lanhdao.hn",
+      "candidates": 65,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "4076": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "4077": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "7068": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8213": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8217": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8514": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8591": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8648": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "8854": {
+      "http": 200,
+      "stepKey": "PNK_k2",
+      "stepName": "THỦ KHO",
+      "current": "thukho.nhakhoa2",
+      "candidates": 47,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "9386": {
+      "http": 200,
+      "stepKey": "LNK_k3",
+      "stepName": "KH&QLHDT",
+      "current": "demo.khqlh.hn",
+      "candidates": 1,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "11357": {
+      "http": 200,
+      "stepKey": "LNK_k3",
+      "stepName": "KH&QLHDT",
+      "current": "demo.khqlh.hn",
+      "candidates": 1,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "11360": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "11484": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "luonght3",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "11839": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "admin_dtnn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "11840": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "admin_dtnn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "12420": {
+      "http": 200,
+      "stepKey": "BCKQ_k1",
+      "stepName": "CHI CỤC TRƯỞNG",
+      "current": "t123_duyet",
+      "candidates": 4,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "12424": {
+      "http": 200,
+      "stepKey": "BCKQ_k1",
+      "stepName": "CHI CỤC TRƯỞNG",
+      "current": "t123_duyet",
+      "candidates": 4,
+      "adminIn": false,
+      "currentIn": false,
+      "knownIn": []
+    },
+    "12744": {
+      "http": 400,
+      "detail": "The signer can only be changed while an import document is pending approval and signed in the system"
+    },
+    "12772": {
+      "http": 200,
+      "stepKey": "LNK_k4",
+      "stepName": "Phòng KTBQ",
+      "current": "thuong_testky",
+      "candidates": 34,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12829": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12835": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "luonght3",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12839": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "luonght3",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12898": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12905": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12948": {
+      "http": 200,
+      "stepKey": "LNK_k4",
+      "stepName": "Phòng KTBQ",
+      "current": "luong_ktbq",
+      "candidates": 34,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12955": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12956": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "12962": {
+      "http": 400,
+      "detail": "No pending step of this document can be reassigned"
+    },
+    "12974": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "demo.ketoan.hn",
+      "candidates": 36,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "13015": {
+      "http": 200,
+      "stepKey": "BKCH_k0",
+      "stepName": "NGƯỜI GIAO",
+      "current": "demo.ktv.hn02",
+      "candidates": 19,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "13115": {
+      "http": 200,
+      "stepKey": "BBGN_k2",
+      "stepName": "BÊN BÀN GIAO",
+      "current": "demo.ktv.hn02",
+      "candidates": 19,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "13254": {
+      "http": 200,
+      "stepKey": "BCKQ_k1",
+      "stepName": "CHI CỤC TRƯỞNG",
+      "current": "t123_duyet",
+      "candidates": 14,
+      "adminIn": false,
+      "currentIn": true,
+      "knownIn": []
+    },
+    "14106": {
+      "http": 400,
+      "detail": "The signer can only be changed while an import document is pending approval and signed in the system"
+    },
+    "14222": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "14274": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "19273": {
+      "http": 200,
+      "stepKey": "BKCH_k1",
+      "stepName": "GIÁM SÁT",
+      "current": "thukho_luong",
+      "candidates": 297,
+      "adminIn": true,
+      "currentIn": false,
+      "knownIn": [
+        "admin_dtnn"
+      ]
+    },
+    "22009": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "22011": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "32098": {
+      "http": 400,
+      "detail": "No pending step of this document can be reassigned"
+    },
+    "32101": {
+      "http": 400,
+      "detail": "No pending step of this document can be reassigned"
+    },
+    "32104": {
+      "http": 400,
+      "detail": "No pending step of this document can be reassigned"
+    },
+    "33502": {
+      "http": 400,
+      "detail": "No pending step of this document can be reassigned"
+    }
+  },
+  "blocked": []
+}

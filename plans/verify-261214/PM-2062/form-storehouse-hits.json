@@ -1,0 +1,33 @@
+{
+  "hits": [
+    {
+      "method": "GET",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DCNB&direction=IMPORT",
+      "status": 200,
+      "reqBody": "",
+      "around": "YEAR\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":93,\"colSpan\":2,\"label\":\"Năm kế hoạch\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"NUMBER\",\"isRequired\":false},{\"docTypeFieldId\":35376,\"fieldKey\":\"STOREHOUSE_ID\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":94,\"colSpan\":1,\"label\":\"Nhà kho (theo phiếu NK)\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"VOUCHER_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"STRING\",\"isRequired\":false}],\"sections\":[{\"sectionCode\":\"S01_INFO\",\"sectionName\":\"Thông tin chung\",\"sortOrder\":1,\"colCount\":2},{\"sectionCode\":\"S02_SERIAL\",\"sectionName\":\"Danh sách serial thiết bị\",\"sortOrder\":2,\"colCount\":2,\"visibleWhen\":\"SERIAL"
+    },
+    {
+      "method": "GET",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DCNB&direction=IMPORT",
+      "status": 200,
+      "reqBody": "",
+      "around": "YEAR\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":93,\"colSpan\":2,\"label\":\"Năm kế hoạch\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"NUMBER\",\"isRequired\":false},{\"docTypeFieldId\":35376,\"fieldKey\":\"STOREHOUSE_ID\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":94,\"colSpan\":1,\"label\":\"Nhà kho (theo phiếu NK)\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"VOUCHER_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"STRING\",\"isRequired\":false}],\"sections\":[{\"sectionCode\":\"S01_INFO\",\"sectionName\":\"Thông tin chung\",\"sortOrder\":1,\"colCount\":2},{\"sectionCode\":\"S02_SERIAL\",\"sectionName\":\"Danh sách serial thiết bị\",\"sortOrder\":2,\"colCount\":2,\"visibleWhen\":\"SERIAL"
+    },
+    {
+      "method": "GET",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/render?code=NHVK&id=37784",
+      "status": 200,
+      "reqBody": "",
+      "around": "nCode\":\"S01_INFO\",\"sortOrder\":93,\"colSpan\":2,\"label\":\"Năm kế hoạch\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"NUMBER\",\"isRequired\":false,\"value\":2026},{\"docTypeFieldId\":35376,\"fieldKey\":\"STOREHOUSE_ID\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":94,\"colSpan\":1,\"label\":\"Nhà kho (theo phiếu NK)\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"VOUCHER_NO\",\"clearOnParentChange\":1,\"visibleWhen\":\"FALSE\",\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"STRING\",\"isRequired\":false}],\"sections\":[{\"sectionCode\":\"S01_INFO\",\"sectionName\":\"Thông tin chung\",\"sortOrder\":1,\"colCount\":2},{\"sectionCode\":\"S02_SERIAL\",\"sectionName\":\"Danh sách serial thiết bị\",\"sortOrder\":2,\"colCount\":2,\"visibleWhen\":\"SERIAL"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/field-options/batch",
+      "status": 200,
+      "reqBody": "{\"code\":\"NHVK\",\"items\":[{\"fieldKey\":\"VOUCHER_NO\",\"gridKey\":null,\"params\":{}},{\"fieldKey\":\"ACTUAL_QTY\",\"gridKey\":null,\"params\":{\"VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\"}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":null,\"params\":{\"VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\"}},{\"fieldKey\":\"SERIAL_TYPE\",\"gridKey\":null,\"params\":{}},{\"fieldKey\":\"DECISION_NO\",\"gridKey\":null,\"params\":{\"VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\"}},{\"fieldKey\":\"SERIAL_PROGRESS\",\"gridKey\":null,\"params\":{}},{\"fieldKey\":\"PLAN_YEAR\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"}},{\"fieldKey\":\"STOREHOUSE_ID\",\"gridKey\":null,\"params\":{\"VOUCHER_NO\":\"P",
+      "around": ":\"SERIAL_PROGRESS\",\"params\":{},\"options\":[{\"value\":\"DangNhap\",\"label\":\"Đang nhập\"},{\"value\":\"HoanThanh\",\"label\":\"Hoàn thành\"},{\"value\":\"HuyTheoPhieu\",\"label\":\"Hủy theo phiếu\"}]},{\"fieldKey\":\"PLAN_YEAR\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"},\"options\":[{\"value\":\"2026\",\"label\":\"2026\"}]},{\"fieldKey\":\"STOREHOUSE_ID\",\"params\":{\"VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\"},\"options\":[{\"value\":\"91889\",\"label\":\"Nhà kho Vũ Thư\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"e2567475-2c24-4ada-b31a-06338c61c1be\",\"timestamp\":\"2026-12-14T08:58:55.908296974+07:00\",\"duration\":341,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+    }
+  ],
+  "blocked": []
+}

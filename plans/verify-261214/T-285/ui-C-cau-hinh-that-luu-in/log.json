@@ -1,0 +1,309 @@
+{
+  "started": "2026-12-15T06:33:38.356Z",
+  "steps": [
+    {
+      "step": "luoi-dong-nap",
+      "header": [
+        "STT",
+        "Ngăn/Lô",
+        "Tên hàng",
+        "ĐVT",
+        "Đơn giá",
+        "Số lượng sổ sách",
+        "Số lượng thực tế",
+        "Chênh lệch",
+        "Thao tác",
+        ""
+      ],
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |"
+      ]
+    },
+    {
+      "step": "them-dong-thua",
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |",
+        "2 | -- Chọn -- | -- Chọn -- | — | — | — | — |"
+      ]
+    },
+    {
+      "step": "ten-hang-chua-chon-lo",
+      "options": 7,
+      "sample": [
+        "Muối ăn i-ốt — đơn giá 0",
+        "Muối ăn i-ốt (TEST-FULL) — đơn giá 0",
+        "Muối ăn [SEED XHCL 20261130] — đơn giá 0",
+        "Muối ăn — đơn giá 0",
+        "muối 3 — đơn giá 0",
+        "Muoi Iot — đơn giá 0",
+        "muối test — đơn giá 0"
+      ]
+    },
+    {
+      "step": "ten-hang-chua-chon-lo-da-chon",
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |",
+        "2 | -- Chọn -- | Muối ăn i-ốt — đơn giá 0 | Tấn | 0 | 0 | 150 |"
+      ]
+    },
+    {
+      "step": "luu-thieu-ngan-lo",
+      "toast": [
+        "Tổ kiểm kê phải có đúng 1 Tổ trưởng và 1 Thư ký."
+      ],
+      "blockedSoFar": 0
+    },
+    {
+      "step": "chon-lo-co-hang",
+      "lotOptions": [
+        "Ngăn 01 - VŨ THƯ / VT.N_Lô",
+        "Ngăn 01 - VŨ THƯ / VT.N_Lô 2",
+        "Ngăn 01 - VŨ THƯ / VT.N_Lô 3",
+        "Ngăn 01 - VŨ THƯ / VT.N_Lô 4"
+      ],
+      "rowsAfterPick": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |",
+        "2 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 0 | Kg | 0 | 0 | 150 |"
+      ]
+    },
+    {
+      "step": "chon-lo-co-hang-ten-hang",
+      "options": []
+    },
+    {
+      "step": "doi-lo-trong",
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |",
+        "2 | Ngăn 01 - VŨ THƯ / VT.N_Lô 4 | -- Chọn -- | — | — | — | — |"
+      ]
+    },
+    {
+      "step": "doi-lo-trong-ten-hang",
+      "options": 7,
+      "sample": [
+        "Muối ăn i-ốt — đơn giá 0",
+        "Muối ăn i-ốt (TEST-FULL) — đơn giá 0",
+        "Muối ăn [SEED XHCL 20261130] — đơn giá 0",
+        "Muối ăn — đơn giá 0",
+        "muối 3 — đơn giá 0",
+        "Muoi Iot — đơn giá 0",
+        "muối test — đơn giá 0"
+      ]
+    },
+    {
+      "step": "dong-thua-da-chon",
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 0 |",
+        "2 | Ngăn 01 - VŨ THƯ / VT.N_Lô 4 | Muối ăn i-ốt — đơn giá 0 | Tấn | 0 | 0 | 150 |"
+      ]
+    },
+    {
+      "step": "to-kiem-ke",
+      "team": [
+        "1 | Luong QLH | Trưởng phòng KH&QLHDT (demo) | Tổ trưởng |",
+        "2 | Luong KTBQ CC3 | Trưởng phòng Kỹ thuật bảo quản | Thư ký |"
+      ]
+    },
+    {
+      "step": "luu",
+      "toast": [],
+      "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/38134?docCode=BBKK&mode=view&goods=MUOI&method=NHAP_CLKK_DK&treeRoot=37367"
+    },
+    {
+      "step": "luoi-sau-luu",
+      "rows": [
+        "1 | Ngăn 01 - VŨ THƯ / VT.N_Lô | Muoi Iot — đơn giá 10000 | Kg | 10.000 | 20.000 | 20.000 | 0 |",
+        "2 | Ngăn 01 - VŨ THƯ / VT.N_Lô 4 | Muối ăn i-ốt — đơn giá 0 | Tấn | 0 | 0 | 150 | 150 |"
+      ]
+    },
+    {
+      "step": "xem-van-ban",
+      "printFiles": [
+        {
+          "file": "ban-in-1.pdf",
+          "url": "/config-engine/api/business-minutes/38134/render?attachment=false&view=true",
+          "contentType": "application/pdf;charset=UTF-8"
+        }
+      ]
+    }
+  ],
+  "blocked": [],
+  "allowedWrites": [
+    "POST http://localhost:4400/config-engine/api/business-minutes/create"
+  ],
+  "api": [
+    {
+      "status": 200,
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=QDNH&id=37367",
+      "contentType": "application/json;charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"ISSUER_LEVEL\",\"params\":{},\"options\":[{\"value\":\"4\",\"label\":\"Cấp Chi Cục\"}]},{\"fieldKey\":\"DECISION_KIND\",\"params\":{\"ISSUER_LEVEL\":\"4\",\"METHOD\":\"NHAP_CLKK_DK\",\"FORM_MODE\":\"EDIT\",\"PHAN_LOAI\":\"QD\"},\"options\":[{\"value\":\"QĐ kiểm kê định kỳ/đột xuất\",\"label\":\"QĐ kiểm kê định kỳ/đột xuất\"}]},{\"fieldKey\":\"ISSUING_ORG_NAME\",\"params\":{\"ISSUER_LEVEL\":\"4\"},\"options\":[{\"value\":\"Chi cục DTNN khu vực III\",\"label\":\"Chi cục DTNN khu vực III\"}]},{\"fieldKey\":\"WAREHOUSE_ID\",\"gridKey\":\"PERIODIC_STOCKTAKE\",\"params\":{\"ISSUING_ORG_NAME\":\"Chi cục DTNN khu vực III\"},\"options\":[{\"value\":\"90056\",\"label\":\"Điểm kho Vũ Thư\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"PERIODIC_STOCKTAKE\",\"params\":{\"CATEGORY_CODE\":\"MUOI\"},\"options\":[{\"value\":\"23\",\"label\":\"Muối ăn i-ốt\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"a45d6826-b9be-43d8-8bb0-6193f8688eeb\",\"timestamp\":\"2026-12-15T13:33:44.5747885+07:00\",\"duration\":161,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"QDNH\",\"items\":[{\"fieldKey\":\"ISSUER_LEVEL\",\"gridKey\":null,\"params\":{},\"values\":[\"4\"]},{\"fieldKey\":\"DECISION_KIND\",\"gridKey\":null,\"params\":{\"ISSUER_LEVEL\":\"4\",\"METHOD\":\"NHAP_CLKK_DK\",\"FORM_MODE\":\"EDIT\",\"PHAN_LOAI\":\"QD\"},\"values\":[\"QĐ kiểm kê định kỳ/đột xuất\"]},{\"fieldKey\":\"ISSUING_ORG_NAME\",\"gridKey\":null,\"params\":{\"ISSUER_LEVEL\":\"4\"},\"values\":[\"Chi cục DTNN khu vực III\"]},{\"fieldKey\":\"WAREHOUSE_ID\",\"gridKey\":\"PERIODIC_STOCKTAKE\",\"params\":{\"ISSUING_ORG_NAME\":\"Chi cục DTNN khu vực III\"},\"values\":[\"90056\"]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"PERIODIC_STOCKTAKE\",\"params\":{\"CATEGORY_CODE\":\"MUOI\"},\"values\":[\"23\"]}],\"prefetch\":true,\"docHeaderId\":37367}"
+    },
+    {
+      "status": 200,
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=BBKK&method=NHAP_CLKK_DK&direction=IMPORT",
+      "contentType": "application/json;charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/grid-rows",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"e0b4bf84-dd1f-4c9c-b651-ca220567a62f\",\"timestamp\":\"2026-12-15T13:33:52.4809755+07:00\",\"duration\":66,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"DECISION_NO\",\"params\":{\"DIRECTION\":\"IMPORT\"},\"options\":[{\"value\":\"22/QĐ-CC-KV3\",\"label\":\"22/QĐ-CC-KV3\"},{\"value\":\"04/QĐ-CC-KV3\",\"label\":\"04/QĐ-CC-KV3\"}]},{\"fieldKey\":\"STOCKTAKE_KIND\",\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"options\":[{\"value\":\"DinhKy\",\"label\":\"Định kỳ\"}]},{\"fieldKey\":\"WAREHOUSE_ID\",\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"options\":[{\"value\":\"90058\",\"label\":\"KHO-KV3-VT - Kho Vũ Thư\",\"parentId\":\"90056\",\"selectable\":false},{\"value\":\"90056\",\"label\":\"DK-KV3-VT - Điểm kho Vũ Thư\",\"parentId\":\"90055\",\"selectable\":false},{\"value\":\"90055\",\"label\":\"CC-KV3 - Chi cục DTNN khu vực III\",\"parentId\":\"5\",\"selectable\":false},{\"value\":\"91890\",\"label\":\"N.VT-1 - Ngăn 01 - VŨ THƯ\",\"parentId\":\"91889\",\"selectable\":true},{\"value\":\"91889\",\"label\":\"NK.VT-1 - Nhà kho Vũ Thư\",\"parentId\":\"90058\",\"selectable\":true},{\"value\":\"91891\",\"label\":\"LO_VUTHU-1 - VT.N_Lô\",\"parentId\":\"91890\",\"selectable\":true},{\"value\":\"92272\",\"label\":\"LO_VUTHU-2 - VT.N_Lô 2\",\"parentId\":\"91890\",\"selectable\":true},{\"value\":\"92273\",\"label\":\"LO_VUTHU-3 - VT.N_Lô 3\",\"parentId\":\"91890\",\"selectable\":true},{\"value\":\"92274\",\"label\":\"LO_VUTHU-4 - VT.N_Lô 4\",\"parentId\":\"91890\",\"selectable\":true}]},{\"fieldKey\":\"MEMBER_NAME\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{},\"options\":[{\"value\":\"luong_ktbq_cc3\",\"label\":\"Luong KTBQ CC3\"},{\"value\":\"luong_kt_cc3\",\"label\":\"Luong KẾ TOÁN\"},{\"value\":\"luong_qlh_cc3\",\"label\":\"Luong QLH\"},{\"value\":\"thukho\",\"label\":\"Test.thukhoc3\"},{\"value\":\"thuong_test\",\"label\":\"Thưởng Trưởng điểm kho\"},{\"value\":\"thukho_kv3\",\"label\":\"Thủ kho chi cục 3\"},{\"value\":\"luong_chicuc3\",\"label\":\"luong_chicuc3\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"8f38c2f0-6b43-4edd-855f-4b94bf9ea2f8\",\"timestamp\":\"2026-12-15T13:33:52.7901209+07:00\",\"duration\":376,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"DECISION_NO\",\"gridKey\":null,\"params\":{\"DIRECTION\":\"IMPORT\"}},{\"fieldKey\":\"STOCKTAKE_KIND\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"}},{\"fieldKey\":\"WAREHOUSE_ID\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"}},{\"fieldKey\":\"MEMBER_NAME\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"STOCKTAKE_LEADER_NAME\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"STOCKTAKE_LEADER_POSITION\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"STOCKTAKE_SECRETARY_NAME\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"BRANCH_UNIT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"90055\",\"label\":\"Chi cục DTNN khu vực III\"}]},{\"fieldKey\":\"STOREHOUSE_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91889\",\"label\":\"Nhà kho Vũ Thư\"}]},{\"fieldKey\":\"COMPARTMENT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[]},{\"fieldKey\":\"LOT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[]},{\"fieldKey\":\"NH_SELECTED_SITE\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"90056\",\"label\":\"Điểm kho Vũ Thư\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"7b96cdcc-b5e3-443c-b108-ac80558d1598\",\"timestamp\":\"2026-12-15T13:34:04.1677877+07:00\",\"duration\":117,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"STOCKTAKE_LEADER_NAME\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"STOCKTAKE_LEADER_POSITION\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"STOCKTAKE_SECRETARY_NAME\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"BRANCH_UNIT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"STOREHOUSE_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"COMPARTMENT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"LOT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"NH_SELECTED_SITE\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91891\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\"},{\"value\":\"92272\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 2\"},{\"value\":\"92273\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 3\"},{\"value\":\"92274\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"7fefd8a6-fbaf-439b-822f-147788f03c34\",\"timestamp\":\"2026-12-15T13:34:04.6359681+07:00\",\"duration\":191,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/grid-rows",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"NH_SOURCE_ROW\":\"1\",\"STOCKTAKE_ITEM_KEY\":\"52|10000\",\"GOODS_ID\":\"52\",\"GOODS_NAME\":\"Muoi Iot\",\"UOM\":\"5\",\"UNIT_PRICE\":\"10000\",\"ROW_LOT_ID\":\"91891\",\"ROW_LOT_NAME\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\",\"BOOK_QTY\":\"20000\",\"ACTUAL_QTY\":\"20000\",\"DIFFERENCE_QTY\":\"0\"}],\"message\":\"Success\",\"meta\":{\"traceId\":\"ed7f6bce-d044-495b-8261-bb35e4bb3133\",\"timestamp\":\"2026-12-15T13:34:04.661003+07:00\",\"duration\":267,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91891\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\"},{\"value\":\"92272\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 2\"},{\"value\":\"92273\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 3\"},{\"value\":\"92274\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\"}]},{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"},\"options\":[{\"value\":\"Muoi Iot\",\"label\":\"Muoi Iot\"}]},{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"NH_SOURCE_ROW\":\"1\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"91891\"},\"options\":[{\"value\":\"8|12000\",\"label\":\"Gạo tẻ — đơn giá 12000\"},{\"value\":\"28|15000000\",\"label\":\"Máy phát điện 30kVA — đơn giá 15000000\"},{\"value\":\"52|10000\",\"label\":\"Muoi Iot — đơn giá 10000\"}]},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"},\"options\":[{\"value\":\"5\",\"label\":\"Kg\"}]},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"},\"options\":[{\"value\":\"10000\",\"label\":\"10000\"}]},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"91891\"},\"options\":[{\"value\":\"20000\",\"label\":\"20000\"}]},{\"fieldKey\":\"DIFFERENCE_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ACTUAL_QTY\":\"20000\",\"BOOK_QTY\":\"20000\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"},\"options\":[{\"value\":\"52\",\"label\":\"52\"}]},{\"fieldKey\":\"ROW_LOT_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ROW_LOT_ID\":\"91891\"},\"options\":[{\"value\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"150569b6-29a8-47d1-afd1-fcdd7e846dd1\",\"timestamp\":\"2026-12-15T13:34:04.7464688+07:00\",\"duration\":35,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"}},{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"NH_SOURCE_ROW\":\"1\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"91891\"}},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"}},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"}},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"91891\"}},{\"fieldKey\":\"DIFFERENCE_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ACTUAL_QTY\":\"20000\",\"BOOK_QTY\":\"20000\"}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|10000\"}},{\"fieldKey\":\"ROW_LOT_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ROW_LOT_ID\":\"91891\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\"},\"options\":[{\"value\":\"23|0\",\"label\":\"Muối ăn i-ốt — đơn giá 0\"},{\"value\":\"34|0\",\"label\":\"Muối ăn i-ốt (TEST-FULL) — đơn giá 0\"},{\"value\":\"1166|0\",\"label\":\"Muối ăn [SEED XHCL 20261130] — đơn giá 0\"},{\"value\":\"10|0\",\"label\":\"Muối ăn — đơn giá 0\"},{\"value\":\"40|0\",\"label\":\"muối 3 — đơn giá 0\"},{\"value\":\"52|0\",\"label\":\"Muoi Iot — đơn giá 0\"},{\"value\":\"5|0\",\"label\":\"muối test — đơn giá 0\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"56088d6c-7521-4408-8b05-53710c4610f2\",\"timestamp\":\"2026-12-15T13:34:14.5303532+07:00\",\"duration\":38,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"},\"options\":[{\"value\":\"Muối ăn i-ốt\",\"label\":\"Muối ăn i-ốt\"}]},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"},\"options\":[{\"value\":\"11\",\"label\":\"Tấn\"}]},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"},\"options\":[{\"value\":\"23\",\"label\":\"23\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"d0830e01-2efa-4f49-82a2-61c72fad04da\",\"timestamp\":\"2026-12-15T13:34:25.8039542+07:00\",\"duration\":50,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"}},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"}},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"}},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"DIFFERENCE_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ACTUAL_QTY\":\"150\",\"BOOK_QTY\":\"0\"},\"options\":[{\"value\":\"150\",\"label\":\"150\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"207aba62-4b57-40de-bdcf-412ab34788d7\",\"timestamp\":\"2026-12-15T13:34:29.3748363+07:00\",\"duration\":15,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"DIFFERENCE_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ACTUAL_QTY\":\"150\",\"BOOK_QTY\":\"0\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"91891\"},\"options\":[{\"value\":\"52|0\",\"label\":\"Muoi Iot — đơn giá 0\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"3009574d-cf41-480c-b2cc-93955977019b\",\"timestamp\":\"2026-12-15T13:34:42.435339+07:00\",\"duration\":65,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"91891\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"},\"options\":[{\"value\":\"Muoi Iot\",\"label\":\"Muoi Iot\"}]},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"},\"options\":[{\"value\":\"5\",\"label\":\"Kg\"}]},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"91891\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"},\"options\":[{\"value\":\"52\",\"label\":\"52\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"20bc0457-8557-4a32-a523-05ed8bb34bd7\",\"timestamp\":\"2026-12-15T13:34:42.5153028+07:00\",\"duration\":34,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"}},{\"fieldKey\":\"UOM\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"}},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"}},{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"91891\"}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"52|0\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"92274\"},\"options\":[{\"value\":\"23|0\",\"label\":\"Muối ăn i-ốt — đơn giá 0\"},{\"value\":\"34|0\",\"label\":\"Muối ăn i-ốt (TEST-FULL) — đơn giá 0\"},{\"value\":\"1166|0\",\"label\":\"Muối ăn [SEED XHCL 20261130] — đơn giá 0\"},{\"value\":\"10|0\",\"label\":\"Muối ăn — đơn giá 0\"},{\"value\":\"40|0\",\"label\":\"muối 3 — đơn giá 0\"},{\"value\":\"52|0\",\"label\":\"Muoi Iot — đơn giá 0\"},{\"value\":\"5|0\",\"label\":\"muối test — đơn giá 0\"}]},{\"fieldKey\":\"ROW_LOT_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ROW_LOT_ID\":\"92274\"},\"options\":[{\"value\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"d4fb4828-880c-4a96-a7e7-b9c29bab1a62\",\"timestamp\":\"2026-12-15T13:34:54.1715185+07:00\",\"duration\":46,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"STOCKTAKE_ITEM_KEY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"CATEGORY_CODE\":\"MUOI\",\"ROW_LOT_ID\":\"92274\"}},{\"fieldKey\":\"ROW_LOT_NAME\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"ROW_LOT_ID\":\"92274\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"92274\"},\"options\":[{\"value\":\"0\",\"label\":\"0\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"35a7b1df-4397-4df4-b26c-a88d115b1312\",\"timestamp\":\"2026-12-15T13:35:05.8963285+07:00\",\"duration\":40,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"BOOK_QTY\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"ROW_LOT_ID\":\"92274\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"MEMBER_POSITION\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{\"MEMBER_NAME\":\"luong_qlh_cc3\"},\"options\":[{\"value\":\"Trưởng phòng KH&QLHDT (demo)\",\"label\":\"Trưởng phòng KH&QLHDT (demo)\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"7f423153-efa2-4fa0-a698-c06eda4163ac\",\"timestamp\":\"2026-12-15T13:35:18.2925792+07:00\",\"duration\":19,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"MEMBER_POSITION\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{\"MEMBER_NAME\":\"luong_qlh_cc3\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"MEMBER_POSITION\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{\"MEMBER_NAME\":\"luong_ktbq_cc3\"},\"options\":[{\"value\":\"Trưởng phòng Kỹ thuật bảo quản\",\"label\":\"Trưởng phòng Kỹ thuật bảo quản\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"c8e4ba8c-76f3-4ed1-9e73-a4f194888c89\",\"timestamp\":\"2026-12-15T13:35:34.8281338+07:00\",\"duration\":33,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"MEMBER_POSITION\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{\"MEMBER_NAME\":\"luong_ktbq_cc3\"}}],\"prefetch\":true}"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38134,\"direction\":\"IMPORT\",\"docNo\":\"BBKK/0007/2026/CC-KV3\",\"planYear\":2026,\"warehouseId\":91889,\"method\":\"NHAP_CLKK_DK\",\"approvalStatus\":\"DuThao\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"BBKK\",\"processKey\":\"NHAP_LTM_CLKK_DK\",\"createdBy\":\"luong_qlh_cc3\",\"createdAt\":\"2026-12-15T13:35:47.0024647+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43982,\"docHeaderId\":38134,\"linkDocHeaderId\":37367,\"linkDocNo\":\"04/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-15T13:35:47.2250259+07:00\",\"createdBy\":\"luong_qlh_cc3\"}],\"attrs\":{\"NH_SUM_STOCKTAKE_RESULT_BOOK_QTY\":\"20000\",\"NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY\":\"20150\",\"NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY\":\"150\",\"DECISION_NO\":\"04/QĐ-CC-KV3\",\"BRANCH_UNIT_ID\":\"90055\",\"STOREHOUSE_ID\":\"91889\",\"NH_SELECTED_SITE\":\"90056\",\"NH_TEAM_LEADER_COUNT\":\"1\",\"NH_TEAM_SECRETARY_COUNT\":\"1\",\"GOODS_CATEGORY_CODE\":\"MUOI\",\"STOCKTAKE_KIND\":\"DinhKy\",\"DOC_DATE\":\"2026-12-15T13:33\",\"WAREHOUSE_ID\":\"91889\"},\"gridAttrs\":{\"STOCKTAKE_RESULT\":[{\"ACTUAL_QTY\":\"20000\",\"BOOK_QTY\":\"20000\",\"DIFFERENCE_QTY\":\"0\",\"GOODS_ID\":\"52\",\"GOODS_NAME\":\"Muoi Iot\",\"NH_SOURCE_ROW\":\"1\",\"ROW_LOT_ID\":\"91891\",\"ROW_LOT_NAME\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\",\"STOCKTAKE_ITEM_KEY\":\"52|10000\",\"UNIT_PRICE\":\"10000\",\"UOM\":\"5\"},{\"ACTUAL_QTY\":\"150\",\"BOOK_QTY\":\"0\",\"DIFFERENCE_QTY\":\"150\",\"GOODS_ID\":\"23\",\"GOODS_NAME\":\"Muối ăn i-ốt\",\"ROW_LOT_ID\":\"92274\",\"ROW_LOT_NAME\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\",\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"UNIT_PRICE\":\"0\",\"UOM\":\"11\"}],\"STOCKTAKE_TEAM\":[{\"MEMBER_NAME\":\"luong_qlh_cc3\",\"MEMBER_POSITION\":\"Trưởng phòng KH&QLHDT (demo)\",\"MEMBER_ROLE\":\"Tổ trưởng\"},{\"MEMBER_NAME\":\"luong_ktbq_cc3\",\"MEMBER_POSITION\":\"Trưởng phòng Kỹ thuật bảo quản\",\"MEMBER_ROLE\":\"Thư ký\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"54ff3d39-df8f-4df3-b0df-9ccabd20153b\",\"timestamp\":\"2026-12-15T13:35:47.9341832+07:00\",\"duration\":2363,\"path\":\"/api/business-minutes/create\"}}",
+      "request": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"BBKK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"MUOI\",\"method\":\"NHAP_CLKK_DK\",\"attrs\":{\"NH_SUM_STOCKTAKE_RESULT_BOOK_QTY\":\"20000\",\"NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY\":\"20150\",\"NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY\":\"150\",\"DECISION_NO\":\"04/QĐ-CC-KV3\",\"STOCKTAKE_KIND\":\"DinhKy\",\"DOC_NO\":\"\",\"DOC_DATE\":\"2026-12-15T13:33\",\"BRANCH_UNIT_ID\":\"90055\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"COMPARTMENT_ID\":\"\",\"LOT_ID\":\"\",\"WAREHOUSE_ADDRESS\":\"\",\"NH_SELECTED_SITE\":\"90056\",\"STOCKTAKE_LEADER_NAME\":\"\",\"STOCKTAKE_LEADER_POSITION\":\"\",\"STOCKTAKE_SECRETARY_NAME\":\"\",\"NH_TEAM_LEADER_COUNT\":\"1\",\"NH_TEAM_SECRETARY_COUNT\":\"1\"},\"gridAttrs\":{\"STOCKTAKE_RESULT\":[{\"ROW_LOT_ID\":\"91891\",\"GOODS_NAME\":\"Muoi Iot\",\"STOCKTAKE_ITEM_KEY\":\"52|10000\",\"UOM\":\"5\",\"UNIT_PRICE\":\"10000\",\"BOOK_QTY\":\"20000\",\"ACTUAL_QTY\":\"20000\",\"DIFFERENCE_QTY\":\"0\",\"GOODS_ID\":\"52\",\"NH_SOURCE_ROW\":\"1\",\"ROW_LOT_NAME\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\"},{\"ROW_LOT_ID\":\"92274\",\"GOODS_NAME\":\"Muối ăn i-ốt\",\"STOCKTAKE_ITEM_KEY\":\"23|0\",\"UOM\":\"11\",\"UNIT_PRICE\":\"0\",\"BOOK_QTY\":\"0\",\"ACTUAL_QTY\":\"150\",\"DIFFERENCE_QTY\":\"150\",\"GOODS_ID\":\"23\",\"NH_SOURCE_ROW\":\"\",\"ROW_LOT_NAME\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\"}],\"ATTACHMENT\":[],\"STOCKTAKE_TEAM\":[{\"MEMBER_NAME\":\"luong_qlh_cc3\",\"MEMBER_POSITION\":\"Trưởng phòng KH&QLHDT (demo)\",\"MEMBER_ROLE\":\"Tổ trưởng\"},{\"MEMBER_NAME\":\"luong_ktbq_cc3\",\"MEMBER_POSITION\":\"Trưởng phòng Kỹ thuật bảo quản\",\"MEMBER_ROLE\":\"Thư ký\"}]},\"treeBranchKey\":\"37367:90055\"}"
+    },
+    {
+      "status": 200,
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=BBKK&id=38134",
+      "contentType": "application/json;charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/field-options/batch",
+      "contentType": "application/json;charset=UTF-8",
+      "body": "{\"data\":[{\"fieldKey\":\"STOCKTAKE_LEADER_NAME\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"DECISION_NO\",\"params\":{\"DIRECTION\":\"IMPORT\"},\"options\":[{\"value\":\"04/QĐ-CC-KV3\",\"label\":\"04/QĐ-CC-KV3\"}]},{\"fieldKey\":\"STOCKTAKE_LEADER_POSITION\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"STOCKTAKE_KIND\",\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"options\":[{\"value\":\"DinhKy\",\"label\":\"Định kỳ\"}]},{\"fieldKey\":\"STOCKTAKE_SECRETARY_NAME\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{}]},{\"fieldKey\":\"BRANCH_UNIT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"90055\",\"label\":\"Chi cục DTNN khu vực III\"}]},{\"fieldKey\":\"WAREHOUSE_ID\",\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"options\":[{\"value\":\"91889\",\"label\":\"NK.VT-1 - Nhà kho Vũ Thư\",\"parentId\":\"90058\",\"selectable\":true},{\"value\":\"90058\",\"label\":\"KHO-KV3-VT - Kho Vũ Thư\",\"parentId\":\"90056\",\"selectable\":false},{\"value\":\"90056\",\"label\":\"DK-KV3-VT - Điểm kho Vũ Thư\",\"parentId\":\"90055\",\"selectable\":false},{\"value\":\"90055\",\"label\":\"CC-KV3 - Chi cục DTNN khu vực III\",\"parentId\":\"5\",\"selectable\":false}]},{\"fieldKey\":\"STOREHOUSE_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91889\",\"label\":\"Nhà kho Vũ Thư\"}]},{\"fieldKey\":\"COMPARTMENT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[]},{\"fieldKey\":\"LOT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[]},{\"fieldKey\":\"NH_SELECTED_SITE\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"90056\",\"label\":\"Điểm kho Vũ Thư\"}]},{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91891\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô\"},{\"value\":\"92274\",\"label\":\"Ngăn 01 - VŨ THƯ / VT.N_Lô 4\"}]},{\"fieldKey\":\"MEMBER_NAME\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{},\"options\":[{\"value\":\"luong_ktbq_cc3\",\"label\":\"Luong KTBQ CC3\"},{\"value\":\"luong_qlh_cc3\",\"label\":\"Luong QLH\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"b42c5692-81e2-41b7-b2e4-c8c308f818b1\",\"timestamp\":\"2026-12-15T13:35:49.3920098+07:00\",\"duration\":727,\"path\":\"/api/business-minutes/field-options/batch\"}}",
+      "request": "{\"code\":\"BBKK\",\"items\":[{\"fieldKey\":\"STOCKTAKE_LEADER_NAME\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"DECISION_NO\",\"gridKey\":null,\"params\":{\"DIRECTION\":\"IMPORT\"},\"values\":[\"04/QĐ-CC-KV3\"]},{\"fieldKey\":\"STOCKTAKE_LEADER_POSITION\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"STOCKTAKE_KIND\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"values\":[\"DinhKy\"]},{\"fieldKey\":\"STOCKTAKE_SECRETARY_NAME\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"BRANCH_UNIT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"WAREHOUSE_ID\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"04/QĐ-CC-KV3\"},\"values\":[\"91889\"]},{\"fieldKey\":\"STOREHOUSE_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"COMPARTMENT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"LOT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"NH_SELECTED_SITE\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"ROW_LOT_ID\",\"gridKey\":\"STOCKTAKE_RESULT\",\"params\":{\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\"},\"values\":[\"91891\",\"92274\"]},{\"fieldKey\":\"MEMBER_NAME\",\"gridKey\":\"STOCKTAKE_TEAM\",\"params\":{},\"values\":[\"luong_qlh_cc3\",\"luong_ktbq_cc3\"]}],\"prefetch\":true,\"docHeaderId\":38134}"
+    },
+    {
+      "status": 200,
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/38134/render?attachment=false&view=true",
+      "contentType": "application/pdf;charset=UTF-8"
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "ban-in-1.pdf",
+      "url": "/config-engine/api/business-minutes/38134/render?attachment=false&view=true",
+      "contentType": "application/pdf;charset=UTF-8"
+    }
+  ]
+}

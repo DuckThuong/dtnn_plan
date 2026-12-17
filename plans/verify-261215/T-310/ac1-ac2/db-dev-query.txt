@@ -1,0 +1,43 @@
+DB DEV dtnn_business (MCP oracle, chỉ đọc) — chạy 2026-12-15
+
+Q1. Cấu hình ô Mã QHNS (DOC_TYPE_FIELD, FIELD_KEY=BUDGET_REL_CODE, GRID_KEY IS NULL)
+SELECT t.DOC_TYPE_CODE, t.DOC_TYPE_ID, f.DOC_TYPE_FIELD_ID, f.VISIBLE_WHEN, f.UPDATED_BY, f.UPDATED_AT
+  FROM DOC_TYPE_FIELD f JOIN DOC_TYPE t ON t.DOC_TYPE_ID=f.DOC_TYPE_ID
+ WHERE f.FIELD_KEY='BUDGET_REL_CODE' AND f.GRID_KEY IS NULL AND t.DOC_TYPE_CODE IN ('BBXNKL','BBDC','BBGN','BKCH');
+DOC_TYPE_CODE  DOC_TYPE_ID  DOC_TYPE_FIELD_ID  VISIBLE_WHEN  UPDATED_BY                          UPDATED_AT
+BBDC           281          34485              FALSE         nhap-hang-261215-v85-ma-qhns-an-o   2026-12-15 15:37:14
+BBGN           403          27672              FALSE         nhap-hang-261215-v85-ma-qhns-an-o   2026-12-15 15:37:14
+BBXNKL         306          5480               FALSE         nhap-hang-261215-v85-ma-qhns-an-o   2026-12-15 15:37:14
+BKCH           400          32684              (null)        admin_dtnn                          2026-11-09 15:14:55
+
+Q2. Placeholder mẫu in (DOC_TEMPLATE_FIELD, PLACEHOLDER='${BUDGET_REL_CODE}')
+DOC_TYPE_CODE  DOC_TEMPLATE_FIELD_ID  STATUS  UPDATED_BY                          UPDATED_AT
+BKCH           12847                  1       admin_dtnn                          2026-11-09 15:14:58
+BBGN           9306                   0       nhap-hang-261215-v85-ma-qhns-an-o   2026-12-15 15:37:14
+(BBDC, BBXNKL: không có dòng placeholder này)
+
+Q3. Dữ liệu cũ Mã QHNS (DOC_ATTR FIELD_KEY=BUDGET_REL_CODE JOIN DOC_HEADER theo DOC_TYPE_CODE)
+SELECT h.DOC_TYPE_CODE, COUNT(*), COUNT(a.VALUE), MIN(h.DOC_HEADER_ID), MAX(h.DOC_HEADER_ID), MAX(a.UPDATED_AT) ... GROUP BY h.DOC_TYPE_CODE
+DOC_TYPE_CODE  N_ATTR  N_CO_GIA_TRI  MIN_ID  MAX_ID  MAX_UPDATED_AT
+BBDC           528     389           809     38030   2026-12-15 11:31
+BBGN           191     101           904     38033   2026-12-09 18:14
+BBXNKL         429     337           900     37762   2026-12-11 15:13
+BKCH           648     420           344     37888   2026-12-04 09:47
+=> Không dòng DOC_ATTR nào có UPDATED_AT sau 15:37:14 (giờ chạy script) — script không chạm DOC_ATTR.
+
+Q4. Mẫu dữ liệu cũ còn giá trị (9 dòng mới nhất, BBXNKL/BBDC/BBGN)
+BBGN   38033 BBGN/0013/2026/CC-KV3   1223
+BBDC   38030 BBDC/0003/2026/CC-KV3   1213
+BBDC   37396 BBDC/0001/2026/CC-KV3   12331123
+BBXNKL 29834 BBXNKL/0731/2026/CC-HN  bm26_P8_HD224DV
+BBDC   28489 BBDC/0903/2026/CC-HN    01
+BBDC   23450 BBDC/0882/2026/CC-HN    0001
+BBDC   23383 BBDC/0871/2026/CC-HN    [QA10] kiem thu Mã QHNS
+BBDC   23377 BBDC/0870/2026/CC-HN    [QA10] kiem thu Mã QHNS
+BBXNKL 23320 BBXNKL/0710/2026/CC-HN  [QA10] kiem thu Mã QHNS
+
+Q5. Mẫu in đang gắn (DOC_TYPE.TEMPLATE_PATH, MinIO)
+BBDC   281  category/doc-templates/mauin-v55-so-261203/v55so-BBDC-261215-ngat-trang.docx
+BBGN   403  category/doc-templates/mauin-bbgn-261210b/bbgn-261210b.docx
+BBXNKL 306  category/doc-templates/mauin-v55-so-261203/v55so-BBXNKL-261203.docx
+BKCH   400  category/doc-templates/mauin-bkch-261117/2026/11/17/BKCH-lan9-261121.docx

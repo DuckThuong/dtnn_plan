@@ -1,0 +1,82 @@
+[
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/936",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/936/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/36393",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/36393/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/23441",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/23441/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/19685",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/19685/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/23383",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/23383/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/6447",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/6447/signer-admin/approved/options",
+    "status": 400
+  }
+]

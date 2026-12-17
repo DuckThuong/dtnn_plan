@@ -1,0 +1,102 @@
+[
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/render?code=BBKK&id=37593",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/21922/decision-tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

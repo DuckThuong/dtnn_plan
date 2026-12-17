@@ -1,0 +1,45 @@
+﻿Tep: C:\Users\thuongtd6\Desktop\FPT\DTNN\code\backend\category-service\src\main\resources\doc-templates\BBGN-261210b.docx
+So doan: 137
+--- 40 doan dau ---
+[1] CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+[2] Độc lập – Tự do – Hạnh phúc
+[3] BIÊN BẢN GIAO NHẬN
+[4] HÀNG DỰ TRỮ QUỐC GIA
+[5] Số: ${DOC_NO}
+[6] ${BBGN_BASIS_LINES}
+[7] ${BASIS_CONTENT}
+[8] Hôm nay, ngày ${DOC_DATE}, tại ${WAREHOUSE_ID}, chúng tôi gồm có:
+[9] Hôm nay, ${DOC_DATE}, tại ${ISSUE_PLACE}, chúng tôi gồm có:
+[10] I. Bên bàn giao: ${DELIVERER_SITE}
+[11] I. Bên bàn giao: ${DELIVERER_ORG}
+[12] I. Bên bàn giao: ${DELIVERER_ORG}
+[13] - Địa chỉ giao hàng: ${DELIVERER_ADDRESS}
+[14] - Địa chỉ giao hàng: ${RECEIVER_ADDRESS}
+[15] - Địa chỉ giao hàng: ${HANDOVER_TIME_PLACE_DESC}
+[16] - Đại diện:
+[17] Ông/Bà: ${DELIVERER_MEMBERS.MEMBER_NAME}${DELIVERER_MEMBERS.DELIVERER_NAME}; Đại diện: ${DELIVERER_MEMBERS.MEMBER_ORG}; Chức vụ: ${DELIVERER_MEMBERS.MEMBER_POSITION}
+[18] ${#}. Ông/Bà: ${DELIVERER_MEMBERS.MEMBER_NAME}${DELIVERER_MEMBERS.DELIVERER_NAME}    Chức vụ: ${DELIVERER_MEMBERS.MEMBER_POSITION}
+[19] II. Bên nhận bàn giao: ${RECEIVER_SITE}
+[20] II. Bên nhận bàn giao: ${RECEIVER_ORG}
+[21] - Địa chỉ nhận hàng: ${RECEIVER_ADDRESS}
+[22] - Địa chỉ nhận hàng: ${HANDOVER_TIME_PLACE_DESC}
+[23] - Đại diện bên nhận:
+[24] Ông/Bà: ${RECEIVER_MEMBERS.MEMBER_NAME}; Đại diện: ${RECEIVER_MEMBERS.MEMBER_ORG}; Chức vụ: ${RECEIVER_MEMBERS.MEMBER_POSITION}
+[25] ${#}. Ông/Bà: ${RECEIVER_MEMBERS.MEMBER_NAME}    Chức vụ: ${RECEIVER_MEMBERS.MEMBER_POSITION}
+[26] Chúng tôi đã cùng nhau kiểm tra và giao nhận hàng dự trữ quốc gia, hai bên nhất trí lập biên bản giao nhận với các nội dung như sau:
+[27] 1. Danh mục hàng hóa khi giao (nhận).
+[28] STT
+[29] Tên VTHH
+[30] Đơn vị tính
+[31] Số lượng
+[32] Đơn giá
+[33] Thành tiền (đ)
+[34] Ghi chú
+[35] A
+[36] B
+[37] D
+[38] 1
+[39] 2
+[40] 3
+--- Doan chua QHNS / BUDGET_REL_CODE / Don vi ---
+Raw count 'QHNS' in xml: 0; 'BUDGET_REL_CODE': 0

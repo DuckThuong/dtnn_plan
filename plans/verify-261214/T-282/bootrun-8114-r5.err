@@ -1,0 +1,78 @@
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:144: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    public GenericJackson2JsonRedisSerializer redisJsonSerializer() {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:144: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    public GenericJackson2JsonRedisSerializer redisJsonSerializer() {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:144: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    public GenericJackson2JsonRedisSerializer redisJsonSerializer() {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:144: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    public GenericJackson2JsonRedisSerializer redisJsonSerializer() {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:144: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    public GenericJackson2JsonRedisSerializer redisJsonSerializer() {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:147: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+        return new GenericJackson2JsonRedisSerializer(om);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:172: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                                       GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:172: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                                       GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:172: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                                       GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:172: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                                       GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:172: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                                       GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:313: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                          GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                          ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:313: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                          GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                          ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:313: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                          GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                          ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:313: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                          GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                          ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:313: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+                                          GenericJackson2JsonRedisSerializer redisJsonSerializer,
+                                          ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:361: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    private RedisCacheConfiguration baseRedisConfig(GenericJackson2JsonRedisSerializer json, RedisKeyNamespace namespace) {
+                                                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:361: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    private RedisCacheConfiguration baseRedisConfig(GenericJackson2JsonRedisSerializer json, RedisKeyNamespace namespace) {
+                                                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:361: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    private RedisCacheConfiguration baseRedisConfig(GenericJackson2JsonRedisSerializer json, RedisKeyNamespace namespace) {
+                                                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:361: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    private RedisCacheConfiguration baseRedisConfig(GenericJackson2JsonRedisSerializer json, RedisKeyNamespace namespace) {
+                                                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-cache\src\main\java\vn\gov\gdsr\speccore\cache\config\CacheAutoConfig.java:361: warning: [removal] GenericJackson2JsonRedisSerializer in org.springframework.data.redis.serializer has been deprecated and marked for removal
+    private RedisCacheConfiguration baseRedisConfig(GenericJackson2JsonRedisSerializer json, RedisKeyNamespace namespace) {
+                                                    ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+21 warnings
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-security\src\main\java\vn\gov\gdsr\speccore\security\config\client\OAuth2TokenRestClientConfig.java:70: warning: [removal] messageConverters(Consumer<List<HttpMessageConverter<?>>>) in Builder has been deprecated and marked for removal
+        builder.messageConverters(OAuth2TokenRestClientConfig::ensureOAuth2Converters);
+               ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning

@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:39:38.236Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "PUT",
+  "url": "http://localhost:8114/api/business-minutes/38105/submit",
+  "status": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"File E2E-261214-T282.pdf is not a valid PDF (it is corrupted, in the wrong format, or has no visible content). Please choose the signed PDF with its complete content again.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"e57cac49-d627-42bb-b3ce-7e904901b7f7\"}"
+}

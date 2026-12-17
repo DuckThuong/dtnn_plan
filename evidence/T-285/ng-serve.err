@@ -1,0 +1,2 @@
+npm warn Unknown project config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Build JSON statistics output (`statsJson` option) has been disabled. The development server does not support this option.

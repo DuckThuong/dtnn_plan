@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:21.148Z" hostname="ES-THUONGTD6" time="0.045">
+  <properties/>
+  <testcase name="finishSetsCompletedAtSameMomentAsFinishedAtAttr()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.005"/>
+  <testcase name="pendingDocumentUnderChildDecisionBlocksFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.01"/>
+  <testcase name="finishWithoutAnyDocumentIsRejectedAsNotInProgress()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.004"/>
+  <testcase name="draftAndRejectedDocumentsDoNotBlockFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.003"/>
+  <testcase name="pendingImportVoucherBlocksFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.003"/>
+  <testcase name="importResultReportDoesNotBlockFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.005"/>
+  <testcase name="multiLevelPendingStatusAlsoBlocksFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.003"/>
+  <testcase name="inactivePendingDocumentIsIgnored()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.002"/>
+  <testcase name="finishIsBlockedWhileDocumentsAreAwaitingApproval()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.003"/>
+  <testcase name="resultReportAwaitingApprovalDoesNotBlockFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusServiceFinishTest" time="0.004"/>
+  <system-out><![CDATA[11:42:21.152 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:21.152895
+11:42:21.169 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:21.1698805
+11:42:21.177 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:21.1778807
+11:42:21.185 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:21.185881
+11:42:21.191 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:21.190887
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

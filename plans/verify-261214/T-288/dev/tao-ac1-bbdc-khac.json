@@ -1,0 +1,15 @@
+{
+  "ca": "ac1-bbdc-khac",
+  "expect": "AC-1: không hỏi PIN, Chờ duyệt, 0 chữ ký người lập, 1 cấp Chờ duyệt BBDC_k1 (bên nhận)",
+  "at": "2026-12-15T05:21:32.259Z",
+  "who": "thukho_kv3",
+  "src": 38131,
+  "srcNo": "BBDC/0004/2026/CC-KV3",
+  "method": "NHAP_KHAC",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Tên hàng \"Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước\" does not match the source data for Số hợp đồng + Tên hàng. Please re-select Số hợp đồng + Tên hàng so the system fills it again.",
+  "traceId": "d07e08f6-1047-4d9f-abec-e6f199c2d5d6"
+}

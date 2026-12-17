@@ -1,0 +1,72 @@
+Build JSON statistics output (`statsJson` option) has been disabled. The development server does not support this option.
+▲ [WARNING] NG8102: NG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed. Find more at https://v21.angular.dev/extended-diagnostics/NG8102 [plugin angular-compiler]
+
+    projects/dtnn/src/app/features/document-dynamic/pages/document-list/document-list.component.html:292:59:
+      292 │ ...usCounts() ? ' (' + (statusCounts()![tab.key] ?? 0) + ')' : '' }}
+          ╵                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Warning occurs in the template of component DocumentListComponent.
+
+    projects/dtnn/src/app/features/document-dynamic/pages/document-list/document-list.component.ts:271:15:
+      271 │   templateUrl: './document-list.component.html',
+          ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+▲ [WARNING] NG8113: CmmInputText is not used within the template of BinCardRejectDialogComponent [plugin angular-compiler]
+
+    projects/dtnn/src/app/features/storage/bin-card/components/bin-card-reject-dialog/bin-card-reject-dialog.component.ts:51:4:
+      51 │     CmmInputText,
+         ╵     ~~~~~~~~~~~~
+
+
+▲ [WARNING] NG8113: CmmTextDirective is not used within the template of EndpointParamsTableComponent [plugin angular-compiler]
+
+    projects/dtnn/src/app/features/system/data-api-config/components/endpoint-params-table/endpoint-params-table.component.ts:39:4:
+      39 │     CmmTextDirective,
+         ╵     ~~~~~~~~~~~~~~~~
+
+
+▲ [WARNING] NG8102: NG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed. Find more at https://v21.angular.dev/extended-diagnostics/NG8102 [plugin angular-compiler]
+
+    projects/dtnn/src/app/features/system/feed-config/pages/feed-config-list/feed-config-list.component.html:126:23:
+      126 │             [status]="(statusMeta[value] ?? statusMeta[0]).status"
+          ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Warning occurs in the template of component FeedConfigListComponent.
+
+    projects/dtnn/src/app/features/system/feed-config/pages/feed-config-list/feed-config-list.component.ts:60:15:
+      60 │   templateUrl: './feed-config-list.component.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+▲ [WARNING] NG8102: NG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed. Find more at https://v21.angular.dev/extended-diagnostics/NG8102 [plugin angular-compiler]
+
+    projects/dtnn/src/app/features/system/feed-config/pages/feed-config-list/feed-config-list.component.html:127:27:
+      127 │ ...statusText]="(statusMeta[value] ?? statusMeta[0]).label | tran...
+          ╵                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Warning occurs in the template of component FeedConfigListComponent.
+
+    projects/dtnn/src/app/features/system/feed-config/pages/feed-config-list/feed-config-list.component.ts:60:15:
+      60 │   templateUrl: './feed-config-list.component.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+▲ [WARNING] Deprecation [plugin angular-sass]
+
+    projects/dtnn/src/styles.scss:19:8:
+      19 │ @import "./scss/base-entry";
+         ╵         ^
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: https://sass-lang.com/d/import
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:2:8:
+      2 │ @import 'projects/dtnn/src/styles.scss';
+        ╵         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+

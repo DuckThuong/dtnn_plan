@@ -1,0 +1,25 @@
+{
+  "mode": "probe",
+  "to": "admin_dtnn",
+  "allowWrites": [],
+  "truoc": {
+    "at": "2026-12-14T03:28:53.032Z",
+    "http": 200,
+    "pendingCount": 11,
+    "hit": []
+  },
+  "optionsBefore": {
+    "stepKey": "BKCH_k1",
+    "stepName": "GIÁM SÁT",
+    "current": "thukho_luong",
+    "candidates": 297,
+    "toIn": true
+  },
+  "dialogText": "Đổi người ký\n\nCấp đang chờ: GIÁM SÁT — người ký hiện tại: thukho_luong.\n\nNgười ký mới *\n-- Chọn người ký --\nHủy\nXác nhận",
+  "optionCount": 1,
+  "note": "probe: không bấm Xác nhận",
+  "strictBlocked": [],
+  "blocked": [],
+  "allowed": [],
+  "writeResponses": []
+}

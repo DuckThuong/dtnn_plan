@@ -1,0 +1,2 @@
+HTTP 200
+{"data":[],"message":"Success","meta":{"traceId":"09af1b3d-a45f-4624-9424-18b5d755f817","timestamp":"2026-12-15T17:01:35.2410912+07:00","duration":36,"path":"/api/bin-card/book-prices?warehouseId=40"}}

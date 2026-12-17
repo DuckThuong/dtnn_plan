@@ -1,0 +1,9 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+URL[E1-mo-thang-link-node-5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+BUTTONS[E1] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu (disabled)","Nhập từ Excel (disabled)","Lưu (disabled)"]
+CLICK "PNK/0014/2026/CC-KV3" (1 khớp, bấm #0)
+URL[E2-chon-dong-PNK/0014-trong-luoi] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT E2-chon-PNK0014
+DUMP E2-chon-PNK0014
+BUTTONS[E2] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu","Nhập từ Excel (disabled)","Lưu (disabled)","Chọn cột hiển thị"]
+BLOCKED []

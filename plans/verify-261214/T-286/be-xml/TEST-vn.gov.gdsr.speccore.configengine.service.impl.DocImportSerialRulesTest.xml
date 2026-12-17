@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:23.804Z" hostname="ES-THUONGTD6" time="0.272">
+  <properties/>
+  <testcase name="partMustBelongToADeviceOfTheList()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.107"/>
+  <testcase name="receiptQuantityChangeClearsItsSerialsAndDeletionRemovesTheSerialDoc()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.059"/>
+  <testcase name="serialsMayBeFewerButNotMoreThanTheReceivedQuantity()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.004"/>
+  <testcase name="approvingAReceiptOfASerialProcessIsBlockedWhenNoSerialDocExistsYetWhenTheRuleIsOn()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.005"/>
+  <testcase name="serialHeldByAnotherDocOfItsActiveGridIsRejectedNamingTheReceipt()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.005"/>
+  <testcase name="AC-1: serial chỉ chặn mặt hàng có cờ quản lý serial; không cờ ⇒ Không áp dụng" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.009"/>
+  <testcase name="lotTypeCountsLotQuantitiesOnlyAndWritesProgress()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.02"/>
+  <testcase name="serialReceiptDocTypeCodesComeFromConfig()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.006"/>
+  <testcase name="serialAlreadyInStockFromAnotherReceiptIsRejected()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.004"/>
+  <testcase name="deviceTypeNotYetCompleteIsInProgressAndOtherDocTypesAreUntouched()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.002"/>
+  <testcase name="cancelledReceiptMarksItsSerialDocsAndCancelledStatusWins()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.003"/>
+  <testcase name="rejectedReceiptMarksItsSerialDocCancelledAndResubmittingRecomputes()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.003"/>
+  <testcase name="lockedByVoucherOnlyForSerialDocsOfAnApprovedReceiptWhenTheRuleIsOn()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.001"/>
+  <testcase name="approvedReceiptLocksItsSerialsWhenTheRuleIsOn()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.003"/>
+  <testcase name="staleRowOfAnotherDocsInactiveGridDoesNotBlock()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.001"/>
+  <testcase name="approvingAReceiptIsBlockedWhileItsSerialDocIsStillInProgressWhenTheRuleIsOn()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.006"/>
+  <testcase name="duplicateAcrossDeviceAndPartGridsIsRejected()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.002"/>
+  <testcase name="stockCheckIgnoresSerialsThatAlreadyLeft()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocImportSerialRulesTest" time="0.001"/>
+  <system-out><![CDATA[11:42:23.970 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocSerialProgress -- Phiếu nhập PNK-1 đổi Số lượng thực nhập 5 → 4 ⇒ xoá serial của chứng từ id=50
+11:42:23.971 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocSerialProgress -- Phiếu nhập PNK-1 xoá ⇒ xoá chứng từ serial id=50
+11:42:24.057 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocSerialProgress -- Phiếu nhập PNK-1 hủy ⇒ chứng từ serial id=50 chuyển HuyTheoPhieu
+11:42:24.059 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocSerialProgress -- Phiếu nhập PNK-1 TuChoi ⇒ chứng từ serial id=50 chuyển HuyTheoPhieu
+11:42:24.060 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocSerialProgress -- Phiếu nhập PNK-1 ChoDuyet ⇒ chứng từ serial id=50 chuyển HoanThanh
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

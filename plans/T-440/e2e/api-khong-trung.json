@@ -1,0 +1,50 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8124/api/business-minutes/grid-import",
+    "form": {
+      "code": "NHVK",
+      "gridKey": "SERIAL_PART",
+      "file": "khong-trung.xlsx"
+    }
+  },
+  "status": 200,
+  "at": "2026-12-17T09:44:28.007Z",
+  "body": {
+    "data": {
+      "rows": [
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "BP-MF-01",
+          "SERIAL_NO": "T440-BP-011"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "PK-MF-01",
+          "SERIAL_NO": "T440-BP-012"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-002",
+          "PART_CODE": "BP-MF-01",
+          "SERIAL_NO": "T440-BP-013"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-002",
+          "PART_CODE": "PK-MF-01",
+          "SERIAL_NO": "T440-BP-014"
+        }
+      ],
+      "ignoredColumns": [
+        "Bảo hành từ ngày",
+        "Bảo hành đến ngày"
+      ]
+    },
+    "message": "Success",
+    "meta": {
+      "traceId": "3c33ddf6-c07c-47b2-8c23-d47ff02324c4",
+      "timestamp": "2026-12-17T16:44:27.9656297+07:00",
+      "duration": 11009,
+      "path": "/api/business-minutes/grid-import"
+    }
+  }
+}

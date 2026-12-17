@@ -1,0 +1,99 @@
+[
+  {
+    "t": "2026-12-16T07:36:16.464Z",
+    "kind": "request",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "body": {}
+  },
+  {
+    "t": "2026-12-16T07:36:17.044Z",
+    "kind": "request",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "body": {}
+  },
+  {
+    "t": "2026-12-16T07:36:17.528Z",
+    "kind": "request",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "body": {}
+  },
+  {
+    "t": "2026-12-16T07:36:34.318Z",
+    "kind": "kho-thử",
+    "k": 1,
+    "name": "Điểm kho Phúc Lý[QA10-QL-MU] Nhà kho muốiKho [SEED",
+    "goodsOptions": [
+      "Không có dữ liệu"
+    ]
+  },
+  {
+    "t": "2026-12-16T07:36:35.912Z",
+    "kind": "request",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "body": {}
+  },
+  {
+    "t": "2026-12-16T07:36:44.026Z",
+    "kind": "kho-thử",
+    "k": 2,
+    "name": "[QA10-QL-MU] Nhà kho muối",
+    "goodsOptions": [
+      "Không có dữ liệu"
+    ]
+  },
+  {
+    "t": "2026-12-16T07:36:44.034Z",
+    "kind": "kho-chọn-được",
+    "khoOk": false
+  },
+  {
+    "t": "2026-12-16T07:36:45.001Z",
+    "kind": "options",
+    "field": "row1-select#1",
+    "n": 1,
+    "texts": [
+      "Không có dữ liệu"
+    ]
+  },
+  {
+    "t": "2026-12-16T07:36:46.313Z",
+    "kind": "step",
+    "step": "Ghi chú trước Lưu",
+    "value": "E1-baseline-local"
+  },
+  {
+    "t": "2026-12-16T07:36:46.315Z",
+    "kind": "row1",
+    "cells": [
+      "1",
+      "-- Chọn --",
+      "—",
+      "",
+      "-- Chọn --",
+      "—",
+      "",
+      "",
+      "1",
+      "",
+      "Chưa có file",
+      "",
+      ""
+    ]
+  },
+  {
+    "t": "2026-12-16T07:36:53.573Z",
+    "kind": "toast",
+    "toast": [
+      "⚠ Vui lòng chọn Tên, quy cách hàng hóa trên bảng Chi tiết hàng hóa."
+    ]
+  },
+  {
+    "t": "2026-12-16T07:36:53.573Z",
+    "kind": "url-after-save",
+    "url": "/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=LT&method=NHAP_DCNB&treeRoot=36097"
+  }
+]

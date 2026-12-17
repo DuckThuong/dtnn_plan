@@ -1,0 +1,1 @@
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/QdxhChiCucParentDecisionRequiredTest.java

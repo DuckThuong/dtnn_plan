@@ -1,0 +1,132 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Mua trực tiếp rộng rãi cho mọi đối tượng
+Điều chuyển nội bộ
+Nhập chênh lệch kiểm kê
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(391/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+Đang thực hiện
+1
+Kiểm tra kho
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+Đã gửi
+4
+KTCL trước khi nhập kho
+5
+Bảng kê cân hàng
+6
+Phiếu nhập kho
+7
+Biên bản nhập đầy kho
+8
+Biên bản kết thúc nhập kho
+9
+KNCL sau khi nhập kho
+10
+BB giao nhận
+11
+KNCL sau khi nhập kho
+12
+BB đối chiếu
+13
+BB xác nhận KL CVHT
+14
+Bảng kê phiếu nhập kho
+15
+Kết thúc nhập hàng
+16
+Báo cáo kết quả
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+QĐ nhập hàng (hình thức khác)
+Ngày ban hành
+Đơn vị ban hành
+Cục Dự trữ Nhà nước
+Trích yếu
+Lý do nhập
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết nhập hàng hình thức khác
+1 dòng
+STT	
+Chi cục
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+DTNN khu vực III
+	
+Gạo tẻ
+	
+10.000
+	
+Kg
+	
+Thông tin bổ sung
+Căn cứ pháp lý
+Căn cứ thực tiễn
+Tình trạng, lý do, nguyên nhân thực hiện nhiệm vụ
+Đề xuất phương án, tổ chức thực hiện
+Đánh giá tình trạng kho hàng
+Nội dung khác
+File đính kèm
+0 dòng
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.
+Trạng thái thực hiện: Đang thực hiện

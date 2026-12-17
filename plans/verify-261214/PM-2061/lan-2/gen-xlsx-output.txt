@@ -1,0 +1,23 @@
+== MẪU GỐC sheets=1 sheet0=Serial lastRow=0
+  col0 defaultStyleFormat=General
+  col1 defaultStyleFormat=@
+  col2 defaultStyleFormat=@
+  row0: [STRING fmt=General BE=Serial thiết bị] [STRING fmt=General BE=Bảo hành từ ngày] [STRING fmt=General BE=Bảo hành đến ngày]
+== 2061-text-25-12 sheets=1 sheet0=Serial lastRow=1
+  col0 defaultStyleFormat=General
+  col1 defaultStyleFormat=@
+  col2 defaultStyleFormat=@
+  row0: [STRING fmt=General BE=Serial thiết bị] [STRING fmt=General BE=Bảo hành từ ngày] [STRING fmt=General BE=Bảo hành đến ngày]
+  row1: [STRING fmt=General BE=E2E-261214-T2] [STRING fmt=@ BE=25/12/2026] [STRING fmt=@ BE=05/01/2027]
+== 2061-text sheets=1 sheet0=Serial lastRow=1
+  col0 defaultStyleFormat=General
+  col1 defaultStyleFormat=@
+  col2 defaultStyleFormat=@
+  row0: [STRING fmt=General BE=Serial thiết bị] [STRING fmt=General BE=Bảo hành từ ngày] [STRING fmt=General BE=Bảo hành đến ngày]
+  row1: [STRING fmt=General BE=E2E-261214-T1] [STRING fmt=@ BE=11/12/2026] [STRING fmt=@ BE=11/12/2027]
+== 2061-date sheets=1 sheet0=Serial lastRow=1
+  col0 defaultStyleFormat=General
+  col1 defaultStyleFormat=@
+  col2 defaultStyleFormat=@
+  row0: [STRING fmt=General BE=Serial thiết bị] [STRING fmt=General BE=Bảo hành từ ngày] [STRING fmt=General BE=Bảo hành đến ngày]
+  row1: [STRING fmt=General BE=E2E-261214-D1] [NUMERIC fmt=dd/mm/yyyy BE=2026-12-11] [NUMERIC fmt=dd/mm/yyyy BE=2027-12-11]

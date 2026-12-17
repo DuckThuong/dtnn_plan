@@ -1,0 +1,14 @@
+STT	
+Tên điểm kho
+	
+Tên hàng
+	
+Số lượng
+	
+Đơn vị tính
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.

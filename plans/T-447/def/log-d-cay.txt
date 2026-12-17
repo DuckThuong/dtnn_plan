@@ -1,0 +1,11 @@
+﻿API status 200 treeKey SELF:38294 số nhánh 1
+NHÁNH unit 90055 Chi cục DTNN khu vực III branchKey 38294:90055 decisions [{"id":38294,"no":"29/QĐ-CC-KV3","bk":"38294:90055","open":false,"ap":"DuThao"}] readOnly false viewOnly false
+CÂY DOM 1 | Chi cục DTNN khu vực III | Chưa thực hiện
+BLOCKED []
+CE_LOCAL hits 6 [
+  'GET http://localhost:8116/api/my-work/summary',
+  'GET http://localhost:8116/api/import-notices/unseen',
+  'GET http://localhost:8116/api/business-minutes/38294/decision-tree',
+  'GET http://localhost:8116/api/business-minutes/render?code=QDNH&id=38294',
+  'POST http://localhost:8116/api/business-minutes/field-options/batch'
+]

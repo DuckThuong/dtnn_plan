@@ -1,0 +1,6 @@
+﻿{
+    "method":  "POST",
+    "url":  "/config-engine/api/business-minutes/save-and-submit",
+    "status":  200,
+    "body":  "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38021,\"direction\":\"IMPORT\",\"docNo\":\"BKPN/0003/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":90056,\"signSubmitMode\":\"INTERNAL\",\"method\":\"NHAP_DCNB\",\"contractSignDate\":\"2026-12-11\",\"startDate\":\"2026-12-11\",\"endDate\":\"2026-12-11\",\"approvalStatus\":\"ChoDuyet\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"BKPN\",\"processKey\":\"NHAP_VT_DCNB\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T13:46:07.572054898+07:00\",\"updatedBy\":\"luong_chicuc3\",\"updatedAt\":\"2026-12-14T13:46:10.546366996+07:00\",\"status\":1,\"signatures\":[{\"id\":26436,\"signRole\":\"BKPN_k1\",\"signOrder\":1,\"signerNam"
+}

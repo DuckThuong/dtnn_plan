@@ -1,0 +1,146 @@
+﻿
+###### AC2-36754-that-da-bat-dau (DỮ LIỆU THẬT) /document-dynamic/menu/NHAP_HANG_QT/36754?docCode=QDNH&mode=view&method=NHAP_CLKK_DK&treeRoot=36754
+REAL BE: unit=6 started=true importStarted=true startDocHeaderId=36770
+ 0 QĐ kiểm kê từ Cục (313/QĐ-DTNN) [Đang thực hiện] 
+ 1 Chi cục DTNN khu vực I (18/QĐ-CC-HN) [Đang thực hiện] 
+ 2   Biên bản kiểm kê   
+ 3     Biên bản kiểm kê (BBKK/0612/2026/CC-HN) [Đã duyệt] 
+ 4   BC KK đề xuất xử lý CL   
+ 5     Nhà kho A2   
+ 6       Nhà kho A2 (BCDX/0069/2026/CC-HN) [Đã duyệt] 
+ 7   QĐ xử lý chênh lệch kiểm kê (314/QĐ-DTNN) [Đang thực hiện] 
+ 8   Lệnh nhập kho     ⊕
+ 9   Thông báo giao hàng     ⊕
+10   KTCL trước khi nhập kho   
+11     Biên bản bàn giao hồ sơ     ⊕
+12       Biên bản bàn giao hồ sơ (BBBGHS-1024-2026-CCKVI-KTBQ) [Đã duyệt] 
+13       Biên bản bàn giao hồ sơ (BBBGHS-1032-2026-CCKVI-KTBQ) [Chờ duyệt] 
+14       Biên bản bàn giao hồ sơ (BBBGHS-1035-2026-CCKVI-KTBQ) [Từ chối] 
+15       Biên bản bàn giao hồ sơ (BBBGHS-1037-2026-CCKVI-QLHDT) [Đã hủy] 
+16       Biên bản bàn giao hồ sơ (BBBGHS-1038-2026-CCKVI-KTBQ) [Chờ duyệt] 
+17       Biên bản bàn giao hồ sơ (BBBGHS-1039-2026-CCKVI-KTBQ) [Chờ duyệt] 
+18       Biên bản bàn giao hồ sơ (BBBGHS-1042-2026-CCKVI-KTBQ) [Từ chối] 
+19       Biên bản bàn giao hồ sơ (BBBGHS-1043-2026-CCKVI-QLHDT) [Đã duyệt] 
+20       Biên bản bàn giao hồ sơ (BBBGHS-1050-2026-CCKVI-QLHDT) [Đã duyệt] 
+21       Biên bản bàn giao hồ sơ (BBBGHS-1063-2026-CCKVI) [Đã duyệt] 
+22     Biên bản lấy mẫu     ⊕
+23       Biên bản lấy mẫu (BBLM-1586-2026-CCKVI) [Đã duyệt] 
+24       Biên bản lấy mẫu (BBLM-1587-2026-CCKVI) [Đã hủy] 
+25     Biên bản bàn giao mẫu     ⊕
+26       Biên bản bàn giao mẫu (BBBGM-0675-2026-CCKVI) [Đã duyệt] 
+27     Phiếu kiểm tra chất lượng     ⊕
+28       Phiếu kiểm tra chất lượng (PKTCL-0916-2026-CCKVI-KTBQ) [Chờ duyệt] 
+29       Phiếu kiểm tra chất lượng (PKTCL-0918-2026-CCKVI-KTBQ) [Đã duyệt] 
+30   Bảng kê cân hàng     ⊕
+31   Phiếu nhập kho     ⊕
+32   Biên bản nhập đầy kho     ⊕
+33     Biên bản nhập đầy kho (BBNĐK-0471-2026-CCKVI) [Chờ duyệt] 
+34   Biên bản kết thúc nhập kho     ⊕
+35   KNCL sau khi nhập kho   
+36     Biên bản lấy mẫu     ⊕
+37     Biên bản bàn giao mẫu     ⊕
+38     Phiếu kiểm nghiệm chất lượng     ⊕
+39   BB giao nhận     ⊕
+40   BB đối chiếu     ⊕
+41   BB xác nhận KL CVHT     ⊕
+42   Bảng kê phiếu nhập kho     ⊕
+43   Kết thúc nhập hàng   
+44   Báo cáo kết quả   
+45 Quyết định/công văn nhập hàng (QDNH)  
+46 Biên bản kiểm kê (BBKK)  
+47 BC KK đề xuất xử lý CL (BCKK_DXXL)  
+48 BC KK không chênh lệch (BCKK_KCL)  
+49 Lệnh nhập kho (LNK)  
+50 Thông báo giao hàng (TBNH)  
+51 Biên bản bàn giao hồ sơ (BBBGHSO)  
+52 Biên bản lấy mẫu (BBLM)  
+53 Biên bản bàn giao mẫu (BBBGM)  
+54 Phiếu kiểm tra chất lượng (PKTCL)  
+55 Bảng kê cân hàng (BKCH)  
+56 Phiếu nhập kho (PNK)  
+57 Biên bản nhập đầy kho (BBNDK_CL)  
+58 Biên bản kết thúc nhập kho (BBKTNK_CL)  
+59 Biên bản lấy mẫu (BBLM)  
+60 Biên bản bàn giao mẫu (BBBGM)  
+61 Phiếu kiểm nghiệm chất lượng (PKNCL)  
+62 BB giao nhận (BBGN)  
+63 Biên bản kiểm tra độ kín lô hàng (BBKTDK)  
+64 BB đối chiếu (BBDC)  
+65 BB xác nhận KL CVHT (BBXNKL)  
+66 Bảng kê phiếu nhập kho (BKPN)  
+67 Báo cáo kết quả (BCKQ)  
+SỐ ⊕ = 17 → Lệnh nhập kho  | Thông báo giao hàng  | Biên bản bàn giao hồ sơ  | Biên bản lấy mẫu  | Biên bản bàn giao mẫu  | Phiếu kiểm tra chất lượng  | Bảng kê cân hàng  | Phiếu nhập kho  | Biên bản nhập đầy kho  | Biên bản kết thúc nhập kho  | Biên bản lấy mẫu  | Biên bản bàn giao mẫu  | Phiếu kiểm nghiệm chất lượng  | BB giao nhận  | BB đối chiếu  | BB xác nhận KL CVHT  | Bảng kê phiếu nhập kho 
+IDX BB giao nhận: [39,62] | KNCL sau khi nhập kho: [35] | độ kín: [63] | BB đối chiếu: [40,64] | Lấy mẫu/Bàn giao mẫu/PKNCL: [22,23,24,25,26,36,37,38,52,53,59,60,61]
+STEPDEF sp_BBGN @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"Biên bản giao nhận","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+STEPDEF grp_KTCL_SAU2 @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"KNCL sau khi nhập kho (độ kín)","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+
+###### AC2-36176-that-da-bat-dau (DỮ LIỆU THẬT) /document-dynamic/menu/NHAP_HANG_QT/36176?docCode=QDNH&mode=view&method=NHAP_CLKK_DK&treeRoot=36176
+REAL BE: unit=6 started=true importStarted=true startDocHeaderId=36621
+ 0 QĐ kiểm kê từ Cục (37/QĐ-DTNN) [Đang thực hiện] 
+ 1 Chi cục DTNN khu vực I (1539/QĐ-CC-HN) [Đang thực hiện] 
+ 2   Biên bản kiểm kê   
+ 3     Biên bản kiểm kê (BBKK/0600/2026/CC-HN) [Từ chối] 
+ 4     Biên bản kiểm kê (BBKK/0601/2026/CC-HN) [Đã duyệt] 
+ 5   BC KK đề xuất xử lý CL   
+ 6     Nhà kho A2   
+ 7       Nhà kho A2 (BCDX/0066/2026/CC-HN) [Đã duyệt] 
+ 8   QĐ xử lý chênh lệch kiểm kê (308/QĐ-DTNN) [Đang thực hiện] 
+ 9   Lệnh nhập kho     ⊕
+10   Thông báo giao hàng     ⊕
+11   KTCL trước khi nhập kho   
+12     Biên bản bàn giao hồ sơ     ⊕
+13     Biên bản lấy mẫu     ⊕
+14     Biên bản bàn giao mẫu     ⊕
+15     Phiếu kiểm tra chất lượng     ⊕
+16   Bảng kê cân hàng     ⊕
+17   Phiếu nhập kho     ⊕
+18   Biên bản nhập đầy kho     ⊕
+19   Biên bản kết thúc nhập kho     ⊕
+20   KNCL sau khi nhập kho   
+21     Biên bản lấy mẫu     ⊕
+22     Biên bản bàn giao mẫu     ⊕
+23     Phiếu kiểm nghiệm chất lượng     ⊕
+24   BB giao nhận     ⊕
+25   KNCL sau khi nhập kho   
+26     Biên bản kiểm tra độ kín lô hàng     ⊕
+27   BB đối chiếu     ⊕
+28   BB xác nhận KL CVHT     ⊕
+29   Bảng kê phiếu nhập kho     ⊕
+30   Kết thúc nhập hàng   
+31   Báo cáo kết quả   
+32 Quyết định/công văn nhập hàng (QDNH)  
+33 Biên bản kiểm kê (BBKK)  
+34 BC KK đề xuất xử lý CL (BCKK_DXXL)  
+35 BC KK không chênh lệch (BCKK_KCL)  
+36 Lệnh nhập kho (LNK)  
+37 Thông báo giao hàng (TBNH)  
+38 Biên bản bàn giao hồ sơ (BBBGHSO)  
+39 Biên bản lấy mẫu (BBLM)  
+40 Biên bản bàn giao mẫu (BBBGM)  
+41 Phiếu kiểm tra chất lượng (PKTCL)  
+42 Bảng kê cân hàng (BKCH)  
+43 Phiếu nhập kho (PNK)  
+44 Biên bản nhập đầy kho (BBNDK_CL)  
+45 Biên bản kết thúc nhập kho (BBKTNK_CL)  
+46 Biên bản lấy mẫu (BBLM)  
+47 Biên bản bàn giao mẫu (BBBGM)  
+48 Phiếu kiểm nghiệm chất lượng (PKNCL)  
+49 BB giao nhận (BBGN)  
+50 Biên bản kiểm tra độ kín lô hàng (BBKTDK)  
+51 BB đối chiếu (BBDC)  
+52 BB xác nhận KL CVHT (BBXNKL)  
+53 Bảng kê phiếu nhập kho (BKPN)  
+54 Báo cáo kết quả (BCKQ)  
+SỐ ⊕ = 18 → Lệnh nhập kho  | Thông báo giao hàng  | Biên bản bàn giao hồ sơ  | Biên bản lấy mẫu  | Biên bản bàn giao mẫu  | Phiếu kiểm tra chất lượng  | Bảng kê cân hàng  | Phiếu nhập kho  | Biên bản nhập đầy kho  | Biên bản kết thúc nhập kho  | Biên bản lấy mẫu  | Biên bản bàn giao mẫu  | Phiếu kiểm nghiệm chất lượng  | BB giao nhận  | Biên bản kiểm tra độ kín lô hàng  | BB đối chiếu  | BB xác nhận KL CVHT  | Bảng kê phiếu nhập kho 
+IDX BB giao nhận: [24,49] | KNCL sau khi nhập kho: [20,25] | độ kín: [26,50] | BB đối chiếu: [27,51] | Lấy mẫu/Bàn giao mẫu/PKNCL: [13,14,21,22,23,39,40,46,47,48]
+STEPDEF sp_BBGN @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"Biên bản giao nhận","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+STEPDEF grp_KTCL_SAU2 @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"KNCL sau khi nhập kho (độ kín)","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+NON-GET đã đi qua (đọc): ["POST /config-engine/api/business-minutes/field-options/batch"]
+BLOCKED []
+CE_LOCAL hits 8 [
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=36754',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=36176',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

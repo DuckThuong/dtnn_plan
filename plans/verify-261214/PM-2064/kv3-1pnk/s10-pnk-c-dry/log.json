@@ -1,0 +1,169 @@
+{
+  "step": "s10-pnk-c-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T06:17:11.664Z",
+      "st": "btn:Thêm mới Phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:15.187Z",
+      "st": "wait:3500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:16.083Z",
+      "st": "date:^Ngày nhập kho$=14/12/2026",
+      "r": "14/12/2026",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:21.125Z",
+      "st": "node:Chọn Đơn vị/vị trí lưu kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:21.289Z",
+      "st": "shot:kho",
+      "r": "02-kho.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:26.333Z",
+      "st": "node:Vũ Thư",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:26.874Z",
+      "st": "fill:^Tích lượng kho sử dụng=100",
+      "r": {
+        "ok": true
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:27.838Z",
+      "st": "date:^Thời gian giao, nhận hàng$=14/12/2026",
+      "r": "14/12/2026 00:00",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:31.887Z",
+      "st": "btn:^Lưu$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [
+        "Đơn vị/vị trí lưu kho không được để trống"
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:34.401Z",
+      "st": "wait:2500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:17:34.546Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Năm kế hoạch",
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ giao NV nhập hàng",
+        "Số hợp đồng",
+        "Ngày ký hợp đồng",
+        "Mã QHNS",
+        "Biên bản lấy mẫu",
+        "Số phiếu nhập kho",
+        "Ngày nhập kho",
+        "Ngày ký phiếu",
+        "Nợ",
+        "Có",
+        "Đơn vị cung cấp hàng",
+        "Đơn vị/vị trí lưu kho",
+        "Tích lượng kho sử dụng (kg)",
+        "Thời gian giao, nhận hàng",
+        "Họ và tên người giao hàng",
+        "Số CMT/CCCD",
+        "Đơn vị/Công ty (của người giao hàng)",
+        "Địa chỉ",
+        "Giấy ủy quyền số",
+        "Ngày giấy ủy quyền",
+        "Người ủy quyền",
+        "Ghi chú"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:17:34.549Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n7.1\nPhiếu nhập kho\n8\nNhập hàng vào kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

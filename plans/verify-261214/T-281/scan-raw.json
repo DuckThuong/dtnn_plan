@@ -1,0 +1,228 @@
+{
+ "generated": "2026-12-15T01:43:15.819Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaService.java",
+   "lines": 431,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setZeroQuota",
+     "line": 79,
+     "endLine": 81,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "quotaGridKeys",
+     "line": 84,
+     "endLine": 86,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "receiptDocTypes",
+     "line": 89,
+     "endLine": 91,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "check",
+     "line": 94,
+     "endLine": 99,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireReasonIfShort",
+     "line": 105,
+     "endLine": 114,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "checkBranch",
+     "line": 120,
+     "endLine": 129,
+     "cc": 2,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "reasonIfShortForBranch",
+     "line": 132,
+     "endLine": 134,
+     "cc": 0,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "validReason",
+     "line": 137,
+     "endLine": 152,
+     "cc": 4,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "recordedReason",
+     "line": 154,
+     "endLine": 157,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "shortfalls",
+     "line": 159,
+     "endLine": 183,
+     "cc": 7,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "branchShortfalls",
+     "line": 185,
+     "endLine": 204,
+     "cc": 6,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "assignQuota",
+     "line": 211,
+     "endLine": 241,
+     "cc": 10,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "ofBranch",
+     "line": 244,
+     "endLine": 247,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "resolutionQuota",
+     "line": 255,
+     "endLine": 260,
+     "cc": 0,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "quotaOf",
+     "line": 263,
+     "endLine": 269,
+     "cc": 1,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "lines",
+     "line": 272,
+     "endLine": 295,
+     "cc": 3,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "parentDecisions",
+     "line": 301,
+     "endLine": 310,
+     "cc": 0,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "addQuota",
+     "line": 316,
+     "endLine": 330,
+     "cc": 9,
+     "params": 4,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "rowBranch",
+     "line": 333,
+     "endLine": 340,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "importedQty",
+     "line": 346,
+     "endLine": 369,
+     "cc": 12,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "isApprovedReceipt",
+     "line": 371,
+     "endLine": 374,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "addActualQty",
+     "line": 376,
+     "endLine": 386,
+     "cc": 2,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "activeChildren",
+     "line": 389,
+     "endLine": 391,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "activeDecisions",
+     "line": 393,
+     "endLine": 398,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "codes",
+     "line": 400,
+     "endLine": 406,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "toLong",
+     "line": 408,
+     "endLine": 417,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "toDecimal",
+     "line": 420,
+     "endLine": 429,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    }
+   ]
+  }
+ ]
+}

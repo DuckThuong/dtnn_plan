@@ -1,0 +1,1155 @@
+{
+ "generated": "2026-12-15T04:11:39.342Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/dto/ImportSerialVoucherDto.java",
+   "lines": 60,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+   "lines": 433,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+     "line": 150,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+     "line": 180,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+     "line": 367,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+     "line": 382,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setBranchKinds",
+     "line": 77,
+     "endLine": 79,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setStatusCatalog",
+     "line": 82,
+     "endLine": 84,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "onSave",
+     "line": 90,
+     "endLine": 104,
+     "cc": 4,
+     "params": 6
+    },
+    {
+     "name": "onVoucherDeleted",
+     "line": 107,
+     "endLine": 109,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "onVoucherSaved",
+     "line": 112,
+     "endLine": 115,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "requireVoucherEditable",
+     "line": 122,
+     "endLine": 131,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "lockedByVoucher",
+     "line": 137,
+     "endLine": 139,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "lockingStatus",
+     "line": 142,
+     "endLine": 153,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "locks",
+     "line": 155,
+     "endLine": 159,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "appliesTo",
+     "line": 162,
+     "endLine": 164,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "lockedVouchers",
+     "line": 167,
+     "endLine": 189,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "requireDeletable",
+     "line": 192,
+     "endLine": 196,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "statusName",
+     "line": 198,
+     "endLine": 201,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "requireSerialCompleteForSubmit",
+     "line": 208,
+     "endLine": 219,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "voucherNoOf",
+     "line": 221,
+     "endLine": 223,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireSerialCompleteForApproval",
+     "line": 230,
+     "endLine": 245,
+     "cc": 7,
+     "params": 1
+    },
+    {
+     "name": "requiresSerialDoc",
+     "line": 251,
+     "endLine": 256,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "onVoucherCancelled",
+     "line": 259,
+     "endLine": 261,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "validate",
+     "line": 272,
+     "endLine": 288,
+     "cc": 4,
+     "params": 5
+    },
+    {
+     "name": "entries",
+     "line": 290,
+     "endLine": 302,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "requireNotOverVoucher",
+     "line": 308,
+     "endLine": 316,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "requireDistinct",
+     "line": 318,
+     "endLine": 325,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "requirePartsBelongToDevices",
+     "line": 328,
+     "endLine": 343,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "requireRowsHaveDevice",
+     "line": 345,
+     "endLine": 352,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "requireFreeInOtherDocs",
+     "line": 354,
+     "endLine": 378,
+     "cc": 9,
+     "params": 2
+    },
+    {
+     "name": "requireFreeInStock",
+     "line": 380,
+     "endLine": 390,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "rowsOf",
+     "line": 392,
+     "endLine": 399,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "cell",
+     "line": 401,
+     "endLine": 411,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "chunks",
+     "line": 413,
+     "endLine": 419,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "str",
+     "line": 421,
+     "endLine": 423,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "nvl",
+     "line": 425,
+     "endLine": 427,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "error",
+     "line": 429,
+     "endLine": 431,
+     "cc": 0,
+     "params": 2
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+   "lines": 472,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+     "line": 364,
+     "rule": "java:S1168",
+     "detail": "serialDocs trả null thay collection rỗng",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+     "line": 113,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+     "line": 254,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setExportSerials",
+     "line": 82,
+     "endLine": 82,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "exportVouchers",
+     "line": 85,
+     "endLine": 88,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "exportVouchers",
+     "line": 91,
+     "endLine": 93,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "loadExportVouchers",
+     "line": 96,
+     "endLine": 131,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "exportData",
+     "line": 144,
+     "endLine": 151,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "exportLookups",
+     "line": 153,
+     "endLine": 183,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "decisionDocIds",
+     "line": 186,
+     "endLine": 195,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "exportRow",
+     "line": 197,
+     "endLine": 235,
+     "cc": 13,
+     "params": 3
+    },
+    {
+     "name": "lastTouched",
+     "line": 238,
+     "endLine": 241,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "touchedAt",
+     "line": 243,
+     "endLine": 245,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "vouchers",
+     "line": 249,
+     "endLine": 272,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "voucherData",
+     "line": 284,
+     "endLine": 290,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "lookups",
+     "line": 292,
+     "endLine": 312,
+     "cc": 10,
+     "params": 1
+    },
+    {
+     "name": "locations",
+     "line": 314,
+     "endLine": 325,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "stocks",
+     "line": 327,
+     "endLine": 338,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "stockKey",
+     "line": 340,
+     "endLine": 342,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "goodsNames",
+     "line": 344,
+     "endLine": 351,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "serialDocs",
+     "line": 354,
+     "endLine": 368,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "voucherQty",
+     "line": 371,
+     "endLine": 386,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "decimal",
+     "line": 388,
+     "endLine": 397,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "hasSerialDoc",
+     "line": 400,
+     "endLine": 404,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "row",
+     "line": 406,
+     "endLine": 437,
+     "cc": 9,
+     "params": 3
+    },
+    {
+     "name": "goodsRow",
+     "line": 440,
+     "endLine": 450,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "firstText",
+     "line": 453,
+     "endLine": 455,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "toLong",
+     "line": 457,
+     "endLine": 466,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "blank",
+     "line": 468,
+     "endLine": 470,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocSerialProgress.java",
+   "lines": 493,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setDocAttrService",
+     "line": 63,
+     "endLine": 65,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setGridAttrService",
+     "line": 71,
+     "endLine": 73,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "voucherQtyField",
+     "line": 76,
+     "endLine": 78,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "docTypes",
+     "line": 81,
+     "endLine": 83,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "expectedField",
+     "line": 86,
+     "endLine": 88,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "gridKeys",
+     "line": 91,
+     "endLine": 93,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "qtyColumns",
+     "line": 96,
+     "endLine": 98,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "typeGrids",
+     "line": 101,
+     "endLine": 103,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "partGrids",
+     "line": 106,
+     "endLine": 108,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "appliesTo",
+     "line": 110,
+     "endLine": 112,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "typeField",
+     "line": 114,
+     "endLine": 116,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "attrKeys",
+     "line": 119,
+     "endLine": 127,
+     "cc": 3,
+     "params": 0
+    },
+    {
+     "name": "progressField",
+     "line": 129,
+     "endLine": 131,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "enteredField",
+     "line": 133,
+     "endLine": 135,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "annotate",
+     "line": 138,
+     "endLine": 152,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "docsOfVoucher",
+     "line": 155,
+     "endLine": 162,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "onVoucherDeleted",
+     "line": 168,
+     "endLine": 176,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "onVoucherSaved",
+     "line": 182,
+     "endLine": 207,
+     "cc": 11,
+     "params": 2
+    },
+    {
+     "name": "voucherQty",
+     "line": 210,
+     "endLine": 221,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "countOfVoucher",
+     "line": 228,
+     "endLine": 236,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "rowQty",
+     "line": 239,
+     "endLine": 246,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "plus",
+     "line": 248,
+     "endLine": 253,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "expectedQty",
+     "line": 256,
+     "endLine": 258,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "inProgressOfVoucher",
+     "line": 264,
+     "endLine": 278,
+     "cc": 12,
+     "params": 1
+    },
+    {
+     "name": "statusOf",
+     "line": 281,
+     "endLine": 286,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "withProgressAttrs",
+     "line": 292,
+     "endLine": 302,
+     "cc": 2,
+     "params": 4
+    },
+    {
+     "name": "markVoucherCancelled",
+     "line": 308,
+     "endLine": 321,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "onVoucherStatusChanged",
+     "line": 329,
+     "endLine": 346,
+     "cc": 9,
+     "params": 1
+    },
+    {
+     "name": "status",
+     "line": 349,
+     "endLine": 354,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "progressOf",
+     "line": 356,
+     "endLine": 358,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "releasesSerials",
+     "line": 361,
+     "endLine": 364,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "enteredQty",
+     "line": 367,
+     "endLine": 369,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "enteredQty",
+     "line": 372,
+     "endLine": 391,
+     "cc": 10,
+     "params": 2
+    },
+    {
+     "name": "countedGrids",
+     "line": 394,
+     "endLine": 397,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "serialGrids",
+     "line": 400,
+     "endLine": 404,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "allSerialGrids",
+     "line": 407,
+     "endLine": 413,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "docTypeCodes",
+     "line": 415,
+     "endLine": 417,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "hasSerial",
+     "line": 420,
+     "endLine": 427,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "rowQty",
+     "line": 429,
+     "endLine": 437,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "voucherCancelled",
+     "line": 439,
+     "endLine": 450,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "byType",
+     "line": 452,
+     "endLine": 457,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "pairs",
+     "line": 460,
+     "endLine": 473,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "codes",
+     "line": 475,
+     "endLine": 480,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "toDecimal",
+     "line": 482,
+     "endLine": 491,
+     "cc": 3,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+   "lines": 393,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 53,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 135,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 145,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 154,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 164,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 207,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 212,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 225,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 232,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 242,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 57,
+     "rule": "java:S1192",
+     "detail": "literal \"ACTUAL_QTY\" lặp 16 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 58,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL\" lặp 17 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 59,
+     "rule": "java:S1192",
+     "detail": "literal \"LOT_QTY\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 83,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_LOT\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 83,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_NO\" lặp 26 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 85,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_TYPE\" lặp 21 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 87,
+     "rule": "java:S1192",
+     "detail": "literal \"PNK-1\" lặp 30 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 89,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_ENTERED_QTY\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 89,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_PROGRESS\" lặp 10 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 89,
+     "rule": "java:S1192",
+     "detail": "literal \"HoanThanh\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 110,
+     "rule": "java:S1192",
+     "detail": "literal \"SERIAL_PART\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 177,
+     "rule": "java:S1192",
+     "detail": "literal \"IMPORT\" lặp 9 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 184,
+     "rule": "java:S1192",
+     "detail": "literal \"HuyTheoPhieu\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 212,
+     "rule": "java:S1192",
+     "detail": "literal \"SELECT v.APPROVAL_STATUS\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 221,
+     "rule": "java:S1192",
+     "detail": "literal \"branchKinds\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 226,
+     "rule": "java:S1192",
+     "detail": "literal \"ChoDuyet\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 251,
+     "rule": "java:S1192",
+     "detail": "literal \"workflow\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 253,
+     "rule": "java:S1192",
+     "detail": "literal \"serial-progress.type-grids\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 253,
+     "rule": "java:S1192",
+     "detail": "literal \"1:SERIAL_LOT,2:SERIAL,3:SERIAL\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 359,
+     "rule": "java:S1192",
+     "detail": "literal \"PNK-VT\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+     "line": 360,
+     "rule": "java:S1192",
+     "detail": "literal \"NHAP_VT_DTHAU\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 45,
+     "endLine": 62,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "serialReceiptDocTypeCodesComeFromConfig",
+     "line": 65,
+     "endLine": 70,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "row",
+     "line": 72,
+     "endLine": 78,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "lotTypeCountsLotQuantitiesOnlyAndWritesProgress",
+     "line": 81,
+     "endLine": 93,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "deviceTypeNotYetCompleteIsInProgressAndOtherDocTypesAreUntouched",
+     "line": 96,
+     "endLine": 104,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "duplicateAcrossDeviceAndPartGridsIsRejected",
+     "line": 107,
+     "endLine": 116,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "partMustBelongToADeviceOfTheList",
+     "line": 119,
+     "endLine": 131,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "serialHeldByAnotherDocOfItsActiveGridIsRejectedNamingTheReceipt",
+     "line": 134,
+     "endLine": 149,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "staleRowOfAnotherDocsInactiveGridDoesNotBlock",
+     "line": 152,
+     "endLine": 160,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "serialAlreadyInStockFromAnotherReceiptIsRejected",
+     "line": 163,
+     "endLine": 173,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "cancelledReceiptMarksItsSerialDocsAndCancelledStatusWins",
+     "line": 176,
+     "endLine": 189,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "serialsMayBeFewerButNotMoreThanTheReceivedQuantity",
+     "line": 193,
+     "endLine": 201,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "stockCheckIgnoresSerialsThatAlreadyLeft",
+     "line": 204,
+     "endLine": 208,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "approvedReceiptLocksItsSerialsWhenTheRuleIsOn",
+     "line": 211,
+     "endLine": 228,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "lockedByVoucherOnlyForSerialDocsOfAnApprovedReceiptWhenTheRuleIsOn",
+     "line": 231,
+     "endLine": 245,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "receiptQuantityChangeClearsItsSerialsAndDeletionRemovesTheSerialDoc",
+     "line": 248,
+     "endLine": 278,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "rejectedReceiptMarksItsSerialDocCancelledAndResubmittingRecomputes",
+     "line": 282,
+     "endLine": 314,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "approvingAReceiptIsBlockedWhileItsSerialDocIsStillInProgressWhenTheRuleIsOn",
+     "line": 317,
+     "endLine": 354,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "approvingAReceiptOfASerialProcessIsBlockedWhenNoSerialDocExistsYetWhenTheRuleIsOn",
+     "line": 357,
+     "endLine": 391,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

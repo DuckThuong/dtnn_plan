@@ -1,0 +1,109 @@
+{
+  "ca": "ac1-bb-nha-kho",
+  "label": "BB cấp Nhà kho 91889, dòng nạp theo ngăn/lô (chưa có hàng thừa — thêm trên UI)",
+  "expect": "LƯU ĐƯỢC 200 Dự thảo",
+  "at": "2026-12-15T05:01:05.853Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 91889,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "04/QĐ-CC-KV3",
+        "BRANCH_UNIT_ID": "90055",
+        "NH_SELECTED_SITE": "90056",
+        "STOREHOUSE_ID": "91889",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "MUOI",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "35000",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "35000",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-15T09:00",
+        "WAREHOUSE_ID": "91889",
+        "WAREHOUSE_ADDRESS": "E2E-261215-r03"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "8|12000",
+            "GOODS_ID": "8",
+            "GOODS_NAME": "Gạo tẻ",
+            "UOM": "5",
+            "UNIT_PRICE": "12000",
+            "ROW_LOT_ID": "92273",
+            "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 3",
+            "BOOK_QTY": "10000",
+            "ACTUAL_QTY": "10000",
+            "DIFFERENCE_QTY": "0"
+          },
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "52|10000",
+            "GOODS_ID": "52",
+            "GOODS_NAME": "Muoi Iot",
+            "UOM": "5",
+            "UNIT_PRICE": "10000",
+            "ROW_LOT_ID": "91891",
+            "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô",
+            "BOOK_QTY": "20000",
+            "ACTUAL_QTY": "20000",
+            "DIFFERENCE_QTY": "0"
+          },
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "28|15000000",
+            "GOODS_ID": "28",
+            "GOODS_NAME": "Máy phát điện 30kVA",
+            "UOM": "2",
+            "UNIT_PRICE": "15000000",
+            "ROW_LOT_ID": "92272",
+            "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 2",
+            "BOOK_QTY": "5000",
+            "ACTUAL_QTY": "5000",
+            "DIFFERENCE_QTY": "0"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "luong_chicuc3",
+            "MEMBER_POSITION": "Chi cục trưởng (E2E)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "luong_qlh_cc3",
+            "MEMBER_POSITION": "Quản lý hàng (E2E)",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 37367,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "You do not have permission for this document or row.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "1bcbf372-7835-4a86-9eba-5b74ced22d6f"
+    }
+  },
+  "traceId": "1bcbf372-7835-4a86-9eba-5b74ced22d6f",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "You do not have permission for this document or row."
+}

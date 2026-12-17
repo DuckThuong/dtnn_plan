@@ -1,0 +1,29 @@
+﻿
+###### AC3-ii-13137-DCNB-MUOI /document-dynamic/menu/NHAP_HANG_QT/13137?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_DCNB&treeRoot=6809
+RENDER REQ GET /config-engine/api/business-minutes/13137/render?attachment=false&view=true 200 application/pdf;charset=UTF-8
+PDF saved 53641
+
+###### AC3-ii-13123-DCNB-LT /document-dynamic/menu/NHAP_HANG_QT/13123?docCode=BBGN&mode=view&goods=LT&method=NHAP_DCNB&treeRoot=6798
+RENDER REQ GET /config-engine/api/business-minutes/13123/render?attachment=false&view=true 200 application/pdf;charset=UTF-8
+PDF saved 53248
+
+###### AC3-iii-16276-DTHAU-VT /document-dynamic/menu/NHAP_HANG_QT/16276?docCode=BBGN&mode=view&goods=VT&method=NHAP_DTHAU&treeRoot=8577
+RENDER REQ GET /config-engine/api/business-minutes/16276/render?attachment=false&view=true 200 application/pdf;charset=UTF-8
+PDF saved 50507
+
+###### AC3-iii-13095-DCNB-VT /document-dynamic/menu/NHAP_HANG_QT/13095?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=2418
+RENDER REQ GET /config-engine/api/business-minutes/13095/render?attachment=false&view=true 200 application/pdf;charset=UTF-8
+PDF saved 52073
+
+RENDER-CURRENT-TEMPLATE 21954 200 application/pdf;charset=UTF-8
+PDF saved 61151
+RENDER REQS ["GET /config-engine/api/business-minutes/13137/render?attachment=false&view=true 200","GET /config-engine/api/business-minutes/13123/render?attachment=false&view=true 200","GET /config-engine/api/business-minutes/16276/render?attachment=false&view=true 200","GET /config-engine/api/business-minutes/13095/render?attachment=false&view=true 200"]
+NON-GET đã đi qua (đọc): ["POST /config-engine/api/business-minutes/grid-rows","POST /config-engine/api/business-minutes/field-options/batch"]
+BLOCKED []
+CE_LOCAL hits 30 [
+  'GET http://localhost:8104/api/business-minutes/render?code=BBGN&id=13095',
+  'POST http://localhost:8104/api/business-minutes/grid-rows',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/13095/render?attachment=false&view=true'
+]

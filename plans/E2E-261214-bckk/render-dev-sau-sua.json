@@ -1,0 +1,344 @@
+[
+  {
+    "id": "37973",
+    "label": "ChoDuyet BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 51679,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37857",
+    "label": "ChoDuyet BBLDVH",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "3bf2d313-ac70-4f15-881c-7bc90b2ea186"
+  },
+  {
+    "id": "37674",
+    "label": "ChoDuyet BBKTKT",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "6e9ede50-e7e9-4fb0-bd9d-072fb4271b2a"
+  },
+  {
+    "id": "37619",
+    "label": "ChoDuyet BBLM",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "b36bb42f-d66c-42a9-b753-f30be0ee9b8c"
+  },
+  {
+    "id": "37611",
+    "label": "ChoDuyet BBBGM",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "b55e585e-b493-48e3-baa2-a15e077f06c3"
+  },
+  {
+    "id": "37483",
+    "label": "ChoDuyet BBLM_VT",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "1b826ab7-ac0b-46cd-913c-af508b24659a"
+  },
+  {
+    "id": "37472",
+    "label": "ChoDuyet BBTK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 49999,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37456",
+    "label": "ChoDuyet BBKTNQ",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "bb5be9c5-ddcc-43b7-8c6a-a258079305d3"
+  },
+  {
+    "id": "37981",
+    "label": "DaDuyet BBKK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 59950,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37974",
+    "label": "DaDuyet BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 556,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37968",
+    "label": "DaDuyet BBKTKT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 58308,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37762",
+    "label": "DaDuyet BBXNKL",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "4fa8031c-51d3-44b4-ac42-81d89c2a299b"
+  },
+  {
+    "id": "37723",
+    "label": "DaDuyet BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37702",
+    "label": "DaDuyet BBTGN_VT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37701",
+    "label": "DaDuyet BBLM_VT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65439,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37686",
+    "label": "DaDuyet BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65106,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38003",
+    "label": "DaHuy BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 64886,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38002",
+    "label": "DaHuy BBKTKT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 396,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37972",
+    "label": "DaHuy BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 556,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37782",
+    "label": "DaHuy BBNDK_CL",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37761",
+    "label": "DaHuy BBXNKL",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "fd483c65-2a37-4733-b3c5-7143fa02e2a3"
+  },
+  {
+    "id": "37754",
+    "label": "DaHuy BBNTBQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 79173,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37736",
+    "label": "DaHuy BBBGK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37719",
+    "label": "DaHuy BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 470080,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37740",
+    "label": "TuChoi BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 464023,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37737",
+    "label": "TuChoi BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 466707,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37717",
+    "label": "TuChoi BBNDK_CL",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 473310,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37646",
+    "label": "TuChoi BBLM",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 464923,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37639",
+    "label": "TuChoi BBBGM",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 461671,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37439",
+    "label": "TuChoi BBBGHSO",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 465406,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37398",
+    "label": "TuChoi BBGN",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 468549,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37257",
+    "label": "TuChoi BBNTBQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 478484,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37897",
+    "label": "DaDuyet-ngoai-xlsx BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 36234,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37051",
+    "label": "DaDuyet-ngoai-png BBLM",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 920932,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37757",
+    "label": "DaDuyet-ngoai-docx BBXNKL",
+    "status": 400,
+    "type": "",
+    "bytes": 0,
+    "error": "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.",
+    "traceId": "509575e8-50d9-4e02-a65e-bd93961f9665"
+  },
+  {
+    "id": "14711",
+    "label": "DaDuyet-ngoai-txt BBXNKL",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 13980,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "36895",
+    "label": "DaDuyet-ngoai-png BBDC",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 541520,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38007",
+    "label": "DuThao BBKK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 61191,
+    "error": "",
+    "traceId": ""
+  }
+]

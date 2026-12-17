@@ -1,0 +1,31 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "390/QĐ-CDTNN" (3 khớp, bấm #0)
+URL[B1-mo-cay-QD-390] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37570?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=grp_KHU_VUC
+SHOT B1-cay-QD-390
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+URL[B2-bam-node-5-NHVK] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B2-node-5
+DUMP B2-node-5
+BUTTONS[B2] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu (disabled)","Nhập từ Excel (disabled)","Lưu (disabled)"]
+F5
+URL[B3-F5-tai-node-5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B3-F5-node-5
+DUMP B3-F5-node-5
+EXPAND Phiếu nhập kho
+CLICK "PNK/0008/2026/CC-KV3" (1 khớp, bấm #0)
+URL[B4-bam-node-4.1-PNK/0008] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B4-node-4.1-PNK0008
+DUMP B4-node-4.1-PNK0008
+F5
+URL[B5-F5-tai-PNK/0008] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B5-F5-PNK0008
+DUMP B5-F5-PNK0008
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+URL[B6-bam-lai-node-5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B6-node-5-lai
+DUMP B6-node-5-lai
+NEWTAB[B7-mo-lai-link-node-5-o-tab-moi] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+URL[B7-tab-moi] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT B7-tab-moi
+DUMP B7-tab-moi
+BLOCKED []

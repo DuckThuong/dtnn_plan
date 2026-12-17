@@ -1,0 +1,12 @@
+== sheet0 Chứng từ lastRow=10
+  excelRow1: | STT | Số phiếu nhập kho | Số QĐ mở nhánh | Kiểu quản lý serial | Số lượng thực nhập | Số lượng đã nhập serial | Trạng thái
+  excelRow2: | 1 | PNK/2404/2026/CC-HN | 1535/QĐ-CC-HN | Quản lý serial theo lô hàng | 100 | 100 | Hoàn thành
+  excelRow3: | 2 | PNK/2383/2026/CC-HN | 1502/QĐ-CC-HN | Quản lý serial theo lô hàng | 100 | 100 | Hoàn thành
+  excelRow4: | 3 | PNK/2348/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 1 | 1 | Hoàn thành
+  excelRow5: | 4 | PNK/2345/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 1 | 1 | Hoàn thành
+  excelRow6: | 5 | PNK/2342/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 1 | 1 | Hủy theo phiếu
+  excelRow7: | 6 | PNK/2322/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 3 | 1 | Đang nhập
+  excelRow8: | 7 | PNK/2321/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 3 | 2 | Đang nhập
+  excelRow9: | 8 | PNK/2320/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 3 | 2 | Đang nhập
+  excelRow10: | 9 | PNK/2319/2026/CC-HN | 1421/QĐ-CC-HN | Quản lý serial theo thiết bị | 1 | 1 | Hoàn thành
+  excelRow11: | 10 | PNK/1963/2026/CC-HN | 871/QĐ-CC-HN | Quản lý serial theo lô hàng | 5 | 5 | Hoàn thành

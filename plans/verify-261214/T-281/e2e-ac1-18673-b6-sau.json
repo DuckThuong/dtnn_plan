@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:36:10.815Z",
+  "account": "DTNN_ADMIN",
+  "method": "GET",
+  "url": "http://localhost:8124/api/business-minutes/18673/finish-execution/check?branchUnitId=6",
+  "status": 200,
+  "body": "{\"data\":{\"shortfalls\":[{\"goodsId\":52,\"goodsName\":\"Muoi Iot\",\"uom\":\"5\",\"quota\":100,\"imported\":0,\"missing\":100}],\"blockedReason\":\"The branch already has decision 727/QĐ-CC-HN - finish importing on that decision, not on the branch-spawning one.\",\"openDocs\":[{\"docHeaderId\":19273,\"docNo\":\"BKCH/0556/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"ChoDuyet\"},{\"docHeaderId\":19273,\"docNo\":\"BKCH/0556/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"ChoDuyet\"},{\"docHeaderId\":19273,\"docNo\":\"BKCH/0556/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"ChoDuyet\"},{\"docHeaderId\":19066,\"docNo\":\"LNK/2414/2026/CC-HN\",\"docTypeCode\":\"LNK\",\"approvalStatus\":\"DuThao\"},{\"docHeaderId\":19282,\"docNo\":\"BKCH/0559/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"DuThao\"},{\"docHeaderId\":19066,\"docNo\":\"LNK/2414/2026/CC-HN\",\"docTypeCode\":\"LNK\",\"approvalStatus\":\"DuThao\"},{\"docHeaderId\":19282,\"docNo\":\"BKCH/0559/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"DuThao\"},{\"docHeaderId\":19066,\"docNo\":\"LNK/2414/2026/CC-HN\",\"docTypeCode\":\"LNK\",\"approvalStatus\":\"DuThao\"},{\"docHeaderId\":19282,\"docNo\":\"BKCH/0559/2026/CC-HN\",\"docTypeCode\":\"BKCH\",\"approvalStatus\":\"DuThao\"}]},\"message\":\"Success\",\"meta\":{\"traceId\":\"1effd480-b371-41cd-b18a-ed96aeba538b\",\"timestamp\":\"2026-12-15T08:36:10.7953748+07:00\",\"duration\":678,\"path\":\"/api/business-minutes/18673/finish-execution/check?branchUnitId=6\"}}"
+}

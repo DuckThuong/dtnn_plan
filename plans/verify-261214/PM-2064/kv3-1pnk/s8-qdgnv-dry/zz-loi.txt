@@ -1,0 +1,97 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(396/QĐ-CDTNN)
+Chưa thực hiện
+2
+DTNN khu vực III
+Chưa thực hiện
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+QĐ nhập hàng (hình thức khác)
+Ngày ban hành
+Đơn vị ban hành
+Cục Dự trữ Nhà nước
+Trích yếu
+Lý do nhập
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết nhập hàng hình thức khác
+1 dòng
+STT	
+Chi cục
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+DTNN khu vực III
+	
+Máy phát điện 30kVA
+	
+10
+	
+Cái
+	
+Thông tin bổ sung
+Căn cứ pháp lý
+Căn cứ thực tiễn
+Tình trạng, lý do, nguyên nhân thực hiện nhiệm vụ
+Đề xuất phương án, tổ chức thực hiện
+Đánh giá tình trạng kho hàng
+Nội dung khác
+File đính kèm
+0 dòng
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.
+Trạng thái thực hiện: Chưa thực hiện

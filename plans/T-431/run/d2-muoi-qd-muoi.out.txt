@@ -1,0 +1,2 @@
+HTTP 200
+{"data":[{"NH_SOURCE_ROW":"1","STOCKTAKE_ITEM_KEY":"1515|10000","GOODS_ID":"1515","GOODS_NAME":"Muối ăn","UOM":"5","UNIT_PRICE":"10000","ROW_LOT_ID":"311","ROW_LOT_NAME":"G1 Ngăn LT 02 / G1 Lô LT 02","BOOK_QTY":"36200","ACTUAL_QTY":"36200","DIFFERENCE_QTY":"0"}],"message":"Success","meta":{"traceId":"e68c2198-4f54-428a-b7b9-bbb4be15b8c2","timestamp":"2026-12-17T14:36:50.594423409+07:00","duration":47,"path":"/api/business-minutes/grid-rows"}}

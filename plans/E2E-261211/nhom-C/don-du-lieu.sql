@@ -1,0 +1,27 @@
+-- E2E-261211 nhóm C (T-214, gộp C2/T-223 + C3/T-219) — dọn dữ liệu test trên DEV. MÃ TỆP UTF-8.
+-- DO LEAD/@thuongtd6 CHẠY — thành viên KHÔNG tự chạy. Xoá mềm = STATUS=0. Mặc định ROLLBACK: kiểm số dòng rồi đổi thành COMMIT.
+-- Nguồn ID: tao-moi.tsv (nhóm C). 37750 đã xoá trên giao diện (STATUS=0) — không cần chạy.
+
+-- 1) Trước
+SELECT DOC_HEADER_ID, DOC_NO, APPROVAL_STATUS, STATUS FROM DOC_HEADER
+ WHERE DOC_HEADER_ID IN (37743,37752,37757,37760,37761,37762);
+
+-- 2) Xoá mềm 6 BBXNKL (kỳ vọng 6 dòng)
+UPDATE DOC_HEADER SET STATUS = 0
+ WHERE DOC_HEADER_ID IN (37743,37752,37757,37760,37761,37762)
+   AND DOC_NO LIKE 'BBXNKL/%' AND STATUS = 1;
+
+-- 3) Tệp ký ngoài (DOCUMENT) — xoá mềm (kỳ vọng 6 dòng)
+--    C2: DOCUMENT 32805, 32829, 32851 (DOCUMENT_FILE 32820, 32844, 32866; DOCUMENT_LINK 31972, 31996, 32018)
+--    C3: DOCUMENT 32861 (png), 32865 (pdf), 32866 (docx) (FILE 32876, 32880, 32881)
+UPDATE DOCUMENT SET STATUS = 0
+ WHERE DOCUMENT_ID IN (32805,32829,32851,32861,32865,32866)
+   AND CREATED_BY = 'admin_dtnn' AND STATUS = 1;
+
+-- 4) Sau
+SELECT DOC_HEADER_ID, STATUS FROM DOC_HEADER WHERE DOC_HEADER_ID IN (37743,37752,37757,37760,37761,37762);
+SELECT DOCUMENT_ID, DOCUMENT_NAME, STATUS FROM DOCUMENT WHERE DOCUMENT_ID IN (32805,32829,32851,32861,32865,32866);
+
+ROLLBACK;   -- đổi thành COMMIT khi đã duyệt
+-- Không xoá cứng tệp vật lý. Tệp ở lưới "File đính kèm" (DOC_GRID_ATTR ATTACHMENT, upload /category/api/file/upload) đi theo DOC_HEADER đã xoá mềm.
+-- BBXNKL không sinh tồn kho / thẻ kho.

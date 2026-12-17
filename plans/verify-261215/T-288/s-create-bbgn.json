@@ -1,0 +1,51 @@
+[
+  {
+    "name": "create BBGN NHAP_KHAC KV3",
+    "method": "POST",
+    "path": "/config-engine/api/business-minutes/create",
+    "max": 1200,
+    "stopOnError": true,
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBGN",
+      "method": "NHAP_KHAC",
+      "categoryCode": "LT",
+      "treeBranchKey": "37875:90055",
+      "planYear": 2026,
+      "attrs": {
+        "PLAN_YEAR": "2026",
+        "DECISION_NO": "20/QĐ-CC-KV3",
+        "CONTRACT_NO": "TEST1_391-QĐ-CDTNN/HĐMB",
+        "CONTRACT_SIGN_DATE": "2026-12-12",
+        "DELIVERER_ORG": "Nhà cung cấp TEST1_",
+        "STOREHOUSE_ID": "91889",
+        "LOT_ID": "92273",
+        "COMPARTMENT_ID": "91890",
+        "NH_SELECTED_SITE": "90056",
+        "WAREHOUSE_ID": "92273",
+        "RECEIVER_WAREHOUSE_ID": "90056",
+        "DOC_DATE": "2026-12-15",
+        "UNIT_PRICE": "12000",
+        "TOTAL_QTY": "10000",
+        "UOM": "5",
+        "AMOUNT": "120000000",
+        "GOODS_CATEGORY_CODE": "LT",
+        "SOURCE_CONTRACT_NO": "TEST1_391-QĐ-CDTNN/HĐMB",
+        "ORG_UNIT_ID": "12",
+        "NOTE": "T-288 E2E D4",
+        "CONCLUSION": "T-288 E2E D4"
+      },
+      "gridAttrs": {
+        "GOODS": [
+          { "GOODS_ID": "8", "IMPORT_VOUCHER_NO": "PNK/0015/2026/CC-KV3", "PNK_QTY": "10000", "ACTUAL_QTY": "10000", "UNIT_PRICE": "12000", "AMOUNT": "120000000", "UOM": "5", "BAG_QTY": "0" }
+        ],
+        "RECEIVER_MEMBERS": [
+          { "MEMBER_NAME": "thukho_kv3", "MEMBER_ORG": "Thủ kho chi cục 3", "MEMBER_POSITION": "Thủ kho" }
+        ],
+        "DELIVERER_MEMBERS": [
+          { "DELIVERER_NAME": "Đại diện TEST1_", "MEMBER_ORG": "Nhà cung cấp TEST1_", "MEMBER_POSITION": "Đại diện" }
+        ]
+      }
+    }
+  }
+]

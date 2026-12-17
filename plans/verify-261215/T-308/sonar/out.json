@@ -1,0 +1,517 @@
+{
+ "generated": "2026-12-15T08:40:00.300Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java",
+   "lines": 154,
+   "findings": [],
+   "methods": [
+    {
+     "name": "notifyDelegated",
+     "line": 69,
+     "endLine": 101,
+     "cc": 5,
+     "params": 4
+    },
+    {
+     "name": "variables",
+     "line": 103,
+     "endLine": 116,
+     "cc": 2,
+     "params": 5
+    },
+    {
+     "name": "send",
+     "line": 118,
+     "endLine": 134,
+     "cc": 5,
+     "params": 4
+    },
+    {
+     "name": "displayName",
+     "line": 136,
+     "endLine": 140,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "trimTrailingSlash",
+     "line": 142,
+     "endLine": 148,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "text",
+     "line": 150,
+     "endLine": 152,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+   "lines": 293,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+     "line": 223,
+     "rule": "java:S3358",
+     "detail": "ternary lồng trên cùng biểu thức (heuristic)",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setBranchPeople",
+     "line": 62,
+     "endLine": 64,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setNotifier",
+     "line": 70,
+     "endLine": 72,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setPeriodLock",
+     "line": 78,
+     "endLine": 80,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "canChange",
+     "line": 95,
+     "endLine": 101,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "history",
+     "line": 104,
+     "endLine": 106,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "options",
+     "line": 109,
+     "endLine": 116,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "change",
+     "line": 119,
+     "endLine": 148,
+     "cc": 7,
+     "params": 3
+    },
+    {
+     "name": "notifyDelegate",
+     "line": 154,
+     "endLine": 159,
+     "cc": 2,
+     "params": 4
+    },
+    {
+     "name": "changeableState",
+     "line": 162,
+     "endLine": 166,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireChangeable",
+     "line": 169,
+     "endLine": 184,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "external",
+     "line": 187,
+     "endLine": 189,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "candidates",
+     "line": 195,
+     "endLine": 207,
+     "cc": 4,
+     "params": 3
+    },
+    {
+     "name": "signRoleHolders",
+     "line": 209,
+     "endLine": 229,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "stepPeople",
+     "line": 232,
+     "endLine": 241,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "cancelUnits",
+     "line": 249,
+     "endLine": 252,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "ownStepOrg",
+     "line": 255,
+     "endLine": 262,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "lastSignedStep",
+     "line": 265,
+     "endLine": 273,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "branchesOf",
+     "line": 275,
+     "endLine": 277,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "findOrThrow",
+     "line": 279,
+     "endLine": 282,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "lockOrThrow",
+     "line": 284,
+     "endLine": 291,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java",
+   "lines": 427,
+   "findings": [],
+   "methods": [
+    {
+     "name": "requireNotLocked",
+     "line": 38,
+     "endLine": 40,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireExternalApprover",
+     "line": 42,
+     "endLine": 44,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setCancelDelegation",
+     "line": 50,
+     "endLine": 52,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "delegatedCancelUser",
+     "line": 55,
+     "endLine": 58,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "requireCancelApprover",
+     "line": 64,
+     "endLine": 75,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "cancelUser",
+     "line": 78,
+     "endLine": 87,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "approvedCancelUser",
+     "line": 90,
+     "endLine": 93,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "lockedIds",
+     "line": 95,
+     "endLine": 108,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "setStocktakeReportGuard",
+     "line": 114,
+     "endLine": 116,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireStocktakeCancellable",
+     "line": 119,
+     "endLine": 123,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireStocktakeReportSubmittable",
+     "line": 130,
+     "endLine": 134,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "setCancelSourceGuard",
+     "line": 140,
+     "endLine": 142,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSourceGrids",
+     "line": 148,
+     "endLine": 150,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "regenerateSourceGrids",
+     "line": 156,
+     "endLine": 175,
+     "cc": 6,
+     "params": 4
+    },
+    {
+     "name": "sourceGridsChangedOnSubmit",
+     "line": 181,
+     "endLine": 194,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "setApproveBlocks",
+     "line": 200,
+     "endLine": 202,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireApprovable",
+     "line": 205,
+     "endLine": 209,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "approveBlockedReason",
+     "line": 212,
+     "endLine": 214,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "setSubmitterGuard",
+     "line": 220,
+     "endLine": 222,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "submitBlockedReasons",
+     "line": 230,
+     "endLine": 253,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "setZeroQuota",
+     "line": 259,
+     "endLine": 261,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireNotZeroQuotaBranch",
+     "line": 264,
+     "endLine": 268,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "setGoodsKindGuard",
+     "line": 274,
+     "endLine": 276,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireAllowedGoodsKind",
+     "line": 279,
+     "endLine": 283,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "zeroQuotaReason",
+     "line": 286,
+     "endLine": 288,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "requireNotUsedAsSource",
+     "line": 290,
+     "endLine": 294,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "cancelLocked",
+     "line": 300,
+     "endLine": 310,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "branchFinished",
+     "line": 316,
+     "endLine": 318,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signedByExtSystem",
+     "line": 321,
+     "endLine": 323,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireBranchActionAllowed",
+     "line": 326,
+     "endLine": 330,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireBranchDeleteAllowed",
+     "line": 333,
+     "endLine": 337,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "finishedDeleteAllowed",
+     "line": 340,
+     "endLine": 342,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireOneStocktakePerWarehouse",
+     "line": 345,
+     "endLine": 350,
+     "cc": 1,
+     "params": 4
+    },
+    {
+     "name": "setStocktakeRowLotGuard",
+     "line": 356,
+     "endLine": 358,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireStocktakeRowLots",
+     "line": 361,
+     "endLine": 366,
+     "cc": 1,
+     "params": 4
+    },
+    {
+     "name": "validateDecisionBranch",
+     "line": 369,
+     "endLine": 372,
+     "cc": 0,
+     "params": 6
+    },
+    {
+     "name": "validateDecisionBranch",
+     "line": 378,
+     "endLine": 387,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "validateReplacementOnSave",
+     "line": 390,
+     "endLine": 394,
+     "cc": 1,
+     "params": 4
+    },
+    {
+     "name": "validateReplacementOnSubmit",
+     "line": 397,
+     "endLine": 401,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "requireIssuerOwnUnitOfStored",
+     "line": 404,
+     "endLine": 408,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireOperateStored",
+     "line": 411,
+     "endLine": 415,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "outsideOperatingBranches",
+     "line": 418,
+     "endLine": 420,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "branchViewer",
+     "line": 423,
+     "endLine": 425,
+     "cc": 1,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

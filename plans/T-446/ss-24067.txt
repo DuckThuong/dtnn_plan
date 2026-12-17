@@ -1,0 +1,5 @@
+## 24067 BCKQ bộ=60 ĐỔI=2 | có gốc khác=52 câu cũ lệch=46 câu mới lệch=2 | cũ 18ms mới 57ms max 752ms
+   ĐỔI ct=1034 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=9 G=null U=demo.thukho.hn01 cũ(1)=9~Điểm kho Phúc Lý mới(0)=
+   ĐỔI ct=1692 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=9 G=null U=admin_dtnn cũ(1)=9~Điểm kho Phúc Lý mới(0)=
+   GỐC ct=19837 E2E1117N-DK-lt-khac-GNV/QĐ-CCHN->E2E1117N-DK-lt-khac-CUC/QĐ-CDTKV1 W=9 G=null U=demo.thukho.hn01 nhánh(1)=9~Điểm kho Phúc Lý cũ-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920 mới-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920
+   GỐC ct=19841 E2E1117N-DK-muoi-khac-GNV/QĐ-CCHN->E2E1117N-DK-muoi-khac-CUC/QĐ-CDTKV1 W=9 G=null U=demo.thukho.hn01 nhánh(1)=9~Điểm kho Phúc Lý cũ-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920 mới-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920

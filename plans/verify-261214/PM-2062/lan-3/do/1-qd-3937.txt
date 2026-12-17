@@ -1,0 +1,126 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+99+
+AD
+admin dtnn
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+Quyết định giao chỉ tiêu kế hoạch nhập hàng
+(G3-261030-DTHAUVT-CUC/QĐ-CDTKV1)
+Đang thực hiện
+2
+Chi cục DTNN khu vực I
+(QDNH/1968/2026/KV1)
+Đang thực hiện
+1
+Quyết định giao nhiệm vụ nhập hàng cho các điểm kho
+(G3-261030-DTHAUVT-GNV/QĐ-CCHN)
+Đã thay thế
+2
+Quyết định nhập kho
+(G3-261030-DTHAUVT-NK/QĐ-CCHN)
+Đang thực hiện
+3
+Kiểm tra kho
+4
+Lệnh nhập kho
+5
+Thông báo giao hàng
+6
+KTCL định kỳ (VTTB)
+7
+KTCL đột xuất (VTTB)
+8
+KTCL trước khi nhập kho
+9
+Phiếu nhập kho
+10
+Nhập hàng vào kho
+Đang nhập
+11
+KNCL sau khi nhập kho
+12
+BB giao nhận
+13
+BB đối chiếu
+14
+BB xác nhận KL CVHT
+15
+Bảng kê phiếu nhập kho
+16
+Kết thúc nhập hàng
+17
+Báo cáo kết quả
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+Quyết định giao chỉ tiêu kế hoạch nhập hàng
+Ngày ban hành
+Đơn vị ban hành
+Chi cục DTNN khu vực I
+Trích yếu
+Nguồn vốn
+Nguồn mua tăng
+Đợt nhập
+Đợt 1
+Thời gian hoàn thành nhập kho
+Thời gian mở thầu
+Thời gian đóng thầu
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Thông tin chi tiết
+1 dòng
+STT	
+Chi cục
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+6
+	
+26
+	
+100
+	
+Bộ
+	
+Trạng thái thực hiện: Đang thực hiện

@@ -1,0 +1,142 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Mua trực tiếp rộng rãi cho mọi đối tượng
+Điều chuyển nội bộ
+Nhập chênh lệch kiểm kê
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(391/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+Đang thực hiện
+1
+Kiểm tra kho
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+Đã gửi
+4
+KTCL trước khi nhập kho
+5
+Bảng kê cân hàng
+6
+Phiếu nhập kho
+7
+Biên bản nhập đầy kho
+8
+Biên bản kết thúc nhập kho
+9
+KNCL sau khi nhập kho
+10
+BB giao nhận
+11
+KNCL sau khi nhập kho
+12
+BB đối chiếu
+13
+BB xác nhận KL CVHT
+14
+Bảng kê phiếu nhập kho
+14.1
+Bảng kê phiếu nhập kho
+(BKPN/0002/2026/CC-KV3)
+Đã duyệt
+14.2
+Bảng kê phiếu nhập kho
+15
+Kết thúc nhập hàng
+16
+Báo cáo kết quả
+Bảng kê phiếu nhập kho
+Hủy
+Xem văn bản
+Lưu và gửi duyệt
+Lưu
+⚠ Đơn vị/Điểm kho: Hợp đồng × điểm kho × tên hàng này đã có Bảng kê phiếu nhập kho còn hiệu lực. Hủy hoặc từ chối bảng kê cũ nếu muốn lập lại.
+Thông tin chung
+Số bảng kê
+Số QĐ tham chiếu
+20/QĐ-CC-KV3
+Số hợp đồng
+TEST1_391-QĐ-CDTNN/HĐMB
+Ngày hợp đồng
+12/12/2026
+Nhà cung cấp
+Nhà cung cấp TEST1_
+Đơn vị/Điểm kho
+Điểm kho Vũ Thư
+Đơn vị/Điểm kho: Hợp đồng × điểm kho × tên hàng này đã có Bảng kê phiếu nhập kho còn hiệu lực. Hủy hoặc từ chối bảng kê cũ nếu muốn lập lại.
+Tên hàng
+Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước
+Ngày lập
+Từ ngày
+10/12/2026
+Đến hết ngày
+10/12/2026
+Danh sách phiếu nhập kho
+
+Tự nạp các Phiếu nhập kho Đã duyệt của nhánh theo hợp đồng, điểm kho và tên hàng đã chọn — chỉ xem, rà soát; không thêm / xóa dòng.
+
+STT	
+Phiếu nhập kho — Số
+	
+Phiếu nhập kho — Ngày tháng
+	
+Tên hàng
+	
+Tên kho, địa điểm
+	
+ĐVT
+	
+Số lượng
+	
+Đơn giá đã bao gồm VAT
+	
+Thành tiền (đồng)
+	
+
+1	
+PNK/0015/2026/CC-KV3
+	
+10/12/2026
+	
+Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 3
+	
+Kg
+	
+10.000
+	
+12.000
+	
+120.000.000
+	
+TỔNG CỘNG						10.000		120.000.000	

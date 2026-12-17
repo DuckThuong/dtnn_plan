@@ -1,0 +1,15 @@
+﻿TRƯỚC BKCH 37389 {"no":"BKCH/0788/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-08","SIGN_DATE":"2026-12-08"}
+TRƯỚC LNK 30549 {"no":"LNK/2844/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-11-25","SIGN_DATE":"2026-11-25"}
+upload 200 → documentId 33638
+CA AC3-a (< Ngày lập) | PUT /business-minutes/37389/submit extApprovalDate=2026-12-07 ⇒ HTTP 400 | message: "Ngày ký phải lớn hơn hoặc bằng Ngày lập."
+  sau ca a {"no":"BKCH/0788/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-08","SIGN_DATE":"2026-12-08"}
+CA AC3-b (> hôm nay) | PUT /business-minutes/37389/submit extApprovalDate=2026-12-17 ⇒ HTTP 400 | message: "Ngày ký phải lớn hơn hoặc bằng Ngày lập."
+  sau ca b {"no":"BKCH/0788/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-08","SIGN_DATE":"2026-12-08"}
+upload 200 → documentId 33639
+CA LNK (tương lai) | PUT /business-minutes/30549/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Ngày phê duyệt không được lớn hơn ngày hiện tại."
+  sau ca LNK {"no":"LNK/2844/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-11-25","SIGN_DATE":"2026-11-25"}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,50 @@
+{
+  "hits": [
+    {
+      "item": "{\"fieldKey\":\"SUPERVISOR_USER\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"1000\"},\"values\":[\"thukho_luong\"]}",
+      "count": 1,
+      "thukho": true,
+      "admin": false,
+      "sample": [
+        "thukho_luong"
+      ]
+    },
+    {
+      "item": "{\"fieldKey\":\"DELIVERER_USER\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN\"},\"values\":[\"thuong_test\"]}",
+      "count": 19,
+      "thukho": false,
+      "admin": false,
+      "sample": [
+        "demo.ktv.hn02",
+        "demo.thukho.hn02",
+        "linhdt101",
+        "luonght3_tckt",
+        "qa20.r2b.ketoan",
+        "qa20.r2b.ktv",
+        "qa20.r2b.lanhdao",
+        "qa20.r2b.nguoilap",
+        "qa20.r2b.thukho",
+        "qa20.r2b.truongdoan"
+      ]
+    },
+    {
+      "item": "{\"fieldKey\":\"DELIVERER_USER\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN\"},\"values\":[\"thuong_test\"]}",
+      "count": 19,
+      "thukho": false,
+      "admin": false,
+      "sample": [
+        "demo.ktv.hn02",
+        "demo.thukho.hn02",
+        "linhdt101",
+        "luonght3_tckt",
+        "qa20.r2b.ketoan",
+        "qa20.r2b.ktv",
+        "qa20.r2b.lanhdao",
+        "qa20.r2b.nguoilap",
+        "qa20.r2b.thukho",
+        "qa20.r2b.truongdoan"
+      ]
+    }
+  ],
+  "blocked": []
+}

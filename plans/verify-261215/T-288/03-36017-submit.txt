@@ -1,0 +1,4 @@
+2026-12-15T05:05:01.683Z DEV_ACC_GIAMSAT_LUONG_USER PUT /config-engine/api/business-minutes/36017/submit -> HTTP 400
+BODY: {"signSubmitMode":"INTERNAL"}
+
+{"title":"Validation failed","status":400,"detail":"You do not have permission for this document or row.","code":"BUSINESS_VALIDATION_FAILED","traceId":"fa3df3c4-7e07-4867-ae79-6e218b55e270"}

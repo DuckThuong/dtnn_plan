@@ -1,0 +1,99 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 36541,
+ "direction": "IMPORT",
+ "docNo": "LNK/3062/2026/CC-HN/QLHDT",
+ "planYear": 2026,
+ "orgUnitId": 10,
+ "warehouseId": 16,
+ "method": "NHAP_DTHAU",
+ "contractSignDate": "2026-11-22",
+ "deadlineDate": "2026-12-01",
+ "approvalStatus": "DuThao",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": false,
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "LNK",
+ "processKey": "NHAP_LTM_DTHAU",
+ "createdBy": "qa9.hn.lap",
+ "createdAt": "2026-12-02T15:43:03+07:00",
+ "updatedBy": "admin_dtnn",
+ "updatedAt": "2026-12-04T14:35:49+07:00",
+ "status": 1,
+ "signatures": [],
+ "crossRefs": [
+  {
+   "crossRefId": 42259,
+   "docHeaderId": 36541,
+   "linkDocHeaderId": 35966,
+   "linkDocNo": "1518/QĐ-CC-HN",
+   "linkType": "DECISION",
+   "seqNo": 1,
+   "createdAt": "2026-12-02T15:43:04+07:00",
+   "createdBy": "qa9.hn.lap"
+  }
+ ],
+ "attrs": {
+  "DECISION_NO": "1518/QĐ-CC-HN",
+  "DECISION_SIGN_DATE": "2026-12-02",
+  "CONTRACT_NO": "QA1201-NHAP-LT1A-02/HĐMB",
+  "CONTRACT_SIGN_DATE": "2026-11-22",
+  "DEADLINE_DATE": "2026-12-01",
+  "PAYMENT_METHOD": "Chuyển khoản",
+  "NH_DECISION_SITE_KEY": "1518/QĐ-CC-HN#16",
+  "NH_CONTRACT_SITE_KEY": "QA1201-NHAP-LT1A-02/HĐMB#9",
+  "NH_TRANSFER_SITE_KEY": "1518/QĐ-CC-HN#9",
+  "BASIS_CONTENT": "[QA1201-NHAP-LT1A-R2] Căn cứ QĐ nhập kho 1519/QĐ-CC-HN",
+  "STOREHOUSE_ID": "16",
+  "SUPPLIER_NAME": "Công ty CP Lương thực Kinh Bắc",
+  "SUPPLIER_ADDRESS": "Số 10 Hoàng Văn Thụ, Phường Ngô Quyền, tỉnh Bắc Giang",
+  "GOODS_ITEM_COUNT_TEXT": "1",
+  "TOTAL_QTY": "1000",
+  "TOTAL_AMOUNT": "25000000",
+  "GOODS_CATEGORY_CODE": "LT",
+  "DOC_NO": "LNK/3062/2026/CC-HN/QLHDT",
+  "ORG_UNIT_ID": "10",
+  "DOC_DATE": "2026-12-01",
+  "WAREHOUSE_ID": "16"
+ },
+ "gridAttrs": {
+  "ATTACHMENT": [
+   {
+    "ATTACH_FILE_NAME": "DANH-SACH-QDNH-2026-12-04.xlsx",
+    "ATTACH_FILE_PATH": "2026/12/04/danh-sach-qdnh-2026-12-04_20261204143028636.xlsx",
+    "ATTACH_FILE_SIZE": "14868",
+    "ATTACH_NOTE": "a"
+   },
+   {
+    "ATTACH_FILE_NAME": "DANH-SACH-LNK-2026-12-03.xlsx",
+    "ATTACH_FILE_PATH": "2026/12/04/danh-sach-lnk-2026-12-03_20261204143138549.xlsx",
+    "ATTACH_FILE_SIZE": "4088",
+    "ATTACH_NOTE": "b"
+   },
+   {
+    "ATTACH_FILE_NAME": "hang-ton-kho.xlsx",
+    "ATTACH_FILE_PATH": "2026/12/04/hang-ton-kho_20261204143148945.xlsx",
+    "ATTACH_FILE_SIZE": "10299",
+    "ATTACH_NOTE": "c"
+   }
+  ],
+  "GOODS": [
+   {
+    "AMOUNT": "25000000",
+    "CONTRACT_QTY": "2000",
+    "DOC_QTY": "1000",
+    "GOODS_ID": "1503",
+    "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+    "UNIT_PRICE": "25000",
+    "UOM": "5"
+   }
+  ]
+ }
+}

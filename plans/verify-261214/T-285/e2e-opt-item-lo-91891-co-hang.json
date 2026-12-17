@@ -1,0 +1,27 @@
+{
+  "ca": "opt-item-lo-91891-co-hang",
+  "at": "2026-12-15T05:00:20.941Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=91891&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+  },
+  "response": {
+    "http": 200,
+    "n": 1,
+    "body": {
+      "data": [
+        {
+          "value": "52|0",
+          "label": "Muoi Iot — đơn giá 0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "76010a62-ff69-4a42-ab32-2f23f37010ed",
+        "timestamp": "2026-12-15T12:00:20.9372842+07:00",
+        "duration": 22,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=91891&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+      }
+    }
+  }
+}

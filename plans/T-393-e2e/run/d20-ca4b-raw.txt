@@ -1,0 +1,9 @@
+﻿> TAG ca4 KV3 luong_chicuc3 can cu 395
+> URL http://localhost:4400/document-management/create
+> VALUES Nhập hàng | Muối | Nhập chênh lệch kiểm kê | Quyết định | Cấp Chi Cục | QĐ kiểm kê định kỳ/đột xuất | 17/12/2026 | Chi cục DTNN khu vực III | E2E D20 T-425 ca 4 (Đột xuất + căn cứ) | Đột xuất | 395/QĐ-CDTNN | Cấp Cục | 14/12/2026
+> T+1.5s TOASTS ["p-toast-message: Quyết định 395/QĐ-CDTNN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Mở lại hồ sơ để tiếp tục."]
+> T+3s TOASTS ["p-toast-message: Quyết định 395/QĐ-CDTNN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Mở lại hồ sơ để tiếp tục."]
+> T+4.5s TOASTS ["p-toast-message: Quyết định 395/QĐ-CDTNN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Mở lại hồ sơ để tiếp tục."]
+> T+6s TOASTS ["p-toast-message: Quyết định 395/QĐ-CDTNN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Mở lại hồ sơ để tiếp tục."]
+> SAVES [{"url":"business-minutes/grid-rows","status":200,"body":"{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"74cfc59a-9b59-4fc9-80ea-9d7a8d80467b\",\"timestamp\":\"2026-12-17T10:46:59.2596798+07:00\",\"duration\":97,\"path\":\"/api/business-minutes/grid-rows\"}}"},{"url":"business-minutes/create","status":400,"body":"{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Quyết định 395/QĐ-CDTNN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Mở lại hồ sơ để tiếp tục.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"0dfe7f73-ce61-463b-abd6-f8af5ac0f9f5\"}"}]
+> URL-END http://localhost:4400/document-management/create

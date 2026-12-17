@@ -1,0 +1,26 @@
+﻿TREE 36097 200 [{"key":"36097:6","unit":"DTNN khu vực I","root":"1524/QĐ-CC-HN","current":"1525/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1524/QĐ-CC-HN","1525/QĐ-CC-HN"],"sup":[],"docs":16}]
+TREE 18673 200 [{"key":"18673:6","unit":"DTNN khu vực I","root":"F1-261116-muoi-dcnb-CUC/QĐ-CDTKV1","started":true,"ended":false,"viewOnly":false,"decisions":["F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN","893/QĐ-CC-HN","727/QĐ-CC-HN"],"sup":["841/QĐ-CC-HN"],"docs":8}]
+TREE 35486 200 [{"key":"35486:90070","unit":"Chi cục DTNN khu vực II","root":"08/QĐ-DTNN","current":"03/QĐ-CC-KV2","started":true,"ended":false,"viewOnly":true,"decisions":["03/QĐ-CC-KV2"],"sup":[],"docs":1}]
+TREE 36018 200 [{"key":"36018:6","unit":"DTNN khu vực I","root":"1522/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1522/QĐ-CC-HN","1523/QĐ-CC-HN"],"sup":[],"docs":1}]
+TREE 36521 200 [{"key":"36521:6","unit":"DTNN khu vực I","root":"05/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["05/QĐ-CC-HN"],"sup":[],"docs":3}]
+TREE 29743 200 [{"key":"29743:6","unit":"DTNN khu vực I","root":"236/QĐ-CUC-TEST","started":true,"ended":false,"viewOnly":false,"decisions":["1217/QĐ-CC-HN"],"sup":[],"docs":0}]
+TREE 28692 200 [{"key":"28692:6","unit":"DTNN khu vực I","root":"193/QĐ-CUC-TEST","started":true,"ended":false,"viewOnly":false,"decisions":["1141/QĐ-CC-HN"],"sup":["1143/QĐ-CC-HN"],"docs":0}]
+TREE 35672 200 [{"key":"35672:6","unit":"DTNN khu vực I","root":"18/QĐ-DTNN","current":"1511/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1511/QĐ-CC-HN"],"sup":["1508/QĐ-CC-HN"],"docs":8}]
+TREE 22220 200 [{"key":"22220:6","unit":"DTNN khu vực I","root":"940/QĐ-CC-HN","started":true,"ended":true,"viewOnly":false,"decisions":["940/QĐ-CC-HN","951/QĐ-CC-HN"],"sup":[],"docs":7}]
+TREE 14777 200 [{"key":"14777:6","unit":"DTNN khu vực I","root":"27/QĐ-DTNN","started":false,"ended":false,"viewOnly":false,"decisions":["451/QĐ-CDTNNKV-I"],"sup":[],"docs":2}]
+TREE 16799 200 [{"key":"16799:6","unit":"DTNN khu vực I","root":"E2E1114-BLK-vt-dcnb-CUC/QĐ-CDTKV1","started":true,"ended":false,"viewOnly":false,"decisions":["E2E1114-BLK-vt-dcnb-GNV/QĐ-CCHN"],"sup":[],"docs":1}]
+TREE 19983 200 [{"key":"19983:7","unit":"Chi cục Dự trữ TP. Hồ Chí Minh","root":"06/QĐ-CC-HCM","started":false,"ended":false,"viewOnly":true,"decisions":["06/QĐ-CC-HCM","07/QĐ-CC-HCM"],"sup":[],"docs":0}]
+TREE 30607 200 [{"key":"30607:6","unit":"DTNN khu vực I","root":"273/QĐ-CUC-TEST","current":"1302/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1302/QĐ-CC-HN"],"sup":[],"docs":2}]
+
+###### lt-1cc-moi gốc 36018
+TREE 36018 200 [{"key":"36018:6","unit":"DTNN khu vực I","root":"1522/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1522/QĐ-CC-HN","1523/QĐ-CC-HN"],"sup":[],"docs":1}]
+Ô Bảng kê cân hàng | BKCH [["Năm kế hoạch","2026"],["Số QĐ điều chuyển / giao NV nhập hàng","1522/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","02/12/2026"],["Địa điểm kho",""]] 
+Ô Phiếu nhập kho | PNK [["Năm kế hoạch","2026"],["Số QĐ điều chuyển / giao NV nhập hàng","1522/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","02/12/2026"]] 
+BLOCKED []
+CE_LOCAL hits 16 [
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

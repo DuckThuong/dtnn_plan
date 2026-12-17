@@ -1,0 +1,9 @@
+﻿BOM cu: False; BOM moi: False; do dai byte: 37768 -> 37767 (m² = 3 byte, kg = 2 byte)
+Byte khac dau tien tai vi tri 12569; phan duoi sau cho doi giong nhau: True
+CU : ..."26"/></w:rPr><w:t xml:space="preserve"> m².</w:t></w:r></w:p><w:p><w:...
+MOI: ..."26"/></w:rPr><w:t xml:space="preserve"> kg.</w:t></w:r></w:p><w:p><w:...
+So cho ' m².</w:t>' trong cu: 1; so 'm²' trong moi: 0
+${CHIEF_ACCOUNTANT_NAME} cu=1 moi=1
+${BRANCH_LEADER_NAME} cu=1 moi=1
+${KEEPER_NAME} cu=1 moi=1
+${WH_USED_AREA} cu=1 moi=1

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "37973",
+    "label": "ChoDuyet BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 51679,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37472",
+    "label": "ChoDuyet BBTK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 49999,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37981",
+    "label": "DaDuyet BBKK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 59950,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37974",
+    "label": "DaDuyet BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 556,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37968",
+    "label": "DaDuyet BBKTKT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 58308,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37723",
+    "label": "DaDuyet BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37702",
+    "label": "DaDuyet BBTGN_VT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37701",
+    "label": "DaDuyet BBLM_VT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65439,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37686",
+    "label": "DaDuyet BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65106,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38003",
+    "label": "DaHuy BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 64886,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38002",
+    "label": "DaHuy BBKTKT",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 396,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37972",
+    "label": "DaHuy BBGN_X",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 556,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37782",
+    "label": "DaHuy BBNDK_CL",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 1030403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37754",
+    "label": "DaHuy BBNTBQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 79173,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37736",
+    "label": "DaHuy BBBGK",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 65403,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37719",
+    "label": "DaHuy BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 63431,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37740",
+    "label": "TuChoi BBLDVH",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 464023,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37737",
+    "label": "TuChoi BBKTNQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 466703,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37717",
+    "label": "TuChoi BBNDK_CL",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 473318,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37646",
+    "label": "TuChoi BBLM",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 464923,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37639",
+    "label": "TuChoi BBBGM",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 461671,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37439",
+    "label": "TuChoi BBBGHSO",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 465407,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37398",
+    "label": "TuChoi BBGN",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 468549,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37257",
+    "label": "TuChoi BBNTBQ",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 478484,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "37897",
+    "label": "DaDuyet-ngoai-xlsx BBGN_X",
+    "status": 503,
+    "type": "",
+    "bytes": 0,
+    "error": "Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.",
+    "traceId": "fd7afc38-9be7-4538-a198-8858180530a8"
+  },
+  {
+    "id": "37051",
+    "label": "DaDuyet-ngoai-png BBLM",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 920932,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "14711",
+    "label": "DaDuyet-ngoai-txt BBXNKL",
+    "status": 503,
+    "type": "",
+    "bytes": 0,
+    "error": "Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.",
+    "traceId": "97faf3aa-f729-40e0-a564-9922a7f46408"
+  },
+  {
+    "id": "36895",
+    "label": "DaDuyet-ngoai-png BBDC",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 541520,
+    "error": "",
+    "traceId": ""
+  },
+  {
+    "id": "38007",
+    "label": "DuThao BBKK",
+    "status": 503,
+    "type": "",
+    "bytes": 0,
+    "error": "Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.",
+    "traceId": "008cbd60-634f-4561-a830-91e6254766d4"
+  }
+]

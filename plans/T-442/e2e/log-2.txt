@@ -1,0 +1,3 @@
+﻿
+###### vt-cuc-moi gốc 28692
+TREE 28692 200 [{"key":"28692:6","unit":"DTNN khu vực I","root":"193/QĐ-CUC-TEST","started":true,"ended":false,"viewOnly":false,"decisions":["1141/QĐ-CC-HN"],"sup":["1143/QĐ-CC-HN"],"docs":0}]

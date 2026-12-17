@@ -1,0 +1,47 @@
+﻿## 5484 BBXNKL bộ=48 ĐỔI=1 | có gốc khác=44 câu cũ lệch=13 câu mới lệch=1 | cũ 52ms mới 83ms max 307ms
+   ĐỔI ct=940 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=null U=demo.thukho.hn01 cũ(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070|1073|1078|1083|1088| mới(0)=
+   GỐC ct=1103 E2E261014-DCGCCMUOI-GNV/QĐ-CCHN->E2E261014-DCGCCMUOI-CUC/QĐ-CDTKV1 W=16 G=null U=demo.thukho.hn01 nhánh(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070| cũ-gốc(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052| mới-gốc(0)=
+## 24067 BCKQ bộ=60 ĐỔI=2 | có gốc khác=52 câu cũ lệch=46 câu mới lệch=2 | cũ 16ms mới 48ms max 720ms
+   ĐỔI ct=1034 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=9 G=null U=demo.thukho.hn01 cũ(1)=9~Điểm kho Phúc Lý mới(0)=
+   ĐỔI ct=1692 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=9 G=null U=admin_dtnn cũ(1)=9~Điểm kho Phúc Lý mới(0)=
+   GỐC ct=19837 E2E1117N-DK-lt-khac-GNV/QĐ-CCHN->E2E1117N-DK-lt-khac-CUC/QĐ-CDTKV1 W=9 G=null U=demo.thukho.hn01 nhánh(1)=9~Điểm kho Phúc Lý cũ-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920 mới-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920
+   GỐC ct=19841 E2E1117N-DK-muoi-khac-GNV/QĐ-CCHN->E2E1117N-DK-muoi-khac-CUC/QĐ-CDTKV1 W=9 G=null U=demo.thukho.hn01 nhánh(1)=9~Điểm kho Phúc Lý cũ-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920 mới-gốc(1)=92268~T171 D15 K6 CHICUCTRUONG_T139 261205111920
+## 27656 BBGN bộ=49 ĐỔI=0 | có gốc khác=48 câu cũ lệch=18 câu mới lệch=3 | cũ 357ms mới 394ms max 2196ms
+   GỐC ct=16816 E2E1114-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1114-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=1092 G=1504 U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+   GỐC ct=18383 E2E1114R2-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1114R2-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=1352 G=1504 U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+   GỐC ct=19887 E2E1117N-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1117N-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=1594 G=1504 U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+## 27675 BBGN bộ=49 ĐỔI=0 | có gốc khác=48 câu cũ lệch=14 câu mới lệch=0 | cũ 86ms mới 181ms max 4497ms
+## 31596 TBNH bộ=41 ĐỔI=0 | có gốc khác=38 câu cũ lệch=0 câu mới lệch=0 | cũ 2ms mới 20ms max 89ms
+## 32242 LNK bộ=84 ĐỔI=0 | có gốc khác=73 câu cũ lệch=29 câu mới lệch=9 | cũ 44ms mới 72ms max 223ms
+   GỐC ct=1236 E2E261013-DTHAUMUOI-NK2/QĐ-CCHN->E2E261013-DTHAUMUOI-CUC/QĐ-CDTKV1 W=9 G=1515 U=admin_dtnn nhánh(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070| cũ-gốc(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10
+   GỐC ct=1554 QDNH/0022/2026/KV1->T100-34/QĐ-CCHCM W=9 G=1503 U=song-xuan-test-hd-261021 nhánh(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070| cũ-gốc(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(0)=
+   GỐC ct=1555 T100-24/QĐ-CCNB->T100-01/QĐ-CDTKV1 W=11 G=1503 U=song-xuan-test-hd-261021 nhánh(5)=11|20|7|92110|92111 cũ-gốc(19)=104|105|106|107|11|12|13|14|20|21|22|23|24|50|51|7|8|92110|9 mới-gốc(19)=104|105|106|107|11|12|13|14|20|21|22|23|24|50|51|7|8|92110|92111
+   GỐC ct=1625 350/QĐ-CDTKV1->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(249)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10 cũ-gốc(246)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(246)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10
+   GỐC ct=1626 QĐNH-2026-0001->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(245)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10 cũ-gốc(246)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(246)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10
+   GỐC ct=1632 E2E261014-DCGCCLT-GNV/QĐ-CCHN->E2E261014-DCGCCLT-CUC/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10 cũ-gốc(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070|
+   GỐC ct=1633 E2E261014-DCGCCMUOI-GNV/QĐ-CCHN->E2E261014-DCGCCMUOI-CUC/QĐ-CDTKV1 W=6 G=1515 U=song-xuan-test-hd2-261021 nhánh(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|10 cũ-gốc(238)=10|1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|10 mới-gốc(0)=
+   GỐC ct=1634 T100-51/QĐ-CCYY->T100-01/QĐ-CDTKV1 W=104 G=1503 U=song-xuan-test-hd2-261021 nhánh(4)=104|105|106|107 cũ-gốc(19)=104|105|106|107|11|12|13|14|20|21|22|23|24|50|51|7|8|92110|9 mới-gốc(19)=104|105|106|107|11|12|13|14|20|21|22|23|24|50|51|7|8|92110|92111
+## 32254 LNK bộ=88 ĐỔI=0 | có gốc khác=76 câu cũ lệch=3 câu mới lệch=2 | cũ 2ms mới 44ms max 532ms
+   GỐC ct=1625 350/QĐ-CDTKV1->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(0)= cũ-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại mới-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại
+   GỐC ct=1626 QĐNH-2026-0001->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(0)= cũ-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại mới-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại
+## 32260 LNK bộ=88 ĐỔI=0 | có gốc khác=76 câu cũ lệch=4 câu mới lệch=1 | cũ 22ms mới 231ms max 1538ms
+   GỐC ct=22133 918/QĐ-CC-HN->103/QĐ-CUC-TEST W=16 G=1515 U=thuong_test nhánh(1)=10000~10.000~1 cũ-gốc(0)= mới-gốc(0)=
+## 32330 LNK bộ=84 ĐỔI=0 | có gốc khác=73 câu cũ lệch=4 câu mới lệch=1 | cũ 22ms mới 199ms max 438ms
+   GỐC ct=22133 918/QĐ-CC-HN->103/QĐ-CUC-TEST W=16 G=1515 U=thuong_test nhánh(1)=10000~10.000 cũ-gốc(0)= mới-gốc(0)=
+## 32688 BKCH bộ=50 ĐỔI=1 | có gốc khác=44 câu cũ lệch=9 câu mới lệch=1 | cũ 124ms mới 160ms max 1023ms
+   ĐỔI ct=887 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=null U=demo.thukho.hn01 cũ(2381)=1000|1002|1005|1006|1007|1008|1009|1010|1011|1012|1013|1014|1015|1016|1017|1018|1019|1020|1021|1022|1023|1024| mới(0)=
+   GỐC ct=1087 E2E261014-DCGCCMUOI-GNV/QĐ-CCHN->E2E261014-DCGCCMUOI-CUC/QĐ-CDTKV1 W=16 G=null U=demo.thukho.hn01 nhánh(2381)=1000|1002|1005|1006|1007|1008|1009|1010|1011|1012|1013|1014|1015|1016|1017|1018|1019|1020| cũ-gốc(2381)=1000|1002|1005|1006|1007|1008|1009|1010|1011|1012|1013|1014| mới-gốc(0)=
+## 32693 BKCH bộ=50 ĐỔI=0 | có gốc khác=44 câu cũ lệch=21 câu mới lệch=3 | cũ 14ms mới 41ms max 635ms
+   GỐC ct=19282 F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN->F1-261116-muoi-dcnb-CUC/QĐ-CDTKV1 W=219 G=null U=thuong_test nhánh(19)=demo.ktv.hn02~Demo - KTV bảo quản Đông Anh|demo.thukho.hn02~Demo - Thủ kho Đông Anh|linhdt cũ-gốc(0)= mới-gốc(0)=
+   GỐC ct=19616 E2E1117N-DK-lt-dcnb-GNV/QĐ-CCHN->E2E1117N-DK-lt-dcnb-CUC/QĐ-CDTKV1 W=1478 G=null U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(19)=demo.ktv.hn02~Demo - KTV bảo quản Đông Anh|demo.thukho.hn02~Demo - Thủ kho Đông Anh|linhdt
+   GỐC ct=19655 E2E1117N-DK-muoi-dcnb-GNV/QĐ-CCHN->E2E1117N-DK-muoi-dcnb-CUC/QĐ-CDTKV1 W=1483 G=null U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(19)=demo.ktv.hn02~Demo - KTV bảo quản Đông Anh|demo.thukho.hn02~Demo - Thủ kho Đông Anh|linhdt
+## 34103 PNK bộ=74 ĐỔI=1 | có gốc khác=68 câu cũ lệch=9 câu mới lệch=0 | cũ 125ms mới 182ms max 3250ms
+   ĐỔI ct=894 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=1503 U=demo.thukho.hn01 cũ(2381)=1000|1002|1005|1006|1007|1008|1009|1010|1011|1012|1013|1014|1015|1016|1017|1018|1019|1020|1021|1022|1023|1024| mới(0)=
+## 34132 PNK bộ=76 ĐỔI=0 | có gốc khác=70 câu cũ lệch=3 câu mới lệch=0 | cũ 127ms mới 258ms max 1465ms
+## 34133 PNK bộ=74 ĐỔI=0 | có gốc khác=68 câu cũ lệch=3 câu mới lệch=0 | cũ 18ms mới 217ms max 443ms
+## 34136 PNK bộ=74 ĐỔI=0 | có gốc khác=68 câu cũ lệch=0 câu mới lệch=0 | cũ 19ms mới 16ms max 697ms
+## 34139 PNK bộ=76 ĐỔI=0 | có gốc khác=70 câu cũ lệch=3 câu mới lệch=0 | cũ 38ms mới 264ms max 1725ms
+## 34454 BBDC bộ=52 ĐỔI=1 | có gốc khác=47 câu cũ lệch=0 câu mới lệch=0 | cũ 1207ms mới 390ms max 2053ms
+   ĐỔI ct=936 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=null U=demo.thukho.hn01 cũ(0)= mới(1)=45~Gạo tẻ hạt dài - tỷ lệ tấm 10% - Đông Xuân - 2026 - xuất xứ trong nước - tỷ lệ tấm 10%% - 0 - 2026 - xuất x
+## 34469 BBDC bộ=50 ĐỔI=1 | có gốc khác=45 câu cũ lệch=15 câu mới lệch=0 | cũ 50ms mới 69ms max 115ms
+   ĐỔI ct=936 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=null U=demo.thukho.hn01 cũ(209)=1007|1012|1017|1022|1027|1032|1037|1040|1043|1046|1049|1052|1055|1058|1061|1064|1067|1070|1073|1078|1083|1088| mới(0)=

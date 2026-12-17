@@ -1,0 +1,54 @@
+{
+  "step": "s6-gui-qd-dry",
+  "user": "DEV_ACC_GIAMSAT_LUONG_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T05:10:32.501Z",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "1",
+        "CD\nCán bộ cục DTN",
+        "Quay lại",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:10:35.297Z",
+      "dlg": [
+        "Gửi sang hệ thống quản lý văn bản\n\nChứng từ sẽ được gửi sang hệ thống Quản lý văn bản để thực hiện ký duyệt. Sau khi văn bản được ký duyệt thành công, trạng thái chứng từ sẽ tự động chuyển sang \"Đã duyệt\". Bạn có chắc chắn muốn tiếp tục?\n\nHủy\nXác nhận"
+      ],
+      "dlgBtns": [
+        "",
+        "Hủy",
+        "Xác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:10:40.472Z",
+      "k": "sau-gui",
+      "url": "http://10.15.24.72:8095/document-management/38008",
+      "toasts": [
+        "Có lỗi xảy ra, vui lòng thử lại."
+      ],
+      "dlg": []
+    }
+  ],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T05:10:35.481Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38008/submit",
+      "body": "{\"signSubmitMode\":\"INTERNAL\"}"
+    }
+  ],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

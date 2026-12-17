@@ -1,0 +1,5 @@
+{
+  "status": 400,
+  "contentType": "application/json;charset=UTF-8",
+  "text": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"The person allowed to cancel can only be changed on an approved import document that can still be cancelled\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"1b545c06-b81e-43e2-9c61-af77ce31bf90\"}"
+}

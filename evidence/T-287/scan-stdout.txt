@@ -1,0 +1,2 @@
+﻿files 8 findings 12
+{"java:S3358":1,"java:S3776":3,"java:S1192":5,"SQL-SINK":1,"java:S6353":1,"java:S1128":1}

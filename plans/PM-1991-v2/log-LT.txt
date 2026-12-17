@@ -1,0 +1,6 @@
+NHAP_DTHAU rows 10 types {"Công văn nhập hàng":5,"Quyết định nhập kho":1,"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho":2,"Quyết định giao chỉ tiêu kế hoạch nhập hàng":2} rec 4
+NHAP_TTIEP rows 10 types {"Công văn nhập hàng":3,"Quyết định nhập kho":3,"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho":4} rec 4
+NHAP_DCNB rows 10 types {"QĐ điều chuyển giữa các Chi cục":3,"QĐ điều chuyển nội bộ Chi cục":6,"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho":1} rec 4
+NHAP_CLKK_DK rows 10 types {"Quyết định kiểm kê từ Cục":4,"Quyết định xử lý chênh lệch kiểm kê":3,"QĐ kiểm kê định kỳ/đột xuất":3} rec 3
+NHAP_KHAC rows 10 types {"QĐ nhập hàng (hình thức khác)":5,"Quyết định nhập kho":2,"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho":3} rec 5
+blocked 102 POST /config-engine/api/business-minutes/row-flags ; POST /config-engine/api/business-minutes/ref-links ; POST /config-engine/api/business-minutes/field-options/batch

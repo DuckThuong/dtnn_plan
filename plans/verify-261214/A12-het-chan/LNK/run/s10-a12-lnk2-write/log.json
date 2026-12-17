@@ -1,0 +1,177 @@
+{
+  "step": "s10-a12-lnk2-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T07:11:50.426Z",
+      "st": "btn:Thêm mới Lệnh nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:53.444Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:56.366Z",
+      "st": "pick:^Số hợp đồng$=396A12",
+      "r": {
+        "ok": true,
+        "opts": [
+          "E2E-261214-396/HĐMB",
+          "E2E-261214-396A12/HĐMB"
+        ]
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:56.919Z",
+      "st": "fill:^Căn cứ$=E2E-261214 A12 LNK hết chân người ký",
+      "r": {
+        "ok": true
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:57.817Z",
+      "st": "date:^Có giá trị đến hết ngày$=31/12/2026",
+      "r": "31/12/2026",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:58.726Z",
+      "st": "grid:4=10",
+      "r": "10",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:11:58.940Z",
+      "st": "shot:truoc-luu",
+      "r": "02-truoc-luu.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:12:03.041Z",
+      "st": "btn:^Lưu$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [
+        "Lưu chứng từ thành công."
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:12:07.054Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:12:07.193Z",
+      "st": "shot:sau-luu",
+      "r": "03-sau-luu.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:12:07.344Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "16",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ",
+        "Số hợp đồng",
+        "Ngày ký HĐ",
+        "Số lệnh",
+        "Ngày lập",
+        "Ngày ký lệnh nhập kho",
+        "Có giá trị đến hết ngày",
+        "Hình thức thanh toán",
+        "Căn cứ",
+        "Đơn vị/vị trí lưu kho",
+        "Nhà cung cấp",
+        "Địa chỉ nhà cung cấp"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:12:07.347Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n2.1\nLệnh nhập kho\n(LNK/0016/2026/CC-KV3)\nDự thảo\n2.2\nLệnh nhập kho\n(LNK/0017/2026/CC-KV3)\nDự thảo\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n8\nNhập hàng vào kho\nĐang nhập\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T07:11:59.000Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"LNK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"DECISION_NO\":\"23/QĐ-CC-KV3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"CONTRACT_NO\":\"E2E-261214-396A12/HĐMB\",\"CONTRACT_SIGN_DATE\":\"2026-12-14\",\"DOC_NO\":\"\",\"DOC_DATE\":\"2026-12-14\",\"SIGN_DATE\":\"\",\"DEADLINE_DATE\":\"2026-12-31\",\"PAYMENT_METHOD\":\"Chuyển khoản\",\"ORG_UNIT_ID\":\"12\",\"NH_DECISION_SITE_KEY\":\"23/QĐ-CC-KV3#91889\",\"NH_CONTRACT_SITE_KEY\":\"E2E-261214-396A12/HĐMB#90056\",\"NH_TRANSFER_SITE_KEY\":\"23/QĐ-CC-KV3#90056\",\"BASIS_CONTENT\":\"E2E-261214 A12 LNK hết chân người ký\",\"WAREHOUSE_ID\":\"91889\",\"STOREHOUSE_ID\":\"91889\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"SUPPLIER_ADDRESS\":\"Số nhà 19/385 phố Bắc Cầu, Phường Bồ Đề, Thành phố Hà Nội\",\"GOODS_ITEM_COUNT_TEXT\":\"1\",\"TOTAL_QTY\":\"10\",\"TOTAL_AMOUNT\":\"0\"},\"gridAttrs\":{\"ATTACHMENT\":[],\"GOODS\":[{\"GOODS_ID\":\"28\",\"GOODS_SYMBOL\":\"MRXCAHKD30kVA_1\",\"TRANSFER_PRICE\":\"\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"UOM\":\"2\",\"CONTRACT_QTY\":\"10\",\"TRANSFER_QUOTA_QTY\":\"\",\"DOC_QTY\":\"10\",\"TRANSFER_REMAIN_QTY\":\"\",\"UNIT_PRICE\":\"0\",\"AMOUNT\":\"0\",\"LINE_NOTE\":\"\"}]},\"treeBranchKey\":\"38008:90055\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T07:12:00.661Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38024,\"direction\":\"IMPORT\",\"docNo\":\"LNK/0017/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":91889,\"method\":\"NHAP_KHAC\",\"contractSignDate\":\"2026-12-14\",\"deadlineDate\":\"2026-12-31\",\"approvalStatus\":\"DuThao\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"LNK\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T14:12:32.51204461+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43841,\"docHeaderId\":38024,\"linkDocHeaderId\":38009,\"linkDocNo\":\"23/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T14:12:32.63719817+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"DECISION_NO\":\"23/QĐ-CC-KV3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"CONTRACT_NO\":\"E2E-261214-396A12/HĐMB\",\"CONTRACT_SIGN_DATE\":\"2026-12-14\",\"DEADLINE_DATE\":\"2026-12-31\",\"PAYMENT_METHOD\":\"Chuyển khoản\",\"NH_DECISION_SITE_KEY\":\"23/QĐ-CC-KV3#91889\",\"NH_CONTRACT_SITE_KEY\":\"E2E-261214-396A12/HĐMB#90056\",\"NH_TRANSFER_SITE_KEY\":\"23/QĐ-CC-KV3#90056\",\"BASIS_CONTENT\":\"E2E-261214 A12 LNK hết chân người ký\",\"STOREHOUSE_ID\":\"91889\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"SUPPLIER_ADDRESS\":\"Số nhà 19/385 phố Bắc Cầu, Phường Bồ Đề, Thành phố Hà Nội\",\"GOODS_ITEM_COUNT_TEXT\":\"1\",\"TOTAL_QTY\":\"10\",\"TOTAL_AMOUNT\":\"0\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"LNK/0017/2026/CC-KV3\",\"ORG_UNIT_ID\":\"12\",\"WAREHOUSE_ID\":\"91889\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"GOODS\":[{\"AMOUNT\":\"0\",\"CONTRACT_QTY\":\"10\",\"DOC_QTY\":\"10\",\"GOODS_ID\":\"28\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"GOODS_SYMBOL\":\"MRXCAHKD30kVA_1\",\"UNIT_PRICE\":\"0\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"6201af2d-a900-4052-99c7-0454a2f7239e\",\"timestamp\":\"2026-12-14T14:12:33.021525766+07:00\",\"duration\":1482,\"path\":\"/api/business-minutes/create\"}}"
+    }
+  ]
+}

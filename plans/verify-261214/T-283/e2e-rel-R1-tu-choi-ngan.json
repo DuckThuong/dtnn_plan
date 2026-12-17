@@ -1,0 +1,82 @@
+{
+  "ca": "R1-tu-choi-ngan",
+  "label": "QĐ 1286, BB 30514 Từ chối ở Lô 90110 → lưu BB Ngăn 90109 (cha)",
+  "at": "2026-12-15T02:27:32.795Z",
+  "expect": "KHÔNG chặn: guard bỏ qua, tới kiểm nguồn (D22 chưa áp) — KHÔNG phải warehouseTaken",
+  "warehouseTaken": false,
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 90109,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "1286/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "16",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "1500",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "1500",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-14T10:00",
+        "WAREHOUSE_ID": "90109",
+        "COMPARTMENT_ID": "90109"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "ACTUAL_QTY": "1500",
+            "BOOK_QTY": "1500",
+            "DIFFERENCE_QTY": "0",
+            "GOODS_ID": "16",
+            "GOODS_NAME": "Gạo Tẻ - Hạt ngắn",
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "16|25000",
+            "UNIT_PRICE": "25000",
+            "UOM": "5"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 30501,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "Field Đơn vị/vị trí lưu kho is outside the configured source.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "caaa1afd-63cd-4c00-a47e-c4674407a93e"
+    }
+  },
+  "traceId": "caaa1afd-63cd-4c00-a47e-c4674407a93e",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "Field Đơn vị/vị trí lưu kho is outside the configured source."
+}

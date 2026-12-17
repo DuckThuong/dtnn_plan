@@ -1,0 +1,20 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB
+URL[G1-mo-link-NHVK-37784-khong-treeRoot] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB
+F5
+URL[G2-F5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB
+SHOT G2-F5-NHVK-37784
+DUMP G2-F5-NHVK-37784
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "15/QĐ-CC-KV3" (1 khớp, bấm #0)
+URL[G3-mo-QD-15-CC-KV3-tu-danh-sach] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37675?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=grp_KHU_VUC
+SHOT G3-QD15
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+URL[G4-bam-node-NHVK-tu-cay-QD15] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+DUMP G4-node-NHVK
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "12/QĐ-CC-KV3" (1 khớp, bấm #0)
+URL[G5-mo-QD-12-CC-KV3] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37673?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=grp_KHU_VUC
+CLICK "Lệnh nhập kho" (1 khớp, bấm #0)
+URL[G6-bam-node-Lenh-nhap-kho] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37673?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=grp_KHU_VUC
+SHOT G6-lenh-nhap-kho
+BLOCKED []

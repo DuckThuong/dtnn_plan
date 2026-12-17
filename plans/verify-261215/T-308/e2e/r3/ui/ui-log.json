@@ -1,0 +1,127 @@
+{
+ "at": "2026-12-15T08:48:46.867Z",
+ "web": "http://localhost:4400",
+ "user": "DTNN_ADMIN_USER (SSO)",
+ "blocked": [
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+  "POST http://localhost:4400/config-engine/api/business-minutes/field-options/batch"
+ ],
+ "result": [
+  {
+   "id": "35923",
+   "type": "PNK",
+   "label": "ac1-nhanh-ket-thuc",
+   "doiNguoiKyVisible": 0,
+   "buttons": [
+    "99+",
+    "AD\nadmin dtnn",
+    "Lương thực",
+    "Muối",
+    "Vật tư",
+    "Nhập theo kế hoạch",
+    "Mua trực tiếp rộng rãi cho mọi đối tượng",
+    "Điều chuyển nội bộ",
+    "Nhập chênh lệch kiểm kê",
+    "Nhập khác",
+    "Xem văn bản"
+   ],
+   "file": "35923-PNK-ac1-nhanh-ket-thuc.png",
+   "requests": [
+    "GET 200 /config-engine/api/business-minutes/render?code=PNK&id=35923",
+    "GET 200 /config-engine/api/business-minutes/35923/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/35923?includeDocument=false"
+   ]
+  },
+  {
+   "id": "35975",
+   "type": "BKPN",
+   "label": "ac1-nhanh-ket-thuc",
+   "doiNguoiKyVisible": 0,
+   "buttons": [
+    "99+",
+    "AD\nadmin dtnn",
+    "Lương thực",
+    "Muối",
+    "Vật tư",
+    "Nhập theo kế hoạch",
+    "Mua trực tiếp rộng rãi cho mọi đối tượng",
+    "Điều chuyển nội bộ",
+    "Nhập chênh lệch kiểm kê",
+    "Nhập khác",
+    "Xem văn bản"
+   ],
+   "file": "35975-BKPN-ac1-nhanh-ket-thuc.png",
+   "requests": [
+    "GET 200 /config-engine/api/business-minutes/35975/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/render?code=BKPN&id=35975",
+    "GET 200 /config-engine/api/business-minutes/35975?includeDocument=false"
+   ]
+  },
+  {
+   "id": "908",
+   "type": "BBDC",
+   "label": "nhanh-chua-ket-thuc",
+   "doiNguoiKyVisible": 1,
+   "buttons": [
+    "99+",
+    "AD\nadmin dtnn",
+    "Lương thực",
+    "Muối",
+    "Vật tư",
+    "Nhập theo kế hoạch",
+    "Mua trực tiếp rộng rãi cho mọi đối tượng",
+    "Điều chuyển nội bộ",
+    "Nhập chênh lệch kiểm kê",
+    "Nhập khác",
+    "Đổi người ký",
+    "Xem văn bản"
+   ],
+   "file": "908-BBDC-nhanh-chua-ket-thuc.png",
+   "requests": [
+    "GET 200 /config-engine/api/business-minutes/render?code=BBDC&id=908",
+    "GET 200 /config-engine/api/business-minutes/908/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/908?includeDocument=false"
+   ]
+  },
+  {
+   "id": "1671",
+   "type": "BCKQ",
+   "label": "bckq",
+   "doiNguoiKyVisible": 1,
+   "buttons": [
+    "99+",
+    "AD\nadmin dtnn",
+    "Lương thực",
+    "Muối",
+    "Vật tư",
+    "Nhập theo kế hoạch",
+    "Mua trực tiếp rộng rãi cho mọi đối tượng",
+    "Điều chuyển nội bộ",
+    "Nhập chênh lệch kiểm kê",
+    "Nhập khác",
+    "Đổi người ký",
+    "Xem văn bản",
+    "B",
+    "I",
+    "U",
+    "S",
+    "A+",
+    "A−",
+    "⇤",
+    "⇥"
+   ],
+   "file": "1671-BCKQ-bckq.png",
+   "requests": [
+    "GET 200 /config-engine/api/business-minutes/render?code=BCKQ&id=1671",
+    "GET 200 /config-engine/api/business-minutes/1671/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/1671?includeDocument=false"
+   ]
+  }
+ ]
+}

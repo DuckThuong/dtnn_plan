@@ -1,0 +1,376 @@
+[
+ {
+  "ten": "LNK-b1-b",
+  "mau": 28609,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 2001
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng nhập kho vượt số lượng còn lại của dòng Đến trên QĐ điều chuyển. Số lượng dòng Đến: 2.000 Kg; đã lập: 0 Kg; còn lại tối đa: 2.000 Kg.",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "baa63085-27f6-460c-a645-a5871b5ba0ba"
+  }
+ },
+ {
+  "ten": "LNK-b1-a",
+  "mau": 28609,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 2000
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38279,
+   "docNo": "LNK/3160/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1523/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "AMOUNT": "50000000",
+     "DOC_QTY": "2000",
+     "GOODS_ID": "1503",
+     "UNIT_PRICE": "25000",
+     "UOM": "5"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "LNK-b2-b",
+  "mau": 28609,
+  "vao": {
+   "qd": "1136/QĐ-CC-HN",
+   "qty": 2001
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng nhập kho vượt số lượng còn lại của dòng Đến trên QĐ điều chuyển. Số lượng dòng Đến: 2.000 Kg; đã lập: 0 Kg; còn lại tối đa: 2.000 Kg.",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "7afb839e-d1bb-42db-979b-7611e6822fe4"
+  }
+ },
+ {
+  "ten": "LNK-b2-a",
+  "mau": 28609,
+  "vao": {
+   "qd": "1136/QĐ-CC-HN",
+   "qty": 2000
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38280,
+   "docNo": "LNK/3161/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1136/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "AMOUNT": "50000000",
+     "DOC_QTY": "2000",
+     "GOODS_ID": "1503",
+     "UNIT_PRICE": "25000",
+     "UOM": "5"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "LNK-c-kho",
+  "mau": 28609,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 1,
+   "wh": [
+    "17"
+   ],
+   "site": 10
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng nhập kho vượt số lượng còn lại của dòng Đến trên QĐ điều chuyển. Số lượng dòng Đến: 0 Kg; đã lập: 0 Kg; còn lại tối đa: 0 Kg.",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "488fd83d-5fdd-4ae9-863e-2e6761b7e7d3"
+  }
+ },
+ {
+  "ten": "LNK-c-hang",
+  "mau": 28609,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 1,
+   "goods": "1515"
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng nhập kho vượt số lượng còn lại của dòng Đến trên QĐ điều chuyển. Số lượng dòng Đến: 0 Kg; đã lập: 0 Kg; còn lại tối đa: 0 Kg.",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "240168e5-0b3f-4069-8111-f2aec7e8e650"
+  }
+ },
+ {
+  "ten": "PNK-b1-b",
+  "mau": 28624,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 2001
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng thực nhập vượt số lượng còn lại theo QĐ. Gạo tẻ trắng các loại tại Điểm kho Phúc Lý chỉ còn được nhập tối đa 2.000 Kg (đã nhập 0/2.000 Kg).",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "b5faeced-dd95-4581-8f62-8494592360ca"
+  }
+ },
+ {
+  "ten": "PNK-b1-a",
+  "mau": 28624,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 2000
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38281,
+   "docNo": "PNK/11356/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1523/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "ACTUAL_QTY": "2000",
+     "AMOUNT": "50000000",
+     "GOODS_CODE": "01.02",
+     "GOODS_ID": "1503",
+     "UNIT_PRICE": "25000",
+     "UOM": "5",
+     "WAREHOUSE_ID": "2772"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "PNK-b2-b",
+  "mau": 28624,
+  "vao": {
+   "qd": "1136/QĐ-CC-HN",
+   "qty": 2001
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng thực nhập vượt số lượng còn lại theo QĐ. Gạo tẻ trắng các loại tại Điểm kho Phúc Lý chỉ còn được nhập tối đa 2.000 Kg (đã nhập 0/2.000 Kg).",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "bdd82f4d-e2bc-45ee-b4e3-129584d49de7"
+  }
+ },
+ {
+  "ten": "PNK-b2-a",
+  "mau": 28624,
+  "vao": {
+   "qd": "1136/QĐ-CC-HN",
+   "qty": 2000
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38282,
+   "docNo": "PNK/11357/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1136/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "ACTUAL_QTY": "2000",
+     "AMOUNT": "50000000",
+     "GOODS_CODE": "01.02",
+     "GOODS_ID": "1503",
+     "UNIT_PRICE": "25000",
+     "UOM": "5",
+     "WAREHOUSE_ID": "2772"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "PNK-c-kho",
+  "mau": 28624,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 1,
+   "wh": [
+    "17",
+    "86",
+    "263"
+   ],
+   "site": 10
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng thực nhập vượt số lượng còn lại theo QĐ. Gạo tẻ trắng các loại tại Điểm kho Đông Anh chỉ còn được nhập tối đa 0 Kg (đã nhập 0/0 Kg).",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "0c02a47a-e862-45f8-8752-92f07cd62653"
+  }
+ },
+ {
+  "ten": "PNK-c-hang",
+  "mau": 28624,
+  "vao": {
+   "qd": "1523/QĐ-CC-HN",
+   "qty": 1,
+   "goods": "1515"
+  },
+  "kyVong": "CHAN",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng thực nhập vượt số lượng còn lại theo QĐ. 1515 tại Điểm kho Phúc Lý chỉ còn được nhập tối đa 0 Kg (đã nhập 0/0 Kg).",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "712729f7-3d7f-4ad0-bff3-3f535546629b"
+  }
+ },
+ {
+  "ten": "LNK-d-luu-36541",
+  "mau": 36541,
+  "vao": {
+   "qty": 1,
+   "goods": "16",
+   "bo": [
+    "UOM",
+    "CONTRACT_QTY"
+   ]
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38283,
+   "docNo": "LNK/3162/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1518/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "AMOUNT": "25000",
+     "DOC_QTY": "1",
+     "GOODS_ID": "16",
+     "UNIT_PRICE": "25000"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "LNK-d-luu-36815",
+  "mau": 36815,
+  "vao": {
+   "qty": 1,
+   "goods": "31",
+   "bo": [
+    "UOM",
+    "CONTRACT_QTY"
+   ]
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38284,
+   "docNo": "LNK/3163/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "1526/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "AMOUNT": "25000",
+     "DOC_QTY": "1",
+     "GOODS_ID": "31",
+     "UNIT_PRICE": "25000"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ },
+ {
+  "ten": "LNK-d-dthau-het-hd",
+  "mau": 38214,
+  "vao": {
+   "qty": 1
+  },
+  "kyVong": "CHAN theo HOP DONG",
+  "http": 400,
+  "loi": {
+   "title": "Validation failed",
+   "status": 400,
+   "detail": "Số lượng nhập kho vượt số lượng còn lại của hợp đồng. Số lượng hợp đồng: 3.000 ; đã lập: 3.000 ; còn lại tối đa: 0 .",
+   "code": "BUSINESS_VALIDATION_FAILED",
+   "traceId": "1c4aec93-3877-495f-a626-5224a3137a24"
+  }
+ },
+ {
+  "ten": "PNK-d-dthau",
+  "mau": 37764,
+  "vao": {
+   "qty": 1,
+   "goods": "16",
+   "bo": [
+    "UOM",
+    "DOC_QTY"
+   ]
+  },
+  "kyVong": "LUU",
+  "http": 200,
+  "loi": null,
+  "nhap": {
+   "id": 38285,
+   "docNo": "PNK/11358/2026/CC-HN",
+   "st": "DuThao",
+   "kho": "16/QĐ-CC-HN#9",
+   "hang": [
+    {
+     "ACTUAL_QTY": "1",
+     "AMOUNT": "25000",
+     "GOODS_ID": "16",
+     "UNIT_PRICE": "25000",
+     "WAREHOUSE_ID": "1178"
+    }
+   ]
+  },
+  "xoa": 200,
+  "docLaiSauXoa": 400
+ }
+]

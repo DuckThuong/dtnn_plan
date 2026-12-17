@@ -1,0 +1,110 @@
+{
+  "ca": "2b-ngoai-cay",
+  "label": "Lô 2426: dòng hàng thừa ROW_LOT_ID=9119000011 (thuộc nhà kho khác) — request sửa tay",
+  "expect": "CHẶN rowLotOutOfTree",
+  "at": "2026-12-15T03:40:20.270Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 2426,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "722/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "998",
+        "COMPARTMENT_ID": "999",
+        "LOT_ID": "2426",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "1400",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "1410",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "10",
+        "DOC_DATE": "2026-12-15T09:00",
+        "WAREHOUSE_ID": "2426"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "8|10000",
+            "GOODS_ID": "8",
+            "GOODS_NAME": "Gạo tẻ",
+            "UOM": "5",
+            "UNIT_PRICE": "10000",
+            "ROW_LOT_ID": "2426",
+            "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý",
+            "BOOK_QTY": "900",
+            "ACTUAL_QTY": "900",
+            "DIFFERENCE_QTY": "0"
+          },
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "8|12000",
+            "GOODS_ID": "8",
+            "GOODS_NAME": "Gạo tẻ",
+            "UOM": "5",
+            "UNIT_PRICE": "12000",
+            "ROW_LOT_ID": "2426",
+            "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý",
+            "BOOK_QTY": "500",
+            "ACTUAL_QTY": "500",
+            "DIFFERENCE_QTY": "0"
+          },
+          {
+            "NH_SOURCE_ROW": "0",
+            "STOCKTAKE_ITEM_KEY": "8|0",
+            "GOODS_ID": "8",
+            "GOODS_NAME": "Gạo tẻ",
+            "UOM": "5",
+            "UNIT_PRICE": "10000",
+            "BOOK_QTY": "0",
+            "ACTUAL_QTY": "10",
+            "DIFFERENCE_QTY": "10",
+            "ROW_LOT_ID": "9119000011",
+            "ROW_LOT_NAME": "Ngăn QL1119-LTB N1 / Lô QL1119-LTB L1"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 18689,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "Result row 3: the Compartment / Lot is outside the location selected on the form. Select a compartment / lot inside that location.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "03b9823d-dc97-4344-8bfa-bdbcee1199be"
+    }
+  },
+  "traceId": "03b9823d-dc97-4344-8bfa-bdbcee1199be",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "Result row 3: the Compartment / Lot is outside the location selected on the form. Select a compartment / lot inside that location."
+}

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:24.261Z" hostname="ES-THUONGTD6" time="1.806">
+  <properties/>
+  <testcase name="serviceExportKeepsSerialOutForServiceAndReturnImportRestoresIt()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.141"/>
+  <testcase name="deletingNhvkIsBlockedWhenASerialAlreadyLeft()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.109"/>
+  <testcase name="cancelIsBlockedWhenSerialsMovedAfterTheVoucher()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.079"/>
+  <testcase name="nhvkSplitsLotOfSerialGoodsIntoSerialRowsWithWarrantyDates()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.063"/>
+  <testcase name="cancellingExportRestoresRegisteredSerialWithItsWarranty()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.06"/>
+  <testcase name="importApprovedCreatesInventoryLotAndSerialsWithBalance()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.036"/>
+  <testcase name="nhvkDeviceAndPartTypeRegistersOnlyDeviceSerialsAsUnits()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.051"/>
+  <testcase name="nhvkResaveUpdatesDatesOrReRegistersChangedSerials()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.07"/>
+  <testcase name="materialExportDraftSaveDoesNotRequireCompleteSerials()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.104"/>
+  <testcase name="nhvkCannotChangeSerialThatAlreadyLeftTheLot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.129"/>
+  <testcase name="materialExportAndCancellationKeepTheOpeningSerialArea()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.17"/>
+  <testcase name="serialGoodsStayHeldAtVoucherApprovalAndAreDeductedWhenSerialsAreSaved()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.146"/>
+  <testcase name="rejectedSerialDocumentPostedOnApprovalNeverTouchesStock()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.031"/>
+  <testcase name="holdBlocksOverIssueAndDoubleHoldOfSameSerial()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.052"/>
+  <testcase name="[1] legacyHold = false" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.098"/>
+  <testcase name="[2] legacyHold = true" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.082"/>
+  <testcase name="deletingOrRejectingXhttReturnsSerialsToStockAndVoucherHoldsAgain()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.088"/>
+  <testcase name="nhvkSplitsSerialsEvenWithoutGoodsFlagAndExportThenWaitsForSerialConfirmation()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.029"/>
+  <testcase name="incompleteSerialsStayOutOfStockWhenTheVoucherIsApproved()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.016"/>
+  <testcase name="deletingNhvkMergesSerialsBackIntoTheLot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.042"/>
+  <testcase name="nhvkRowCountMustEqualReceivedQtyAndSerialsMustBeDistinct()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.032"/>
+  <testcase name="nhvkLotSerialsSplitAcrossReceiptLinesWithTheirQuantities()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.059"/>
+  <testcase name="returnFromServiceAddsUsedAreaToSerialRowAndCancelSubtractsIt()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.031"/>
+  <testcase name="nhvkIgnoresVoucherWithoutPostedImportAndDocTypesWithoutSerialGrid()" classname="vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceTest" time="0.017"/>
+  <system-out><![CDATA[11:42:24.199 [Test worker] WARN org.hibernate.orm.connections.pooling -- HHH10001002: Using built-in connection pool (not intended for production use)
+11:42:24.204 [Test worker] INFO org.hibernate.orm.connections.pooling -- HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:stock_posting;MODE=Oracle;DB_CLOSE_DELAY=-1;NON_KEYWORDS=VALUE]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: STOCK_POSTING/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+11:42:24.258 [Test worker] INFO org.hibernate.orm.core -- HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+11:42:24.301 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.335 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.337 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:24.350 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:24.350 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:24.377 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:24.382 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=11, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.398 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=11
+11:42:24.417 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.432 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.463 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.465 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:24.476 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:24.477 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:24.506 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 1 serial
+11:42:24.530 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.543 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.545 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.556 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:24.557 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:24.572 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:24.573 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaHuy
+11:42:24.576 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=3, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.587 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=3
+11:42:24.588 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaHuy
+11:42:24.612 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.633 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.652 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.669 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.678 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.694 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 1 serial (theo thiết bị)
+11:42:24.695 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:24.704 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:24.705 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaHuy
+11:42:24.734 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.748 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.751 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.782 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.790 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.803 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.821 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.830 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:24.838 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.847 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.870 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:24.906 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:24.919 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.043 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.079 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.097 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:25.143 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.168 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.172 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.268 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.277 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaHuy
+11:42:25.297 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.316 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.317 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.324 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:25.325 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=3, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.334 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=3
+11:42:25.335 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.357 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:25.359 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.365 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.366 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.381 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 2 serial
+11:42:25.385 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.412 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.428 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 2 serial
+11:42:25.441 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.451 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.452 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.455 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.455 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=20, loại=XHTT, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.458 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=20, loại=XHTT, tác động=OUT, trạng thái=TuChoi
+11:42:25.462 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Trả serial lại tồn: chứng từ id=20, phiếu xuất id=10
+11:42:25.475 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.480 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.481 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.486 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:25.487 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=3, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.492 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=3
+11:42:25.494 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.500 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:25.502 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=11, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.513 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=12, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.592 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.601 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.602 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.608 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:25.612 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.627 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:25.629 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.646 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.651 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaHuy
+11:42:25.682 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.692 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.693 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.702 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:25.704 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:25.712 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:25.714 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.735 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.737 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaHuy
+11:42:25.763 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.776 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.791 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.800 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+11:42:25.801 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.810 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.810 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.816 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 2 serial
+11:42:25.822 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Trả serial lại tồn: chứng từ id=20, phiếu xuất id=10
+11:42:25.824 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.831 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 2 serial
+11:42:25.832 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=20, loại=XHTT, tác động=OUT, trạng thái=TuChoi
+11:42:25.838 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Trả serial lại tồn: chứng từ id=20, phiếu xuất id=10
+11:42:25.845 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.851 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.857 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:25.858 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:25.863 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:25.863 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho lúc lưu: id=20, loại=XHTT, tác động=OUT
+11:42:25.867 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialConfirmation -- Chốt serial xong: chứng từ id=20, phiếu xuất id=10, 1 serial
+11:42:25.878 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.883 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.898 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.905 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.910 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:25.920 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Hoàn serial nhập kho: chứng từ id=50, phiếu nhập id=1
+11:42:25.926 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo thiết bị)
+11:42:25.945 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.950 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.952 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Hoàn serial nhập kho: chứng từ id=50, phiếu nhập id=1
+11:42:25.953 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Serial chưa đủ (1 / 2): chưa gắn vào tồn — chứng từ id=50
+11:42:25.966 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:25.974 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:25.984 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo lô)
+11:42:26.000 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo lô)
+11:42:26.011 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Gắn serial nhập kho xong: chứng từ id=50, phiếu nhập id=1, 2 serial (theo lô)
+11:42:26.018 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockSerialRegistration -- Hoàn serial nhập kho: chứng từ id=50, phiếu nhập id=1
+11:42:26.025 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=1, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:26.030 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=1
+11:42:26.030 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=ChoDuyet
+11:42:26.033 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Giữ hàng xong: phiếu id=10
+11:42:26.034 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=10, loại=PXK, tác động=OUT, trạng thái=DaDuyet
+11:42:26.040 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=10
+11:42:26.041 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=11, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:26.045 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=11
+11:42:26.046 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=11, loại=PNK, tác động=IN, trạng thái=DaHuy
+11:42:26.062 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Bắt đầu ghi sổ kho: id=2, loại=PNK, tác động=IN, trạng thái=DaDuyet
+11:42:26.066 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.StockPostingServiceImpl -- Ghi sổ kho xong: phiếu id=2
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

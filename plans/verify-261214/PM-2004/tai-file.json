@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "29113-png",
+    "so": "BBXNKL/0727/2026/CC-HN",
+    "rowsMatched": 1,
+    "suggestedFilename": "Biên bản xác nhận khối lượng công việc hoàn thành BBXNKL_0727_2026_CC-HN.png",
+    "size": 541520,
+    "sha256": "BC72A1B6EF175B218DD9668E8FC12439CEC5430A24A8331BB28E292246FA080F",
+    "magic": "89504e470d0a1a0a",
+    "render": [
+      {
+        "url": "/config-engine/api/business-minutes/29113/render?attachment=true&view=false",
+        "status": 200,
+        "contentType": "image/png;charset=UTF-8",
+        "disposition": "attachment; filename=\"Anh chup man hinh 2026-10-02 135654.png\"; filename*=UTF-8''%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202026-10-02%20135654.png"
+      }
+    ]
+  },
+  {
+    "tag": "21938-png70b",
+    "so": "BBXNKL/0708/2026/CC-HN",
+    "rowsMatched": 0,
+    "error": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded."
+  },
+  {
+    "tag": "14711-txt",
+    "so": "BBXNKL/0640/2026/CC-HN",
+    "rowsMatched": 1,
+    "suggestedFilename": "Biên bản xác nhận khối lượng công việc hoàn thành BBXNKL_0640_2026_CC-HN.pdf",
+    "size": 33,
+    "sha256": "B1668AE7047DB8F88B7C5DFFA7D9DA58999F0586333E329DFFB190FD9341AC50",
+    "magic": "5445535455432d43",
+    "render": [
+      {
+        "url": "/config-engine/api/business-minutes/14711/render?attachment=true&view=false",
+        "status": 200,
+        "contentType": "text/plain;charset=UTF-8",
+        "disposition": "attachment; filename=\"testuc.txt\"; filename*=UTF-8''testuc.txt"
+      }
+    ]
+  },
+  {
+    "tag": "3985-xlsx",
+    "so": "BBXNKL/0067/2026/CC-HN",
+    "rowsMatched": 1,
+    "suggestedFilename": "Biên bản xác nhận khối lượng công việc hoàn thành BBXNKL_0067_2026_CC-HN.xlsx",
+    "size": 10814,
+    "sha256": "76C67AD6BA4C4B27EAFF15174249D1D20D849B9799D1BD99D2E06D49C7FC59D8",
+    "magic": "504b03040a000000",
+    "render": [
+      {
+        "url": "/config-engine/api/business-minutes/3985/render?attachment=true&view=false",
+        "status": 200,
+        "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=UTF-8",
+        "disposition": "attachment; filename=\"mau-nhap-serial (4).xlsx\"; filename*=UTF-8''mau-nhap-serial%20%284%29.xlsx"
+      }
+    ]
+  },
+  {
+    "tag": "36534-pdf",
+    "so": "BBXNKL/0788/2026/CC-HN",
+    "rowsMatched": 0,
+    "error": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded."
+  }
+]

@@ -1,0 +1,19 @@
+﻿[
+    {
+        "body":  {
+                     "pagination":  {
+                                        "page":  1,
+                                        "size":  20
+                                    },
+                     "filter":  {
+                                    "createdFrom":  "2026-12-15T08:40:00Z",
+                                    "eventCode":  "DOC_CANCEL_DELEGATED"
+                                }
+                 },
+        "name":  "ntf-send-log-DOC_CANCEL_DELEGATED",
+        "base":  "WEB",
+        "path":  "/notify/api/notify-send-log/search",
+        "method":  "POST",
+        "max":  3000
+    }
+]

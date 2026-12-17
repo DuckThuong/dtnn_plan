@@ -1,0 +1,165 @@
+{
+  "file": "Mau_serial_tb_bp.xlsx",
+  "nhvk": "29556",
+  "pnk": "PNK/2153/2026/CC-HN",
+  "api": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-rows",
+      "status": 200,
+      "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"105b7620-026c-47df-aa2d-82c392c5a922\",\"timestamp\":\"2026-12-14T09:50:24.723305628+07:00\",\"duration\":73,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-rows",
+      "status": 200,
+      "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"9be3b4a7-ec6f-4937-8595-8d5ec822ee4c\",\"timestamp\":\"2026-12-14T09:50:31.624653433+07:00\",\"duration\":58,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-rows",
+      "status": 200,
+      "body": "{\"data\":[{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Bộ phận\",\"PART_CODE\":\"BP-MF-01\",\"PART_NAME\":\"Động cơ nổ\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Bộ phận\",\"PART_CODE\":\"BP-MF-02\",\"PART_NAME\":\"Đầu phát điện\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Bộ phận\",\"PART_CODE\":\"BP-MF-03\",\"PART_NAME\":\"Bộ điều khiển\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Bộ phận\",\"PART_CODE\":\"BP-MF-04\",\"PART_NAME\":\"Ắc quy khởi động\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Phụ kiện\",\"PART_CODE\":\"PK-MF-01\",\"PART_NAME\":\"Cáp nối tải\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_KIND\":\"Phụ kiện\",\"PART_CODE\":\"PK-MF-02\",\"PART_NAME\":\"Bình nhiên liệu dự phòng\"}],\"message\":\"Success\",\"meta\":{\"traceId\":\"b4b97619-552e-4e1a-b6e1-a24633e9623d\",\"timestamp\":\"2026-12-14T09:50:38.691516489+07:00\",\"duration\":53,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    }
+  ],
+  "importResponses": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"}],\"ignoredColumns\":[\"Mã bộ phận\",\"Serial bộ phận\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"f1d5c443-06ce-4fa9-ab0c-875a7a23dce5\",\"timestamp\":\"2026-12-14T09:50:38.451101065+07:00\",\"duration\":118,\"path\":\"/api/business-minutes/grid-import\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-01\",\"SERIAL_NO\":\"1\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-02\",\"SERIAL_NO\":\"2\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-03\",\"SERIAL_NO\":\"3\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-04\",\"SERIAL_NO\":\"4\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-01\",\"SERIAL_NO\":\"5\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-02\",\"SERIAL_NO\":\"6\"}],\"ignoredColumns\":[\"Bảo hành từ ngày\",\"Bảo hành đến ngày\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"28c307f4-7e28-4c9c-b40c-9a940b6d4279\",\"timestamp\":\"2026-12-14T09:50:38.604856284+07:00\",\"duration\":123,\"path\":\"/api/business-minutes/grid-import\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"}],\"ignoredColumns\":[\"Mã bộ phận\",\"Serial bộ phận\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"e50ff04e-281e-4b8c-aac3-99e409cb1629\",\"timestamp\":\"2026-12-14T09:50:48.096082565+07:00\",\"duration\":64,\"path\":\"/api/business-minutes/grid-import\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-01\",\"SERIAL_NO\":\"1\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-02\",\"SERIAL_NO\":\"2\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-03\",\"SERIAL_NO\":\"3\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-04\",\"SERIAL_NO\":\"4\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-01\",\"SERIAL_NO\":\"5\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-01\",\"SERIAL_NO\":\"6\"}],\"ignoredColumns\":[\"Bảo hành từ ngày\",\"Bảo hành đến ngày\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"ab77734b-66bc-43e9-83cd-871cd61fd3a8\",\"timestamp\":\"2026-12-14T09:50:48.185412957+07:00\",\"duration\":65,\"path\":\"/api/business-minutes/grid-import\"}}"
+    }
+  ],
+  "lanMo": 2,
+  "row": "6 PNK/2153/2026/CC-HN 26/11/2026 Điểm kho Phúc Lý E2E1114BLK NK BG vt-dthau E2E1114BLK Ngăn BG vt-dthau / E2E1114BLK Lô BG vt-dthau Máy phát điện 30kVA - 2026 - xuất xứ Trong nước 1 0 1 Dự thảo",
+  "radiosTruoc": [
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "true",
+      "checked": true,
+      "dis": false
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    }
+  ],
+  "radiosSau": [
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "true",
+      "checked": true,
+      "dis": false
+    }
+  ],
+  "bangTruocNhap": {
+    "text": "QUẢN LÝ SERIAL ¦ Số phiếu nhập kho ¦ PNK/2153/2026/CC-HN ¦ Số lượng thực nhập (theo phiếu NK) ¦ Mặt hàng (theo phiếu NK) ¦ Máy phát điện 30kVA ¦ Kiểu quản lý serial ¦ Quản lý serial theo lô hàng ¦ Quản lý serial theo thiết bị ¦ Quản lý serial theo thiết bị và bộ phận ¦ Thêm thiết bị ¦ Serial ở cấp thiết bị và từng bộ phận. Danh sách bộ phận tự sinh theo Thiết bị (thiết lập ở Danh mục Bộ phận/Phụ kiện) — không thêm/bớt tùy ý, chỉ nhập serial. Tổng số thiết bị phải bằng Số lượng thực nhập. ¦ Tổng số thiết bị: 0 / 1",
+    "inputValues": [
+      "1"
+    ]
+  },
+  "importBtnEnabled": true,
+  "toastsPre": [],
+  "bangSauTepHopLe": {
+    "text": "QUẢN LÝ SERIAL ¦ Số phiếu nhập kho ¦ PNK/2153/2026/CC-HN ¦ Số lượng thực nhập (theo phiếu NK) ¦ Mặt hàng (theo phiếu NK) ¦ Máy phát điện 30kVA ¦ Kiểu quản lý serial ¦ Quản lý serial theo lô hàng ¦ Quản lý serial theo thiết bị ¦ Quản lý serial theo thiết bị và bộ phận ¦ Thiết bị 1 ¦ Bộ phận: 6/6 ¦ Thao tác ¦ \t ¦ Serial thiết bị ¦ \t ¦ Bảo hành từ ngày ¦ \t ¦ Bảo hành đến ngày ¦ \t ¦ \t ¦ \t ¦ \t ¦ \t ¦ STT\t ¦ Loại (Bộ phận/Phụ kiện) ¦ \t ¦ Mã bộ phận ¦ \t ¦ Tên bộ phận ¦ \t ¦ Serial bộ phận ¦ \t ¦ 1\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 2\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 3\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 4\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 5\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 6\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ Thêm thiết bị ¦ Serial ở cấp thiết bị và từng bộ phận. Danh sách bộ phận tự sinh theo Thiết bị (thiết lập ở Danh mục Bộ phận/Phụ kiện) — không thêm/bớt tùy ý, chỉ nhập serial. Tổng số thiết bị phải bằng Số lượng thực nhập. ¦ Tổng số thiết bị: 1 / 1",
+    "inputValues": [
+      "1",
+      "MRXCAHKD30kVA",
+      "12/11/2026",
+      "31/12/2026",
+      "Bộ phận",
+      "BP-MF-01",
+      "Động cơ nổ",
+      "1",
+      "Bộ phận",
+      "BP-MF-02",
+      "Đầu phát điện",
+      "2",
+      "Bộ phận",
+      "BP-MF-03",
+      "Bộ điều khiển",
+      "3",
+      "Bộ phận",
+      "BP-MF-04",
+      "Ắc quy khởi động",
+      "4",
+      "Phụ kiện",
+      "PK-MF-01",
+      "Cáp nối tải",
+      "5",
+      "Phụ kiện",
+      "PK-MF-02",
+      "Bình nhiên liệu dự phòng",
+      "6"
+    ]
+  },
+  "toasts": [
+    "Tệp có dòng trùng, chưa nhập dữ liệu. Dòng 6, 7: Mã bộ phận PK-MF-01 bị trùng (MRXCAHKD30kVA)."
+  ],
+  "bangSauNhap": {
+    "text": "QUẢN LÝ SERIAL ¦ Số phiếu nhập kho ¦ PNK/2153/2026/CC-HN ¦ Số lượng thực nhập (theo phiếu NK) ¦ Mặt hàng (theo phiếu NK) ¦ Máy phát điện 30kVA ¦ Kiểu quản lý serial ¦ Quản lý serial theo lô hàng ¦ Quản lý serial theo thiết bị ¦ Quản lý serial theo thiết bị và bộ phận ¦ Thiết bị 1 ¦ Bộ phận: 6/6 ¦ Thao tác ¦ \t ¦ Serial thiết bị ¦ \t ¦ Bảo hành từ ngày ¦ \t ¦ Bảo hành đến ngày ¦ \t ¦ \t ¦ \t ¦ \t ¦ \t ¦ STT\t ¦ Loại (Bộ phận/Phụ kiện) ¦ \t ¦ Mã bộ phận ¦ \t ¦ Tên bộ phận ¦ \t ¦ Serial bộ phận ¦ \t ¦ 1\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 2\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 3\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 4\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 5\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ 6\t ¦ \t ¦ \t ¦ \t ¦ \t ¦ Thêm thiết bị ¦ Serial ở cấp thiết bị và từng bộ phận. Danh sách bộ phận tự sinh theo Thiết bị (thiết lập ở Danh mục Bộ phận/Phụ kiện) — không thêm/bớt tùy ý, chỉ nhập serial. Tổng số thiết bị phải bằng Số lượng thực nhập. ¦ Tổng số thiết bị: 1 / 1",
+    "inputValues": [
+      "1",
+      "MRXCAHKD30kVA",
+      "12/11/2026",
+      "31/12/2026",
+      "Bộ phận",
+      "BP-MF-01",
+      "Động cơ nổ",
+      "1",
+      "Bộ phận",
+      "BP-MF-02",
+      "Đầu phát điện",
+      "2",
+      "Bộ phận",
+      "BP-MF-03",
+      "Bộ điều khiển",
+      "3",
+      "Bộ phận",
+      "BP-MF-04",
+      "Ắc quy khởi động",
+      "4",
+      "Phụ kiện",
+      "PK-MF-01",
+      "Cáp nối tải",
+      "5",
+      "Phụ kiện",
+      "PK-MF-02",
+      "Bình nhiên liệu dự phòng",
+      "6"
+    ]
+  },
+  "blocked": []
+}

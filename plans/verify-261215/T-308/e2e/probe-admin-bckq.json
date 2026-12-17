@@ -1,0 +1,1825 @@
+{
+ "at": "2026-12-15T08:25:59.098Z",
+ "prefix": "DTNN_ADMIN",
+ "rowFlagsHttp": 200,
+ "rows": [
+  {
+   "id": 37600,
+   "http": 200,
+   "docNo": "BCKQ/1168/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36685,
+   "http": 200,
+   "docNo": "BCKQ/1163/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36475,
+   "http": 200,
+   "docNo": "BCKQ/1160/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36153,
+   "http": 200,
+   "docNo": "BCKQ/1159/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36047,
+   "http": 200,
+   "docNo": "BCKQ/1158/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36039,
+   "http": 200,
+   "docNo": "BCKQ/1157/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36037,
+   "http": 200,
+   "docNo": "BCKQ/1156/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36004,
+   "http": 200,
+   "docNo": "BCKQ/1155/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 35963,
+   "http": 200,
+   "docNo": "BCKQ/1153/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 35950,
+   "http": 200,
+   "docNo": "BCKQ/1152/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 35933,
+   "http": 200,
+   "docNo": "BCKQ/1151/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 35914,
+   "http": 200,
+   "docNo": "BCKQ/1150/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 32078,
+   "http": 200,
+   "docNo": "BCKQ/1149/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 32065,
+   "http": 200,
+   "docNo": "BCKQ/1148/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 32006,
+   "http": 200,
+   "docNo": "BCKQ/1147/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31992,
+   "http": 200,
+   "docNo": "BCKQ/1146/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31956,
+   "http": 200,
+   "docNo": "BCKQ/1145/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31943,
+   "http": 200,
+   "docNo": "BCKQ/1144/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31942,
+   "http": 200,
+   "docNo": "BCKQ/1143/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31868,
+   "http": 200,
+   "docNo": "BCKQ/1142/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31749,
+   "http": 200,
+   "docNo": "BCKQ/1141/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31731,
+   "http": 200,
+   "docNo": "BCKQ/1140/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31727,
+   "http": 200,
+   "docNo": "BCKQ/1139/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31720,
+   "http": 200,
+   "docNo": "BCKQ/1138/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 31701,
+   "http": 200,
+   "docNo": "BCKQ/1137/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30900,
+   "http": 200,
+   "docNo": "BCKQ/1136/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30869,
+   "http": 200,
+   "docNo": "BCKQ/1135/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30864,
+   "http": 200,
+   "docNo": "BCKQ/1134/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30338,
+   "http": 200,
+   "docNo": "BCKQ/1133/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30334,
+   "http": 200,
+   "docNo": "BCKQ/1132/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30332,
+   "http": 200,
+   "docNo": "BCKQ/1131/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30323,
+   "http": 200,
+   "docNo": "BCKQ/1130/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30319,
+   "http": 200,
+   "docNo": "BCKQ/1129/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30310,
+   "http": 200,
+   "docNo": "BCKQ/1128/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30308,
+   "http": 200,
+   "docNo": "BCKQ/1127/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30296,
+   "http": 200,
+   "docNo": "BCKQ/1126/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30240,
+   "http": 200,
+   "docNo": "BCKQ/1125/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 30237,
+   "http": 200,
+   "docNo": "BCKQ/1124/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28678,
+   "http": 200,
+   "docNo": "BCKQ/1119/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28538,
+   "http": 200,
+   "docNo": "BCKQ/1118/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28534,
+   "http": 200,
+   "docNo": "BCKQ/1117/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa-r2-lta-phocct"
+  },
+  {
+   "id": 28532,
+   "http": 200,
+   "docNo": "BCKQ/1116/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28528,
+   "http": 200,
+   "docNo": "BCKQ/1115/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28497,
+   "http": 200,
+   "docNo": "BCKQ/1114/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 28483,
+   "http": 200,
+   "docNo": "BCKQ/1113/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28473,
+   "http": 200,
+   "docNo": "BCKQ/1112/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28374,
+   "http": 200,
+   "docNo": "BCKQ/1111/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28373,
+   "http": 200,
+   "docNo": "BCKQ/1110/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28371,
+   "http": 200,
+   "docNo": "BCKQ/1109/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 28343,
+   "http": 200,
+   "docNo": "BCKQ/1107/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 26763,
+   "http": 200,
+   "docNo": "BCKQ/1106/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 26245,
+   "http": 200,
+   "docNo": "BCKQ/1105/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23384,
+   "http": 200,
+   "docNo": "BCKQ/1101/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23382,
+   "http": 200,
+   "docNo": "BCKQ/1100/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23357,
+   "http": 200,
+   "docNo": "BCKQ/1099/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23349,
+   "http": 200,
+   "docNo": "BCKQ/1098/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23341,
+   "http": 200,
+   "docNo": "BCKQ/1097/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23333,
+   "http": 200,
+   "docNo": "BCKQ/1096/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23321,
+   "http": 200,
+   "docNo": "BCKQ/1095/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.lap"
+  },
+  {
+   "id": 23319,
+   "http": 200,
+   "docNo": "BCKQ/1094/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23316,
+   "http": 200,
+   "docNo": "BCKQ/1093/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 23305,
+   "http": 200,
+   "docNo": "BCKQ/1092/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.lap"
+  },
+  {
+   "id": 23301,
+   "http": 200,
+   "docNo": "BCKQ/1091/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21996,
+   "http": 200,
+   "docNo": "BCKQ/1089/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21989,
+   "http": 200,
+   "docNo": "BCKQ/1088/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21988,
+   "http": 200,
+   "docNo": "BCKQ/1087/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21987,
+   "http": 200,
+   "docNo": "BCKQ/1086/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21985,
+   "http": 200,
+   "docNo": "BCKQ/1085/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21967,
+   "http": 200,
+   "docNo": "BCKQ/1082/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21926,
+   "http": 200,
+   "docNo": "BCKQ/1081/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21914,
+   "http": 200,
+   "docNo": "BCKQ/1080/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 21738,
+   "http": 200,
+   "docNo": "BCKQ/1079/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 21735,
+   "http": 200,
+   "docNo": "BCKQ/1078/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 21718,
+   "http": 200,
+   "docNo": "BCKQ/1077/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 21676,
+   "http": 200,
+   "docNo": "BCKQ/1075/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 21672,
+   "http": 200,
+   "docNo": "BCKQ/1074/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 19909,
+   "http": 200,
+   "docNo": "BCKQ/1072/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19901,
+   "http": 200,
+   "docNo": "BCKQ/1070/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19900,
+   "http": 200,
+   "docNo": "BCKQ/1069/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19895,
+   "http": 200,
+   "docNo": "BCKQ/1068/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19894,
+   "http": 200,
+   "docNo": "BCKQ/1067/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19893,
+   "http": 200,
+   "docNo": "BCKQ/1066/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19892,
+   "http": 200,
+   "docNo": "BCKQ/1065/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19857,
+   "http": 200,
+   "docNo": "BCKQ/1063/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19852,
+   "http": 200,
+   "docNo": "BCKQ/1061/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19841,
+   "http": 200,
+   "docNo": "BCKQ/1060/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19837,
+   "http": 200,
+   "docNo": "BCKQ/1058/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19836,
+   "http": 200,
+   "docNo": "BCKQ/1057/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19835,
+   "http": 200,
+   "docNo": "BCKQ/1055/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 19771,
+   "http": 200,
+   "docNo": "BCKQ/1054/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18639,
+   "http": 200,
+   "docNo": "BCKQ/1045/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 18544,
+   "http": 200,
+   "docNo": "BCKQ/1044/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18519,
+   "http": 200,
+   "docNo": "BCKQ/1043/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18474,
+   "http": 200,
+   "docNo": "BCKQ/1042/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18364,
+   "http": 200,
+   "docNo": "BCKQ/1041/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18318,
+   "http": 200,
+   "docNo": "BCKQ/1040/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18057,
+   "http": 200,
+   "docNo": "BCKQ/1038/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 18054,
+   "http": 200,
+   "docNo": "BCKQ/1037/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 17975,
+   "http": 200,
+   "docNo": "BCKQ/1036/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 17727,
+   "http": 200,
+   "docNo": "BCKQ/1034/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16716,
+   "http": 200,
+   "docNo": "BCKQ/1033/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16703,
+   "http": 200,
+   "docNo": "BCKQ/1032/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16696,
+   "http": 200,
+   "docNo": "BCKQ/1031/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16683,
+   "http": 200,
+   "docNo": "BCKQ/1029/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16673,
+   "http": 200,
+   "docNo": "BCKQ/1028/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16661,
+   "http": 200,
+   "docNo": "BCKQ/1027/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16648,
+   "http": 200,
+   "docNo": "BCKQ/1026/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16641,
+   "http": 200,
+   "docNo": "BCKQ/1025/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16614,
+   "http": 200,
+   "docNo": "BCKQ/1021/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16613,
+   "http": 200,
+   "docNo": "BCKQ/1020/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16599,
+   "http": 200,
+   "docNo": "BCKQ/1019/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 16593,
+   "http": 200,
+   "docNo": "BCKQ/1017/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 13259,
+   "http": 200,
+   "docNo": "BCKQ/Z4-MUOI2/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 13255,
+   "http": 200,
+   "docNo": "BCKQ/Z4-LT2/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "t123_duyet"
+  },
+  {
+   "id": 9138,
+   "http": 200,
+   "docNo": "BCKQ/0652/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "thuong_testkho"
+  },
+  {
+   "id": 7060,
+   "http": 200,
+   "docNo": "BCKQ/0583/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7058,
+   "http": 200,
+   "docNo": "BCKQ/0582/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7057,
+   "http": 200,
+   "docNo": "BCKQ/0581/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7055,
+   "http": 200,
+   "docNo": "BCKQ/0580/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7045,
+   "http": 200,
+   "docNo": "BCKQ/0578/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7040,
+   "http": 200,
+   "docNo": "BCKQ/0577/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 7003,
+   "http": 200,
+   "docNo": "BCKQ/0574/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6935,
+   "http": 200,
+   "docNo": "BCKQ/0572/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6907,
+   "http": 200,
+   "docNo": "BCKQ/0571/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6893,
+   "http": 200,
+   "docNo": "BCKQ/0570/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6866,
+   "http": 200,
+   "docNo": "BCKQ/0568/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6853,
+   "http": 200,
+   "docNo": "BCKQ/0567/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6833,
+   "http": 200,
+   "docNo": "BCKQ/0566/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6766,
+   "http": 200,
+   "docNo": "BCKQ/0543/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6762,
+   "http": 200,
+   "docNo": "BCKQ/0542/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6717,
+   "http": 200,
+   "docNo": "BCKQ/0533/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6716,
+   "http": 200,
+   "docNo": "BCKQ/0532/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6705,
+   "http": 200,
+   "docNo": "BCKQ/0531/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6704,
+   "http": 200,
+   "docNo": "BCKQ/0530/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6703,
+   "http": 200,
+   "docNo": "BCKQ/0529/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6688,
+   "http": 200,
+   "docNo": "BCKQ/0528/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6687,
+   "http": 200,
+   "docNo": "BCKQ/0527/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6680,
+   "http": 200,
+   "docNo": "BCKQ/0526/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6675,
+   "http": 200,
+   "docNo": "BCKQ/0525/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6670,
+   "http": 200,
+   "docNo": "BCKQ/0524/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6667,
+   "http": 200,
+   "docNo": "BCKQ/0523/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6643,
+   "http": 200,
+   "docNo": "BCKQ/0521/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6621,
+   "http": 200,
+   "docNo": "BCKQ/0520/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6619,
+   "http": 200,
+   "docNo": "BCKQ/0519/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6611,
+   "http": 200,
+   "docNo": "BCKQ/0518/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6605,
+   "http": 200,
+   "docNo": "BCKQ/0517/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6579,
+   "http": 200,
+   "docNo": "BCKQ/0516/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6571,
+   "http": 200,
+   "docNo": "BCKQ/0515/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6570,
+   "http": 200,
+   "docNo": "BCKQ/0514/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 6567,
+   "http": 200,
+   "docNo": "BCKQ/0513/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5894,
+   "http": 200,
+   "docNo": "BCKQ/0386/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5893,
+   "http": 200,
+   "docNo": "BCKQ/0385/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5892,
+   "http": 200,
+   "docNo": "BCKQ/0384/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5890,
+   "http": 200,
+   "docNo": "BCKQ/0383/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5889,
+   "http": 200,
+   "docNo": "BCKQ/0382/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5882,
+   "http": 200,
+   "docNo": "BCKQ/0381/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5860,
+   "http": 200,
+   "docNo": "BCKQ/0376/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5856,
+   "http": 200,
+   "docNo": "BCKQ/0375/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5845,
+   "http": 200,
+   "docNo": "BCKQ/0374/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5844,
+   "http": 200,
+   "docNo": "BCKQ/0373/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5843,
+   "http": 200,
+   "docNo": "BCKQ/0020/2026",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5836,
+   "http": 200,
+   "docNo": "BCKQ/0371/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 5829,
+   "http": 200,
+   "docNo": "BCKQ/0370/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 4318,
+   "http": 200,
+   "docNo": "BCKQ/0151/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 4262,
+   "http": 200,
+   "docNo": "BCKQ/0145/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 4252,
+   "http": 200,
+   "docNo": "BCKQ/0141/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 4040,
+   "http": 200,
+   "docNo": "BCKQ/0124/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 4029,
+   "http": 200,
+   "docNo": "BCKQ/0119/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 4021,
+   "http": 200,
+   "docNo": "BCKQ/0115/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "admin_dtnn"
+  },
+  {
+   "id": 3986,
+   "http": 200,
+   "docNo": "BCKQ/0113/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 2487,
+   "http": 200,
+   "docNo": "BCKQ/0052/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": true
+  },
+  {
+   "id": 1692,
+   "http": 200,
+   "docNo": "BCKQ/0038/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "thuong_test"
+  },
+  {
+   "id": 1671,
+   "http": 200,
+   "docNo": "BCKQ/0037/2026/KV1",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "thuong_test"
+  },
+  {
+   "id": 1041,
+   "http": 200,
+   "docNo": "BCKQ/0012/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1039,
+   "http": 200,
+   "docNo": "BCKQ/0011/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1038,
+   "http": 200,
+   "docNo": "BCKQ/0010/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1037,
+   "http": 200,
+   "docNo": "BCKQ/0009/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1036,
+   "http": 200,
+   "docNo": "BCKQ/0008/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1035,
+   "http": 200,
+   "docNo": "BCKQ/0007/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1034,
+   "http": 200,
+   "docNo": "BCKQ/0006/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1033,
+   "http": 200,
+   "docNo": "BCKQ/0005/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "demo.lanhdao.hn"
+  },
+  {
+   "id": 1032,
+   "http": 200,
+   "docNo": "BCKQ/0004/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": true
+  }
+ ]
+}

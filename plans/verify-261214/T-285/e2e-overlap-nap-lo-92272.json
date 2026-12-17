@@ -1,0 +1,47 @@
+{
+  "ca": "overlap-nap-lo-92272",
+  "at": "2026-12-15T05:01:06.095Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "STOREHOUSE_ID": "91889",
+        "COMPARTMENT_ID": "91890",
+        "LOT_ID": "92272",
+        "WAREHOUSE_ID": "92272"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 1,
+    "body": {
+      "data": [
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "28|15000000",
+          "GOODS_ID": "28",
+          "GOODS_NAME": "Máy phát điện 30kVA",
+          "UOM": "2",
+          "UNIT_PRICE": "15000000",
+          "ROW_LOT_ID": "92272",
+          "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 2",
+          "BOOK_QTY": "5000",
+          "ACTUAL_QTY": "5000",
+          "DIFFERENCE_QTY": "0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "ffc77b43-b9dc-444e-8844-d5e39f2d5200",
+        "timestamp": "2026-12-15T12:01:06.0892497+07:00",
+        "duration": 31,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

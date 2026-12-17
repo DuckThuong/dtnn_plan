@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:39:36.865Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "POST",
+  "url": "http://localhost:8114/api/documents/upload",
+  "status": 200,
+  "body": "{\"data\":{\"documentId\":33456,\"documentNo\":\"E2E-261214-T282-KY\",\"documentName\":\"E2E-261214 T-282 ban ky E2E-261214-T282-KY\",\"status\":1,\"createdAt\":\"2026-12-15T08:39:35.6499295+07:00\",\"createdBy\":\"luong_chicuc2\",\"files\":[{\"fileId\":33471,\"documentId\":33456,\"fileName\":\"E2E-261214-T282.pdf\",\"filePath\":\"\",\"fileSize\":193,\"uploadStatus\":\"PENDING\",\"uploadedBy\":\"luong_chicuc2\",\"uploadedAt\":\"2026-12-15T08:39:35.6674351+07:00\"}]},\"message\":\"Success\",\"meta\":{\"traceId\":\"3fc95d02-6ab7-43e2-baeb-2962cbcfe340\",\"timestamp\":\"2026-12-15T08:39:36.8102583+07:00\",\"duration\":1292,\"path\":\"/api/documents/upload\"}}"
+}

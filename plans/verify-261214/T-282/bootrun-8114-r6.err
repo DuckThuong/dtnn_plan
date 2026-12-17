@@ -1,0 +1,152 @@
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-data-permission\src\main\java\vn\gov\gdsr\speccore\datapermission\jdbc\SubjectBindingDataSourcePostProcessor.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:57: warning: [removal] JsonSerializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+            cfg.put(JsonSerializer.ADD_TYPE_INFO_HEADERS, p.getAddTypeInfoHeaders());
+                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:93: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.TRUSTED_PACKAGES);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:94: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.USE_TYPE_INFO_HEADERS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:95: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.VALUE_DEFAULT_TYPE);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:105: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.TRUSTED_PACKAGES);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:106: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.USE_TYPE_INFO_HEADERS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:107: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.VALUE_DEFAULT_TYPE);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:125: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.put(JsonDeserializer.TRUSTED_PACKAGES, c.getTrustedPackages());
+                ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:127: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+            cfg.put(JsonDeserializer.USE_TYPE_INFO_HEADERS, c.getUseTypeInfoHeaders());
+                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfigHelpers.java:131: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+            cfg.put(JsonDeserializer.VALUE_DEFAULT_TYPE, defaultType);
+                    ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:616: warning: [removal] JsonSerializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+            JsonSerializer<Object> s = new JsonSerializer<>(mapper);
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:616: warning: [removal] JsonSerializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+            JsonSerializer<Object> s = new JsonSerializer<>(mapper);
+                                           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:643: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        JsonDeserializer<Object> value = new JsonDeserializer<>(mapper);
+        ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:643: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        JsonDeserializer<Object> value = new JsonDeserializer<>(mapper);
+                                             ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:665: warning: [removal] JsonSerializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonSerializer.ADD_TYPE_INFO_HEADERS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:672: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.TRUSTED_PACKAGES);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:673: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.USE_TYPE_INFO_HEADERS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:674: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.VALUE_DEFAULT_TYPE);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:675: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.KEY_DEFAULT_TYPE);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:676: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.TYPE_MAPPINGS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:677: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        cfg.remove(JsonDeserializer.REMOVE_TYPE_INFO_HEADERS);
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:715: warning: [removal] JsonSerializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        return JsonSerializer.class.getName().equals(fqcn);
+               ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\kafka\KafkaMessagingAutoConfig.java:719: warning: [removal] JsonDeserializer in org.springframework.kafka.support.serializer has been deprecated and marked for removal
+        return JsonDeserializer.class.getName().equals(fqcn);
+               ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:73: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+    public Jackson2JsonMessageConverter rabbitMessageConverter(ObjectProvider<ObjectMapper> omProvider) {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:73: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+    public Jackson2JsonMessageConverter rabbitMessageConverter(ObjectProvider<ObjectMapper> omProvider) {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:73: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+    public Jackson2JsonMessageConverter rabbitMessageConverter(ObjectProvider<ObjectMapper> omProvider) {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:73: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+    public Jackson2JsonMessageConverter rabbitMessageConverter(ObjectProvider<ObjectMapper> omProvider) {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:73: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+    public Jackson2JsonMessageConverter rabbitMessageConverter(ObjectProvider<ObjectMapper> omProvider) {
+           ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:76: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            return new Jackson2JsonMessageConverter(om);
+                       ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:78: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+        return new Jackson2JsonMessageConverter();
+                   ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:91: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:91: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:91: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:91: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:91: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:133: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:133: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:133: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:133: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-messaging\src\main\java\vn\gov\gdsr\speccore\messaging\config\rabbit\RabbitMessagingAutoConfig.java:133: warning: [removal] Jackson2JsonMessageConverter in org.springframework.amqp.support.converter has been deprecated and marked for removal
+            Jackson2JsonMessageConverter converter) {
+            ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+40 warnings
+Note: C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-notification\src\main\java\vn\gov\gdsr\speccore\notification\service\EmailService.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Hibernate compile-time tooling 7.2.25.Final
+Note: C:\Users\thuongtd6\AppData\Local\Temp\t282-src\library\lib-integration\src\main\java\vn\gov\gdsr\speccore\integration\template\TemplateService.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Hibernate compile-time tooling 7.2.25.Final
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon has been stopped: stop command received
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.

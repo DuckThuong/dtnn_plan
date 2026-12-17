@@ -1,0 +1,10 @@
+﻿Bang chung deploy FE DEV (bundle %TEMP%\dev-fe-bundle.txt, LastWriteTime 14/12/2026 08:48:44, 9.755.391 byte):
+PM-2066 84398345 @6254830: canDeleteRecord=K(()=>{if(this.serialScreenUi())return!1;...
+PM-2063 8dbba891 @5999767: rootDocHeaderId=K(()=>this.tree()?.rootDocHeaderId??null)  (import-tree-core)
+                 @6032108: rootDocHeaderId=K(()=>this.unsupportedKey()?null:this.store.rootDocHeaderId()) (facade)
+                 @6078864: rootDocHeaderId(){return this.facade.rootDocHeaderId()} (panel)
+                 @6533131: d=this.treeDecisionId()===null?null:this.treePanel?.rootDocHeaderId()??this.treeDecisionId(),m=t.cloneFrom?null:d (formUrl)
+PM-2064 521499b8 @6027577: restore(e){let t=this.add(e);return t.type!=="none"?t:this.isSerialReceiptDocType(...)?this.activate(e):Fe} (store)
+                 @6033453: restore(e){return this.unsupportedKey()?ri:this.store.restore(e)} (facade)
+                 @6078448: Ue(()=>this.run(this.facade.restore(n))) (panel)
+                 @6539899: syncUrl(e){...get("docCode");typeof this.serialVouchers=="function"&&this.isSerialReceiptScreen()&&(!t||t===this.selectedDoc?.code)||(this.location.replaceState(e)...

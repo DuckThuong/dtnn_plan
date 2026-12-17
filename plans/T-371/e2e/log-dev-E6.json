@@ -1,0 +1,149 @@
+[
+  {
+    "t": "2026-12-16T08:22:36.359Z",
+    "kind": "init",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=LT&method=NHAP_DTHAU&treeRoot=30811",
+    "decisionNo": "1313/QĐ-CC-HN"
+  },
+  {
+    "t": "2026-12-16T08:22:37.671Z",
+    "kind": "options",
+    "field": "Số hợp đồng",
+    "n": 15,
+    "texts": [
+      "QA1127R2-RT-G-DT/HĐMB",
+      "QA1129-QL-LT1-01/HĐMB",
+      "QA1129-QL-LT1-02/HĐMB",
+      "QA1129-QL-LT1-03/HĐMB",
+      "QA1129-QL-LT1-04/HĐMB",
+      "QA1129-QL-LT1-05/HĐMB",
+      "QA1201-LT2/HĐMB",
+      "QA1201-QL-LT1-01/HĐMB"
+    ]
+  },
+  {
+    "t": "2026-12-16T08:22:41.427Z",
+    "kind": "step",
+    "step": "chọn Số hợp đồng",
+    "value": "QA1201-LT2/HĐMB"
+  },
+  {
+    "t": "2026-12-16T08:22:41.436Z",
+    "kind": "rows",
+    "after": "chọn HĐ",
+    "rows": [
+      "1 | Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - x | — | INPUT[]=1.999 | 25.000 | 49.975.000 | INPUT[Ghi chú]= | ",
+      "Chưa có dòng dữ liệu nào. Bấm Thêm dòng "
+    ]
+  },
+  {
+    "t": "2026-12-16T08:22:43.047Z",
+    "kind": "options",
+    "field": "kho",
+    "n": 180,
+    "texts": [
+      "DTNN khu vực I",
+      "Điểm kho Phúc Lý",
+      "[QA10-QL-MU] Nhà kho muối",
+      "Kho [SEED XHCL 20261130]",
+      "E2E1114BLK NK BG lt-dcnb",
+      "E2E1114BLK NK BG lt-dcnb7",
+      "E2E1114BLK NK BG lt-dcnb8",
+      "E2E1114BLK NK BG lt-dthau",
+      "E2E1114BLK NK BG lt-dthau2",
+      "E2E1114BLK NK BG lt-dthau7"
+    ]
+  },
+  {
+    "t": "2026-12-16T08:22:43.082Z",
+    "kind": "step",
+    "step": "chọn kho",
+    "value": "E2E1114BLK NK BG lt-dthau"
+  },
+  {
+    "t": "2026-12-16T08:22:48.339Z",
+    "kind": "step",
+    "step": "điền bắt buộc",
+    "value": "hạn=31/12/2026 căn cứ=Căn cứ test T-381"
+  },
+  {
+    "t": "2026-12-16T08:22:49.911Z",
+    "kind": "step",
+    "step": "Ghi chú ngay trước Lưu (DOM)",
+    "value": "GC-T381-E6-368358",
+    "noted": "GC-T381-E6-368358"
+  },
+  {
+    "t": "2026-12-16T08:22:50.126Z",
+    "kind": "request",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/create",
+    "body": {
+      "attrs": {
+        "CONTRACT_NO": "QA1201-LT2/HĐMB",
+        "DECISION_NO": "1313/QĐ-CC-HN"
+      },
+      "GOODS": [
+        {
+          "GOODS_ID": "16",
+          "GOODS_SYMBOL": "",
+          "TRANSFER_PRICE": "",
+          "GOODS_NAME": "",
+          "UOM": "",
+          "CONTRACT_QTY": "2000",
+          "TRANSFER_QUOTA_QTY": "",
+          "DOC_QTY": "1999",
+          "TRANSFER_REMAIN_QTY": "",
+          "UNIT_PRICE": "25000",
+          "AMOUNT": "49975000",
+          "LINE_NOTE": "GC-T381-E6-368358"
+        }
+      ]
+    }
+  },
+  {
+    "t": "2026-12-16T08:22:52.577Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/create",
+    "data": {
+      "id": 38215,
+      "docNo": "LNK/3150/2026/CC-HN",
+      "msg": "Success"
+    }
+  },
+  {
+    "t": "2026-12-16T08:22:58.326Z",
+    "kind": "toast",
+    "toast": []
+  },
+  {
+    "t": "2026-12-16T08:22:58.326Z",
+    "kind": "url-sau-luu",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38215?docCode=LNK&mode=view&goods=LT&method=NHAP_DTHAU&treeRoot=30811"
+  },
+  {
+    "t": "2026-12-16T08:22:58.326Z",
+    "kind": "created",
+    "id": "38215",
+    "created": {
+      "id": 38215,
+      "docNo": "LNK/3150/2026/CC-HN"
+    }
+  },
+  {
+    "t": "2026-12-16T08:23:07.453Z",
+    "kind": "view-row1",
+    "cells": [
+      "1",
+      "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "—",
+      "1.999",
+      "25.000",
+      "49.975.000",
+      "GC-T381-E6-368358",
+      "",
+      "Chưa có dòng dữ liệu nào."
+    ]
+  }
+]

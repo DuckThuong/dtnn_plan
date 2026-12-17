@@ -1,0 +1,76 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+14
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ điều chuyển giữa các Chi cục
+(390/QĐ-CDTNN)
+Đang thực hiện
+2
+Chi cục DTNN khu vực III
+(15/QĐ-CC-KV3)
+Đang thực hiện
+1
+QĐ điều chuyển nội bộ Chi cục
+(12/QĐ-CC-KV3)
+Đang thực hiện
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+Đã gửi
+4
+Phiếu nhập kho
+5
+Nhập hàng vào kho
+Hoàn thành
+6
+KNCL sau khi nhập kho
+7
+BB giao nhận
+8
+BB đối chiếu
+9
+BB xác nhận KL CVHT
+10
+Bảng kê phiếu nhập kho
+11
+Kết thúc nhập hàng
+12
+Báo cáo kết quả
+Nhập hàng vào kho
+Chưa chọn phiếu
+Tải file mẫu
+Nhập từ Excel
+Lưu
+DANH SÁCH PHIẾU NHẬP KHO
+STT	Số PNK	Ngày nhập	Điểm kho	Kho	Nhà kho	Ngăn/Lô	Hàng hóa	Số lượng theo phiếu	Serial đã nhập	Tồn kho tại vị trí	Trạng thái
+1	PNK/0008/2026/CC-KV3	11/12/2026	Điểm kho Vũ Thư	Kho Vũ Thư	Nhà kho Vũ Thư	Ngăn 01 - VŨ THƯ / VT.N_Lô 2	Máy phát điện 30kVA	2,500	2,500	5,000	Đã duyệt
+2	PNK/0014/2026/CC-KV3	11/12/2026	Điểm kho Vũ Thư	Kho Vũ Thư	Nhà kho Vũ Thư	Ngăn 01 - VŨ THƯ / VT.N_Lô 2	Máy phát điện 30kVA	2,500	2,500	5,000	Đã duyệt
+QUẢN LÝ SERIAL
+
+Chọn một phiếu nhập kho ở danh sách trên để nhập serial.

@@ -1,0 +1,5 @@
+﻿CREATE 500 {"title":"Error occurred","status":500,"detail":"Hệ thống gặp lỗi khi xử lý yêu cầu. Vui lòng thử lại hoặc liên hệ quản trị.","code":"INTERNAL_ERROR","traceId":"11ab3d4b-8eec-4510-be08-e32d641c14ea"}
+ID TỰ TẠO undefined
+LỖI không có id
+TOAST ["Hệ thống gặp lỗi khi xử lý yêu cầu. Vui lòng thử lại hoặc liên hệ quản trị."]
+BLOCKED []

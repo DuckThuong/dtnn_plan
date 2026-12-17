@@ -1,0 +1,14 @@
+{
+ "perFile": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java",
+   "base": "DocExecutionStatusResolutionBadgeTest.java",
+   "kind": "test",
+   "total": 137,
+   "added": {
+    "43c4f8682": 136
+   }
+  }
+ ],
+ "findings": []
+}

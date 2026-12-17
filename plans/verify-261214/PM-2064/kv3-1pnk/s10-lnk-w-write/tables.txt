@@ -1,0 +1,40 @@
+STT	
+Tên, quy cách hàng hóa
+	
+Ký hiệu
+	
+Đơn vị tính
+	
+Số lượng
+	
+Đơn giá
+	
+Thành tiền
+	
+Ghi chú
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA_1
+	
+Cái
+	
+10
+	
+0
+	
+0
+	
+—
+	
+=====
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.

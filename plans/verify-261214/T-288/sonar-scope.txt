@@ -1,0 +1,2 @@
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java
+library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java

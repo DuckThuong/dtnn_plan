@@ -1,0 +1,9 @@
+﻿loai	id	ma	trang_thai_cuoi	don
+PNK	37728	PNK/0009/2026/CC-KV3	DuThao -> Xóa mềm trên giao diện (STATUS=0)	đã dọn
+PNK	37738	PNK/0010/2026/CC-KV3	DuThao (qty 2, UNIT_PRICE 15000000) -> Xóa mềm trên giao diện (STATUS=0)	đã dọn
+NHVK	37741	NHVK/0136/2026/CCKVIII	DuThao, STATUS=1; GUI không có Xóa	don-E2E-261211-t216.sql
+SERIAL (DOC_GRID_ATTR của 37741, GRID_KEY=SERIAL)	481662-481667	E2E-261211-SN01, E2E-261211-SN02	đi theo NHVK 37741	don-E2E-261211-t216.sql
+DOCUMENT	32789 (file 32804)	E2E-261211-pnk-ky-ngoai.pdf	mồ côi	don-E2E-261211-t216.sql
+DOCUMENT	32798 (file 32813)	E2E-261211-pnk-ky-ngoai.pdf	mồ côi (gửi duyệt bị BE chặn 400)	don-E2E-261211-t216.sql
+LNK	(không có)	-	Lưu bị chặn hết hạn mức (0 Cái)	-
+KHONG_PHAI_CUA_T216	37724,37725,37726	-	TBNH/PNK do người khác tạo cùng tài khoản (xem BAO-CAO.md bổ sung vòng 2)	-

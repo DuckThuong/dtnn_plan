@@ -1,0 +1,30 @@
+﻿=== PAGE 1 ===
+ĐƠN VỊ: CHI CỤC DTNN KHU VỰC I
+MÃ QHNS: …
+ BẢNG KÊ CÂN HÀNG
+ (Dùng cho nhập)
+ Số: BKCH/0737/2026/CC-HN
+- Họ và tên thủ kho:
+- Loại kho: …   Ngăn kho: [QA10-QL-MU] Ngăn muối 01 - [QA10-QL-MU] Lô muối 01
+- Địa điểm: Phúc Lý, Bắc Từ Liêm, Hà Nội
+- Tên hàng: Muối ăn - 2026 - xuất xứ trong nước   Đơn vị tính: kg
+- Tên, địa chỉ người giao: … - …, …
+Theo hợp đồng số QA1129-NHAP-MU1A-03/HĐMB ngày 22 tháng 11 năm 2026
+- Ngày tháng nhập: ngày … tháng … năm …   Số xe: ………… Rơ moóc: …………
+ Phương pháp cân: Cân giám định
+Số TT mã cân   Số bao bì   Trọng lượng cả bì (kg)
+ C1   10   10
+ Cộng   10   10
+- Ấn định:
+ 1 - Tổng trọng lượng kể cả bao bì: 10 kg
+2 - Trọng lượng 01 vỏ bao bì: … kg
+3 - Tổng trọng lượng vỏ bao bì: … kg
+4 - Tổng trọng lượng hàng đã trừ bì bằng số: … kg — viết bằng chữ:   kilogam
+Hà Nội, ngày 30 tháng 11 năm 2026
+ NGƯỜI GIAO
+ (Ký, ghi rõ họ tên)
+ …
+GIÁM SÁT
+ (Ký, ghi rõ họ tên)
+ THỦ KHO
+ (Ký, ghi rõ họ tên)

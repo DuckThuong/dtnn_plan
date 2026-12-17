@@ -1,0 +1,49 @@
+{
+  "step": "s1-probe",
+  "user": "DTNN_ADMIN_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T04:26:09.029Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_KHAC",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "99+",
+        "AD\nadmin dtnn",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Tìm kiếm",
+        "Lọc nâng cao",
+        "Xuất danh sách",
+        "Chọn cột hiển thị",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Xem",
+        "Trang trước (disabled)",
+        "1",
+        "2",
+        "3",
+        "7",
+        "8",
+        "9",
+        "Trang tiếp"
+      ]
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

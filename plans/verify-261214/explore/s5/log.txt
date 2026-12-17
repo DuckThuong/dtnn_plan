@@ -1,0 +1,7 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB
+BUTTONS[open] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu","Nhập từ Excel (disabled)","Lưu (disabled)","Chọn cột hiển thị"]
+CLICK "Phiếu nhập kho" (1 khớp, bấm #0)
+URL[after-click-node4] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB
+SHOT node4
+HTML cdtnn-process-tree-panel n=1
+BLOCKED []

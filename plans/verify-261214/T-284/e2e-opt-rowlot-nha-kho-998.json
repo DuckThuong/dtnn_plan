@@ -1,0 +1,70 @@
+{
+  "ca": "opt-rowlot-nha-kho-998",
+  "at": "2026-12-15T03:40:43.183Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998"
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": [
+        {
+          "value": "91854",
+          "label": "Ngăn test xuất hàng 30-11-2026 / Lô test Gạo 30-11-2026"
+        },
+        {
+          "value": "91855",
+          "label": "Ngăn test xuất hàng 30-11-2026 / Lô test Thóc 30-11-2026"
+        },
+        {
+          "value": "91856",
+          "label": "Ngăn test xuất hàng 30-11-2026 / Lô test Muối 30-11-2026"
+        },
+        {
+          "value": "91857",
+          "label": "Ngăn test xuất hàng 30-11-2026 / Lô test Phao 30-11-2026"
+        },
+        {
+          "value": "91858",
+          "label": "Ngăn test xuất hàng 30-11-2026 / Lô test Xuồng 30-11-2026"
+        },
+        {
+          "value": "2875",
+          "label": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý"
+        },
+        {
+          "value": "1000",
+          "label": "Ngăn test Kho Phúc Lý / Lô test Kho Phúc Lý"
+        },
+        {
+          "value": "2426",
+          "label": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý"
+        },
+        {
+          "value": "90033",
+          "label": "QA9-QLVAX Ngăn 01 / QA9-QLVAX Lô 01"
+        },
+        {
+          "value": "90035",
+          "label": "QA9-QLVAX Ngăn 02 / QA9-QLVAX Lô 02"
+        },
+        {
+          "value": "90037",
+          "label": "QA9-QLVAX Ngăn 03 / QA9-QLVAX Lô 03"
+        },
+        {
+          "value": "90039",
+          "label": "QA9-QLVAX Ngăn 04 / QA9-QLVAX Lô 04"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "4b5564dc-80db-4dee-9d89-ca786f14f2e0",
+        "timestamp": "2026-12-15T10:40:43.1777681+07:00",
+        "duration": 13,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998"
+      }
+    }
+  }
+}

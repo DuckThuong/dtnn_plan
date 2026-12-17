@@ -1,0 +1,44 @@
+﻿=== PAGE 1 ===
+ĐƠN VỊ: CHI CỤC DTNN KHU VỰC II
+MÃ QHNS: …
+ BẢNG KÊ CÂN HÀNG
+ (Dùng cho nhập)
+ Số: BKCH/0013/2026/CC-KV2
+- Họ và tên thủ kho:
+- Loại kho: …   Ngăn kho: Ngăn kho I1/1 - Lô kho DK.KV2
+- Địa điểm: Trụ sở Chi cục DTNN khu vực II
+- Tên hàng: Muoi Iot   Đơn vị tính: Kg
+- Tên, địa chỉ người giao: truongdiemkho - …, …
+Theo hợp đồng số TEST_HD-MUOI-1184/HĐMB ngày 22 tháng 11 năm 2026
+- Ngày tháng nhập: ngày … tháng … năm …   Số xe: ………… Rơ moóc: …………
+ Phương pháp cân: Cân giám định
+Số TT mã cân   Số bao bì   Trọng lượng cả bì (kg)
+ 8   8.000   9.000
+ Cộng   8.000   9.000
+- Ấn định:
+ 1 - Tổng trọng lượng kể cả bao bì: 9.000 kg
+2 - Trọng lượng 01 vỏ bao bì: 1 kg
+3 - Tổng trọng lượng vỏ bao bì: 8.000 kg
+4 - Tổng trọng lượng hàng đã trừ bì bằng số: 1.000 kg — viết bằng chữ:   Một nghìn
+kilogam
+Đồng Nai, ngày … tháng … năm …
+ NGƯỜI GIAO
+ (Ký, ghi rõ họ tên)
+ truongdiemkho
+GIÁM SÁT
+ (Ký, ghi rõ họ tên)
+ Luong thư ký
+THỦ KHO
+ (Ký, ghi rõ họ tên)
+ Đã ký
+ truongdiemkho
+Trưởng điểm kho
+Ngày ký: 04/12/2026 09:37:01
+ Đã ký
+ Luong thư ký
+Trưởng kho
+Ngày ký: 04/12/2026 09:37:22
+ Đã ký
+ Thủ kho Chou Chou
+Thủ kho (demo)
+Ngày ký: 04/12/2026 09:46:01

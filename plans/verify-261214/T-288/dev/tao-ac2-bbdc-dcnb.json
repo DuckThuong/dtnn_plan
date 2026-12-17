@@ -1,0 +1,15 @@
+{
+  "ca": "ac2-bbdc-dcnb",
+  "expect": "AC-2: như cũ — Gửi duyệt hỏi PIN ký khối người lập (submitSignPin)",
+  "at": "2026-12-15T05:18:17.792Z",
+  "who": "luong_chicuc3",
+  "src": 37537,
+  "srcNo": "BBDC/0002/2026/CC-KV3",
+  "method": "NHAP_DCNB",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Đã có Biên bản đối chiếu BBDC/0002/2026/CC-KV3 còn hiệu lực cho bộ này. Chỉ lập mới khi bản đó Từ chối hoặc Đã hủy.",
+  "traceId": "332b6ea8-f0a1-49e2-a165-21c91058119c"
+}

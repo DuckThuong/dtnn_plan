@@ -1,0 +1,8 @@
+﻿DocApprovedSignerAdmin.java:203	java:S3358	ternary lồng (câu bắt đầu dòng 200)
+DocFormRenderService.java:371	java:S3358	ternary lồng (câu bắt đầu dòng 353)
+DocFormRenderService.java:862	java:S3358	ternary lồng (câu bắt đầu dòng 857)
+DocFormRenderService.java:902	java:S3358	ternary lồng (câu bắt đầu dòng 897)
+DocFormRenderService.java:904	java:S3358	ternary lồng (câu bắt đầu dòng 897)
+DocFormRenderService.java:919	java:S3358	ternary lồng (câu bắt đầu dòng 897)
+DocHeaderServiceImpl.java:674	java:S3358	ternary lồng (câu bắt đầu dòng 672)
+DocHeaderServiceImpl.java:753	java:S3358	ternary lồng (câu bắt đầu dòng 751)

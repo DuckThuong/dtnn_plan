@@ -1,0 +1,15 @@
+{
+  "ca": "loc-ac1-bbgn-khac",
+  "expect": "AC-1 (local): Gửi duyệt KHÔNG hỏi PIN, Chờ duyệt, 0 DOC_SIGNATURE, chỉ BBGN_k1",
+  "at": "2026-12-15T07:41:35.319Z",
+  "who": "thukho_kv3",
+  "src": 38133,
+  "srcNo": "BBGN/0014/2026/CC-KV3",
+  "method": "NHAP_KHAC",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Chưa có Phiếu nhập kho Đã duyệt của lô và số hợp đồng đã chọn — chưa lập được Biên bản giao nhận.",
+  "traceId": "f77d35a1-65b2-4486-8553-b3c24ec37a76"
+}

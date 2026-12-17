@@ -1,0 +1,23 @@
+[
+  {
+    "url": "/config-engine/api/business-minutes/38007/render?attachment=false&view=true",
+    "status": 200,
+    "ct": "application/pdf;charset=UTF-8",
+    "len": 58379,
+    "body": "[binary]"
+  },
+  {
+    "url": "/config-engine/api/business-minutes/38007/render?attachment=false&view=true&hideUnissuedDocNo=true",
+    "status": 200,
+    "ct": "application/pdf;charset=UTF-8",
+    "len": 58379,
+    "body": "[binary]"
+  },
+  {
+    "url": "/config-engine/api/business-minutes/38007/render?attachment=false",
+    "status": 200,
+    "ct": "application/pdf;charset=UTF-8",
+    "len": 58379,
+    "body": "[binary]"
+  }
+]

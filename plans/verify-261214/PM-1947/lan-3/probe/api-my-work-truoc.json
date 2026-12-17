@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-14T03:28:53.032Z",
+  "http": 200,
+  "pendingCount": 11,
+  "item19273": [],
+  "pendingTop": [
+    {
+      "ownerId": 11841,
+      "code": "LNK/1895/2026/CC-HN",
+      "stepName": "Phòng TCKT",
+      "actionAt": "2026-11-06T14:30:19.016+07:00"
+    },
+    {
+      "ownerId": 11840,
+      "code": "LNK/1894/2026/CC-HN",
+      "stepName": "Phòng TCKT",
+      "actionAt": "2026-11-06T14:27:55.626+07:00"
+    },
+    {
+      "ownerId": 11839,
+      "code": "LNK/1893/2026/CC-HN",
+      "stepName": "Phòng TCKT",
+      "actionAt": "2026-11-06T14:26:23.692+07:00"
+    },
+    {
+      "ownerId": 11330,
+      "code": "LNK/0048/2026/CHICUC_HA_NOI",
+      "stepName": "Phòng TCKT",
+      "actionAt": "2026-11-05T11:37:06.616+07:00"
+    },
+    {
+      "ownerId": 10257,
+      "code": "LNK/0022/2026/CHICUC_HA_NOI",
+      "stepName": "Phòng TCKT",
+      "actionAt": "2026-11-04T15:08:34.196+07:00"
+    },
+    {
+      "ownerId": 9336,
+      "code": "0499/2026/LXK-CC-HN",
+      "stepName": "Lãnh đạo đơn vị",
+      "actionAt": "2026-11-03T16:15:29.082+07:00"
+    },
+    {
+      "ownerId": 5520,
+      "code": "0488/2026/LXK-CC-HN",
+      "stepName": "Lãnh đạo đơn vị",
+      "actionAt": "2026-11-03T15:29:10.333+07:00"
+    },
+    {
+      "ownerId": 9385,
+      "code": "0502/2026/LXK-CC-HN",
+      "stepName": "Lãnh đạo đơn vị",
+      "actionAt": "2026-11-03T15:06:45.732+07:00"
+    },
+    {
+      "ownerId": 6460,
+      "code": "PNK/0636/2026/CC-HN",
+      "stepName": "THỦ KHO",
+      "actionAt": "2026-11-01T01:17:01.473+07:00"
+    },
+    {
+      "ownerId": 2201,
+      "code": "BBNDK_CL-0063-2026-CC-HN",
+      "stepName": "TRƯỞNG ĐIỂM KHO",
+      "actionAt": "2026-10-28T14:29:49.349+07:00"
+    },
+    {
+      "ownerId": 1988,
+      "code": "PNK/0206/2026/CC-HN",
+      "stepName": "PHỤ TRÁCH ĐIỂM KHO",
+      "actionAt": "2026-10-23T09:55:04.167+07:00"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿TRƯỚC BKCH 37453 undefined
+TRƯỚC LNK 30549 {"no":"LNK/2844/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-11-25","SIGN_DATE":"2026-11-25"}
+upload 200 → documentId 33633
+CA AC3-a (< Ngày lập) | PUT /business-minutes/37453/submit extApprovalDate=2026-12-09 ⇒ HTTP 400 | message: "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+  sau ca a undefined
+CA AC3-b (> hôm nay) | PUT /business-minutes/37453/submit extApprovalDate=2026-12-17 ⇒ HTTP 400 | message: "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+  sau ca b undefined
+upload 200 → documentId 33634
+CA LNK (tương lai) | PUT /business-minutes/30549/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Ngày phê duyệt không được lớn hơn ngày hiện tại."
+  sau ca LNK {"no":"LNK/2844/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-11-25","SIGN_DATE":"2026-11-25"}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

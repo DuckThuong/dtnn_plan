@@ -1,0 +1,39 @@
+{
+  "tag": "b3-T175",
+  "name": "T175 Chi cục trưởng",
+  "startedAt": "2026-12-14T02:36:10.124Z",
+  "before": {
+    "hoTen": "Bên A — Họ tên T123 Duyệt",
+    "chucVu": "Bên A — Chức vụ Phó Chi cục trưởng"
+  },
+  "afterPick": {
+    "hoTen": "Bên A — Họ tên T175 Chi cục trưởng",
+    "chucVu": "Bên A — Chức vụ Chi cục trưởng"
+  },
+  "saveClickedAt": "2026-12-14T02:36:31.226Z",
+  "saveStatus": 200,
+  "saveMessage": "Success",
+  "saveRespAttrs": {
+    "PARTY_A_REP_NAME": "T175 Chi cục trưởng",
+    "PARTY_A_REP_POSITION": "Chi cục trưởng"
+  },
+  "saveReqAttrs": {
+    "PARTY_A_REP_NAME": "T175 Chi cục trưởng",
+    "PARTY_A_REP_POSITION": "Chi cục trưởng"
+  },
+  "toasts": [
+    "Lưu chứng từ thành công."
+  ],
+  "reopen": {
+    "hoTen": "Bên A — Họ tên T175 Chi cục trưởng",
+    "chucVu": "Bên A — Chức vụ Chi cục trưởng"
+  },
+  "blocked": [],
+  "allowedWrites": [
+    {
+      "at": "2026-12-14T02:36:28.595Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/update"
+    }
+  ]
+}

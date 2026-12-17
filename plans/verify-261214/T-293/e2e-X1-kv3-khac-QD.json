@@ -1,0 +1,167 @@
+{
+  "ca": "X1-kv3-khac-QD",
+  "label": "Case 4: QĐ04 tạo BB LÔ 92272 trong khi QĐ22 đang giữ chính Lô 92272 (38017 Dự thảo) → khác QĐ, không chặn",
+  "at": "2026-12-14T11:03:03.277Z",
+  "unit": "KV3",
+  "expectHttp": 200,
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8104/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 92272,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "04/QĐ-CC-KV3",
+        "BRANCH_UNIT_ID": "90055",
+        "NH_SELECTED_SITE": "90056",
+        "STOREHOUSE_ID": "91889",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "MUOI",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "0",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "10000",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "10000",
+        "DOC_DATE": "2026-12-14T10:00",
+        "COMPARTMENT_ID": "91890",
+        "LOT_ID": "92272",
+        "WAREHOUSE_ID": "92272"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "ACTUAL_QTY": "10000",
+            "BOOK_QTY": "0",
+            "DIFFERENCE_QTY": "10000",
+            "GOODS_ID": "52",
+            "GOODS_NAME": "Muoi Iot",
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "52|10000",
+            "UNIT_PRICE": "10000",
+            "UOM": "5"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "luong_qlh_cc3",
+            "MEMBER_POSITION": "Trưởng phòng KH&QLHDT (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "thuong_test",
+            "MEMBER_POSITION": "Trưởng điểm kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 37367,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": {
+        "overdue": false,
+        "superseded": false,
+        "docHeaderId": 38063,
+        "direction": "IMPORT",
+        "docNo": "BBKK/0006/2026/CC-KV3",
+        "planYear": 2026,
+        "warehouseId": 92272,
+        "method": "NHAP_CLKK_DK",
+        "approvalStatus": "DuThao",
+        "readOnlyRecord": false,
+        "cancelLocked": false,
+        "cloneLocked": false,
+        "simSignRequired": false,
+        "docTypeCode": "BBKK",
+        "processKey": "NHAP_LTM_CLKK_DK",
+        "createdBy": "luong_chicuc3",
+        "createdAt": "2026-12-14T18:03:02.6596379+07:00",
+        "status": 1,
+        "signatures": [],
+        "crossRefs": [
+          {
+            "crossRefId": 43879,
+            "docHeaderId": 38063,
+            "linkDocHeaderId": 37367,
+            "linkDocNo": "04/QĐ-CC-KV3",
+            "linkType": "DECISION",
+            "seqNo": 1,
+            "createdAt": "2026-12-14T18:03:02.7694875+07:00",
+            "createdBy": "luong_chicuc3",
+            "updatedAt": "2026-12-14T18:03:02.8470063+07:00",
+            "updatedBy": "luong_chicuc3"
+          }
+        ],
+        "attrs": {
+          "DECISION_NO": "04/QĐ-CC-KV3",
+          "BRANCH_UNIT_ID": "90055",
+          "NH_SELECTED_SITE": "90056",
+          "STOREHOUSE_ID": "91889",
+          "NH_TEAM_LEADER_COUNT": "1",
+          "NH_TEAM_SECRETARY_COUNT": "1",
+          "GOODS_CATEGORY_CODE": "MUOI",
+          "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "0",
+          "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "10000",
+          "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "10000",
+          "COMPARTMENT_ID": "91890",
+          "LOT_ID": "92272",
+          "STOCKTAKE_KIND": "DinhKy",
+          "WAREHOUSE_ID": "92272",
+          "DOC_DATE": "2026-12-14T10:00"
+        },
+        "gridAttrs": {
+          "STOCKTAKE_RESULT": [
+            {
+              "ACTUAL_QTY": "10000",
+              "BOOK_QTY": "0",
+              "DIFFERENCE_QTY": "10000",
+              "GOODS_ID": "52",
+              "GOODS_NAME": "Muoi Iot",
+              "NH_SOURCE_ROW": "1",
+              "STOCKTAKE_ITEM_KEY": "52|10000",
+              "UNIT_PRICE": "10000",
+              "UOM": "5"
+            }
+          ],
+          "STOCKTAKE_TEAM": [
+            {
+              "MEMBER_NAME": "luong_qlh_cc3",
+              "MEMBER_POSITION": "Trưởng phòng KH&QLHDT (demo)",
+              "MEMBER_ROLE": "Tổ trưởng"
+            },
+            {
+              "MEMBER_NAME": "thuong_test",
+              "MEMBER_POSITION": "Trưởng điểm kho",
+              "MEMBER_ROLE": "Thư ký"
+            }
+          ]
+        }
+      },
+      "message": "Success",
+      "meta": {
+        "traceId": "531c4d25-9a00-4642-a29d-5aa4ab1da72f",
+        "timestamp": "2026-12-14T18:03:03.1947579+07:00",
+        "duration": 1167,
+        "path": "/api/business-minutes/create"
+      }
+    }
+  },
+  "traceId": "531c4d25-9a00-4642-a29d-5aa4ab1da72f",
+  "docHeaderId": 38063,
+  "docNo": "BBKK/0006/2026/CC-KV3",
+  "approvalStatus": "DuThao",
+  "message": "Success",
+  "pass": true,
+  "soCauWarehouseTaken": 0
+}

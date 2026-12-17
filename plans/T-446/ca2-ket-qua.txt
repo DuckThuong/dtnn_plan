@@ -1,0 +1,57 @@
+﻿QD 315 grid: TRANSFER_ALLOCATION.DOC_QTY=1000 ; TRANSFER_ALLOCATION.GOODS_ID=1515
+QD 245 grid: INTERNAL_TRANSFER.DOC_QTY=1 ; INTERNAL_TRANSFER.GOODS_ID=1515 ; INTERNAL_TRANSFER.WAREHOUSE_ID=206
+QD 1947 grid: TRANSFER_ALLOCATION.DOC_QTY=100 ; TRANSFER_ALLOCATION.GOODS_ID=1515
+## PNK 34136 luong 315 g1515 kho 100016
+  CU   (1 dong, 1198ms) 1000
+  MOI  (1 dong, 97ms) 300
+## gia 32260 245->1947 g1515
+  CU   (0 dong, 149ms) 
+  MOI  (1 dong, 1008ms) 3000~3.000~1
+## gia 32330 245->1947 g1515
+  CU   (0 dong, 4ms) 
+  MOI  (1 dong, 690ms) 3000~3.000
+## gia 34132 245->1947 g1515
+  CU   (0 dong, 4ms) 
+  MOI  (1 dong, 858ms) 1515~Muối ăn
+## gia 34133 245->1947 g1515
+  CU   (0 dong, 2ms) 
+  MOI  (1 dong, 15ms) 3000~3.000
+## gia 34139 245->1947 g1515
+  CU   (0 dong, 5052ms) 
+  MOI  (1 dong, 1554ms) 3000~3.000~1
+## PNK 34136 luong 315 g1503 kho 100016
+  CU   (1 dong, 1193ms) 
+  MOI  (1 dong, 69ms) 
+## gia 32260 245->1947 g1503
+  CU   (0 dong, 150ms) 
+  MOI  (0 dong, 180ms) 
+## gia 32330 245->1947 g1503
+  CU   (0 dong, 2ms) 
+  MOI  (0 dong, 28ms) 
+## gia 34132 245->1947 g1503
+  CU   (0 dong, 3ms) 
+  MOI  (1 dong, 29ms) 1515~Muối ăn
+## gia 34133 245->1947 g1503
+  CU   (0 dong, 3ms) 
+  MOI  (0 dong, 24ms) 
+## gia 34139 245->1947 g1503
+  CU   (0 dong, 2385ms) 
+  MOI  (0 dong, 162ms) 
+## PNK 34136 luong 315 g1502 kho 100016
+  CU   (1 dong, 1114ms) 
+  MOI  (1 dong, 66ms) 
+## gia 32260 245->1947 g1502
+  CU   (0 dong, 148ms) 
+  MOI  (0 dong, 175ms) 
+## gia 32330 245->1947 g1502
+  CU   (0 dong, 3ms) 
+  MOI  (0 dong, 24ms) 
+## gia 34132 245->1947 g1502
+  CU   (0 dong, 3ms) 
+  MOI  (1 dong, 27ms) 1515~Muối ăn
+## gia 34133 245->1947 g1502
+  CU   (0 dong, 2ms) 
+  MOI  (0 dong, 25ms) 
+## gia 34139 245->1947 g1502
+  CU   (0 dong, 1315ms) 
+  MOI  (0 dong, 154ms) 

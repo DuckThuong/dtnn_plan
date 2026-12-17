@@ -1,0 +1,32 @@
+{
+  "ca": "ac1-nap-lo-90033",
+  "at": "2026-12-15T03:39:30.819Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "STOREHOUSE_ID": "998",
+        "COMPARTMENT_ID": "90032",
+        "LOT_ID": "90033"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 0,
+    "body": {
+      "data": [],
+      "message": "Success",
+      "meta": {
+        "traceId": "4b37b018-8ff8-42dc-be5c-aca6b9f1a60e",
+        "timestamp": "2026-12-15T10:39:30.8145231+07:00",
+        "duration": 51,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

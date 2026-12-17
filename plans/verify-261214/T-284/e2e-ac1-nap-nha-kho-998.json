@@ -1,0 +1,148 @@
+{
+  "ca": "ac1-nap-nha-kho-998",
+  "at": "2026-12-15T03:39:30.559Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "STOREHOUSE_ID": "998"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 9,
+    "body": {
+      "data": [
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "1|25000",
+          "GOODS_ID": "1",
+          "GOODS_NAME": "Gạo",
+          "UOM": "5",
+          "UNIT_PRICE": "25000",
+          "ROW_LOT_ID": "2875",
+          "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý",
+          "BOOK_QTY": "468",
+          "ACTUAL_QTY": "468",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "16|9800",
+          "GOODS_ID": "16",
+          "GOODS_NAME": "Gạo Tẻ - Hạt ngắn",
+          "UOM": "5",
+          "UNIT_PRICE": "9800",
+          "ROW_LOT_ID": "91854",
+          "ROW_LOT_NAME": "Ngăn test xuất hàng 30-11-2026 / Lô test Gạo 30-11-2026",
+          "BOOK_QTY": "10000",
+          "ACTUAL_QTY": "10000",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|10000",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "10000",
+          "ROW_LOT_ID": "2426",
+          "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý",
+          "BOOK_QTY": "900",
+          "ACTUAL_QTY": "900",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|12000",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "12000",
+          "ROW_LOT_ID": "2426",
+          "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý",
+          "BOOK_QTY": "500",
+          "ACTUAL_QTY": "500",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "10|500",
+          "GOODS_ID": "10",
+          "GOODS_NAME": "Muối ăn",
+          "UOM": "5",
+          "UNIT_PRICE": "500",
+          "ROW_LOT_ID": "91856",
+          "ROW_LOT_NAME": "Ngăn test xuất hàng 30-11-2026 / Lô test Muối 30-11-2026",
+          "BOOK_QTY": "10000",
+          "ACTUAL_QTY": "10000",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "26|12280",
+          "GOODS_ID": "26",
+          "GOODS_NAME": "Nhà bạt cứu sinh",
+          "UOM": "1",
+          "UNIT_PRICE": "12280",
+          "ROW_LOT_ID": "1000",
+          "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô test Kho Phúc Lý",
+          "BOOK_QTY": "5",
+          "ACTUAL_QTY": "5",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "25|12970",
+          "GOODS_ID": "25",
+          "GOODS_NAME": "Phao tròn cứu sinh",
+          "UOM": "15",
+          "UNIT_PRICE": "12970",
+          "ROW_LOT_ID": "91857",
+          "ROW_LOT_NAME": "Ngăn test xuất hàng 30-11-2026 / Lô test Phao 30-11-2026",
+          "BOOK_QTY": "100",
+          "ACTUAL_QTY": "100",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "9|7000",
+          "GOODS_ID": "9",
+          "GOODS_NAME": "Thóc Tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "7000",
+          "ROW_LOT_ID": "91855",
+          "ROW_LOT_NAME": "Ngăn test xuất hàng 30-11-2026 / Lô test Thóc 30-11-2026",
+          "BOOK_QTY": "10000",
+          "ACTUAL_QTY": "10000",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "1167|100000000",
+          "GOODS_ID": "1167",
+          "GOODS_NAME": "Xuồng cao tốc DT4 [SEED XHCL 20261130]",
+          "UOM": "15",
+          "UNIT_PRICE": "100000000",
+          "ROW_LOT_ID": "91858",
+          "ROW_LOT_NAME": "Ngăn test xuất hàng 30-11-2026 / Lô test Xuồng 30-11-2026",
+          "BOOK_QTY": "20",
+          "ACTUAL_QTY": "20",
+          "DIFFERENCE_QTY": "0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "cb88c09a-87a8-495d-8fe5-4ebe30103599",
+        "timestamp": "2026-12-15T10:39:30.4947453+07:00",
+        "duration": 1099,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

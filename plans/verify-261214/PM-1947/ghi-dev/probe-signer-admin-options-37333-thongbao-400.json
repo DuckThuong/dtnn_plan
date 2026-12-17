@@ -1,0 +1,11 @@
+{
+  "DTNN_ADMIN": {
+    "37333": {
+      "status": 400,
+      "data": {
+        "raw": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Only a warehouse administrator of this branch (Edit permission on the branch, including inherited from the Department) or the person currently assigned to the pending level can change the signer\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"7179a44f-dbf9-4748-bbaf-ffe7b240490a\"}"
+      }
+    },
+    "blocked": []
+  }
+}

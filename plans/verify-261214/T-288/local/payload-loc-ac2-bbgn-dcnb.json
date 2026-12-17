@@ -1,0 +1,38 @@
+{
+  "warehouseId": 92274,
+  "attrs": {
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "15/QĐ-CC-KV3",
+    "CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+    "CONTRACT_SIGN_DATE": "2026-12-11",
+    "STOREHOUSE_ID": "91889",
+    "LOT_ID": "92274",
+    "NH_SELECTED_SITE": "90056",
+    "COMPARTMENT_ID": "91890",
+    "START_DATE": "2026-12-11",
+    "END_DATE": "2026-12-15",
+    "TOTAL_QTY": "5000",
+    "UOM": "2",
+    "AMOUNT": "75000000000",
+    "DELIVERER_WAREHOUSE_ID": "100001",
+    "NOTE": "Căn cứ Quyết định số 432/QĐ-BTC ngày 25/6/2025 của Bộ Tài chính về quy định chức năng, nhiệm vụ của các Phòng, Điểm kho Dự trữ thuộc Chi cục Dự trữ Nhà nước khu vực;\r\n\r\nCăn cứ Quyết định số 563/QĐ-CDT ngày 15/8/2025 của Cục trưởng Cục Dự trữ Nhà nước về việc điều chuyển nội bộ hàng dự trữ quốc gia và công cụ dụng cụ phục vụ bảo quản tại Chi cục Dự trữ Nhà nước khu vực I;\r\n\r\nCăn cứ Quyết định số 225/QĐ-DTKV.I ngày 18/8/2025 của Chi cục trưởng Chi cục Dự trữ Nhà nước khu vực I về việc điều chuyển nội bộ hàng dự trữ quốc gia.\r\n\r\nHôm nay, ngày 11/07/2022, tại Điể",
+    "CONCLUSION": "Căn cứ Quyết định số 432/QĐ-BTC ngày 25/6/2025 của Bộ Tài chính về quy định chức năng, nhiệm vụ của các Phòng, Điểm kho Dự trữ thuộc Chi cục Dự trữ Nhà nước khu vực;\r\n\r\nCăn cứ Quyết định số 563/QĐ-CDT ngày 15/8/2025 của Cục trưởng Cục Dự trữ Nhà nước về việc điều chuyển nội bộ hàng dự trữ quốc gia và công cụ dụng cụ phục vụ bảo quản tại Chi cục Dự trữ Nhà nước khu vực I;\r\n\r\nCăn cứ Quyết định số 225/QĐ-DTKV.I ngày 18/8/2025 của Chi cục trưởng Chi cục Dự trữ Nhà nước khu vực I về việc điều chuyển nội bộ hàng dự trữ quốc gia.\r\n\r\nHôm nay, ngày 11/07/2022, tại Điể",
+    "GOODS_CATEGORY_CODE": "VT",
+    "NH_GOODS_UOM_COUNT": "1",
+    "RECEIVER_WAREHOUSE_ID": "90056",
+    "DELIVERER_ORG": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO",
+    "UNIT_PRICE": "0",
+    "SOURCE_CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+    "GOODS_CLASS_TITLE": "Tên VTHH",
+    "ORG_UNIT_ID": "12",
+    "DOC_DATE": "2026-12-15",
+    "WAREHOUSE_ID": "92274"
+  },
+  "gridKeys": [
+    "ATTACHMENT",
+    "DELIVERER_MEMBERS",
+    "GOODS",
+    "LEGAL_BASIS",
+    "RECEIVER_MEMBERS"
+  ]
+}

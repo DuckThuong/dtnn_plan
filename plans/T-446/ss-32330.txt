@@ -1,0 +1,2 @@
+## 32330 LNK bộ=84 ĐỔI=0 | có gốc khác=73 câu cũ lệch=4 câu mới lệch=1 | cũ 93ms mới 298ms max 5374ms
+   GỐC ct=22133 918/QĐ-CC-HN->103/QĐ-CUC-TEST W=16 G=1515 U=thuong_test nhánh(1)=10000~10.000 cũ-gốc(0)= mới-gốc(0)=

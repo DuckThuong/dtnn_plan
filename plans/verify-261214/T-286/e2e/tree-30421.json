@@ -1,0 +1,50 @@
+{
+  "dev-code-cu": {
+    "at": "2026-12-15T04:40:50.220Z",
+    "status": 200,
+    "nhvk": [
+      {
+        "id": 37992,
+        "docNo": "NHVK/0057/2026/CC-HN",
+        "voucherNo": "PNK/11345/2026/CC-HN",
+        "progressStatus": "DangNhap"
+      },
+      {
+        "id": 37999,
+        "docNo": "NHVK/0058/2026/CC-HN",
+        "voucherNo": "PNK/11346/2026/CC-HN",
+        "progressStatus": "HuyTheoPhieu"
+      },
+      {
+        "id": 38001,
+        "docNo": "NHVK/0059/2026/CC-HN",
+        "voucherNo": "PNK/11347/2026/CC-HN",
+        "progressStatus": "DangNhap"
+      }
+    ]
+  },
+  "local-code-moi": {
+    "at": "2026-12-15T04:40:50.481Z",
+    "status": 200,
+    "nhvk": [
+      {
+        "id": 37992,
+        "docNo": "NHVK/0057/2026/CC-HN",
+        "voucherNo": "PNK/11345/2026/CC-HN",
+        "progressStatus": "KhongApDung"
+      },
+      {
+        "id": 37999,
+        "docNo": "NHVK/0058/2026/CC-HN",
+        "voucherNo": "PNK/11346/2026/CC-HN",
+        "progressStatus": "HuyTheoPhieu"
+      },
+      {
+        "id": 38001,
+        "docNo": "NHVK/0059/2026/CC-HN",
+        "voucherNo": "PNK/11347/2026/CC-HN",
+        "progressStatus": "KhongApDung"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "file": "2061-text-25-12.xlsx",
+  "pnk": "PNK/2278/2026/CC-HN",
+  "importRequests": [
+    "POST http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import"
+  ],
+  "importResponses": [
+    {
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"SERIAL_NO\":\"E2E-261214-T2\",\"WARRANTY_START_DATE\":\"25/12/2026\",\"WARRANTY_END_DATE\":\"05/01/2027\"}],\"ignoredColumns\":[]},\"message\":\"Success\",\"meta\":{\"traceId\":\"f9fa742c-6dcb-49a2-9867-c65852abdd5b\",\"timestamp\":\"2026-12-14T09:43:27.900999275+07:00\",\"duration\":48,\"path\":\"/api/business-minutes/grid-import\"}}"
+    }
+  ],
+  "urlKhiChonPhieu": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/34062?docCode=NHVK&mode=view&goods=VT&method=NHAP_DTHAU",
+  "row": "1 PNK/2278/2026/CC-HN 30/11/2026 Điểm kho Phúc Lý Kho Phúc Lý Nhà kho A2 QA1129-NHAP-VT1 Ngăn 1 / QA1129-NHAP-VT1 Lô 1 Phao tròn cứu sinh - 2026 - xuất xứ trong nước 100 0 100 Dự thảo",
+  "truocNhap": {
+    "header": "Quản lý serial",
+    "rows": [
+      [
+        "STT",
+        "Thao tác",
+        "Serial thiết bị",
+        "Bảo hành từ ngày",
+        "Bảo hành đến ngày",
+        ""
+      ],
+      [
+        "Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này."
+      ]
+    ]
+  },
+  "importBtnEnabled": true,
+  "toasts": [
+    "Đã nhập 1 dòng vào \"Danh sách serial nhập kho\" từ Excel.",
+    "Đã nhập 1 dòng vào \"Danh sách serial nhập kho\" từ Excel.",
+    "Đã nhập 1 dòng vào \"Danh sách serial nhập kho\" từ Excel."
+  ],
+  "sauNhap": {
+    "header": "Quản lý serial",
+    "rows": [
+      [
+        "STT",
+        "Thao tác",
+        "Serial thiết bị",
+        "Bảo hành từ ngày",
+        "Bảo hành đến ngày",
+        ""
+      ],
+      [
+        "1",
+        "",
+        " {input=E2E-261214-T2}",
+        " {input=25/12/2026}",
+        " {input=05/01/2027}",
+        ""
+      ]
+    ]
+  },
+  "blocked": []
+}

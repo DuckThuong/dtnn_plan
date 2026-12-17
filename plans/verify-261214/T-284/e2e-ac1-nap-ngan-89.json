@@ -1,0 +1,70 @@
+{
+  "ca": "ac1-nap-ngan-89",
+  "at": "2026-12-15T03:40:10.542Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "COMPARTMENT_ID": "89"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 3,
+    "body": {
+      "data": [
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|10000",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "10000",
+          "ROW_LOT_ID": "259",
+          "ROW_LOT_NAME": "Ngăn 113 / TEST_GIANG_BGK_LO02",
+          "BOOK_QTY": "50",
+          "ACTUAL_QTY": "50",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|10000",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "10000",
+          "ROW_LOT_ID": "169",
+          "ROW_LOT_NAME": "Ngăn 113 / TEST_GIANG_LO01",
+          "BOOK_QTY": "100",
+          "ACTUAL_QTY": "100",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|12200",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "12200",
+          "ROW_LOT_ID": "259",
+          "ROW_LOT_NAME": "Ngăn 113 / TEST_GIANG_BGK_LO02",
+          "BOOK_QTY": "20",
+          "ACTUAL_QTY": "20",
+          "DIFFERENCE_QTY": "0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "f3b204fe-71bb-4a2e-9ccf-bdd5d9f388a2",
+        "timestamp": "2026-12-15T10:40:10.4968142+07:00",
+        "duration": 160,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

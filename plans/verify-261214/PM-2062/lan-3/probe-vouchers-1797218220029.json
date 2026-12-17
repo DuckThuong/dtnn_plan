@@ -1,0 +1,208 @@
+{
+  "QDNH/1968/2026/KV1": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 11817,
+        "docNo": "PNK/ZZT1968-01/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11818,
+        "docNo": "PNK/ZZT1968-02/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11819,
+        "docNo": "PNK/ZZT1968-03/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11820,
+        "docNo": "PNK/ZZT1968-04/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11821,
+        "docNo": "PNK/ZZT1968-05/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11822,
+        "docNo": "PNK/ZZT1968-06/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11823,
+        "docNo": "PNK/ZZT1968-07/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11824,
+        "docNo": "PNK/ZZT1968-08/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11825,
+        "docNo": "PNK/ZZT1968-09/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 0,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      },
+      {
+        "id": 11826,
+        "docNo": "PNK/ZZT1968-10/2026/CC-HN",
+        "st": "DuThao",
+        "qty": 1,
+        "serial": 1,
+        "serialDocId": 11830,
+        "editable": true,
+        "sh": "Nhà kho A2",
+        "goods": "Nhà bạt cứu sinh - ??ng Xu?n - 2026 - xu?t x? Trong n??c"
+      }
+    ]
+  },
+  "1535/QĐ-CC-HN": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 36467,
+        "docNo": "PNK/2404/2026/CC-HN",
+        "st": "DaDuyet",
+        "qty": 100,
+        "serial": 100,
+        "serialDocId": 36502,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước"
+      }
+    ]
+  },
+  "1502/QĐ-CC-HN": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 35953,
+        "docNo": "PNK/2383/2026/CC-HN",
+        "st": "DaDuyet",
+        "qty": 100,
+        "serial": 100,
+        "serialDocId": 35959,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước"
+      }
+    ]
+  },
+  "1262/QĐ-CC-HN": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 30158,
+        "docNo": "PNK/2188/2026/CC-HN",
+        "st": "DaHuy",
+        "qty": 100,
+        "serial": 0,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh"
+      },
+      {
+        "id": 30187,
+        "docNo": "PNK/2194/2026/CC-HN",
+        "st": "DaDuyet",
+        "qty": 100,
+        "serial": 100,
+        "serialDocId": 30193,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh"
+      }
+    ]
+  },
+  "1360/QĐ-CC-HN": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 31576,
+        "docNo": "PNK/2262/2026/CC-HN",
+        "st": "DaHuy",
+        "qty": 100,
+        "serial": 0,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước"
+      },
+      {
+        "id": 31602,
+        "docNo": "PNK/2267/2026/CC-HN",
+        "st": "DaDuyet",
+        "qty": 100,
+        "serial": 100,
+        "serialDocId": 31752,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước"
+      }
+    ]
+  },
+  "01/QĐ-CC-HN": {
+    "http": 200,
+    "rows": [
+      {
+        "id": 36619,
+        "docNo": "PNK/2416/2026/CC-HN",
+        "st": "DaDuyet",
+        "qty": 100,
+        "serial": 100,
+        "serialDocId": 36620,
+        "editable": false,
+        "sh": "Nhà kho A2",
+        "goods": "Phao tròn cứu sinh - 2026 - xuất xứ trong nước"
+      }
+    ]
+  }
+}

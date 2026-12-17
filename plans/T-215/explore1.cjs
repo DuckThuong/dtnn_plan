@@ -1,0 +1,11 @@
+﻿const {login}=require('./lib.cjs');
+(async()=>{
+ const {b,page,WEB}=await login('LUONG_CHICUC3');
+ await page.goto(WEB+'/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_DCNB&treeRoot=37570',{waitUntil:'networkidle'}).catch(()=>{});
+ await page.waitForTimeout(6000);
+ console.log('URL',page.url());
+ await page.screenshot({path:'anh/_lnk-form.png',fullPage:true});
+ console.log('LABELS',JSON.stringify(await page.locator('label').allInnerTexts()));
+ console.log('BTN',JSON.stringify((await page.locator('button').allInnerTexts()).map(s=>s.trim()).filter(Boolean)));
+ await b.close();
+})().catch(e=>{console.log('ERR',e.message);process.exit(1)});

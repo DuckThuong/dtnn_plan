@@ -1,0 +1,113 @@
+URL: http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/36103?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB
+
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+99+
+AD
+admin dtnn
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ điều chuyển giữa các Chi cục
+(35/QĐ-DTNN)
+Đang thực hiện
+2
+Chi cục DTNN khu vực I
+(1528/QĐ-CC-HN)
+Đang thực hiện
+1
+QĐ điều chuyển nội bộ Chi cục
+(1533/QĐ-CC-HN)
+Đang thực hiện
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+4
+Phiếu nhập kho
+5
+Nhập hàng vào kho
+Hoàn thành
+6
+KNCL sau khi nhập kho
+7
+BB giao nhận
+8
+BB đối chiếu
+9
+BB xác nhận KL CVHT
+10
+Bảng kê phiếu nhập kho
+11
+Kết thúc nhập hàng
+12
+Báo cáo kết quả
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+QĐ điều chuyển giữa các Chi cục
+Ngày ban hành
+Đơn vị ban hành
+Cục Dự trữ Nhà nước
+Trích yếu
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết điều chuyển giữa các Chi cục
+1 dòng
+STT	
+Chi cục
+	
+Đi/Đến
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+Chi cục DTNN khu vực I
+	
+Đến
+	
+Phao tròn cứu sinh
+	
+100
+	
+Chiếc
+	
+Trạng thái thực hiện: Đang thực hiện

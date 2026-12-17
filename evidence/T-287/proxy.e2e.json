@@ -1,0 +1,10 @@
+{
+  "/config-engine/api/": { "target": "http://localhost:8104", "secure": false, "changeOrigin": true, "pathRewrite": { "^/config-engine": "" } },
+  "/export/api/": { "target": "http://localhost:8104", "secure": false, "changeOrigin": true, "pathRewrite": { "^/export": "" } },
+  "/import/api/": { "target": "http://localhost:8104", "secure": false, "changeOrigin": true, "pathRewrite": { "^/import": "" } },
+  "/category/api/": { "target": "http://10.15.24.72:8001", "secure": false, "changeOrigin": true },
+  "/report/api/": { "target": "http://10.15.24.72:8001", "secure": false, "changeOrigin": true },
+  "/notify/api/": { "target": "http://10.15.24.72:8001", "secure": false, "changeOrigin": true },
+  "/log/api/": { "target": "http://10.15.24.72:8001", "secure": false, "changeOrigin": true },
+  "/manager-service/": { "target": "http://10.15.24.72:8001", "secure": false, "changeOrigin": true }
+}

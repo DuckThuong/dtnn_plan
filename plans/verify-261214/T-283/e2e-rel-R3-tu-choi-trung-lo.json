@@ -1,0 +1,164 @@
+{
+  "ca": "R3-tu-choi-trung-lo",
+  "label": "QĐ 1286, BB 30514 Từ chối ở Lô 90110 → lưu BB đúng Lô 90110",
+  "at": "2026-12-15T02:27:38.267Z",
+  "expect": "KHÔNG chặn: 200 Dự thảo (9279 và guard đều bỏ qua BB Từ chối)",
+  "warehouseTaken": false,
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 90110,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "1286/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "16",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "1500",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "1500",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-14T10:00",
+        "WAREHOUSE_ID": "90110",
+        "COMPARTMENT_ID": "90109",
+        "LOT_ID": "90110"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "ACTUAL_QTY": "1500",
+            "BOOK_QTY": "1500",
+            "DIFFERENCE_QTY": "0",
+            "GOODS_ID": "16",
+            "GOODS_NAME": "Gạo Tẻ - Hạt ngắn",
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "16|25000",
+            "UNIT_PRICE": "25000",
+            "UOM": "5"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 30501,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": {
+        "overdue": false,
+        "superseded": false,
+        "docHeaderId": 38111,
+        "direction": "IMPORT",
+        "docNo": "BBKK/0616/2026/CC-HN",
+        "planYear": 2026,
+        "warehouseId": 90110,
+        "method": "NHAP_CLKK_DK",
+        "approvalStatus": "DuThao",
+        "readOnlyRecord": false,
+        "cancelLocked": false,
+        "cloneLocked": false,
+        "simSignRequired": false,
+        "docTypeCode": "BBKK",
+        "processKey": "NHAP_LTM_CLKK_DK",
+        "createdBy": "admin_dtnn",
+        "createdAt": "2026-12-15T09:27:36.964286+07:00",
+        "status": 1,
+        "signatures": [],
+        "crossRefs": [
+          {
+            "crossRefId": 43949,
+            "docHeaderId": 38111,
+            "linkDocHeaderId": 30501,
+            "linkDocNo": "1286/QĐ-CC-HN",
+            "linkType": "DECISION",
+            "seqNo": 1,
+            "createdAt": "2026-12-15T09:27:37.1013695+07:00",
+            "createdBy": "admin_dtnn",
+            "updatedAt": "2026-12-15T09:27:37.4266128+07:00",
+            "updatedBy": "admin_dtnn"
+          }
+        ],
+        "attrs": {
+          "DECISION_NO": "1286/QĐ-CC-HN",
+          "BRANCH_UNIT_ID": "6",
+          "NH_SELECTED_SITE": "9",
+          "STOREHOUSE_ID": "16",
+          "NH_TEAM_LEADER_COUNT": "1",
+          "NH_TEAM_SECRETARY_COUNT": "1",
+          "GOODS_CATEGORY_CODE": "LT",
+          "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "1500",
+          "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "1500",
+          "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+          "COMPARTMENT_ID": "90109",
+          "LOT_ID": "90110",
+          "STOCKTAKE_KIND": "DotXuat",
+          "DOC_DATE": "2026-12-14T10:00",
+          "WAREHOUSE_ID": "90110"
+        },
+        "gridAttrs": {
+          "STOCKTAKE_RESULT": [
+            {
+              "ACTUAL_QTY": "1500",
+              "BOOK_QTY": "1500",
+              "DIFFERENCE_QTY": "0",
+              "GOODS_ID": "16",
+              "GOODS_NAME": "Gạo Tẻ - Hạt ngắn",
+              "NH_SOURCE_ROW": "1",
+              "STOCKTAKE_ITEM_KEY": "16|25000",
+              "UNIT_PRICE": "25000",
+              "UOM": "5"
+            }
+          ],
+          "STOCKTAKE_TEAM": [
+            {
+              "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+              "MEMBER_POSITION": "Kế toán trưởng (demo)",
+              "MEMBER_ROLE": "Tổ trưởng"
+            },
+            {
+              "MEMBER_NAME": "ab27v1t2_test8_thukho",
+              "MEMBER_POSITION": "Thủ kho",
+              "MEMBER_ROLE": "Thư ký"
+            }
+          ]
+        }
+      },
+      "message": "Success",
+      "meta": {
+        "traceId": "a2d359e9-41f0-4cd9-a87e-3aba184b3f2d",
+        "timestamp": "2026-12-15T09:27:38.1665466+07:00",
+        "duration": 3550,
+        "path": "/api/business-minutes/create"
+      }
+    }
+  },
+  "traceId": null,
+  "docHeaderId": 38111,
+  "docNo": "BBKK/0616/2026/CC-HN",
+  "message": "Success"
+}

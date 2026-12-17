@@ -1,0 +1,10 @@
+﻿<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211RenderTest" tests="3" skipped="0" failures="0" errors="0" 
+<testcase name="ac2SoNguyenCungInKg()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211RenderTest" time="13.26"/>
+<testcase name="ac2PhieuVatTu37738InTichLuongKhoSuDungDonViKg()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211RenderTest" time="0.805"/>
+<testcase name="ac2SoThapPhanInKg()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211RenderTest" time="0.341"/>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" tests="5" skipped="0" failures="0" errors="0" 
+<testcase name="ac1HoTenNguoiKyPm1944GiuNguyen()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" time="0.04"/>
+<testcase name="ac2MauMoiVanGiuONhanVaOSoLieuTichLuong()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" time="0.018"/>
+<testcase name="ac3ScriptDoiTemplatePathVaRollbackDoiXungNhau()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" time="0.01"/>
+<testcase name="ac3MauCuPnk261210VanConM2KhongBiGhiDe()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" time="0.015"/>
+<testcase name="ac1MauMoiChiKhacMauCuODonViTichLuongMetVuongThanhKg()" classname="vn.gov.gdsr.speccore.configengine.service.impl.Pnk261211TichLuongKgTest" time="0.024"/>

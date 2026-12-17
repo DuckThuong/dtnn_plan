@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-14T11:01:21.483Z",
+  "account": "DTNN_ADMIN",
+  "method": "GET",
+  "url": "http://localhost:8124/api/business-minutes/29635/finish-execution/check?branchUnitId=6",
+  "status": 200,
+  "body": "{\"data\":{\"shortfalls\":[{\"goodsId\":30,\"goodsName\":\"Bè cứu sinh nhẹ\",\"uom\":\"1\",\"quota\":5000,\"imported\":0,\"missing\":5000}],\"blockedReason\":\"The branch already has decision 1213/QĐ-CC-HN - finish importing on that decision, not on the branch-spawning one.\",\"openDocs\":[]},\"message\":\"Success\",\"meta\":{\"traceId\":\"a0b1dcbe-b3ae-4b11-91bc-5dde2cb47193\",\"timestamp\":\"2026-12-14T18:01:21.4415656+07:00\",\"duration\":352,\"path\":\"/api/business-minutes/29635/finish-execution/check?branchUnitId=6\"}}"
+}

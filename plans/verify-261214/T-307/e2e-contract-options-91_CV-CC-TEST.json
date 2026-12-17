@@ -1,0 +1,18 @@
+{
+  "dec": "91/CV-CC-TEST",
+  "http": 200,
+  "data": [
+    {
+      "value": "ab27v1t2_test7_HD01",
+      "label": "ab27v1t2_test7_HD01"
+    },
+    {
+      "value": "ab27v1t2_test7_HD02",
+      "label": "ab27v1t2_test7_HD02"
+    },
+    {
+      "value": "ab27v1t2_test7_HD03",
+      "label": "ab27v1t2_test7_HD03"
+    }
+  ]
+}

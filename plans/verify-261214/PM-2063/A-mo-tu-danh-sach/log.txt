@@ -1,0 +1,23 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "Quản lý nhập hàng" (3 khớp, bấm #2)
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+CLICK css tbody tr:nth-child(2) button[aria-label="Xem"] #0
+URL[A1-mo-NHVK-tu-danh-sach (dong PNK/0008)] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=sp_NHVK
+SHOT A1-mo-tu-danh-sach
+BUTTONS[A1] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu","Nhập từ Excel (disabled)","Lưu (disabled)","Chọn cột hiển thị"]
+EXPAND Phiếu nhập kho
+CLICK "PNK/0014/2026/CC-KV3" (1 khớp, bấm #0)
+URL[A2-bam-node-4.2-PNK/0014] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37785?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT A2-node-4.2-PNK0014
+BUTTONS[A2] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Hủy văn bản","Xem văn bản","dropdown trigger","dropdown trigger","Chọn cột hiển thị","Chọn cột hiển thị","Xem tệp","Chọn cột hiển thị"]
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+URL[A3-bam-node-5-NHVK] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT A3-node-5-NHVK
+DUMP A3-node-5-NHVK
+BUTTONS[A3] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu (disabled)","Nhập từ Excel (disabled)","Lưu (disabled)"]
+F5
+URL[A4-F5-tai-node-5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570
+SHOT A4-F5-node-5
+DUMP A4-F5-node-5
+BUTTONS[A4] ["LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu (disabled)","Nhập từ Excel (disabled)","Lưu (disabled)"]
+BLOCKED []

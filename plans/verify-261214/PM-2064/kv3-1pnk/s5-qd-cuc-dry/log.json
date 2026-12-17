@@ -1,0 +1,98 @@
+{
+  "step": "s5-qd-cuc-dry",
+  "user": "DEV_ACC_GIAMSAT_LUONG_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T05:08:38.463Z",
+      "k": "loai-hang",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Lương thực",
+          "Muối",
+          "Vật tư"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:08:41.232Z",
+      "k": "hinh-thuc",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Điều chuyển nội bộ",
+          "Nhập theo kế hoạch",
+          "Nhập khác"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:08:44.128Z",
+      "k": "ngay",
+      "dm": {
+        "ok": true,
+        "tagName": "P-DATEPICKER",
+        "cls": "p-component p-datepicker p-inputwrapper ng-untouched ng-pristine ng-valid"
+      },
+      "v": "14/12/2026"
+    },
+    {
+      "at": "2026-12-14T05:08:44.653Z",
+      "k": "trich-yeu",
+      "r": {
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-14T05:08:45.194Z",
+      "k": "ly-do",
+      "r": {
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-14T05:08:50.380Z",
+      "k": "chi-cuc",
+      "r": {
+        "ok": true,
+        "n": 33
+      }
+    },
+    {
+      "at": "2026-12-14T05:08:55.528Z",
+      "k": "ten-hang",
+      "r": {
+        "ok": true,
+        "n": 1
+      }
+    },
+    {
+      "at": "2026-12-14T05:09:00.088Z",
+      "k": "sau-bam",
+      "toasts": [
+        "Lỗi\nHttp failure response for /config-engine/api/business-minutes/create: 0 Unknown Error"
+      ],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T05:09:03.097Z",
+      "k": "cuoi",
+      "url": "http://10.15.24.72:8095/document-management/create",
+      "toasts": [
+        "Lỗi\nHttp failure response for /config-engine/api/business-minutes/create: 0 Unknown Error"
+      ]
+    }
+  ],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T05:08:56.948Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"QDNH\",\"menuCode\":\"NHAP_HANG_QT\",\"entrySource\":\"QLVB\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"DOC_NO\":\"\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ nhập hàng (hình thức khác)\",\"DOC_DATE\":\"2026-12-14\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"FUND_SOURCE\":\"\",\"IMPORT_ROUND\":\"\",\"DEADLINE_DATE\":\"\",\"BID_OPEN_DATE\":\"\",\"BID_CLOSE_DATE\":\"\",\"STOCKTAKE_KIND\":\"\",\"PROCESSING_CONTENT\":\"\",\"IMPORT_REASON\":\"E2E-261214 kiểm thử PM-2064\",\"DECISION_NO\":\"\",\"PARENT_DECISION_LEVEL\":\"\",\"DECISION_SIGN_DATE\":\"\",\"REPLACED_DOC_NO\":\"\",\"LEGAL_BASIS\":\"\",\"PRACTICAL_BASIS\":\"\",\"CURRENT_CONDITION\":\"\",\"IMPLEMENTATION_PROPOSAL\":\"\",\"WAREHOUSE_ASSESSMENT\":\"\",\"OTHER_CONTENT\":\"\"},\"gridAttrs\":{\"ALLOCATION\":[],\"IMPORT_PACKAGE\":[],\"WH_ASSIGN\":[],\"OTHER_IMPORT\":[{\"BRANCH_UNIT_ID\":\"90055\",\"GOODS_ID\":\"28\",\"DOC_QTY\":\"10\",\"UOM\":\"2\"}],\"TRANSFER_ALLOCATION\":[],\"STOCKTAKE_ALLOCATION\":[],\"ADJUST_ALLOCATION\":[],\"INTERNAL_TRANSFER\":[],\"PERIODIC_STOCKTAKE\":[],\"IMPORT_EXTRA_FILES\":[],\"CV_ALLOCATION\":[]}}"
+    }
+  ],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

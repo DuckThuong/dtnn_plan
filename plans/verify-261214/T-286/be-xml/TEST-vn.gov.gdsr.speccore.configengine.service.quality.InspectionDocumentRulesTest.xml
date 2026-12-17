@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.quality.InspectionDocumentRulesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:26.078Z" hostname="ES-THUONGTD6" time="0.006">
+  <properties/>
+  <testcase name="singleSamplingPrintUsesTheSelectedGoodsAndPreservesManualSerial()" classname="vn.gov.gdsr.speccore.configengine.service.quality.InspectionDocumentRulesTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

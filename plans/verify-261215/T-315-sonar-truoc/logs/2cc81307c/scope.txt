@@ -1,0 +1,5 @@
+﻿config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java

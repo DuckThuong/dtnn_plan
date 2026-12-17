@@ -1,0 +1,129 @@
+{
+  "web": "http://localhost:4400",
+  "user": "DTNN_ADMIN_USER (tên biến)",
+  "cases": {
+    "d41Select": {
+      "labelFound": true,
+      "currentValue": "Thành phố Hà Nội",
+      "hasFilterInput": true,
+      "optionCount": 45,
+      "firstOptions": [
+        "Thành phố Hà Nội",
+        "Thành phố Hải Phòng",
+        "Thành phố Huế"
+      ],
+      "lastOption": "Khác",
+      "filterKhacNoAccent": [
+        "Khác"
+      ],
+      "filterNgheAn": [
+        "Tỉnh Nghệ An"
+      ]
+    },
+    "d41Legacy": {
+      "snippet": "Đơn vị tiếp nhận hàng DTQG Khác Đơn vị tiếp nhận hàng DTQG (Khác) Căn cứ thực hiện Cấp trên 3 Số QĐ 389/QĐ-CDTNN Ngày ban hành 10/12/2026 Văn bản bị thay thế "
+    },
+    "d44": {
+      "viewButtons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "99+",
+        "AD\nadmin dtnn",
+        "Quay lại",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị"
+      ],
+      "hasViewDocButton": true,
+      "dialogButtons": [
+        "Tải file Word",
+        "Tải lên file Word",
+        "Tải file",
+        "In",
+        "Đóng",
+        "Đính kèm"
+      ],
+      "hasSuaXong": false,
+      "editButtons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "99+",
+        "AD\nadmin dtnn",
+        "Quay lại",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "dropdown trigger",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Sửa dòng này",
+        "Xóa dòng này",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ]
+    }
+  },
+  "api": [
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=QDXH&id=38135",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=QDXH&id=37563",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=QDXH&id=38135",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/38135/draft-word/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/38135/render?attachment=false&view=true&hideUnissuedDocNo=true",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/config-engine/api/business-minutes/render?code=QDXH&id=38135",
+      "status": 200
+    }
+  ],
+  "blockedWrites": []
+}

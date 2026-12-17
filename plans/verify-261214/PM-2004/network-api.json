@@ -1,0 +1,777 @@
+[
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_DTHAU",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/QDNH",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBGN&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBGN",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBXNKL&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBXNKL",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/29113/render?attachment=true&view=false",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_DTHAU",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/QDNH",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBGN&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBGN",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBXNKL&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBXNKL",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_TTIEP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_TTIEP&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/QDNH",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBGN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBGN&direction=IMPORT&method=NHAP_TTIEP&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBXNKL",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBXNKL&direction=IMPORT&method=NHAP_TTIEP&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/14711/render?attachment=true&view=false",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_VT_DTHAU",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=VT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/QDNH",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBGN&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=VT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBGN",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBXNKL&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=VT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBXNKL",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/3985/render?attachment=true&view=false",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_DTHAU",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/QDNH",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/ref-links",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBGN&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBGN",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/list-status-options?docTypeCode=BBXNKL&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/code/BBXNKL",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/search",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/row-flags",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

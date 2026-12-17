@@ -1,0 +1,35 @@
+{
+  "warehouseId": 91889,
+  "attrs": {
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "20/QĐ-CC-KV3",
+    "CONTRACT_NO": "TEST1_391-QĐ-CDTNN/HĐMB",
+    "CONTRACT_SIGN_DATE": "2026-12-12",
+    "STOREHOUSE_ID": "91889",
+    "START_DATE": "2026-12-15",
+    "END_DATE": "2026-12-15",
+    "RECEIVER_NAME": "Thủ kho chi cục 3",
+    "RECEIVER_POSITION": "Thủ kho",
+    "DELIVERER_NAME": "Đại diện TEST1_",
+    "DELIVERER_POSITION": "Đại diện bên giao",
+    "CONTRACT_GOODS_ID": "9500000000261215",
+    "GOODS_ID": "8",
+    "GOODS_NAME": "Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước",
+    "UOM": "5",
+    "TOTAL_QTY": "10000",
+    "UNIT_PRICE": "12000",
+    "AMOUNT": "120000000",
+    "GOODS_CATEGORY_CODE": "LT",
+    "NH_SUM_RECONCILE_LINES_BAG_QTY": "0",
+    "DOC_NO": "BBDC/0004/2026/CC-KV3",
+    "RECEIVER_WAREHOUSE_ID": "90056",
+    "ORG_UNIT_ID": "12",
+    "NH_RECONCILE_DIFF": "0",
+    "DOC_DATE": "2026-12-15",
+    "WAREHOUSE_ID": "91889",
+    "SIGN_SUBMIT_MODE": "INTERNAL"
+  },
+  "gridKeys": [
+    "RECONCILE_LINES"
+  ]
+}

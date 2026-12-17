@@ -1,0 +1,86 @@
+[
+  {
+    "t": "Thu gọn menu",
+    "dis": false
+  },
+  {
+    "t": "Tìm kiếm nhanh",
+    "dis": false
+  },
+  {
+    "t": "14",
+    "dis": false
+  },
+  {
+    "t": "LL\nluong_chicuc3 luong_chicuc3",
+    "dis": false
+  },
+  {
+    "t": "Quay lại",
+    "dis": false
+  },
+  {
+    "t": "Lương thực",
+    "dis": false
+  },
+  {
+    "t": "Muối",
+    "dis": false
+  },
+  {
+    "t": "Vật tư",
+    "dis": false
+  },
+  {
+    "t": "Nhập theo kế hoạch",
+    "dis": false
+  },
+  {
+    "t": "Điều chuyển nội bộ",
+    "dis": false
+  },
+  {
+    "t": "Nhập khác",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới Lệnh nhập kho",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới Thông báo giao hàng",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới Phiếu nhập kho",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới BB giao nhận",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới BB đối chiếu",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới BB xác nhận KL CVHT",
+    "dis": false
+  },
+  {
+    "t": "Thêm mới Bảng kê phiếu nhập kho",
+    "dis": false
+  },
+  {
+    "t": "Tải file mẫu",
+    "dis": true
+  },
+  {
+    "t": "Nhập từ Excel",
+    "dis": true
+  },
+  {
+    "t": "Lưu",
+    "dis": true
+  }
+]

@@ -1,0 +1,443 @@
+﻿diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java
+new file mode 100644
+index 000000000..a141d345d
+--- /dev/null
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java
+@@ -0,0 +1,153 @@
++package vn.gov.gdsr.speccore.configengine.service.approval;
++
++import vn.gov.gdsr.speccore.approval.engine.SignerDirectory;
++import vn.gov.gdsr.speccore.configengine.constants.AppConstants;
++import vn.gov.gdsr.speccore.configengine.entity.DocHeader;
++import vn.gov.gdsr.speccore.configengine.service.DocTypeConfigService;
++import vn.gov.gdsr.speccore.messaging.core.MessagePublisher;
++import java.time.ZoneId;
++import java.time.ZonedDateTime;
++import java.time.format.DateTimeFormatter;
++import java.util.LinkedHashMap;
++import java.util.List;
++import java.util.Map;
++import java.util.concurrent.ArrayBlockingQueue;
++import java.util.concurrent.Executor;
++import java.util.concurrent.ThreadPoolExecutor;
++import java.util.concurrent.TimeUnit;
++import lombok.RequiredArgsConstructor;
++import lombok.extern.slf4j.Slf4j;
++import org.springframework.beans.factory.ObjectProvider;
++import org.springframework.beans.factory.annotation.Value;
++import org.springframework.stereotype.Component;
++import org.springframework.transaction.support.TransactionSynchronization;
++import org.springframework.transaction.support.TransactionSynchronizationManager;
++
++/**
++ * Chuông <b>"Được giao quyền Hủy"</b> (D2, BA vòng 63 / vòng 77 R05, {@code 0-thiet-ke-tong-quan.md:363}): Quản trị kho Đổi người được
++ * Hủy ở bản Đã duyệt ({@link DocApprovedSignerAdmin#change}) ⇒ báo người MỚI. Cùng luồng thông báo sẵn có của
++ * {@code SignRequestNotifier} (Kafka {@code dtqg.notify.notification.commands.v1} → notify-service tra {@code NTF_TEMPLATE} phân hệ
++ * {@value #MODULE}, sự kiện {@value #EVENT}); mở chứng từ bằng cùng biến liên kết ({@code notifyExtra}) như chuông chờ ký.
++ *
++ * <p>Gửi ở {@code afterCommit} (đổi rollback thì không báo), NGOÀI luồng request, <b>không bao giờ ném</b> — lỗi chỉ ghi log. Bật / tắt và
++ * nội dung ở cấu hình ({@code NTF_TEMPLATE.STATUS}); không có mẫu thì notify-service ghi {@code NO_TEMPLATE}. Người nhận trùng người
++ * thao tác thì không báo.</p>
++ */
++@Slf4j
++@Component
++@RequiredArgsConstructor
++public class CancelDelegatedNotifier {
++
++    static final String EVENT = "DOC_CANCEL_DELEGATED";
++    static final String MODULE = "DOC";
++    static final String DEFAULT_KAFKA_TOPIC = "dtqg.notify.notification.commands.v1";
++    private static final ZoneId VN_ZONE = ZoneId.of("Asia/Ho_Chi_Minh");
++    private static final DateTimeFormatter SENT_AT = DateTimeFormatter.ofPattern("HH:mm dd/MM/yyyy");
++
++    private final ObjectProvider<MessagePublisher> publisher;
++    private final ObjectProvider<SignerDirectory> signerDirectory;
++    private final DocTypeConfigService docTypeConfigService;
++    private final DocApprovalEngineAdapter approvalAdapter;
++
++    @Value("${notification.outbound.kafka-topic:" + DEFAULT_KAFKA_TOPIC + "}")
++    private String kafkaTopic = DEFAULT_KAFKA_TOPIC;
++
++    @Value("${notification.outbound.kafka-connection:}")
++    private String kafkaConnection = "";
++
++    @Value("${notification.outbound.web-base-url:}")
++    private String webBaseUrl = "";
++
++    /** Một luồng daemon, hàng đợi có trần — Kafka chậm không treo việc Đổi người ký (như {@code SignRequestNotifier}). */
++    Executor dispatcher = new ThreadPoolExecutor(1, 1, 60, TimeUnit.SECONDS, new ArrayBlockingQueue<>(1000), r -> {
++        Thread th = new Thread(r, "cancel-delegated-notify");
++        th.setDaemon(true);
++        return th;
++    }, (r, pool) -> log.warn("Hàng đợi gửi chuông giao quyền Hủy đầy (1000) — bỏ 1 thông báo"));
++
++    /** Báo {@code recipient} được giao quyền Hủy {@code doc}; {@code sender} = Quản trị kho vừa đổi, {@code reason} = lý do đổi. */
++    public void notifyDelegated(DocHeader doc, String recipient, String sender, String reason) {
++        if (doc == null || recipient == null || recipient.isBlank() || recipient.equalsIgnoreCase(sender)) {
++            return;
++        }
++        try {
++            Map<String, Object> extra = new LinkedHashMap<>(approvalAdapter.notifyExtra(doc, doc.getProcessKey()));
++            extra.put("moduleCode", MODULE);
++            extra.put("ownerTable", AppConstants.DocOwnerTable.DOC_HEADER);
++            extra.put("ownerId", doc.getDocHeaderId());
++            Map<String, Object> variables = variables(doc, extra, recipient, sender, reason);
++            Map<String, Object> request = new LinkedHashMap<>();
++            request.put("eventCode", EVENT);
++            request.put("recipients", List.of(recipient));
++            request.put("variables", variables);
++            request.put("extra", extra);
++            String key = AppConstants.DocOwnerTable.DOC_HEADER + ":" + doc.getDocHeaderId();
++            // Khoá tương quan kèm thời điểm: đổi qua lại A→B→A→B vẫn báo đủ
++            request.put("correlationId", key + ":CANCEL_DELEGATED:" + recipient + ":" + System.currentTimeMillis());
++            Runnable send = () -> dispatcher.execute(() -> send(key, doc.getDocNo(), recipient, request));
++            if (TransactionSynchronizationManager.isSynchronizationActive()) {
++                TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
++                    @Override
++                    public void afterCommit() {
++                        send.run();
++                    }
++                });
++            } else {
++                send.run();
++            }
++        } catch (RuntimeException e) {
++            log.warn("Không dựng được chuông giao quyền Hủy ({}) cho {}: {}", doc.getDocNo(), recipient, e.getMessage());
++        }
++    }
++
++    private Map<String, Object> variables(DocHeader doc, Map<String, Object> extra, String recipient, String sender, String reason) {
++        String name = doc.getDocTypeCode() == null ? null : docTypeConfigService.displayName(doc.getDocTypeCode());
++        Map<String, Object> v = new LinkedHashMap<>();
++        v.put("code", text(doc.getDocNo()));
++        v.put("name", text(name == null ? doc.getDocTypeCode() : name));
++        v.put("senderName", text(displayName(sender)));
++        v.put("receiverName", text(displayName(recipient)));
++        v.put("sentAt", SENT_AT.format(ZonedDateTime.now(VN_ZONE)));
++        v.put("webBaseUrl", text(trimTrailingSlash(webBaseUrl)));
++        v.put("reason", text(reason));
++        // Chuỗi, không để số (FreeMarker in 1234 thành "1,234"); mẫu chạy STRICT nên không để null
++        extra.forEach((k, val) -> v.putIfAbsent(k, text(val)));
++        return v;
++    }
++
++    private void send(String key, String docNo, String recipient, Map<String, Object> request) {
++        try {
++            MessagePublisher p = publisher.getIfAvailable();
++            if (p == null) {
++                log.warn("Không có MessagePublisher — bỏ qua chuông giao quyền Hủy ({}) cho {}", docNo, recipient);
++                return;
++            }
++            if (kafkaConnection != null && !kafkaConnection.isBlank()) {
++                p.publishToKafka(kafkaConnection, kafkaTopic, key, request, null);
++            } else {
++                p.publishToKafka(kafkaTopic, key, request, null);
++            }
++            log.info("Đã gửi chuông {} ({}) cho {}", EVENT, docNo, recipient);
++        } catch (RuntimeException e) {
++            log.warn("Gửi chuông {} ({}) cho {} lỗi: {}", EVENT, docNo, recipient, e.getMessage());
++        }
++    }
++
++    private String displayName(String username) {
++        SignerDirectory d = signerDirectory.getIfAvailable();
++        String name = d == null || username == null ? null : d.displayName(username);
++        return name == null || name.isBlank() ? username : name;
++    }
++
++    private static String trimTrailingSlash(String url) {
++        String s = url == null ? "" : url.trim();
++        while (s.endsWith("/")) {
++            s = s.substring(0, s.length() - 1);
++        }
++        return s;
++    }
++
++    private static String text(Object v) {
++        return v == null ? "" : String.valueOf(v);
++    }
++}
+diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java
+index 3eed997d2..289ba65aa 100644
+--- a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java
+@@ -65,0 +66,8 @@ public class DocApprovedSignerAdmin {
++    /** Chuông thông báo; null khi dựng tay trong test ⇒ không báo. */
++    private CancelDelegatedNotifier notifier;
++
++    @org.springframework.beans.factory.annotation.Autowired(required = false)
++    void setNotifier(CancelDelegatedNotifier notifier) {
++        this.notifier = notifier;
++    }
++
+@@ -137,0 +146 @@ public class DocApprovedSignerAdmin {
++        notifyDelegate(entity, chosen.username(), by, why);
+@@ -140,0 +150,11 @@ public class DocApprovedSignerAdmin {
++    /**
++     * Chuông "Được giao quyền Hủy" cho người mới (D2, R05 vòng 77): KHÔNG báo khi nhánh đã Kết thúc — kể cả BCKQ (vẫn đổi người ký
++     * được nhưng không chuông). Lỗi gửi không làm hỏng việc đổi.
++     */
++    private void notifyDelegate(DocHeader entity, String toUser, String by, String reason) {
++        if (notifier == null || guards.branchFinished(entity)) {
++            return;
++        }
++        notifier.notifyDelegated(entity, toUser, by, reason);
++    }
++
+diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java
+index 08339d820..140e84bf0 100644
+--- a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java
+@@ -311,0 +312,8 @@ public class DocHeaderGuards {
++    /**
++     * Nhánh của chứng từ đã Kết thúc (kể cả loại lập sau mốc Kết thúc như BCKQ, chiều xuất khi chưa bật khoá Hủy) — khác
++     * {@link #cancelLocked}: không xét trạng thái duyệt hay miễn khoá. Dùng để không báo "Được giao quyền Hủy" (T-308b, R05 vòng 77).
++     */
++    public boolean branchFinished(DocHeader entity) {
++        return branchCancelLock.finishedBranchDecision(entity).isPresent();
++    }
++
+diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdminEndBranchTest.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdminEndBranchTest.java
+new file mode 100644
+index 000000000..4ea7d6bdc
+--- /dev/null
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdminEndBranchTest.java
+@@ -0,0 +1,203 @@
++package vn.gov.gdsr.speccore.configengine.service.approval;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.assertj.core.api.Assertions.assertThatThrownBy;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.anyCollection;
++import static org.mockito.ArgumentMatchers.anyString;
++import static org.mockito.ArgumentMatchers.eq;
++import static org.mockito.ArgumentMatchers.isNull;
++import static org.mockito.Mockito.doReturn;
++import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.never;
++import static org.mockito.Mockito.spy;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++import vn.gov.gdsr.speccore.approval.resolve.SignerPlanService;
++import vn.gov.gdsr.speccore.businesscommon.service.support.CancelDelegation;
++import vn.gov.gdsr.speccore.configengine.constants.AppConstants;
++import vn.gov.gdsr.speccore.configengine.entity.DocHeader;
++import vn.gov.gdsr.speccore.configengine.repository.DocHeaderRepository;
++import vn.gov.gdsr.speccore.configengine.repository.DocSignatureRepository;
++import vn.gov.gdsr.speccore.configengine.service.DocTypeConfigService;
++import vn.gov.gdsr.speccore.configengine.service.DocTypePolicyService;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocBasisLinks;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocBranchCancelLock;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocBranchScope;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocBranchUserScope;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService;
++import vn.gov.gdsr.speccore.configengine.service.impl.DocHeaderGuards;
++import vn.gov.gdsr.speccore.core.helper.MessageHelper;
++import vn.gov.gdsr.speccore.messaging.core.MessagePublisher;
++import jakarta.validation.ValidationException;
++import java.util.List;
++import java.util.Map;
++import java.util.Optional;
++import java.util.Set;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.mockito.ArgumentCaptor;
++import org.springframework.beans.factory.ObjectProvider;
++
++/**
++ * T-308a [D2] (vòng 77 R05): Đổi người ký ở bản Đã duyệt theo cùng khóa với Hủy — nhánh đã Kết thúc thì ẩn / chặn, trừ Báo cáo kết quả.
++ * Dùng khóa thật ({@link DocHeaderGuards#cancelLocked} + {@link DocBranchCancelLock}), chỉ giả lập dữ liệu nhánh.
++ */
++class DocApprovedSignerAdminEndBranchTest {
++
++    private static final String OLD = "tp.cu";
++    private static final Set<Long> BRANCH = Set.of(10L);
++
++    private final DocExecutionStatusService status = mock(DocExecutionStatusService.class);
++    private final DocBasisLinks basisLinks = mock(DocBasisLinks.class);
++    private final DocBranchScope branchScope = mock(DocBranchScope.class);
++    private final DocHeaderRepository repo = mock(DocHeaderRepository.class);
++    private final DocBranchUserScope userScope = mock(DocBranchUserScope.class);
++    private final DocSignerAdminService signerAdmin = mock(DocSignerAdminService.class);
++    private final CancelDelegation delegation = mock(CancelDelegation.class);
++    private final MessageHelper messages = mock(MessageHelper.class);
++    private DocApprovedSignerAdmin service;
++
++    private final DocHeader decision = DocHeader.builder().docHeaderId(2L).docNo("QDNH-A").docTypeCode("QDNH")
++            .direction("IMPORT").status(1).build();
++
++    private final MessagePublisher publisher = mock(MessagePublisher.class);
++
++    @SuppressWarnings("unchecked")
++    @BeforeEach
++    void setUp() {
++        when(messages.getMessage(anyString())).thenAnswer(i -> i.getArgument(0));
++        when(messages.getMessage(anyString(), any(Object[].class))).thenAnswer(i -> i.getArgument(0));
++        DocBranchCancelLock lock = new DocBranchCancelLock(status, basisLinks, branchScope, repo, messages);
++        DocHeaderGuards guards = spy(new DocHeaderGuards(null, lock, null, null, null, null, mock(DocTypePolicyService.class)));
++        doReturn(OLD).when(guards).cancelUser(any());
++
++        when(status.appliesTo("QDNH")).thenReturn(true);
++        when(status.isFinishExempt("BCKQ")).thenReturn(true);
++        when(basisLinks.parentIds(7L)).thenReturn(List.of(2L));
++        when(repo.findActiveById(2L)).thenReturn(Optional.of(decision));
++        when(branchScope.branchesOf(any(DocHeader.class))).thenReturn(BRANCH);
++        when(userScope.canAdminister(anyCollection())).thenReturn(true);
++        when(delegation.standing(OLD, BRANCH)).thenReturn(CancelDelegation.Standing.LOCKED);
++
++        DocApprovalEngineAdapter adapter = mock(DocApprovalEngineAdapter.class);
++        when(adapter.notifyExtra(any(), any())).thenReturn(Map.of("docHeaderId", 7L, "docTypeCode", "PNK", "direction", "IMPORT"));
++        DocTypeConfigService docTypes = mock(DocTypeConfigService.class);
++        when(docTypes.displayName(anyString())).thenReturn("Phiếu nhập kho");
++        ObjectProvider<MessagePublisher> provider = mock(ObjectProvider.class);
++        when(provider.getIfAvailable()).thenReturn(publisher);
++        CancelDelegatedNotifier notifier = new CancelDelegatedNotifier(provider, mock(ObjectProvider.class), docTypes, adapter);
++        notifier.dispatcher = Runnable::run;   // gửi đồng bộ để kiểm
++
++        service = new DocApprovedSignerAdmin(repo, mock(DocSignatureRepository.class), guards, userScope, branchScope, signerAdmin,
++                adapter, mock(SignerPlanService.class), delegation, messages);
++        service.setNotifier(notifier);
++        when(delegation.operators(BRANCH)).thenReturn(List.of(new CancelDelegation.Person("tp.moi", "TP Mới")));
++    }
++
++    private static DocHeader approved(String docType) {
++        DocHeader d = new DocHeader();
++        d.setDocHeaderId(7L);
++        d.setDocTypeCode(docType);
++        d.setProcessKey("NHAP_X");
++        d.setDirection(AppConstants.Direction.IMPORT);
++        d.setApprovalStatus(AppConstants.ApprovalStatus.APPROVED);
++        return d;
++    }
++
++    private void branchFinished() {
++        when(status.finishMark(decision)).thenReturn(new DocExecutionStatusService.FinishMark(false, Set.of("10")));
++    }
++
++    private void branchRunning() {
++        when(status.finishMark(any())).thenReturn(new DocExecutionStatusService.FinishMark(false, Set.of()));
++    }
++
++    /** AC-1: chứng từ Đã duyệt (không phải BCKQ) của nhánh đã Kết thúc ⇒ không có cờ Đổi người ký. */
++    @Test
++    void ac1ChungTuDaDuyetNhanhKetThucKhongCoCoDoiNguoiKy() {
++        branchFinished();
++
++        assertThat(service.canChange(approved("PNK"))).isFalse();
++    }
++
++    /** AC-1: API đổi người ký / lấy danh sách chọn bị chặn, không ghi vết. */
++    @Test
++    void ac1ApiDoiNguoiKyBiChanKhiNhanhKetThuc() {
++        branchFinished();
++        DocHeader doc = approved("PNK");
++        when(repo.findActiveById(7L)).thenReturn(Optional.of(doc));
++        when(repo.findByIdForUpdate(7L)).thenReturn(Optional.of(doc));
++
++        assertThatThrownBy(() -> service.options(7L)).isInstanceOf(ValidationException.class)
++                .hasMessage(DocApprovedSignerAdmin.MSG + "notApproved");
++        assertThatThrownBy(() -> service.change(7L, "tp.moi", "lý do")).isInstanceOf(ValidationException.class)
++                .hasMessage(DocApprovedSignerAdmin.MSG + "notApproved");
++        verify(delegation, never()).record(any(), any(), any(), any(), any(), any(), any());
++    }
++
++    /** AC-1 (đối chứng): cùng chứng từ nhưng nhánh còn đang chạy ⇒ vẫn có cờ. */
++    @Test
++    void ac1NhanhConDangChayVanCoCo() {
++        branchRunning();
++
++        assertThat(service.canChange(approved("PNK"))).isTrue();
++    }
++
++    /** AC-2: BCKQ Đã duyệt của nhánh đã Kết thúc vẫn Đổi người ký được (loại lập sau Kết thúc, miễn khóa). */
++    @Test
++    void ac2BckqDaDuyetNhanhKetThucVanDoiDuocNguoiKy() {
++        branchFinished();
++
++        assertThat(service.canChange(approved("BCKQ"))).isTrue();
++    }
++
++    private static DocHeader withNo(DocHeader d) {
++        d.setDocNo("PNK/0001/2026");
++        return d;
++    }
++
++    /** T-322 AC-3: nhánh chưa Kết thúc ⇒ có chuông DOC_CANCEL_DELEGATED cho người mới, kèm tên loại, số, lý do, biến liên kết. */
++    @Test
++    @SuppressWarnings("unchecked")
++    void ac3NhanhChuaKetThucCoChuongChoNguoiMoi() {
++        branchRunning();
++        when(repo.findByIdForUpdate(7L)).thenReturn(Optional.of(withNo(approved("PNK"))));
++
++        service.change(7L, "tp.moi", "Người cũ nghỉ việc");
++
++        ArgumentCaptor<Object> payload = ArgumentCaptor.forClass(Object.class);
++        verify(publisher).publishToKafka(eq(CancelDelegatedNotifier.DEFAULT_KAFKA_TOPIC), eq("DOC_HEADER:7"), payload.capture(), isNull());
++        Map<String, Object> request = (Map<String, Object>) payload.getValue();
++        assertThat(request).containsEntry("eventCode", "DOC_CANCEL_DELEGATED");
++        assertThat((List<String>) request.get("recipients")).containsExactly("tp.moi");
++        assertThat((Map<String, Object>) request.get("variables"))
++                .containsEntry("code", "PNK/0001/2026").containsEntry("name", "Phiếu nhập kho")
++                .containsEntry("reason", "Người cũ nghỉ việc").containsEntry("docHeaderId", "7");
++    }
++
++    /** T-322 AC-3 (R05): BCKQ nhánh đã Kết thúc đổi người ký được (AC-2) nhưng KHÔNG sinh chuông. */
++    @Test
++    void ac3BckqNhanhKetThucDoiDuocNhungKhongChuong() {
++        branchFinished();
++        when(repo.findByIdForUpdate(7L)).thenReturn(Optional.of(withNo(approved("BCKQ"))));
++
++        service.change(7L, "tp.moi", "Người cũ nghỉ việc");
++
++        verify(delegation).record(any(), any(), any(), eq("tp.moi"), any(), any(), any());
++        verify(publisher, never()).publishToKafka(anyString(), anyString(), any(), any());
++    }
++
++    /** T-322 AC-3: bị chặn (nhánh Kết thúc, không phải BCKQ) ⇒ không ghi vết, không chuông. */
++    @Test
++    void ac3BiChanThiKhongChuong() {
++        branchFinished();
++        when(repo.findByIdForUpdate(7L)).thenReturn(Optional.of(withNo(approved("PNK"))));
++
++        assertThatThrownBy(() -> service.change(7L, "tp.moi", "lý do")).isInstanceOf(ValidationException.class);
++
++        verify(delegation, never()).record(any(), any(), any(), any(), any(), any(), any());
++        verify(publisher, never()).publishToKafka(anyString(), anyString(), any(), any());
++    }
++}
+diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java
+index c681aad7f..71c2634dc 100644
+--- a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java
+@@ -81,0 +82,30 @@ class DocBranchCancelLockTest {
++    /** T-308a AC-1: chứng từ thường Đã duyệt của nhánh đã Kết thúc ⇒ khóa (Hủy / Đổi người ký ở bản Đã duyệt). */
++    @Test
++    void ac1_chungTuThuongNhanhKetThucBiKhoa() {
++        when(status.finishMark(decision)).thenReturn(new DocExecutionStatusService.FinishMark(false, Set.of("10")));
++
++        assertThat(lock.locked(receipt)).isTrue();
++    }
++
++    /** T-308a AC-2: BCKQ (loại lập sau Kết thúc) của nhánh đã Kết thúc ⇒ không khóa. */
++    @Test
++    void ac2_bckqNhanhKetThucKhongBiKhoa() {
++        when(status.finishMark(decision)).thenReturn(new DocExecutionStatusService.FinishMark(false, Set.of("10")));
++        when(status.isFinishExempt("BCKQ")).thenReturn(true);
++        receipt.setDocTypeCode("BCKQ");
++
++        assertThat(lock.locked(receipt)).isFalse();
++    }
++
++    /** T-308a AC-2 (ngoại lệ): BCKQ của lần Kết thúc trước (previousRound) ⇒ khóa. */
++    @Test
++    void ac2_bckqLanKetThucTruocBiKhoa() {
++        DocFinishRound round = mock(DocFinishRound.class);
++        lock.setFinishRound(round);
++        when(status.isFinishExempt("BCKQ")).thenReturn(true);
++        receipt.setDocTypeCode("BCKQ");
++        when(round.previousRoundOpening(receipt)).thenReturn(Optional.of(decision));
++
++        assertThat(lock.locked(receipt)).isTrue();
++    }
++

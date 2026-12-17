@@ -1,0 +1,129 @@
+{
+  "ca": "ac1-bbgn-khac",
+  "mode": "dry",
+  "at": "2026-12-15T05:23:17.958Z",
+  "docHeaderId": 38133,
+  "pinAsked": false,
+  "writes": [],
+  "blocked": [],
+  "steps": [
+    {
+      "label": "mo-chung-tu",
+      "file": "ui-ac1-bbgn-khac-d-00-mo-chung-tu.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": []
+    },
+    {
+      "label": "sau-bam-gui-duyet",
+      "file": "ui-ac1-bbgn-khac-d-01-sau-bam-gui-duyet.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Hình thức trình ký Hình thức trình ký * Trình duyệt trong hệ thống Trình duyệt bên ngoài Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-02-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Hình thức trình ký Hình thức trình ký * Trình duyệt trong hệ thống Trình duyệt bên ngoài Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-0",
+      "file": "ui-ac1-bbgn-khac-d-03-sau-bam-0.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-04-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-1",
+      "file": "ui-ac1-bbgn-khac-d-05-sau-bam-1.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-06-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-2",
+      "file": "ui-ac1-bbgn-khac-d-07-sau-bam-2.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-08-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-3",
+      "file": "ui-ac1-bbgn-khac-d-09-sau-bam-3.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-10-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-4",
+      "file": "ui-ac1-bbgn-khac-d-11-sau-bam-4.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "dry-dung-truoc-nut-Xác_nhận",
+      "file": "ui-ac1-bbgn-khac-d-12-dry-dung-truoc-nut-Xác_nhận.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-5",
+      "file": "ui-ac1-bbgn-khac-d-13-sau-bam-5.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "ket-thuc",
+      "file": "ui-ac1-bbgn-khac-d-14-ket-thuc.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38133?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_KHAC",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Chọn người ký Chưa tìm được người ký theo vai — cần chọn Người ký vắng — ủy quyền cho người khác Bước ký \"BÊN BÀN GIAO\" chưa có người giữ vai — không gửi duyệt được. Hủy Xác nhận"
+      ]
+    }
+  ]
+}

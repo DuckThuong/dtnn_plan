@@ -1,0 +1,129 @@
+{
+  "step": "s10-chan2-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T06:51:49.187Z",
+      "st": "btn:Thêm mới Bảng kê phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:51:52.203Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:51:52.383Z",
+      "st": "shot:form",
+      "r": "02-form.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:51:56.457Z",
+      "st": "btn:^\\s*Lưu\\s*$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [
+        "Lưu chứng từ thành công."
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:52:02.472Z",
+      "st": "wait:6000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:52:02.619Z",
+      "st": "shot:sau-luu",
+      "r": "03-sau-luu.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:52:02.766Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "16",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số bảng kê",
+        "Số QĐ tham chiếu",
+        "Số hợp đồng",
+        "Ngày hợp đồng",
+        "Nhà cung cấp",
+        "Đơn vị/Điểm kho",
+        "Tên hàng",
+        "Ngày lập",
+        "Từ ngày",
+        "Đến hết ngày"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:52:02.770Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ điều chuyển giữa các Chi cục\n(390/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\nĐang thực hiện\n1\nLệnh nhập kho\n2\nThông báo giao hàng\nĐã gửi\n3\nPhiếu nhập kho\n4\nNhập hàng vào kho\nHoàn thành\n5\nKNCL sau khi nhập kho\n6\nBB giao nhận\n7\nBB đối chiếu\n8\nBB xác nhận KL CVHT\n9\nBảng kê phiếu nhập kho\n9.1\nBảng kê phiếu nhập kho\n(BKPN/0003/2026/CC-KV3)\nTừ chối\n9.2\nBảng kê phiếu nhập kho\n(BKPN/0004/2026/CC-KV3)\nDự thảo\n10\nKết thúc nhập hàng\n11\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T06:51:52.428Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"BKPN\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_DCNB\",\"attrs\":{\"TOTAL_QTY\":\"5000\",\"TOTAL_AMOUNT\":\"75000000000\",\"TOTAL_UOM\":\"2\",\"DOC_NO\":\"\",\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"CONTRACT_SIGN_DATE\":\"2026-12-11\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"ORG_UNIT_ID\":\"12\",\"WAREHOUSE_ID\":\"90056\",\"GOODS_ID\":\"28\",\"DOC_DATE\":\"2026-12-14\",\"START_DATE\":\"2026-12-11\",\"END_DATE\":\"2026-12-11\"},\"gridAttrs\":{\"VOUCHERS\":[{\"IMPORT_VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UOM\":\"2\",\"ACTUAL_QTY\":\"2500\",\"UNIT_PRICE\":\"15000000\",\"AMOUNT\":\"37500000000\"},{\"IMPORT_VOUCHER_NO\":\"PNK/0014/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UOM\":\"2\",\"ACTUAL_QTY\":\"2500\",\"UNIT_PRICE\":\"15000000\",\"AMOUNT\":\"37500000000\"}]},\"treeBranchKey\":\"37570:90055\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T06:51:53.582Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38022,\"direction\":\"IMPORT\",\"docNo\":\"BKPN/0004/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":90056,\"method\":\"NHAP_DCNB\",\"contractSignDate\":\"2026-12-11\",\"startDate\":\"2026-12-11\",\"endDate\":\"2026-12-11\",\"approvalStatus\":\"DuThao\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"BKPN\",\"processKey\":\"NHAP_VT_DCNB\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T13:52:25.518019547+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43839,\"docHeaderId\":38022,\"linkDocHeaderId\":37675,\"linkDocNo\":\"15/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T13:52:25.607359863+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"START_DATE\":\"2026-12-11\",\"END_DATE\":\"2026-12-11\",\"TOTAL_UOM\":\"2\",\"TOTAL_QTY\":\"5000\",\"TOTAL_AMOUNT\":\"75000000000\",\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"GOODS_ID\":\"28\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"BKPN/0004/2026/CC-KV3\",\"CONTRACT_SIGN_DATE\":\"2026-12-11\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"ORG_UNIT_ID\":\"12\",\"WAREHOUSE_ID\":\"90056\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"VOUCHERS\":[{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"},{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0014/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"60da7356-bb08-417c-99b3-7bc2e56ebabd\",\"timestamp\":\"2026-12-14T13:52:25.981003172+07:00\",\"duration\":1071,\"path\":\"/api/business-minutes/create\"}}"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:17.242Z" hostname="ES-THUONGTD6" time="1.379">
+  <properties/>
+  <testcase name="storehouseWithAValidReportLocksAddingThatReportOnItsRowOnly()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.24"/>
+  <testcase name="branchesOfTheAllocationCarryTheirBranchKey()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.022"/>
+  <testcase name="selfRootedDecisionOfAnOpeningKindStaysTheOpeningDocument()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.009"/>
+  <testcase name="chiCucUserDoesNotSeeOtherBranchesAndDepartmentUserIsViewOnly()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.102"/>
+  <testcase name="stocktakeReportsAreDecidedPerStorehouse()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.02"/>
+  <testcase name="replacingOpeningDocUnderTheNewCucDecisionJoinsTheOldBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.031"/>
+  <testcase name="stocktakeDocsCarryTheirStorehouseSoReportsAttachToTheirRow()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.032"/>
+  <testcase name="branchWithDifferenceStillShowsNoDifferenceReportForCleanStorehouse()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.194"/>
+  <testcase name="zeroQuotaBranchLocksTheConfiguredDocTypesOfThatBranchOnly()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.151"/>
+  <testcase name="draftReportAlsoLocksAddingAndCancellingMinutes()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.061"/>
+  <testcase name="khoDiThayDungBangKeCanHangCuaNhanhChiCucNhan()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.061"/>
+  <testcase name="userScopeRulesOffKeepEveryBranchEditable()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.011"/>
+  <testcase name="documentNodeCarriesItsStoredBranchKey()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.011"/>
+  <testcase name="ownBranchOperatorKeepsFullAccess()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.011"/>
+  <testcase name="decisionWithBranchGridInsideASelfBranchOpensTheExistingTree()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.08"/>
+  <testcase name="minutesAreLockedOnceTheBranchHasAPendingOrApprovedReport()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.088"/>
+  <testcase name="chiCucWithoutItsOwnDecisionShowsAWaitingBranchWhenEnabled()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.058"/>
+  <testcase name="selfRootedTransferOpensTheBranchWithTheConfiguredOpeningKind()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.053"/>
+  <testcase name="zeroQuotaRuleOffLeavesTheTreeUntouched()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.051"/>
+  <testcase name="reportsAreLockedWithAReasonWhileAMinuteIsNotApproved()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchRulesTest" time="0.063"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

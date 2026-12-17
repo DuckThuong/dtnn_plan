@@ -1,0 +1,34 @@
+[
+  {
+    "title": "truoc",
+    "hoTen": "song-xuan-test-g1-261029",
+    "chucVu": "Chi cục trưởng",
+    "expect": null,
+    "ok": null,
+    "file": "14093-01-truoc.png"
+  },
+  {
+    "title": "chon-pho-cct",
+    "hoTen": "T123 Duyệt",
+    "chucVu": "Phó Chi cục trưởng",
+    "expect": "Phó Chi cục trưởng",
+    "ok": true,
+    "file": "14093-02-chon-pho-cct.png"
+  },
+  {
+    "title": "chon-lai-cct",
+    "hoTen": "T175 Chi cục trưởng",
+    "chucVu": "Chi cục trưởng",
+    "expect": "Chi cục trưởng",
+    "ok": true,
+    "file": "14093-03-chon-lai-cct.png"
+  },
+  {
+    "title": "chon-lai-pho-cct",
+    "hoTen": "T123 Duyệt",
+    "chucVu": "Phó Chi cục trưởng",
+    "expect": "Phó Chi cục trưởng",
+    "ok": true,
+    "file": "14093-04-chon-lai-pho-cct.png"
+  }
+]

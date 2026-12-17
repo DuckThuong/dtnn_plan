@@ -1,0 +1,5 @@
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/repository/DocAttrRepository.java
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/repository/DocStocktakeHold.java
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java

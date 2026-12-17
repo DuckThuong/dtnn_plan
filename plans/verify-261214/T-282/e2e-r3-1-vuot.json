@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:48:17.159Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "POST",
+  "url": "http://localhost:8114/api/business-minutes/create",
+  "status": 500,
+  "body": "{\"title\":\"Error occurred\",\"status\":500,\"detail\":\"Hệ thống gặp lỗi khi xử lý yêu cầu. Vui lòng thử lại hoặc liên hệ quản trị.\",\"code\":\"INTERNAL_ERROR\",\"traceId\":\"1f050a80-4c84-4f03-afda-120fe178bcaf\"}"
+}

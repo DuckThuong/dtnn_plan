@@ -1,0 +1,3 @@
+﻿VIEW c1-trong-cc-luu 36350 [["Số QĐ điều chuyển / giao NV nhập hàng","1525/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","02/12/2026"],["Số bảng kê","BKCH/0773/2026/CC-HN"]]
+VIEW c2-giua-cc-luu 23300 [["Số QĐ điều chuyển / giao NV nhập hàng","952/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","20/11/2026"],["Số bảng kê","BKCH/0616/2026/CC-HN/QLHDT"]]
+BLOCKED []

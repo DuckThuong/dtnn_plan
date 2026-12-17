@@ -1,0 +1,107 @@
+[
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37537",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37537/signer-admin/approved/options",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/bpm/read/flow-definition/NHAP_LTM_DCNB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/render?code=BBDC&id=37537",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37342/decision-tree",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37537?includeDocument=false",
+    "status": 200
+  }
+]

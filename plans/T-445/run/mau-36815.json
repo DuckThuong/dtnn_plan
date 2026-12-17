@@ -1,0 +1,74 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 36815,
+ "direction": "IMPORT",
+ "docNo": "LNK/3070/2026/CC-HN",
+ "planYear": 2026,
+ "warehouseId": 16,
+ "method": "NHAP_KHAC",
+ "contractSignDate": "2026-11-22",
+ "deadlineDate": "2026-12-31",
+ "approvalStatus": "DuThao",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": false,
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "LNK",
+ "processKey": "NHAP_LTM_KHAC",
+ "createdBy": "admin_dtnn",
+ "createdAt": "2026-12-03T10:36:45+07:00",
+ "status": 1,
+ "signatures": [],
+ "crossRefs": [
+  {
+   "crossRefId": 42572,
+   "docHeaderId": 36815,
+   "linkDocHeaderId": 36104,
+   "linkDocNo": "1526/QĐ-CC-HN",
+   "linkType": "DECISION",
+   "seqNo": 1,
+   "createdAt": "2026-12-03T10:36:45+07:00",
+   "createdBy": "admin_dtnn"
+  }
+ ],
+ "attrs": {
+  "DECISION_NO": "1526/QĐ-CC-HN",
+  "GOODS_ITEM_COUNT_TEXT": "1",
+  "TOTAL_QTY": "2000",
+  "TOTAL_AMOUNT": "50000000",
+  "DECISION_SIGN_DATE": "2026-12-02",
+  "CONTRACT_NO": "QA1201-NHAP-QL1-KH-R2-01/HĐMB",
+  "CONTRACT_SIGN_DATE": "2026-11-22",
+  "PAYMENT_METHOD": "Chuyển khoản",
+  "SUPPLIER_NAME": "Công ty CP Lương thực Kinh Bắc",
+  "SUPPLIER_ADDRESS": "Số 10 Hoàng Văn Thụ, Phường Ngô Quyền, tỉnh Bắc Giang",
+  "BASIS_CONTENT": "Can cu test lenh nhap kho 215",
+  "STOREHOUSE_ID": "16",
+  "NH_DECISION_SITE_KEY": "1526/QĐ-CC-HN#16",
+  "NH_TRANSFER_SITE_KEY": "1526/QĐ-CC-HN#9",
+  "DEADLINE_DATE": "2026-12-31",
+  "GOODS_CATEGORY_CODE": "LT",
+  "DOC_NO": "LNK/3070/2026/CC-HN",
+  "DOC_DATE": "2026-12-03",
+  "WAREHOUSE_ID": "16"
+ },
+ "gridAttrs": {
+  "GOODS": [
+   {
+    "AMOUNT": "50000000",
+    "CONTRACT_QTY": "2000",
+    "DOC_QTY": "2000",
+    "GOODS_ID": "1503",
+    "GOODS_NAME": "Gạo Tẻ - Hạt ngắn1.1 - Đông Xuân - 2026 - xuất xứ trong nước",
+    "UNIT_PRICE": "25000",
+    "UOM": "1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+﻿diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java
+index ce8ce67c2..d1d0a21e5 100644
+--- a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java
+@@ -31,0 +32,7 @@ public class DocumentManagementFilterRequest {
++    /**
++     * Loại văn bản = giá trị lưu ở {@code DOC_ATTR.DECISION_KIND} (vd "Quyết định nhập kho"). Văn bản xuất không có thuộc tính
++     * này nên không khớp khi lọc (BA chốt vòng 76 R12).
++     */
++    private String loaiVanBan;
++    /** ChuaThucHien | DangThucHien | HoanThanh — đúng giá trị cột Trạng thái thực hiện của danh sách (BA chốt vòng 76 R12). */
++    private String trangThaiThucHien;
+diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java
+index 55ff54b24..fcda32438 100644
+--- a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java
+@@ -248,0 +249,5 @@ public class DocumentManagementServiceImpl implements DocumentManagementService
++        Specification<DocHeader> base = baseSpecification(f, scope);
++        return withExecutionStatus(base, f.getTrangThaiThucHien());
++    }
++
++    private Specification<DocHeader> baseSpecification(DocumentManagementFilterRequest f, Specification<DocHeader> scope) {
+@@ -250,0 +256 @@ public class DocumentManagementServiceImpl implements DocumentManagementService
++                .and(DocumentManagementSpecification.attrEquals(ATTR_DECISION_KIND, f.getLoaiVanBan()))
+@@ -261,0 +268,32 @@ public class DocumentManagementServiceImpl implements DocumentManagementService
++    /**
++     * Lọc theo Trạng thái thực hiện — giá trị này được TÍNH (cây tiến trình), không lưu cột nên không lọc được ở SQL. Lấy tập
++     * ứng viên đã qua phạm vi phân quyền dữ liệu + mọi bộ lọc khác ({@code base}, truy vấn đọc vẫn chịu rule §16b), tính trạng
++     * thái theo lô đúng như cột hiển thị ({@code DocumentManagementMapper}), rồi giữ các id khớp. Kết quả luôn AND với
++     * {@code base} nên không thể rộng hơn quyền của người dùng.
++     */
++    private Specification<DocHeader> withExecutionStatus(Specification<DocHeader> base, String wanted) {
++        if (wanted == null || wanted.isBlank()) {
++            return base;
++        }
++        String status = wanted.trim();
++        if (!Set.of(AppConstants.ExecutionStatus.NOT_STARTED, AppConstants.ExecutionStatus.IN_PROGRESS,
++                AppConstants.ExecutionStatus.COMPLETED).contains(status)) {
++            throw new ValidationException(messageHelper.getMessage("businessMinutes.search.execution.invalid"));
++        }
++        // Đang / Hoàn thành chỉ có ở văn bản tính được trạng thái; Chưa thực hiện còn gồm văn bản nhập chưa ban hành
++        Specification<DocHeader> candidatesSpec = AppConstants.ExecutionStatus.NOT_STARTED.equals(status)
++                ? base : base.and(DocumentManagementSpecification.executionTracked(UNISSUED_STATUSES));
++        List<DocHeader> candidates = headerRepository.findAll(candidatesSpec);
++        Map<Long, String> computed = executionStatus.statusesOf(
++                candidates.stream().filter(DocumentManagementServiceImpl::needsExecutionStatus).toList());
++        List<Long> ids = candidates.stream()
++                .filter(h -> status.equals(displayedExecutionStatus(h, computed.get(h.getDocHeaderId()))))
++                .map(DocHeader::getDocHeaderId).toList();
++        return base.and(DocumentManagementSpecification.idIn(ids));
++    }
++
++    /** Trạng thái thực hiện hiển thị ở cột — cùng luật với {@code DocumentManagementMapper#toDto}. */
++    private static String displayedExecutionStatus(DocHeader h, String computed) {
++        return !needsExecutionStatus(h) || computed == null ? AppConstants.ExecutionStatus.NOT_STARTED : computed;
++    }
++
+diff --git a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java
+index 9c6457d5d..f68711618 100644
+--- a/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java
++++ b/config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java
+@@ -96,0 +97,18 @@ public final class DocumentManagementSpecification {
++    /** Chỉ các bản ghi có id trong danh sách; danh sách rỗng = không khớp dòng nào. Chia lô 900 phần tử (giới hạn IN của Oracle). */
++    public static Specification<DocHeader> idIn(Collection<Long> ids) {
++        return (root, query, cb) -> ids == null || ids.isEmpty()
++                ? cb.disjunction()
++                : valuesIn(cb, root.get(DOC_HEADER_ID), ids);
++    }
++
++    /**
++     * Bản ghi có Trạng thái thực hiện tính được: văn bản xuất, hoặc văn bản nhập đã ban hành. Văn bản nhập chưa ban hành
++     * ({@code unissuedStatuses}) luôn là Chưa thực hiện, không cần dựng cây để biết.
++     */
++    public static Specification<DocHeader> executionTracked(Collection<String> unissuedStatuses) {
++        return (root, query, cb) -> cb.or(
++                cb.equal(root.get(DOC_TYPE_CODE), DocumentManagementConstants.DOC_TYPE_XUAT),
++                cb.isNull(root.get("approvalStatus")),
++                cb.not(root.get("approvalStatus").in(unissuedStatuses)));
++    }
++
+diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java
+index da668c4c6..39c4700e1 100644
+--- a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java
+@@ -215,0 +216,52 @@ class DocumentManagementServiceImplTest {
++    @Test
++    @DisplayName("lọc Trạng thái thực hiện: tính trạng thái ứng viên theo lô, chỉ tính văn bản nhập đã ban hành + văn bản xuất, rồi lọc theo id khớp")
++    void filtersByExecutionStatus() {
++        DocHeader running = header(1, "QDNH", "IMPORT", "DaDuyet");
++        DocHeader idle = header(2, "QDNH", "IMPORT", "DaDuyet");
++        DocHeader draft = header(3, "QDNH", "IMPORT", "DuThao");
++        when(headerRepository.findAll(any(Specification.class))).thenReturn(List.of(running, idle, draft));
++        when(headerRepository.findAll(any(Specification.class), any(Pageable.class)))
++                .thenReturn(new PageImpl<>(List.of(), PageRequest.of(0, 10), 0));
++        when(executionStatus.statusesOf(anyCollection())).thenReturn(Map.of(1L, "DangThucHien", 2L, "ChuaThucHien"));
++
++        SearchRequest<DocumentManagementFilterRequest> request = request(1, 10);
++        request.getFilter().setTrangThaiThucHien("ChuaThucHien");
++        service.search(request);
++
++        ArgumentCaptor<java.util.Collection<DocHeader>> tracked = ArgumentCaptor.forClass(java.util.Collection.class);
++        // Lần 1: lọc ứng viên (bản nháp không tính); lần 2: dựng dòng của trang kết quả (rỗng)
++        verify(executionStatus, times(2)).statusesOf(tracked.capture());
++        assertThat(tracked.getAllValues().get(0)).containsExactly(running, idle);
++        verify(headerRepository).findAll(any(Specification.class), any(Pageable.class));
++    }
++
++    @Test
++    @DisplayName("lọc Trạng thái thực hiện bằng giá trị lạ bị từ chối; để trống thì không dựng danh sách ứng viên")
++    void executionStatusFilterValidation() {
++        when(headerRepository.findAll(any(Specification.class), any(Pageable.class)))
++                .thenReturn(new PageImpl<>(List.of(), PageRequest.of(0, 10), 0));
++        SearchRequest<DocumentManagementFilterRequest> bad = request(1, 10);
++        bad.getFilter().setTrangThaiThucHien("XYZ");
++        assertThatThrownBy(() -> service.search(bad)).isInstanceOf(jakarta.validation.ValidationException.class)
++                .hasMessage("businessMinutes.search.execution.invalid");
++
++        service.search(request(1, 10));
++        verify(headerRepository, never()).findAll(any(Specification.class));
++    }
++
++    @Test
++    @DisplayName("lọc Loại văn bản + Trạng thái thực hiện chạy được với 'Xuất danh sách' (searchAll dùng cùng bộ lọc)")
++    void searchAllAppliesNewFilters() {
++        DocHeader xuat = header(5, "QDXH", "EXPORT", "DaDuyet");
++        when(headerRepository.count(any(Specification.class))).thenReturn(0L);
++        when(headerRepository.findAll(any(Specification.class))).thenReturn(List.of(xuat));
++        when(executionStatus.statusesOf(anyCollection())).thenReturn(Map.of(5L, "HoanThanh"));
++        when(headerRepository.findBy(any(Specification.class), any())).thenReturn(List.of());
++
++        DocumentManagementFilterRequest filter = new DocumentManagementFilterRequest();
++        filter.setLoaiVanBan("Quyết định nhập kho");
++        filter.setTrangThaiThucHien("HoanThanh");
++        assertThat(service.searchAll(filter)).isEmpty();
++        verify(headerRepository).findAll(any(Specification.class));
++    }
++
+diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java
+index 3a7497e94..3db3576c8 100644
+--- a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java
+@@ -160,0 +161,22 @@ class DocumentManagementSpecificationIT {
++    @Test
++    @DisplayName("lọc Loại văn bản (DECISION_KIND) khớp đúng giá trị; trống không lọc; văn bản xuất không có thuộc tính nên không khớp")
++    void loaiVanBan() {
++        attr(1, "DECISION_KIND", "Quyết định nhập kho");
++        attr(2, "DECISION_KIND", "Tờ trình nhập hàng");
++        assertThat(ids(base().and(DocumentManagementSpecification.attrEquals("DECISION_KIND", "Quyết định nhập kho"))))
++                .containsExactly(1L);
++        assertThat(ids(base().and(DocumentManagementSpecification.attrEquals("DECISION_KIND", "Tờ trình nhập hàng"))))
++                .containsExactly(2L);
++        assertThat(ids(base().and(DocumentManagementSpecification.attrEquals("DECISION_KIND", " ")))).hasSize(3);
++    }
++
++    @Test
++    @DisplayName("lọc theo danh sách id (Trạng thái thực hiện tính ở service) và nhóm văn bản có trạng thái thực hiện tính được")
++    void idInAndExecutionTracked() {
++        assertThat(ids(base().and(DocumentManagementSpecification.idIn(List.of(1L, 3L, 99L))))).containsExactlyInAnyOrder(1L, 3L);
++        assertThat(ids(base().and(DocumentManagementSpecification.idIn(List.of())))).isEmpty();
++        // 1 = nhập Đã duyệt (tính được), 2 = nhập Dự thảo (luôn Chưa thực hiện), 3 = xuất (tính được dù Chờ duyệt)
++        assertThat(ids(base().and(DocumentManagementSpecification.executionTracked(
++                List.of("DuThao", "ChoDuyet", "TuChoi", "DaHuy"))))).containsExactlyInAnyOrder(1L, 3L);
++    }
++

@@ -1,0 +1,10 @@
+{
+  "http": 400,
+  "data": {
+    "title": "Validation failed",
+    "status": 400,
+    "detail": "The person allowed to cancel (linhdt101) is still active and can still view the warehouse of this document, so they cannot be replaced",
+    "code": "BUSINESS_VALIDATION_FAILED",
+    "traceId": "0a4d9d04-e01e-4e52-ac73-b0011dcbb59b"
+  }
+}

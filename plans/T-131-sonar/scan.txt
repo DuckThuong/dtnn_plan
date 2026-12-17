@@ -1,0 +1,2 @@
+﻿files 5 findings 53
+{"java:S1192":25,"java:S112":28}

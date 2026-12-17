@@ -1,0 +1,28 @@
+﻿CREATE 200 {"data":{"overdue":false,"superseded":false,"docHeaderId":38290,"direction":"IMPORT","docNo":"403/QĐ-CDTNN","planYear":2026,"method":"NHAP_KHAC","abstractText":"E2E T-439 go Word","approvalStatus":"DuThao","executionStatus":"ChuaThucHien","readOnlyRecord":false,"cancelLocked":false,"cloneLocked":fal
+ID TỰ TẠO 38290
+
+# 1. Bản dựng theo mẫu
+  API GET 200 /config-engine/api/business-minutes/38290/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38290/render?attachment=false&view=true&hideUnissuedDocNo=true
+1-mau PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+  API GET 200 /config-engine/api/business-minutes/38290/draft-word?hideUnissuedDocNo=true
+1-mau TẢI 403-QĐ-CDTNN.docx 47575 byte sha 1a1495cc4bc7 có dấu = False
+Tệp sẽ tải lên sha 021db2eb58d2 có dấu = True
+
+# 2. Tải lên
+  API POST 400 /config-engine/api/business-minutes/38290/draft-word
+2-sau-tai-len KHÔNG bắt được PDF
+  API GET 200 /config-engine/api/business-minutes/38290/draft-word?hideUnissuedDocNo=true
+2-sau-tai-len TẢI 403-QĐ-CDTNN.docx 47575 byte sha b47187277d78 có dấu = False
+
+# 2b. Mở lại trang
+  API GET 200 /config-engine/api/business-minutes/38290/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38290/render?attachment=false&view=true&hideUnissuedDocNo=true
+2b-mo-lai PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+
+# 3. Gỡ
+LỖI locator.click: Timeout 30000ms exceeded. Call log: [2m  - waiting for locator('.doc-print-dialog').last().getByTestId('preview-remove-word')[22m
+TOAST []
+
+XOÁ 38290 200 {"message":"Xóa biên bản thành công","meta":{"traceId":"36bc069b-4d15-4b1d-b408-343539011165","timestamp":"2026-12-17T15:40:46.1159863+07:00","duration":1017,"path":"/api/business-minutes/delete/38290
+BLOCKED []

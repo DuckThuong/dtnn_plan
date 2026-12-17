@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeOrderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:13.616Z" hostname="ES-THUONGTD6" time="1.798">
+  <properties/>
+  <testcase name="listOrderUsesTreeOnlyWhenPolicyFlagged()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeOrderTest" time="0.954"/>
+  <testcase name="orderByPathFromRootThenNewestId()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeOrderTest" time="0.843"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

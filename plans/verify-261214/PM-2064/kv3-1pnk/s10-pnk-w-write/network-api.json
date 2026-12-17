@@ -1,0 +1,237 @@
+[
+  {
+    "at": "2026-12-14T06:26:39.641Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:39.790Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:39.790Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:39.960Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.132Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.140Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.154Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.175Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.181Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.231Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.245Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.280Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.314Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.330Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.485Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.488Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38008/decision-tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.592Z",
+    "method": "GET",
+    "url": "/category/api/bpm/read/flow-definition/NHAP_VT_KHAC",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:41.594Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=QDNH&id=38008",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:42.102Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:42.138Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:42.375Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:48.560Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=PNK&method=NHAP_KHAC&direction=IMPORT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.159Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=UNIT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.634Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.698Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.814Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.865Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:49.901Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:26:51.132Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:01.150Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:06.482Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:06.572Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:06.627Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:11.144Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:15.398Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/create",
+    "status": 200,
+    "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38016,\"direction\":\"IMPORT\",\"docNo\":\"PNK/0016/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":92272,\"method\":\"NHAP_KHAC\",\"contractSignDate\":\"2026-12-14\",\"approvalStatus\":\"DuThao\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"PNK\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T13:27:47.229411101+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43832,\"docHeaderId\":38016,\"linkDocHeaderId\":38009,\"linkDocNo\":\"23/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T13:27:47.375412266+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"NH_SUM_GOODS_ACTUAL_QTY\":\"10\",\"NH_SUM_GOODS_DOC_QTY\":\"10\",\"NH_SUM_GOODS_AMOUNT\":\"0\",\"PLAN_YEAR\":\"2026\",\"DECISION_NO\":\"23/QĐ-CC-KV3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"CONTRACT_NO\":\"E2E-261214-396/HĐMB\",\"CONTRACT_SIGN_DATE\":\"2026-12-14\",\"RECEIVE_DATE\":\"2026-12-14\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"WH_USED_AREA\":\"100\",\"HANDOVER_TIME\":\"2026-12-14T00:00\",\"STOREHOUSE_ID\":\"91889\",\"COMPARTMENT_ID\":\"91890\",\"LOT_ID\":\"92272\",\"NH_SELECTED_LOCATION\":\"92272\",\"ORDER_DEADLINE_DATE\":\"2026-12-31\",\"NH_CONTRACT_SITE_KEY\":\"E2E-261214-396/HĐMB#90056\",\"NH_TRANSFER_SITE_KEY\":\"23/QĐ-CC-KV3#90056\",\"GOODS_CATEGORY_CODE\":\"VT\",\"ORG_UNIT_ID\":\"12\",\"WAREHOUSE_ID\":\"92272\"},\"gridAttrs\":{\"GOODS\":[{\"ACTUAL_QTY\":\"10\",\"AMOUNT\":\"0\",\"DOC_QTY\":\"10\",\"GOODS_CODE\":\"MRXCAHKD30kVA_1\",\"GOODS_ID\":\"28\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"UNIT_PRICE\":\"0\",\"UOM\":\"2\",\"WAREHOUSE_ID\":\"92272\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"2e55e919-f67b-4d84-aa90-f6ab451bcd57\",\"timestamp\":\"2026-12-14T13:27:47.78740306+07:00\",\"duration\":1582,\"path\":\"/api/business-minutes/create\"}}"
+  },
+  {
+    "at": "2026-12-14T06:27:16.239Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=PNK&id=38016",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:16.524Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38008/decision-tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:16.827Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:27:21.151Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

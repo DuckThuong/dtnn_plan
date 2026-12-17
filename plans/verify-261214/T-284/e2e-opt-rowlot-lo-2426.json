@@ -1,0 +1,26 @@
+{
+  "ca": "opt-rowlot-lo-2426",
+  "at": "2026-12-15T03:40:43.158Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998&p.COMPARTMENT_ID=999&p.LOT_ID=2426"
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": [
+        {
+          "value": "2426",
+          "label": "Ngăn test Kho Phúc Lý / Lôi 02 phúc lý"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "c125f16b-e1ae-4c8f-8fea-39abe7aa87e4",
+        "timestamp": "2026-12-15T10:40:43.1551148+07:00",
+        "duration": 40,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998&p.COMPARTMENT_ID=999&p.LOT_ID=2426"
+      }
+    }
+  }
+}

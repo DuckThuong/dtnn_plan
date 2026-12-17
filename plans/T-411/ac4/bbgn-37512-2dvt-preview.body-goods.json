@@ -1,0 +1,21 @@
+[
+  {
+    "ACTUAL_QTY": "5000",
+    "AMOUNT": "47500000",
+    "GOODS_ID": "1515",
+    "IMPORT_VOUCHER_NO": "PNK/0007/2026/CC-KV3",
+    "PNK_QTY": "5000",
+    "UNIT_PRICE": "9500",
+    "UOM": "5"
+  },
+  {
+    "ACTUAL_QTY": "10000",
+    "AMOUNT": "100000000",
+    "BAG_QTY": "167",
+    "GOODS_ID": "1504",
+    "IMPORT_VOUCHER_NO": "PNK/0003/2026/CC-KV3",
+    "PNK_QTY": "5000",
+    "UNIT_PRICE": "10000",
+    "UOM": "1"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570", "after": 15000},
+  {"url": "E1-mo-thang-link-node-5"},
+  {"buttons": "E1"},
+  {"click": "PNK/0014/2026/CC-KV3", "exact": true, "within": "table", "after": 6000},
+  {"url": "E2-chon-dong-PNK/0014-trong-luoi"},
+  {"shot": "E2-chon-PNK0014", "full": true},
+  {"dump": "E2-chon-PNK0014"},
+  {"buttons": "E2"}
+]

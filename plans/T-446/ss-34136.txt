@@ -1,0 +1,1 @@
+## 34136 PNK bộ=74 ĐỔI=0 | có gốc khác=68 câu cũ lệch=0 câu mới lệch=0 | cũ 49ms mới 56ms max 3958ms

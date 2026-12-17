@@ -1,0 +1,22 @@
+[
+  {
+    "t": 1797231628980,
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38007/render?attachment=false&view=true",
+    "reqBody": null,
+    "status": 200,
+    "ct": "application/pdf;charset=UTF-8",
+    "len": 58379,
+    "body": "[binary]"
+  },
+  {
+    "t": 1797231629888,
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "reqBody": null,
+    "status": 200,
+    "ct": "application/json;charset=UTF-8",
+    "len": 218,
+    "body": "{\"data\":{\"unreadCount\":16},\"message\":\"Success\",\"meta\":{\"traceId\":\"1ad7c26d-371e-4101-b6a7-e16eae5e3f64\",\"timestamp\":\"2026-12-14T14:01:02.368294575+07:00\",\"duration\":6,\"path\":\"/api/inbox/unread-count?appCode=DTNN_WEB\"}}"
+  }
+]

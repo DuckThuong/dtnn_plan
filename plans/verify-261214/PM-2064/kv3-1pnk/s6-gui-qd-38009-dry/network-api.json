@@ -1,0 +1,194 @@
+[
+  {
+    "at": "2026-12-14T05:20:11.344Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:11.359Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:11.399Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:11.418Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.123Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_NHAP_HINH_THUC",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.127Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_NHAP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.152Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.167Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.201Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLVB_MENU_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.206Z",
+    "method": "POST",
+    "url": "/category/api/goods-category/search",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.207Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLVB_METHOD_HIDDEN",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.207Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_XUAT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.229Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.296Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.302Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.319Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.322Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.322Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.323Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.332Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.334Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.838Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38009?includeDocument=false",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.840Z",
+    "method": "GET",
+    "url": "/config-engine/api/document-management/38009",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.887Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.888Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.916Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:12.998Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:13.341Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=QDNH&id=38009",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:13.706Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:13.980Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:18.101Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38009/submit-channel",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:22.128Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

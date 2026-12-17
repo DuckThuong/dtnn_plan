@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.DocGridSerialExportTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:07.637Z" hostname="ES-THUONGTD6" time="1.357">
+  <properties/>
+  <testcase name="oneRowPerSerialInGivenOrderWithBlankForMissingCodes()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialExportTest" time="1.251"/>
+  <testcase name="headerIsTheFourColumnsOfTheImportTemplate()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialExportTest" time="0.101"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

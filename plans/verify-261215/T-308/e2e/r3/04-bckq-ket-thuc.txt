@@ -1,0 +1,10 @@
+# 2026-12-15T08:45:14.954Z đăng nhập SSO DTNN_ADMIN_USER: azp=dtnn-client-id preferred_username=admin_dtnn sub=có
+## 2026-12-15T08:45:15.324Z [options-BCKQ-ket-thuc-37600] GET http://localhost:8114/api/business-minutes/37600/signer-admin/approved/options -> HTTP 400
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Dữ liệu không hợp lệ.","code":"BUSINESS_VALIDATION_FAILED","traceId":"83fbd314-59b3-45f6-ac52-39da2564f835"}
+## 2026-12-15T08:45:15.572Z [options-BCKQ-ket-thuc-36685] GET http://localhost:8114/api/business-minutes/36685/signer-admin/approved/options -> HTTP 400
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Dữ liệu không hợp lệ.","code":"BUSINESS_VALIDATION_FAILED","traceId":"0eda2b03-bfbe-426d-b0c8-c639533d8598"}
+## 2026-12-15T08:45:16.045Z [options-BCKQ-ket-thuc-4318] GET http://localhost:8114/api/business-minutes/4318/signer-admin/approved/options -> HTTP 400
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Dữ liệu không hợp lệ.","code":"BUSINESS_VALIDATION_FAILED","traceId":"76cc1e9a-dac3-4ca5-a575-065e7091089c"}
+## 2026-12-15T08:45:16.403Z [put-BCKQ-37600] PUT http://localhost:8114/api/business-minutes/37600/signer-admin/approved -> HTTP 400
+BODY: {"reason":"E2E T-308 D2 15/12","username":"qa-r2-lta-phocct"}
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Dữ liệu không hợp lệ.","code":"BUSINESS_VALIDATION_FAILED","traceId":"4e71fde3-f6ca-4c05-b63e-99b65d23dab2"}

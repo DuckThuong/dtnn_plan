@@ -1,0 +1,314 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+Home
+/
+Quản lý nhập hàng
+99+
+AD
+admin dtnn
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+Quyết định/công văn nhập hàng
+Lệnh nhập kho
+Quản lý chất lượng hàng
+Quản lý nhập hàng
+Tổng kết nhập hàng
+Báo cáo kết quả
+Lọc nâng cao
+Danh sách quyết định/công văn nhập hàng
+Xuất danh sách
+STT	
+Số văn bản
+	
+Loại văn bản
+	
+Cấp đơn vị ban hành
+	
+Ngày ban hành
+	
+Đơn vị ban hành
+	
+Trích yếu
+	
+Số văn bản căn cứ
+	
+Cấp văn bản căn cứ
+	
+Ngày ban hành văn bản căn cứ
+	
+Trạng thái thực hiện
+	
+Lý do
+	
+Thao tác
+	
+
+1	
+341/QĐ-DTNN
+	
+QĐ nhập hàng (hình thức khác)
+	
+Cấp Cục
+	
+07/12/2026
+	
+Cục Dự trữ Nhà nước
+	
+T175-QD NHAP_VT_KHAC Vat tu Nhap khac - du lieu kiem thu SL-NHAP 07/12
+	
+SYNC-261130-NN-NH-VT-019/QĐ-TTg
+	
+Cấp Nhà Nước
+	
+28/11/2026
+	
+Chưa thực hiện
+	
+—
+	
+	
+2	
+334/QĐ-DTNN
+	
+QĐ nhập hàng (hình thức khác)
+	
+Cấp Cục
+	
+05/12/2026
+	
+Cục Dự trữ Nhà nước
+	
+T-166 QĐ NHAP_VT_KHAC Vật tư Nhập khác - dữ liệu kiểm thử SL-NHAP
+	
+SYNC-261130-NN-NH-VT-019/QĐ-TTg
+	
+Cấp Nhà Nước
+	
+28/11/2026
+	
+Chưa thực hiện
+	
+—
+	
+	
+3	
+01/QĐ-CC-HN
+	
+Quyết định giao nhiệm vụ nhập hàng cho các điểm kho
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Chi cục DTNN khu vực I
+	
+[QA1201-NHAP-VT2] QĐ giao NV nhập VT Nhập khác cho điểm kho Phúc Lý
+	
+305/QĐ-DTNN
+	
+Cấp Cục
+	
+02/12/2026
+	
+Hoàn thành
+	
+—
+	
+	
+4	
+305/QĐ-DTNN
+	
+QĐ nhập hàng (hình thức khác)
+	
+Cấp Cục
+	
+02/12/2026
+	
+Cục Dự trữ Nhà nước
+	
+[QA1201-NHAP-VT2] QĐ nhập hàng (hình thức khác) vật tư Nhập khác
+	
+—
+	
+—
+	
+—
+	
+Hoàn thành
+	
+—
+	
+	
+5	
+06/QĐ-CC-HN
+	
+Quyết định nhập kho
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Chi cục DTNN khu vực I
+	
+[QA1201-NHAP-VT2] QĐ nhập kho VT Nhập khác
+	
+01/QĐ-CC-HN
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Hoàn thành
+	
+—
+	
+	
+6	
+20/QĐ-DTNN
+	
+QĐ nhập hàng (hình thức khác)
+	
+Cấp Cục
+	
+02/12/2026
+	
+Cục Dự trữ Nhà nước
+	
+[QA1201-NHAP-VT2] QĐ nhập hàng (hình thức khác) vật tư Nhập khác
+	
+—
+	
+—
+	
+—
+	
+Đang thực hiện
+	
+—
+	
+	
+7	
+1514/QĐ-CC-HN
+	
+Quyết định nhập kho
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Chi cục DTNN khu vực I
+	
+[QA1201-NHAP-VT2] QĐ nhập kho VT Nhập khác
+	
+1513/QĐ-CC-HN
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Đang thực hiện
+	
+—
+	
+	
+8	
+1513/QĐ-CC-HN
+	
+Quyết định giao nhiệm vụ nhập hàng cho các điểm kho
+	
+Cấp Chi Cục
+	
+02/12/2026
+	
+Chi cục DTNN khu vực I
+	
+[QA1201-NHAP-VT2] QĐ giao NV nhập VT Nhập khác cho điểm kho Phúc Lý
+	
+20/QĐ-DTNN
+	
+Cấp Cục
+	
+02/12/2026
+	
+Đang thực hiện
+	
+—
+	
+	
+9	
+301/QĐ-CUC-TEST
+	
+QĐ nhập hàng (hình thức khác)
+	
+Cấp Cục
+	
+30/11/2026
+	
+Cục Dự trữ Nhà nước
+	
+[QA1129-NHAP-VT2] QĐ nhập hàng (hình thức khác) vật tư Nhập khác
+	
+—
+	
+—
+	
+—
+	
+Chưa thực hiện
+	
+—
+	
+	
+10	
+1362/QĐ-CC-HN
+	
+Quyết định giao nhiệm vụ nhập hàng cho các điểm kho
+	
+Cấp Chi Cục
+	
+29/11/2026
+	
+Chi cục DTNN khu vực I
+	
+[QA1129-NHAP-VT2] QĐ giao NV nhập VT Nhập khác cho điểm kho Phúc Lý
+	
+293/QĐ-CUC-TEST
+	
+Cấp Cục
+	
+29/11/2026
+	
+Hoàn thành
+	
+—
+	
+	
+Tổng số: 82 bản ghi
+10
+1
+2
+3
+...
+7
+8
+9

@@ -1,0 +1,8 @@
+﻿KET QUA SELECT (chi doc) - A12 BKPN tai KV2 (90070) - 14/12/2026
+1) DOC_HEADER co BRANCH_KEY like '%:90070' (33 dong): khong co BKPN va khong co PNK; chi QDNH/LNK/TBNH/BKCH/BCKQ/BBKK/BCKK_DXXL.
+2) PNK gan kho thuoc cay 90070 (DOC_HEADER_WAREHOUSE, STATUS=1): N=0, DaDuyet=NULL (0).
+3) SYNC_CONTRACT STATUS=1 co SYNC_CONTRACT_SITE tai kho con 90070: 4 (nhung dropdown "So hop dong" tren UI van "Khong co du lieu" o nhanh 37980:90070 va 37142:90070).
+4) DOC_TYPE_FIELD BKPN: WAREHOUSE_ID (Don vi/Diem kho) va GOODS_ID (Ten hang) chi nap tu PNK co APPROVAL_STATUS='DaDuyet' theo DECISION_NO+CONTRACT_NO => khong co PNK DaDuyet o KV2 thi khong chon duoc diem kho/ten hang.
+5) Kho: 90070 CC-KV2 BRANCH; 100001 DK6.KV2, 100016 DK3.KV2, 100030 DK4.KV2 (SITE, PARENT 90070).
+SELECT HOLDERS (SITE_HEAD) khong chay vi khong chon duoc diem kho.
+DOC_HEADER BKPN truoc/sau Gui duyet: khong co (khong tao BKPN).

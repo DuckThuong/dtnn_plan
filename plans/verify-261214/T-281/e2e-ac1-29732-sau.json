@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-14T11:01:16.222Z",
+  "account": "DTNN_ADMIN",
+  "method": "GET",
+  "url": "http://localhost:8124/api/business-minutes/29732/finish-execution/check",
+  "status": 200,
+  "body": "{\"data\":{\"shortfalls\":[{\"goodsId\":30,\"goodsName\":\"Bè cứu sinh nhẹ\",\"uom\":\"1\",\"quota\":5000,\"imported\":0,\"missing\":5000}],\"openDocs\":[]},\"message\":\"Success\",\"meta\":{\"traceId\":\"7f472eca-fdaa-4dea-8cb6-8a0a8aaa44ce\",\"timestamp\":\"2026-12-14T18:01:16.1557301+07:00\",\"duration\":731,\"path\":\"/api/business-minutes/29732/finish-execution/check\"}}"
+}

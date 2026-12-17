@@ -1,0 +1,15 @@
+{
+  "ca": "ac2-bbgn-dcnb",
+  "expect": "AC-2: như cũ — Gửi duyệt hỏi PIN ký khối người lập (submitSignPin)",
+  "at": "2026-12-15T05:18:23.218Z",
+  "who": "thukho_kv3",
+  "src": 37512,
+  "srcNo": "BBGN/0011/2026/CC-KV3",
+  "method": "NHAP_DCNB",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Đã có Biên bản giao nhận BBGN/0011/2026/CC-KV3 còn hiệu lực cho bộ này. Chỉ lập mới khi bản đó Từ chối hoặc Đã hủy.",
+  "traceId": "6f76424f-eccc-4532-b461-829b84d54a64"
+}

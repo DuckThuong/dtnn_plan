@@ -1,0 +1,245 @@
+{
+ "nut": {
+  "LNK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "PNK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BKPN": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BBGN": {
+   "view": [
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu"
+   ]
+  },
+  "BBDC": {
+   "view": [
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu"
+   ]
+  },
+  "BBXNKL": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BCKQ": {
+   "view": [],
+   "edit": []
+  },
+  "TBNH": {
+   "view": [],
+   "edit": []
+  },
+  "BBKK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BCKK_DXXL": {
+   "view": [],
+   "edit": []
+  },
+  "BCKK_KCL": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "LXK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "PXK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BKCH_X": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BBGN_X": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BBTK": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BBHD": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "PHH": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "BC_DGTH": {
+   "view": [
+    "Gửi trình",
+    "Chỉnh sửa"
+   ],
+   "edit": [
+    "Lưu và gửi trình",
+    "Lưu"
+   ]
+  },
+  "ds-qlvb": [],
+  "ds-qlvb-url": "/document-management",
+  "qlvb-38247": [
+   "Gửi trình"
+  ],
+  "qlvb-38247-url": "/document-management/38247"
+ },
+ "PM2547_37389_tuong-lai": {
+  "dt": "2026-12-18",
+  "http": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Trường Tên hàng DTQG không thuộc nguồn dữ liệu đã cấu hình.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"774fb6e3-8ee5-4755-a10e-446985eb94eb\"}"
+ },
+ "PM2547_37389_truoc-ngay-lap": {
+  "dt": "2026-12-01",
+  "http": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Trường Tên hàng DTQG không thuộc nguồn dữ liệu đã cấu hình.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"0875fcb9-61c7-463e-b743-0dd398d31aff\"}"
+ },
+ "PM2547_37888_tuong-lai": {
+  "dt": "2026-12-18",
+  "http": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Trường Tên hàng DTQG không thuộc nguồn dữ liệu đã cấu hình.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"380472f1-58c2-4160-a658-b4dc9222b1dc\"}"
+ },
+ "PM2547_37888_truoc-ngay-lap": {
+  "dt": "2026-12-01",
+  "http": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Trường Tên hàng DTQG không thuộc nguồn dữ liệu đã cấu hình.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"d5a362e0-bee1-4812-9051-492156fca791\"}"
+ },
+ "kinds": {
+  "http": 200,
+  "body": "{\"data\":[{\"value\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\",\"label\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\"},{\"value\":\"Quyết định nhập kho\",\"label\":\"Quyết định nhập kho\"},{\"value\":\"QĐ nhập hàng (hình thức khác)\",\"label\":\"QĐ nhập hàng (hình thức khác)\"},{\"value\":\"QĐ điều chuyển giữa các Chi cục\",\"label\":\"QĐ điều chuyển giữa các Chi cục\"},{\"value\":\"QĐ điều chuyển nội bộ Chi cục\",\"label\":\"QĐ điều chuyển nội bộ Chi cục\"},{\"value\":\"QĐ kiểm kê từ Cục\",\"label\":\"Quyết định kiểm"
+ },
+ "PM2548_cc141": {
+  "http": 200,
+  "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"c334904c-668b-472f-910b-1cd4cd3f426a\",\"timestamp\":\"2026-12-17T13:40:18.816938881+07:00\",\"duration\":71,\"path\":\"/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&DECISION_NO=141%2FCV-DTNN&METHOD=NHAP_DTHAU&GOODS"
+ },
+ "PM2548_cc142": {
+  "http": 200,
+  "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"d3777a8d-690b-46f2-ae51-91ad3b91448f\",\"timestamp\":\"2026-12-17T13:40:18.889078307+07:00\",\"duration\":52,\"path\":\"/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&DECISION_NO=142%2FCV-DTNN&METHOD=NHAP_DTHAU&GOODS"
+ },
+ "PM2548_chuoi-thay-the": {
+  "http": 200,
+  "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"18fb2f07-53d7-456a-a644-e7a9475fc224\",\"timestamp\":\"2026-12-17T13:40:19.008745661+07:00\",\"duration\":51,\"path\":\"/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20nh%E1%BA%ADp%20kho&DECISION_NO=0011%2FQ%C4%90-QLVB&METHOD=NHAP_DTHAU&GOODS_CATEGORY_CODE=LT\"}}"
+ },
+ "PM2548_nhanh-da-ket-thuc": {
+  "http": 200,
+  "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"5f25c207-6c88-4cdc-b8ea-7b37713c8a2c\",\"timestamp\":\"2026-12-17T13:40:19.083620495+07:00\",\"duration\":57,\"path\":\"/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&DECISION_NO=01%2FCV-DTNN\"}}"
+ },
+ "PM2534_pm2534-38178-render-current-template.pdf": {
+  "http": 200,
+  "type": "application/pdf;charset=UTF-8",
+  "size": 111972
+ },
+ "PM2534_pm2534-36711-render-current-template.pdf": {
+  "http": 200,
+  "type": "application/pdf;charset=UTF-8",
+  "size": 115098
+ },
+ "PM2534_pm2534-38178-render.pdf": {
+  "http": 200,
+  "type": "application/pdf;charset=UTF-8",
+  "size": 51556
+ },
+ "PM2540_cay": [
+  "(391/QĐ-CDTNN)",
+  "Chi cục DTNN khu vực III",
+  "(27/QĐ-CC-KV3)",
+  "(20/QĐ-CC-KV3)",
+  "Đã thay thế",
+  "Cấp Chi Cục",
+  "Chi cục DTNN khu vực III",
+  "391/QĐ-CDTNN",
+  "Văn bản bị thay thế",
+  "20/QĐ-CC-KV3"
+ ]
+}

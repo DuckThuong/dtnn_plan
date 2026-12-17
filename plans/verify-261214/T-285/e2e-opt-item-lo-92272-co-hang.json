@@ -1,0 +1,27 @@
+{
+  "ca": "opt-item-lo-92272-co-hang",
+  "at": "2026-12-15T05:00:20.967Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=92272&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+  },
+  "response": {
+    "http": 200,
+    "n": 1,
+    "body": {
+      "data": [
+        {
+          "value": "28|0",
+          "label": "Máy phát điện 30kVA — đơn giá 0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "6c53ff5d-a200-4002-a831-93722dc3acc3",
+        "timestamp": "2026-12-15T12:00:20.9647974+07:00",
+        "duration": 20,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=92272&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+      }
+    }
+  }
+}

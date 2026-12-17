@@ -1,0 +1,9 @@
+﻿> URL http://localhost:4400/document-management/create
+> GRIDOPT 0 [" ĐK3.KV2"," ĐK4.KV2"," ĐK6.KV2"]
+> VALUES Nhập hàng | Muối | Nhập chênh lệch kiểm kê | Quyết định | Cấp Chi Cục | QĐ kiểm kê định kỳ/đột xuất | 17/12/2026 | Chi cục DTNN khu vực II | E2E D20 T-425 ca 3 (Định kỳ + trống căn cứ) | Định kỳ | ĐK3.KV2
+> T+1.5s TOASTS ["p-toast-message: Lưu chứng từ thành công."]
+> T+3s TOASTS ["p-toast-message: Lưu chứng từ thành công."]
+> T+4.5s TOASTS ["p-toast-message: Lưu chứng từ thành công."]
+> T+6s TOASTS ["p-toast-message: Lưu chứng từ thành công."]
+> SAVES [{"url":"business-minutes/create","status":200,"body":"{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38245,\"direction\":\"IMPORT\",\"docNo\":\"18/QĐ-CC-KV2\",\"planYear\":2026,\"method\":\"NHAP_CLKK_DK\",\"abstractText\":\"E2E D20 T-425 ca 3 (Định kỳ + trống căn cứ)\",\"approvalStatus\":\"DuThao\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_LTM_CLKK_DK\",\"createdBy\":\"luong_chicuc2\",\"createdAt\":\"2026-12-17T10:40:14.5083995+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[],\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"QĐ kiểm kê định kỳ/đột xuất\",\"ISSUING_ORG_NAME\":\"Chi cục DTNN khu vực II\",\"ABSTRACT\":\"E2E D20 T-425 ca 3 (Định kỳ + trống căn cứ)\",\"STOCKTAKE_KIND\":\"DinhKy\",\"GOODS_CATEGORY_CODE\":\"MUOI\",\"DOC_NO\":\"18/QĐ-CC-KV2\",\"DOC_DATE\":\"2026-12-17\"},\"gridAttrs\":{\"PERIODIC_STOCKTAKE\":[{\"GOODS_ID\":\"1515\",\"WAREHOUSE_ID\":\"100016\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"84315817-f353-483f-bd76-b0c073c6b434\",\"timestamp\":\"2026-12-17T10:40:15.3209824+07:00\",\"duration\":1307,\"path\":\"/api/business-minutes/create\"}}"}]
+> URL-END http://localhost:4400/document-management/38245

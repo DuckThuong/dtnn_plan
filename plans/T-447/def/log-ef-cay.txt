@@ -1,0 +1,33 @@
+﻿
+### CÂY 1524/QĐ-CC-HN 36097
+Số dòng khớp số QĐ trên lưới: 2
+URL /document-dynamic/menu/NHAP_HANG_QT/36097?docCode=QDNH&mode=view&goods=LT&method=NHAP_DCNB&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DLT%26method%3DNHAP_DCNB%26tab%3Dgrp_KHU_VUC khớp id true
+CÂY 1 | DTNN khu vực I | (1524/QĐ-CC-HN) | Đang thực hiện | 1 | Lệnh nhập kho | 2 | Thông báo giao hàng | 3 | Bảng kê cân hàng | 4 | Phiếu nhập kho | 5 | Biên bản nhập đầy kho | 6 | Biên bản kết thúc nhập kho | 7 | KNCL sau khi nhập kho | 8 | BB giao nhận | 9 | KNCL sau khi nhập kho | 10 | BB đối chiếu | 11 | BB xác nhận KL CVHT | 12 | Bảng kê phiếu nhập kho | 13 | Kết thúc nhập hàng | 14 | Báo cáo kết quả
+
+### CÂY 940/QĐ-CC-HN 22220
+Số dòng khớp số QĐ trên lưới: 1
+URL /document-dynamic/menu/NHAP_HANG_QT/22220?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DVT%26method%3DNHAP_DCNB%26tab%3Dgrp_KHU_VUC khớp id true
+CÂY 1 | QĐ điều chuyển nội bộ Chi cục | (940/QĐ-CC-HN) | Hoàn thành | 2 | DTNN khu vực I | (951/QĐ-CC-HN) | Hoàn thành | 1 | Lệnh nhập kho | 2 | Thông báo giao hàng | 3 | Phiếu nhập kho | 4 | Nhập hàng vào kho | 5 | KNCL sau khi nhập kho | 6 | BB giao nhận | 7 | BB đối chiếu | 8 | BB xác nhận KL CVHT | 9 | Bảng kê phiếu nhập kho | 10 | Kết thúc nhập hàng | Hoàn thành | 11 | Báo cáo kết quả | (BCKQ/1101/2026/CC-HN/QLHDT) | Đã duyệt
+
+### CÂY QDNH/1947/2026/KV1 11243
+Số dòng khớp số QĐ trên lưới: 1
+URL /document-dynamic/menu/NHAP_HANG_QT/11243?docCode=QDNH&mode=view&goods=MUOI&method=NHAP_DCNB&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DMUOI%26method%3DNHAP_DCNB%26tab%3Dgrp_KHU_VUC khớp id true
+CÂY 1 | QĐ điều chuyển giữa các Chi cục | (QDNH/1947/2026/KV1) | Đang thực hiện
+
+### CÂY 08/QĐ-DTNN 35486
+Số dòng khớp số QĐ trên lưới: 1
+URL /document-dynamic/menu/NHAP_HANG_QT/35486?docCode=QDNH&mode=view&goods=MUOI&method=NHAP_DCNB&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DMUOI%26method%3DNHAP_DCNB%26tab%3Dgrp_KHU_VUC khớp id true
+CÂY 1 | Quyết định giao chỉ tiêu kế hoạch nhập hàng | (1184/QĐ-TTg) | Đang thực hiện | 2 | QĐ điều chuyển giữa các Chi cục | (08/QĐ-DTNN) | Đang thực hiện | 3 | Chi cục DTNN khu vực II | (03/QĐ-CC-KV2) | Đang thực hiện | 1 | Lệnh nhập kho | 2 | Thông báo giao hàng | 3 | Bảng kê cân hàng | 4 | Phiếu nhập kho | 5 | Biên bản nhập đầy kho | 6 | Biên bản kết thúc nhập kho | 7 | KNCL sau khi nhập kho | 8 | BB giao nhận | 9 | BB đối chiếu | 10 | BB xác nhận KL CVHT | 11 | Bảng kê phiếu nhập kho | 12 | Kết thúc nhập hàng | 13 | Báo cáo kết quả
+
+### CÂY F1-261116-muoi-dcnb-CUC/QĐ-CDTKV1 18673
+Số dòng khớp số QĐ trên lưới: 1
+URL /document-dynamic/menu/NHAP_HANG_QT/18673?docCode=QDNH&mode=view&goods=MUOI&method=NHAP_DCNB&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DMUOI%26method%3DNHAP_DCNB%26tab%3Dgrp_KHU_VUC khớp id true
+CÂY 1 | QĐ điều chuyển giữa các Chi cục | (F1-261116-muoi-dcnb-CUC/QĐ-CDTKV1) | Đang thực hiện | 2 | DTNN khu vực I | (893/QĐ-CC-HN) | Đang thực hiện | 1 | QĐ điều chuyển nội bộ Chi cục | (F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN) | Đã thay thế | 2 | Quyết định giao nhiệm vụ nhập hàng cho các điểm kho | (841/QĐ-CC-HN) | Đang thực hiện | 3 | Lệnh nhập kho | 4 | Thông báo giao hàng | Đã gửi | 5 | Bảng kê cân hàng | 6 | Phiếu nhập kho | 7 | Biên bản nhập đầy kho | 8 | Biên bản kết thúc nhập kho | 9 | KNCL sau khi nhập kho | 10 | BB giao nhận | 11 | BB đối chiếu | 12 | BB xác nhận KL CVHT | 13 | Bảng kê phiếu nhập kho | 14 | Kết thúc nhập hàng | 15 | Báo cáo kết quả
+BLOCKED []
+CE_LOCAL hits 103 [
+  'POST http://localhost:8116/api/business-minutes/ref-links',
+  'GET http://localhost:8116/api/business-minutes/18673/decision-tree',
+  'GET http://localhost:8116/api/business-minutes/render?code=QDNH&id=18673',
+  'POST http://localhost:8116/api/business-minutes/field-options/batch',
+  'POST http://localhost:8116/api/business-minutes/field-options/batch'
+]

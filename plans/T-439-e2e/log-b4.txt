@@ -1,0 +1,13 @@
+﻿
+### CHỨNG TỪ DuThao BKCH/0788/2026/CC-HN 37389
+URL /document-dynamic/import/37389
+NÚT POPUP ["Lưu","Lưu và gửi trình","Tải file","Đóng"]
+preview-export-pdf → Bảng kê cân hàng (nhập) BKCH_0788_2026_CC-HN.pdf | 87947 byte | đầu tệp "%PDF"
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8104/api/business-minutes/37389?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=37389',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/render-preview'
+]

@@ -1,0 +1,74 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+LQ
+Luong QLH
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Mua trực tiếp rộng rãi cho mọi đối tượng
+Điều chuyển nội bộ
+Nhập chênh lệch kiểm kê
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+Chi cục DTNN khu vực III
+(04/QĐ-CC-KV3)
+Chưa thực hiện
+1
+Biên bản kiểm kê
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Chi Cục
+Loại văn bản
+QĐ kiểm kê định kỳ/đột xuất
+Ngày ban hành
+Đơn vị ban hành
+Chi cục DTNN khu vực III
+Trích yếu
+Loại kiểm kê
+Định kỳ
+Lý do nhập
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết kiểm kê định kỳ/đột xuất
+1 dòng
+STT	
+Tên điểm kho
+	
+Tên hàng
+	
+
+1	
+Điểm kho Vũ Thư
+	
+Muối ăn i-ốt
+	
+Trạng thái thực hiện: Chưa thực hiện

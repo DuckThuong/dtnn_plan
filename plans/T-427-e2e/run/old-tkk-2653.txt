@@ -1,0 +1,24 @@
+﻿== plans\T-427-e2e\anh\old-tkk-2653.pdf PAGES=1
+--- page 1
+Đơn vị: DTNN khu vực I
+Mã QHNS: ................
+Điểm kho: DK-HN-01 — Điểm kho Phúc Lý
+THẺ KIỂM KÊ
+Kho Phúc Lý › Nhà kho A2 · G1 Ngăn LT 02
+Điểm kho Phúc Lý
+Thời điểm kiểm kê: 29/11/2026 10:00 Ngày lập thẻ: 30/11/2026
+STT Tên hàng Mã số ĐVT Đơn giá
+Số lượng tồn (hệ thống
+tính)
+Số lượng tồn (thực tế
+kiểm kê)
+Ghi chú
+1 Muoi Iot MUOI_IOT Kg 10.000 36.200 5
+Cộng 36.200 5
+- Diễn giải: Kiểm kê T-202
+- Thẻ này có 01 trang
+- Ngày lập thẻ: 30/11/2026
+Ngày …… tháng …… năm 2026
+THỦ KHO KẾ TOÁN TRƯỞNG TRƯỞNG BAN KIỂM KÊ
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+

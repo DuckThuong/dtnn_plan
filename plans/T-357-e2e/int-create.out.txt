@@ -1,0 +1,11 @@
+﻿UOM options 200 {"data":[],"message":"Success","meta":{"traceId":"642c00bd-b8d5-4f3d-a5a4-e1992f2a3d13","timestamp":"2026-12-16T12:12:40.9110632+07:00","duration":14,"path":"/api/business-minutes/field-options?code=BKCH&fieldKey=UOM&p.GOODS_ID=8&p.LOT_ID=91891&p.WAREHOUSE_ID=91891&p.DOC_DATE=2026-12-16&p.GOODS_CATE
+CREATE 200 {"id":38199,"no":"BKCH/0003/2026/CC-KV3","st":"DuThao","SIGN_DATE":null}
+STEP BKCH_k0 NGƯỜI GIAO DELIVERER editable=false default=undefined opts=[]
+STEP BKCH_k1 GIÁM SÁT SUPERVISOR editable=true default=undefined opts=[]
+STEP BKCH_k2 THỦ KHO KEEPER editable=true default=thukho_kv3 opts=["thukho_kv3"]
+CHANNEL 200 {"data":{"extSignEndpoint":"","endpointName":""},"message":"Success","meta":{"traceId":"e43920a3-1423-4cfb-b276-d518361ef639","timestamp":"2026-12-16T12:12:43.5555429+07:00","duration":31,"path":"/api
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

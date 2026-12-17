@@ -1,0 +1,32 @@
+[
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37537",
+    "status": 400
+  },
+  {
+    "method": "GET",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/37537/signer-admin/approved/options",
+    "status": 400
+  }
+]

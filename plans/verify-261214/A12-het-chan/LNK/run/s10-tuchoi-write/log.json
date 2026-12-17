@@ -1,0 +1,103 @@
+{
+  "step": "s10-tuchoi-write",
+  "user": "DTNN_TEST_USER_1",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/reject$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/reject$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/approve$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/approve$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T06:47:31.176Z",
+      "st": "btn:^\\s*Từ chối",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:33.695Z",
+      "st": "wait:2500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:33.850Z",
+      "st": "shot:hop-tu-choi",
+      "r": "02-hop-tu-choi.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:33.986Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "48",
+        "TK\nThưởng Trưởng điểm kho",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Từ chối",
+        "Phê duyệt",
+        "Xem văn bản",
+        "Chọn cột hiển thị",
+        "close",
+        "Hủy",
+        "Từ chối"
+      ],
+      "labels": [
+        "Số bảng kê",
+        "Số QĐ tham chiếu",
+        "Số hợp đồng",
+        "Ngày hợp đồng",
+        "Nhà cung cấp",
+        "Đơn vị/Điểm kho",
+        "Tên hàng",
+        "Ngày lập",
+        "Từ ngày",
+        "Đến hết ngày",
+        "Lý do từ chối*"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:33.989Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ điều chuyển giữa các Chi cục\n(390/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\nĐang thực hiện\n1\nLệnh nhập kho\n2\nThông báo giao hàng\nĐã gửi\n3\nPhiếu nhập kho\n4\nNhập hàng vào kho\nHoàn thành\n5\nKNCL sau khi nhập kho\n6\nBB giao nhận\n7\nBB đối chiếu\n8\nBB xác nhận KL CVHT\n9\nBảng kê phiếu nhập kho\n10\nKết thúc nhập hàng\n11\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

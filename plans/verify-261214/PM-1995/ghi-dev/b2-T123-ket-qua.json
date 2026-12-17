@@ -1,0 +1,39 @@
+{
+  "tag": "b2-T123",
+  "name": "T123 Duyệt",
+  "startedAt": "2026-12-14T02:34:53.653Z",
+  "before": {
+    "hoTen": "Bên A — Họ tên song-xuan-test-g1-261029",
+    "chucVu": "Bên A — Chức vụ Chi cục trưởng"
+  },
+  "afterPick": {
+    "hoTen": "Bên A — Họ tên T123 Duyệt",
+    "chucVu": "Bên A — Chức vụ Phó Chi cục trưởng"
+  },
+  "saveClickedAt": "2026-12-14T02:35:15.411Z",
+  "saveStatus": 200,
+  "saveMessage": "Success",
+  "saveRespAttrs": {
+    "PARTY_A_REP_NAME": "T123 Duyệt",
+    "PARTY_A_REP_POSITION": "Phó Chi cục trưởng"
+  },
+  "saveReqAttrs": {
+    "PARTY_A_REP_NAME": "T123 Duyệt",
+    "PARTY_A_REP_POSITION": "Phó Chi cục trưởng"
+  },
+  "toasts": [
+    "Lưu chứng từ thành công."
+  ],
+  "reopen": {
+    "hoTen": "Bên A — Họ tên T123 Duyệt",
+    "chucVu": "Bên A — Chức vụ Phó Chi cục trưởng"
+  },
+  "blocked": [],
+  "allowedWrites": [
+    {
+      "at": "2026-12-14T02:35:12.071Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/update"
+    }
+  ]
+}

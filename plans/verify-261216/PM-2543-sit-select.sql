@@ -1,0 +1,26 @@
+-- PM-2543 (SIT) — CHỈ ĐỌC. LNK/0012/2026/CC–HN (DOC_HEADER_ID 31273): cột Ghi chú dòng hàng hiện "—", API không trả LINE_NOTE.
+-- Chạy trên SIT, schema SPEC_CORE (bỏ tiền tố nếu đăng nhập thẳng schema đó). Dán kết quả cho LEAD (không kèm mật khẩu).
+-- Đối chiếu DEV (16/12): DOC_TYPE_FIELD 32262 LNK·GOODS·LINE_NOTE STATUS=1, VISIBLE_WHEN/READONLY_WHEN NULL, SORT_ORDER 12;
+--   LNK có 12 cột GOODS STATUS=1; DOC_FIELD_KEY LINE_NOTE STORAGE=ATTR.
+
+-- (1) Ghi chú đã được LƯU xuống chưa? Có dòng FIELD_KEY='LINE_NOTE' kèm VALUE ⇒ lỗi ở đường ĐỌC/trả API; không có ⇒ lỗi ở đường LƯU / cấu hình.
+SELECT g.ROW_NO, g.FIELD_KEY, g.VALUE, g.UPDATED_BY, g.UPDATED_AT
+  FROM SPEC_CORE.DOC_GRID_ATTR g
+ WHERE g.DOC_HEADER_ID = 31273 AND g.GRID_KEY = 'GOODS'
+ ORDER BY g.ROW_NO, g.FIELD_KEY;
+
+-- (2) Cấu hình cột LINE_NOTE của LNK trên SIT (DEV: 1 dòng, STATUS 1, 2 cột *_WHEN NULL).
+SELECT f.DOC_TYPE_FIELD_ID, f.FIELD_KEY, f.STATUS, f.VISIBLE_WHEN, f.READONLY_WHEN, f.SORT_ORDER, f.UPDATED_BY, f.UPDATED_AT
+  FROM SPEC_CORE.DOC_TYPE_FIELD f
+  JOIN SPEC_CORE.DOC_TYPE t ON t.DOC_TYPE_ID = f.DOC_TYPE_ID
+ WHERE t.DOC_TYPE_CODE = 'LNK' AND f.GRID_KEY = 'GOODS' AND f.FIELD_KEY = 'LINE_NOTE';
+
+-- (3) Toàn bộ cột GOODS của LNK trên SIT (DEV: 12 cột STATUS=1) — để so thiếu/thừa.
+SELECT f.FIELD_KEY, f.STATUS, f.SORT_ORDER
+  FROM SPEC_CORE.DOC_TYPE_FIELD f
+  JOIN SPEC_CORE.DOC_TYPE t ON t.DOC_TYPE_ID = f.DOC_TYPE_ID
+ WHERE t.DOC_TYPE_CODE = 'LNK' AND f.GRID_KEY = 'GOODS'
+ ORDER BY f.SORT_ORDER;
+
+-- (4) Khoá trường LINE_NOTE có trong từ điển không (DEV: id 1142, STORAGE=ATTR).
+SELECT k.* FROM SPEC_CORE.DOC_FIELD_KEY k WHERE k.FIELD_KEY = 'LINE_NOTE';

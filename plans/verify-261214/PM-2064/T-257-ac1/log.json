@@ -1,0 +1,56 @@
+{
+  "mode": "that",
+  "steps": [
+    {
+      "step": "1-mo-cay-396",
+      "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/38008?docCode=QDNH&mode=view&goods=VT&method=NHAP_KHAC&tab=grp_KHU_VUC",
+      "chuaChonPhieu": false,
+      "nhacChon": false,
+      "soPhieuTrenForm": [],
+      "serialHeader": null
+    },
+    {
+      "step": "2-node-NHVK",
+      "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "chuaChonPhieu": false,
+      "nhacChon": false,
+      "soPhieuTrenForm": [],
+      "serialHeader": null
+    },
+    {
+      "step": "3-F5",
+      "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "chuaChonPhieu": false,
+      "nhacChon": false,
+      "soPhieuTrenForm": [],
+      "serialHeader": null
+    }
+  ],
+  "vouchers": [
+    {
+      "url": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=23/QĐ-CC-KV3",
+      "realRows": [
+        "PNK/0016/2026/CC-KV3"
+      ]
+    },
+    {
+      "url": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=23/QĐ-CC-KV3",
+      "realRows": [
+        "PNK/0016/2026/CC-KV3"
+      ]
+    },
+    {
+      "url": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=23/QĐ-CC-KV3",
+      "realRows": [
+        "PNK/0016/2026/CC-KV3"
+      ]
+    },
+    {
+      "url": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=23/QĐ-CC-KV3",
+      "realRows": [
+        "PNK/0016/2026/CC-KV3"
+      ]
+    }
+  ],
+  "blocked": []
+}

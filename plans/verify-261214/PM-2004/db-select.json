@@ -1,0 +1,12 @@
+{
+  "ngay": "2026-12-14",
+  "cau_select": "DOC_HEADER (BBXNKL, STATUS=1) JOIN DOCUMENT_LINK (LINK_ROLE=EXTERNAL_APPROVAL) JOIN DOCUMENT_FILE, tệp không phải .pdf",
+  "BBXNKL_DaDuyet_dinh_kem_khong_pdf": [
+    { "DOC_HEADER_ID": 29113, "DOC_NO": "BBXNKL/0727/2026/CC-HN", "FILE_ID": 13563, "FILE_NAME": "Ảnh chụp màn hình 2026-10-02 135654.png", "FILE_SIZE": 541520 },
+    { "DOC_HEADER_ID": 29834, "DOC_NO": "BBXNKL/0731/2026/CC-HN", "FILE_ID": 14205, "FILE_NAME": "van-ban-phe-duyet-mau.png", "FILE_SIZE": 70 },
+    { "DOC_HEADER_ID": 21938, "DOC_NO": "BBXNKL/0708/2026/CC-HN", "FILE_ID": 9560, "FILE_NAME": "van-ban-phe-duyet.png", "FILE_SIZE": 70 },
+    { "DOC_HEADER_ID": 3985, "DOC_NO": "BBXNKL/0067/2026/CC-HN", "FILE_ID": 9592, "FILE_NAME": "mau-nhap-serial (4).xlsx", "FILE_SIZE": 10814 },
+    { "DOC_HEADER_ID": 14711, "DOC_NO": "BBXNKL/0640/2026/CC-HN", "FILE_ID": 5946, "FILE_NAME": "testuc.txt", "FILE_SIZE": 33 }
+  ],
+  "ghi_chu": "Tất cả SIGN_SUBMIT_MODE=EXTERNAL. Tệp gốc tải bằng dev-get-file.js vào goc/; tệp tải qua nút ⋮ > Tải file ở tai-ve/; kết quả tai-file.json."
+}

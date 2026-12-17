@@ -1,0 +1,4 @@
+proxy :4401
+PROXY POST /api/business-minutes/38290/draft-word 400 nhận 47595 byte {"title":"Validation failed","status":400,"detail":"Chỉ được tải lên file Word (.docx) hợp lệ.","code":"BUSINESS_VALIDATION_FAILED","traceId":"b252ed60-d7dd-420e-8754-590df6a04f6d"}
+PROXY POST /api/business-minutes/38291/draft-word 200 nhận 40740 byte {"data":{"documentId":33792,"fileId":33810},"message":"Success","meta":{"traceId":"076b0158-b306-47bf-99a1-66ab8ebc2a2f","timestamp":"2026-12-17T15:42:01.3182004+07:00","duration":634,"path":"/api/business-minutes/38291/draft-word"}}
+PROXY DELETE /api/business-minutes/38291/draft-word 200 nhận 0 byte {"message":"Success","meta":{"traceId":"88695916-143b-46eb-8269-8cd2ea786f38","timestamp":"2026-12-17T15:42:41.156557+07:00","duration":373,"path":"/api/business-minutes/38291/draft-word"}}

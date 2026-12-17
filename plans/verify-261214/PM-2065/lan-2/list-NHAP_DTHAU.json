@@ -1,0 +1,64 @@
+{
+  "method": "NHAP_DTHAU",
+  "exportBodies": [
+    "{\"filter\":{\"direction\":\"IMPORT\",\"docTypeCode\":\"NHVK\",\"method\":\"NHAP_DTHAU\",\"processKey\":\"NHAP_VT_DTHAU\",\"docHeaderIds\":[21831,36502,35959,35501,35421,35416,34062,34059,34057,34051],\"goodsCategoryCodes\":[\"VT\",\"VT-CHCN\"],\"withLabels\":true},\"sorts\":[]}"
+  ],
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DTHAU&tab=sp_NHVK",
+  "headers": [
+    "STT",
+    "Số phiếu nhập kho",
+    "Số QĐ mở nhánh",
+    "Kiểu quản lý serial",
+    "Số lượng thực nhập",
+    "Số lượng đã nhập serial",
+    "Trạng thái",
+    "Thao tác"
+  ],
+  "rows": [
+    "1 PNK/1963/2026/CC-HN 871/QĐ-CC-HN Quản lý serial theo lô hàng 5 5 Hoàn thành",
+    "2 PNK/2404/2026/CC-HN 1535/QĐ-CC-HN Quản lý serial theo lô hàng 100 100 Hoàn thành",
+    "3 PNK/2383/2026/CC-HN 1502/QĐ-CC-HN Quản lý serial theo lô hàng 100 100 Hoàn thành",
+    "4 PNK/2348/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 1 1 Hoàn thành",
+    "5 PNK/2345/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 1 1 Hoàn thành",
+    "6 PNK/2342/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 1 1 Hủy theo phiếu",
+    "7 PNK/2322/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 3 1 Đang nhập",
+    "8 PNK/2321/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 3 2 Đang nhập",
+    "9 PNK/2320/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 3 2 Đang nhập",
+    "10 PNK/2319/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 1 1 Hoàn thành"
+  ],
+  "paging": [
+    "10 1 2 3 4 5 6 7",
+    "10 1 2 3 4 5 6 7",
+    "10 1 2 3 4 5 6 7",
+    "10",
+    "10",
+    "1 2 3 4 5 6 7",
+    "",
+    "1 2 3 4 5 6 7",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    ""
+  ],
+  "found": {
+    "PNK/2322/2026/CC-HN": [
+      "1 PNK/2322/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 3 1 Đang nhập"
+    ],
+    "PNK/2342/2026/CC-HN": [
+      "1 PNK/2342/2026/CC-HN 1421/QĐ-CC-HN Quản lý serial theo thiết bị 1 1 Hủy theo phiếu"
+    ]
+  },
+  "export": "C:\\Users\\thuongtd6\\Desktop\\FPT\\DTNN\\plans\\verify-261214\\PM-2065\\lan-2\\export-NHAP_DTHAU-DANH-SACH-NHAP-HANG-VAO-KHO-2026-12-14-095145.xlsx",
+  "blocked": [],
+  "exportCalls": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/export",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+STT	
+Phiếu nhập kho — Số
+	
+Phiếu nhập kho — Ngày tháng
+	
+Tên hàng
+	
+Tên kho, địa điểm
+	
+ĐVT
+	
+Số lượng
+	
+Đơn giá đã bao gồm VAT
+	
+Thành tiền (đồng)
+	
+
+1	
+PNK/0015/2026/CC-KV3
+	
+10/12/2026
+	
+Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 3
+	
+Kg
+	
+10.000
+	
+12.000
+	
+120.000.000
+	
+TỔNG CỘNG						10.000		120.000.000	

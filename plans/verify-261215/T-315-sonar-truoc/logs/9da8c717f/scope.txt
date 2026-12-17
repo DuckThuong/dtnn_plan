@@ -1,0 +1,2 @@
+﻿inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java
+inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java

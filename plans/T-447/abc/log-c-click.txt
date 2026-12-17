@@ -1,0 +1,10 @@
+﻿HTML ô ĐVBH <label _ngcontent-ng-c3153118848="" cmmtypography="" class="cmm-form-label cursor-pointer ellipsis-container cmm-typography cmm-typography-form-required" for="ISSUING_ORG_NAME" contenteditable="false" pc425="" pc426="" pc427="" pc428=""> Đơn vị ban hành </label><cmm-select _ngcontent-ng-c3153118848="" cmmvalidation="" _nghost-ng-c2625961936="" class="input-validation ng-untouched ng-pristine" pc429=""><p-select _ngcontent-ng-c2625961936="" id="pn_id_49" data-p="disabled" class="p-component p-inputwrapper p-select ng-untouched ng-pristine p-inputwrapper-filled p-disabled" pc430="" data-pc-section="root" data-pc-name="select"><span role="combobox" class="p-select-label" aria-disabled="true" aria-haspopup="listbox" aria-expanded="false" tabindex="-1" aria-required="false" data-p="clearable disabled" data-pc-section="label" pc432="" pc433="" aria-label="Chi cục DTNN khu vực III" disabled="">
+KHÔNG MỞ ĐƯỢC ô ĐVBH: locator.click: Timeout 5000ms exceeded. Call log: [2m  - waiting for locator('.document-management-detail__field, div.cmm-form-group').filter({ has: locator('label').filter({ hasText: 'Đơn vị ban hành' }) }).filter({ hasNot: locator('label').filter({ hasText: 'Cấp đơn vị' }) }).first().locator('.p-select, p-select, [role=combobox]').first()[22m
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8115/api/document-management/38296',
+  'GET http://localhost:8115/api/business-minutes/render?code=QDNH&id=38296',
+  'POST http://localhost:8115/api/business-minutes/field-options/batch',
+  'GET http://localhost:8115/api/business-minutes/render?code=QDNH&id=38296',
+  'POST http://localhost:8115/api/business-minutes/field-options/batch'
+]

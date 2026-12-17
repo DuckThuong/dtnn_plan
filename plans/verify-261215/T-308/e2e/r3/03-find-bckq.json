@@ -1,0 +1,264 @@
+{
+ "at": "2026-12-15T08:44:53.663Z",
+ "rowFlagsHttp": 200,
+ "lockedSiblings": [
+  2461,
+  3979,
+  4251,
+  4313,
+  5842,
+  5865,
+  6764,
+  6839,
+  6916,
+  9132,
+  16243,
+  16709,
+  19819,
+  21485,
+  21645,
+  28426,
+  30038,
+  31432,
+  31454,
+  32024,
+  32064,
+  35793,
+  35817,
+  35835,
+  35847,
+  35870,
+  35890,
+  35916,
+  35953,
+  36007,
+  36011,
+  36619
+ ],
+ "rows": [
+  {
+   "bckq": 37600,
+   "sib": 35916,
+   "sibLocked": true,
+   "docNo": "BCKQ/1168/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36685,
+   "sib": 36619,
+   "sibLocked": true,
+   "docNo": "BCKQ/1163/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36475,
+   "sib": 35847,
+   "sibLocked": true,
+   "docNo": "BCKQ/1160/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36153,
+   "sib": 36011,
+   "sibLocked": true,
+   "docNo": "BCKQ/1159/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36047,
+   "sib": 35953,
+   "sibLocked": true,
+   "docNo": "BCKQ/1158/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36037,
+   "sib": 36007,
+   "sibLocked": true,
+   "docNo": "BCKQ/1156/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 36004,
+   "sib": 35793,
+   "sibLocked": true,
+   "docNo": "BCKQ/1155/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 35963,
+   "sib": 35870,
+   "sibLocked": true,
+   "docNo": "BCKQ/1153/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 35950,
+   "sib": 35890,
+   "sibLocked": true,
+   "docNo": "BCKQ/1152/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 35933,
+   "sib": 35835,
+   "sibLocked": true,
+   "docNo": "BCKQ/1151/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 35914,
+   "sib": 35817,
+   "sibLocked": true,
+   "docNo": "BCKQ/1150/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 32078,
+   "sib": 32064,
+   "sibLocked": true,
+   "docNo": "BCKQ/1149/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 32065,
+   "sib": 32024,
+   "sibLocked": true,
+   "docNo": "BCKQ/1148/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 32006,
+   "sib": 31432,
+   "sibLocked": true,
+   "docNo": "BCKQ/1147/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 31992,
+   "sib": 31454,
+   "sibLocked": true,
+   "docNo": "BCKQ/1146/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 30900,
+   "sib": 30038,
+   "sibLocked": true,
+   "docNo": "BCKQ/1136/2026/CC-HN/QLHDT",
+   "can": false
+  },
+  {
+   "bckq": 28497,
+   "sib": 28426,
+   "sibLocked": true,
+   "docNo": "BCKQ/1114/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 21738,
+   "sib": 21645,
+   "sibLocked": true,
+   "docNo": "BCKQ/1079/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 21718,
+   "sib": 21485,
+   "sibLocked": true,
+   "docNo": "BCKQ/1077/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 19909,
+   "sib": 19819,
+   "sibLocked": true,
+   "docNo": "BCKQ/1072/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 18639,
+   "sib": 16243,
+   "sibLocked": true,
+   "docNo": "BCKQ/1045/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 16716,
+   "sib": 16709,
+   "sibLocked": true,
+   "docNo": "BCKQ/1033/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 9138,
+   "sib": 9132,
+   "sibLocked": true,
+   "docNo": "BCKQ/0652/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 7060,
+   "sib": 6839,
+   "sibLocked": true,
+   "docNo": "BCKQ/0583/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 6935,
+   "sib": 6916,
+   "sibLocked": true,
+   "docNo": "BCKQ/0572/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 6766,
+   "sib": 6764,
+   "sibLocked": true,
+   "docNo": "BCKQ/0543/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 5893,
+   "sib": 5865,
+   "sibLocked": true,
+   "docNo": "BCKQ/0385/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 5860,
+   "sib": 5842,
+   "sibLocked": true,
+   "docNo": "BCKQ/0376/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 4318,
+   "sib": 4313,
+   "sibLocked": true,
+   "docNo": "BCKQ/0151/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 4262,
+   "sib": 4251,
+   "sibLocked": true,
+   "docNo": "BCKQ/0145/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 4029,
+   "sib": 2461,
+   "sibLocked": true,
+   "docNo": "BCKQ/0119/2026/CC-HN",
+   "can": false
+  },
+  {
+   "bckq": 3986,
+   "sib": 3979,
+   "sibLocked": true,
+   "docNo": "BCKQ/0113/2026/CC-HN",
+   "can": false
+  }
+ ]
+}

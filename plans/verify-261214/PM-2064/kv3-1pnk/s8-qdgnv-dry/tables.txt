@@ -1,0 +1,28 @@
+STT	
+Chi cục
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+DTNN khu vực III
+	
+Máy phát điện 30kVA
+	
+10
+	
+Cái
+	
+=====
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.

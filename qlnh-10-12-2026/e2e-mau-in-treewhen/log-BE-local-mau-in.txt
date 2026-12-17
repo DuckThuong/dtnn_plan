@@ -1,0 +1,10 @@
+﻿2026-12-10T17:13:51.033+07:00 Tomcat started on port 8104 (http) with context path '/api'
+2026-12-10T17:18:01.965+07:00 Sinh văn bản PDF để xem: docHeaderId=13137
+2026-12-10T17:18:01.965+07:00 Template loaded: 40010 bytes from category/doc-templates/mauin-bbgn-261210/bbgn-261210.docx
+2026-12-10T17:18:22.351+07:00 Sinh văn bản PDF để xem: docHeaderId=13123
+2026-12-10T17:18:22.353+07:00 Template loaded: 40010 bytes from category/doc-templates/mauin-bbgn-261210/bbgn-261210.docx
+2026-12-10T17:18:39.413+07:00 Sinh văn bản PDF để xem: docHeaderId=16276
+2026-12-10T17:18:39.413+07:00 Template loaded: 40010 bytes from category/doc-templates/mauin-bbgn-261210/bbgn-261210.docx
+2026-12-10T17:18:56.691+07:00 Sinh văn bản PDF để xem: docHeaderId=13095
+2026-12-10T17:18:56.691+07:00 Template loaded: 40010 bytes from category/doc-templates/mauin-bbgn-261210/bbgn-261210.docx
+2026-12-10T17:19:05.486+07:00 Template loaded: 40010 bytes from category/doc-templates/mauin-bbgn-261210/bbgn-261210.docx

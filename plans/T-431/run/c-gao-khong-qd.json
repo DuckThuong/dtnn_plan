@@ -1,0 +1,12 @@
+{
+    "params":  {
+                   "DOC_DATE":  "2026-12-17T09:30",
+                   "LOT_ID":  "311",
+                   "COMPARTMENT_ID":  "310",
+                   "STOREHOUSE_ID":  "16",
+                   "WAREHOUSE_ID":  "311",
+                   "CATEGORY_CODES":  "01"
+               },
+    "gridKey":  "STOCKTAKE_RESULT",
+    "code":  "BBKK"
+}

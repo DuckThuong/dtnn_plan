@@ -1,0 +1,147 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+16
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(396/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+(23/QĐ-CC-KV3)
+Đang thực hiện
+1
+Kiểm tra kho
+2
+Lệnh nhập kho
+2.1
+Lệnh nhập kho
+(LNK/0016/2026/CC-KV3)
+Dự thảo
+2.2
+Lệnh nhập kho
+(LNK/0017/2026/CC-KV3)
+Dự thảo
+3
+Thông báo giao hàng
+4
+KTCL định kỳ (VTTB)
+5
+KTCL đột xuất (VTTB)
+6
+KTCL trước khi nhập kho
+7
+Phiếu nhập kho
+8
+Nhập hàng vào kho
+Đang nhập
+9
+KNCL sau khi nhập kho
+10
+BB giao nhận
+11
+BB đối chiếu
+12
+BB xác nhận KL CVHT
+13
+Bảng kê phiếu nhập kho
+14
+Kết thúc nhập hàng
+15
+Báo cáo kết quả
+Lệnh nhập kho
+Dự thảo
+Gửi duyệt
+Xem văn bản
+Xóa
+Chỉnh sửa
+Thông tin lệnh
+Số QĐ giao NV nhập hàng
+23/QĐ-CC-KV3
+Ngày ký QĐ
+14/12/2026
+Số hợp đồng
+E2E-261214-396A12/HĐMB
+Ngày ký HĐ
+14/12/2026
+Số lệnh
+Ngày lập
+Ngày ký lệnh nhập kho
+Có giá trị đến hết ngày
+Hình thức thanh toán
+Chuyển khoản
+Căn cứ và đối tượng nhập
+Căn cứ
+Đơn vị/vị trí lưu kho
+Điểm kho Vũ Thư / Kho Vũ Thư / Nhà kho Vũ Thư
+Nhà cung cấp
+CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO
+Địa chỉ nhà cung cấp
+Số nhà 19/385 phố Bắc Cầu, Phường Bồ Đề, Thành phố Hà Nội
+Chi tiết hàng hóa
+1 dòng
+STT	
+Tên, quy cách hàng hóa
+	
+Ký hiệu
+	
+Đơn vị tính
+	
+Số lượng
+	
+Đơn giá
+	
+Thành tiền
+	
+Ghi chú
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA_1
+	
+Cái
+	
+10
+	
+0
+	
+0
+	
+—
+	
+Tài liệu đính kèm
+0 dòng
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.

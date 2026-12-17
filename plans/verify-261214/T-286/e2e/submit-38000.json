@@ -1,0 +1,14 @@
+{
+  "dev-code-cu": {
+    "at": "2026-12-15T04:39:47.855Z",
+    "url": "http://10.15.24.72:8001/config-engine/api/business-minutes/38000/submit",
+    "status": 400,
+    "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Goods receipt PNK/11347/2026/CC-HN cannot be submitted: 1 / 2 serials entered. Enter all serials, then submit again.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"83140634-d2ac-4823-a05c-60bf78d9c617\"}"
+  },
+  "local-code-moi": {
+    "at": "2026-12-15T04:39:49.530Z",
+    "url": "http://localhost:8114/api/business-minutes/38000/submit",
+    "status": 400,
+    "body": "{\"title\":\"Bad Request\",\"status\":400,\"detail\":\"Signing method is not allowed for this document.\",\"code\":\"APPROVAL_METHOD_NOT_ALLOWED\",\"traceId\":\"bd839d95-c619-439c-86d0-e8bc1f53e904\"}"
+  }
+}

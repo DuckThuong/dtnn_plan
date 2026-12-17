@@ -1,0 +1,315 @@
+{
+  "ca": "opt-item-lo-92274-trong",
+  "at": "2026-12-15T05:00:21.001Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=92274&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+  },
+  "response": {
+    "http": 200,
+    "n": 73,
+    "body": {
+      "data": [
+        {
+          "value": "63|0",
+          "label": "Phân bón — đơn giá 0"
+        },
+        {
+          "value": "126|0",
+          "label": "T197 Gạo sửa 32137 — đơn giá 0"
+        },
+        {
+          "value": "123|0",
+          "label": "T197 Hàng 77176 — đơn giá 0"
+        },
+        {
+          "value": "124|0",
+          "label": "T197 Gạo sửa 52964 — đơn giá 0"
+        },
+        {
+          "value": "127|0",
+          "label": "T197 Gốc 83582 — đơn giá 0"
+        },
+        {
+          "value": "129|0",
+          "label": "T197 Nhập con 52307 — đơn giá 0"
+        },
+        {
+          "value": "131|0",
+          "label": "T197 Nhập con 66364 — đơn giá 0"
+        },
+        {
+          "value": "1427|0",
+          "label": "[QA1201-QL-CT] Gạo chính HANG — đơn giá 0"
+        },
+        {
+          "value": "1428|0",
+          "label": "[QA1201-QL-CT] Gạo chính KHO — đơn giá 0"
+        },
+        {
+          "value": "1429|0",
+          "label": "[QA1201-QL-CT] Gạo dup HANG — đơn giá 0"
+        },
+        {
+          "value": "1430|0",
+          "label": "[QA1201-QL-CT] Gạo dup KHO — đơn giá 0"
+        },
+        {
+          "value": "117|0",
+          "label": "Gạo tẻ trắng trong, hạt dài 15% tấm — đơn giá 0"
+        },
+        {
+          "value": "21|0",
+          "label": "Thóc tẻ tẻ - Đông Xuân - 2026 Xuất xứ: Việt NAM — đơn giá 0"
+        },
+        {
+          "value": "22|0",
+          "label": "Gạo tẻ tẻ - Đông Xuân - 2026 Xuất xứ: Việt NAM — đơn giá 0"
+        },
+        {
+          "value": "23|0",
+          "label": "Muối ăn i-ốt — đơn giá 0"
+        },
+        {
+          "value": "24|0",
+          "label": "Thóc nếp — đơn giá 0"
+        },
+        {
+          "value": "25|0",
+          "label": "Phao tròn cứu sinh — đơn giá 0"
+        },
+        {
+          "value": "26|0",
+          "label": "Nhà bạt cứu sinh — đơn giá 0"
+        },
+        {
+          "value": "27|0",
+          "label": "Xuồng cao tốc DT4 — đơn giá 0"
+        },
+        {
+          "value": "28|0",
+          "label": "Máy phát điện 30kVA — đơn giá 0"
+        },
+        {
+          "value": "29|0",
+          "label": "Phao áo cứu sinh — đơn giá 0"
+        },
+        {
+          "value": "30|0",
+          "label": "Bè cứu sinh nhẹ — đơn giá 0"
+        },
+        {
+          "value": "1431|0",
+          "label": "[QA1201-QL-CT] Gạo xóa — đơn giá 0"
+        },
+        {
+          "value": "14|0",
+          "label": "khoai tây — đơn giá 0"
+        },
+        {
+          "value": "32|0",
+          "label": "Thóc tẻ (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "33|0",
+          "label": "Gạo tẻ (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "1|0",
+          "label": "Gạo — đơn giá 0"
+        },
+        {
+          "value": "34|0",
+          "label": "Muối ăn i-ốt (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "35|0",
+          "label": "Phao tròn cứu sinh (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "36|0",
+          "label": "Phao áo cứu sinh (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "37|0",
+          "label": "Xuồng cao tốc (TEST-FULL) — đơn giá 0"
+        },
+        {
+          "value": "62|0",
+          "label": "Máy khoan phá bê tông — đơn giá 0"
+        },
+        {
+          "value": "121|0",
+          "label": "[QA1129-QL-CT] Gạo nhập file KHO — đơn giá 0"
+        },
+        {
+          "value": "120|0",
+          "label": "[QA1129-QL-CT] Gạo nhập file HANG — đơn giá 0"
+        },
+        {
+          "value": "133|0",
+          "label": "T197 Nhập con 43133 — đơn giá 0"
+        },
+        {
+          "value": "1164|0",
+          "label": "Gạo tẻ [SEED XHCL 20261130] — đơn giá 0"
+        },
+        {
+          "value": "1165|0",
+          "label": "Thóc tẻ [SEED XHCL 20261130] — đơn giá 0"
+        },
+        {
+          "value": "1166|0",
+          "label": "Muối ăn [SEED XHCL 20261130] — đơn giá 0"
+        },
+        {
+          "value": "1167|0",
+          "label": "Xuồng cao tốc DT4 [SEED XHCL 20261130] — đơn giá 0"
+        },
+        {
+          "value": "9|0",
+          "label": "Thóc Tẻ — đơn giá 0"
+        },
+        {
+          "value": "10|0",
+          "label": "Muối ăn — đơn giá 0"
+        },
+        {
+          "value": "31|0",
+          "label": "Gạo Tẻ - Hạt ngắn1.1 — đơn giá 0"
+        },
+        {
+          "value": "40|0",
+          "label": "muối 3 — đơn giá 0"
+        },
+        {
+          "value": "51|0",
+          "label": "Thoc te — đơn giá 0"
+        },
+        {
+          "value": "52|0",
+          "label": "Muoi Iot — đơn giá 0"
+        },
+        {
+          "value": "49|0",
+          "label": "Gao te — đơn giá 0"
+        },
+        {
+          "value": "50|0",
+          "label": "Gao ST25 (Huong lang) — đơn giá 0"
+        },
+        {
+          "value": "119|0",
+          "label": "bm26_P2_Gạo tẻ tỷ lệ tấm 10% — đơn giá 0"
+        },
+        {
+          "value": "122|0",
+          "label": "[QA1129-QL-CT] hàng không có QCVN — đơn giá 0"
+        },
+        {
+          "value": "135|0",
+          "label": "T197 Gốc 74066 — đơn giá 0"
+        },
+        {
+          "value": "1422|0",
+          "label": "T197 Nhập con 64230 — đơn giá 0"
+        },
+        {
+          "value": "1424|0",
+          "label": "T197 Nhập con 73118 — đơn giá 0"
+        },
+        {
+          "value": "1432|0",
+          "label": "[QA1201-QL-CT] Gạo nhập file HANG 2 — đơn giá 0"
+        },
+        {
+          "value": "1433|0",
+          "label": "[QA1201-QL-CT] Gạo nhập file KHO 2 — đơn giá 0"
+        },
+        {
+          "value": "1434|0",
+          "label": "[QA1201-QL-CT] Gạo sửa HANG — đơn giá 0"
+        },
+        {
+          "value": "1435|0",
+          "label": "[QA1201-QL-CT] Gạo sửa KHO — đơn giá 0"
+        },
+        {
+          "value": "1436|0",
+          "label": "[QA1201-QL-CT] hàng không có QCVN — đơn giá 0"
+        },
+        {
+          "value": "1437|0",
+          "label": "[QA1201-QL-CT] Gạo bộ cũ Loại hạt — đơn giá 0"
+        },
+        {
+          "value": "1438|0",
+          "label": "[QA1201-QL-CT] Gạo xóa HANG 2 — đơn giá 0"
+        },
+        {
+          "value": "1439|0",
+          "label": "[QA1201-QL-CT] Gạo xóa KHO 2 — đơn giá 0"
+        },
+        {
+          "value": "1444|0",
+          "label": "Gạo Tẻ - Hạt ngắn - 2026 — đơn giá 0"
+        },
+        {
+          "value": "5|0",
+          "label": "muối test — đơn giá 0"
+        },
+        {
+          "value": "16|0",
+          "label": "Gạo Tẻ - Hạt ngắn — đơn giá 0"
+        },
+        {
+          "value": "109|0",
+          "label": "Máy bơm nước chữa cháy (đồng bộ thiết bị chữa cháy rừng) — đơn giá 0"
+        },
+        {
+          "value": "56|0",
+          "label": "Gạo tẻ (mẫu 16/10) — đơn giá 0"
+        },
+        {
+          "value": "110|0",
+          "label": "Thiết bị tìm kiếm nạn nhân bằng hình ảnh và âm thanh — đơn giá 0"
+        },
+        {
+          "value": "111|0",
+          "label": "Thiết bị khoan cắt — đơn giá 0"
+        },
+        {
+          "value": "112|0",
+          "label": "Thiết bị phóng dây cứu hộ — đơn giá 0"
+        },
+        {
+          "value": "113|0",
+          "label": "QL1119-VTA-HANG-KHONG-QCVN — đơn giá 0"
+        },
+        {
+          "value": "114|0",
+          "label": "xe cứu thương test — đơn giá 0"
+        },
+        {
+          "value": "134|0",
+          "label": "T197 Gạo sửa 87815 — đơn giá 0"
+        },
+        {
+          "value": "1425|0",
+          "label": "[QA1201-QL-CT] Gạo nhập file HANG — đơn giá 0"
+        },
+        {
+          "value": "1426|0",
+          "label": "[QA1201-QL-CT] Gạo nhập file KHO — đơn giá 0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "488e8e04-9fb9-44d3-a0ca-94fbd033e5c0",
+        "timestamp": "2026-12-15T12:00:20.9893652+07:00",
+        "duration": 20,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.ROW_LOT_ID=92274&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+      }
+    }
+  }
+}

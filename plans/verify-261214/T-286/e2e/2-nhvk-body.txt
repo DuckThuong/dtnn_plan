@@ -1,0 +1,148 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+99+
+AD
+admin dtnn
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(E2E1114R2-VT-vt-khac2-CUC/QĐ-CDTKV1)
+Đang thực hiện
+2
+DTNN khu vực I
+(E2E1114R2-VT-vt-khac2-GNV/QĐ-CCHN)
+Đang thực hiện
+1
+Kiểm tra kho
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+4
+KTCL định kỳ (VTTB)
+5
+KTCL đột xuất (VTTB)
+6
+KTCL trước khi nhập kho
+7
+Phiếu nhập kho
+8
+Nhập hàng vào kho
+9
+KNCL sau khi nhập kho
+10
+BB giao nhận
+11
+BB đối chiếu
+12
+BB xác nhận KL CVHT
+13
+Bảng kê phiếu nhập kho
+14
+Kết thúc nhập hàng
+15
+Báo cáo kết quả
+Nhập hàng vào kho
+Không áp dụng
+Tải file mẫu
+Nhập từ Excel
+Lưu
+DANH SÁCH PHIẾU NHẬP KHO
+STT	Số PNK	Ngày nhập	Điểm kho	Kho	Nhà kho	Ngăn/Lô	Hàng hóa	Số lượng theo phiếu	Serial đã nhập	Tồn kho tại vị trí	Trạng thái
+1	PNK/1854/2026/CC-HN	14/11/2026	Điểm kho Phúc Lý	Kho Phúc Lý	Nhà kho A2	E2E1114R2VT Ngăn vt-khac2 / E2E1114R2VT Lô vt-khac2	Nhà bạt cứu sinh - 2026 - xuất xứ Trong nước	2	2	0	Dự thảo
+QUẢN LÝ SERIAL
+Số phiếu nhập kho
+PNK/1854/2026/CC-HN
+Số lượng thực nhập (theo phiếu NK)
+Mặt hàng (theo phiếu NK)
+Nhà bạt cứu sinh
+Kiểu quản lý serial
+Quản lý serial theo lô hàng
+Quản lý serial theo thiết bị
+Quản lý serial theo thiết bị và bộ phận
+Thiết bị 1
+Bộ phận: 1/1
+Thao tác
+	
+Serial thiết bị
+	
+Bảo hành từ ngày
+	
+Bảo hành đến ngày
+	
+
+
+	
+	
+	
+	
+STT	
+Loại (Bộ phận/Phụ kiện)
+	
+Mã bộ phận
+	
+Tên bộ phận
+	
+Serial bộ phận
+	
+
+1	
+	
+	
+	
+	
+Thiết bị 2
+Bộ phận: 0/0
+Thao tác
+	
+Serial thiết bị
+	
+Bảo hành từ ngày
+	
+Bảo hành đến ngày
+	
+
+
+	
+	
+	
+	
+STT	
+Loại (Bộ phận/Phụ kiện)
+	
+Mã bộ phận
+	
+Tên bộ phận
+	
+Serial bộ phận
+	
+
+
+Nhập Serial thiết bị để hệ thống tự sinh danh sách bộ phận. Đã nhập mà không có bộ phận nào: mặt hàng chưa khai báo bộ phận/phụ kiện trong Danh mục Bộ phận/Phụ kiện.
+Thêm thiết bị
+
+Serial ở cấp thiết bị và từng bộ phận. Danh sách bộ phận tự sinh theo Thiết bị (thiết lập ở Danh mục Bộ phận/Phụ kiện) — không thêm/bớt tùy ý, chỉ nhập serial. Tổng số thiết bị phải bằng Số lượng thực nhập.
+
+Tổng số thiết bị: 2 / 2

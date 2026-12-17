@@ -1,0 +1,2 @@
+2026-12-15T05:05:24.952Z DEV_ACC_LUONG_CHICUC3_USER GET /config-engine/api/business-minutes/38030 -> HTTP 400
+{"title":"Validation failed","status":400,"detail":"You do not have permission for this document or row.","code":"BUSINESS_VALIDATION_FAILED","traceId":"adced5dd-faf3-4cb6-9f1a-ceaa05c436a2"}

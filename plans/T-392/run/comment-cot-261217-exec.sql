@@ -1,0 +1,2 @@
+COMMENT ON COLUMN STOCK_CARD.BUDGET_REL_CODE IS 'Mã QHNS nhập tay của Thẻ kho / Thẻ kiểm kê (≤20), sửa được khi Dự thảo; in ở đầu bản in. Thẻ cũ để trống';
+COMMENT ON COLUMN STOCK_LEDGER.LINE_NOTE IS 'Ghi chú từng dòng của Thẻ kiểm kê (≤500), chỉ sửa ở Dự thảo; in ở cột Ghi chú';

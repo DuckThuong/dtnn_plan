@@ -1,0 +1,203 @@
+{
+  "step": "s10-doichung3-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/update$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/reserve-number$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T06:41:49.863Z",
+      "st": "btn:Thêm mới Bảng kê phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:41:52.381Z",
+      "st": "wait:2500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:41:56.432Z",
+      "st": "btn:^\\s*Lưu và gửi duyệt",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:41:57.946Z",
+      "st": "wait:1500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:02.995Z",
+      "st": "node:Trình duyệt trong hệ thống",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:08.090Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:12.263Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:12.479Z",
+      "st": "shot:chon-nguoi-ky",
+      "r": "02-chon-nguoi-ky.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:17.554Z",
+      "st": "ok:Tiếp tục",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:25.573Z",
+      "st": "wait:8000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:25.704Z",
+      "st": "shot:sau-tiep-tuc",
+      "r": "03-sau-tiep-tuc.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:25.845Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=LT&method=NHAP_KHAC&treeRoot=37875",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Mua trực tiếp rộng rãi cho mọi đối tượng",
+        "Điều chuyển nội bộ",
+        "Nhập chênh lệch kiểm kê",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Bảng kê cân hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới Biên bản nhập đầy kho",
+        "Thêm mới Biên bản kết thúc nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Hủy",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Chọn cột hiển thị",
+        "Đóng",
+        "Hủy",
+        "Ký số và gửi duyệt"
+      ],
+      "labels": [
+        "Số bảng kê",
+        "Số QĐ tham chiếu",
+        "Số hợp đồng",
+        "Ngày hợp đồng",
+        "Nhà cung cấp",
+        "Đơn vị/Điểm kho",
+        "Tên hàng",
+        "Ngày lập",
+        "Từ ngày",
+        "Đến hết ngày",
+        "Loại chữ ký số",
+        "Chứng thư số",
+        "Mã PIN *"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:42:25.848Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(391/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\nĐã gửi\n4\nKTCL trước khi nhập kho\n5\nBảng kê cân hàng\n6\nPhiếu nhập kho\n7\nBiên bản nhập đầy kho\n8\nBiên bản kết thúc nhập kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nKNCL sau khi nhập kho\n12\nBB đối chiếu\n13\nBB xác nhận KL CVHT\n14\nBảng kê phiếu nhập kho\n14.1\nBảng kê phiếu nhập kho\n(BKPN/0002/2026/CC-KV3)\nĐã duyệt\n14.2\nBảng kê phiếu nhập kho\n15\nKết thúc nhập hàng\n16\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

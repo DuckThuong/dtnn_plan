@@ -1,0 +1,573 @@
+{
+ "perFile": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java",
+   "base": "DocumentManagementFilterRequest.java",
+   "kind": "main",
+   "total": 40,
+   "added": {
+    "2cc81307c": 7
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java",
+   "base": "CancelDelegatedNotifier.java",
+   "kind": "main",
+   "total": 154,
+   "added": {
+    "cd800c83f": 153
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+   "base": "DocApprovedSignerAdmin.java",
+   "kind": "main",
+   "total": 293,
+   "added": {
+    "cd800c83f": 20
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java",
+   "base": "DocHeaderGuards.java",
+   "kind": "main",
+   "total": 427,
+   "added": {
+    "cd800c83f": 8
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java",
+   "base": "DocumentManagementServiceImpl.java",
+   "kind": "main",
+   "total": 336,
+   "added": {
+    "2cc81307c": 38
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java",
+   "base": "DocumentManagementSpecification.java",
+   "kind": "main",
+   "total": 219,
+   "added": {
+    "2cc81307c": 18
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdminEndBranchTest.java",
+   "base": "DocApprovedSignerAdminEndBranchTest.java",
+   "kind": "test",
+   "total": 204,
+   "added": {
+    "cd800c83f": 203
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java",
+   "base": "DocBranchCancelLockTest.java",
+   "kind": "test",
+   "total": 339,
+   "added": {
+    "cd800c83f": 30
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java",
+   "base": "DocExecutionStatusResolutionBadgeTest.java",
+   "kind": "test",
+   "total": 137,
+   "added": {
+    "43c4f8682": 136
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+   "base": "DocumentManagementServiceImplTest.java",
+   "kind": "test",
+   "total": 372,
+   "added": {
+    "2cc81307c": 52
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java",
+   "base": "StocktakeSurplusNoIncreaseTest.java",
+   "kind": "test",
+   "total": 144,
+   "added": {
+    "b297930d7": 143
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+   "base": "DocumentManagementSpecificationIT.java",
+   "kind": "test",
+   "total": 272,
+   "added": {
+    "2cc81307c": 22
+   }
+  },
+  {
+   "file": "inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java",
+   "base": "BinCardServiceImpl.java",
+   "kind": "main",
+   "total": 974,
+   "added": {
+    "9da8c717f": 1
+   }
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java",
+   "base": "BinCardExternalDocNoTest.java",
+   "kind": "test",
+   "total": 53,
+   "added": {
+    "9da8c717f": 52
+   }
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+   "base": "StocktakeDocsRegressionTest.java",
+   "kind": "test",
+   "total": 208,
+   "added": {
+    "b297930d7": 207
+   }
+  }
+ ],
+ "findings": [
+  {
+   "line": 223,
+   "rule": "java:S3358",
+   "detail": "ternary lồng trên cùng biểu thức (heuristic)",
+   "file": "DocApprovedSignerAdmin.java",
+   "commit": "3e1383a70",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 223,
+   "rule": "java:S3358 (stmt.js)",
+   "detail": "ternary lồng (câu bắt đầu dòng 220)",
+   "file": "DocApprovedSignerAdmin.java",
+   "commit": "3e1383a70",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 96,
+   "rule": "java:S1192",
+   "detail": "literal \"tp.moi\" lặp 7 lần",
+   "file": "DocApprovedSignerAdminEndBranchTest.java",
+   "commit": "cd800c83f",
+   "task": "D2",
+   "onAdded": true
+  },
+  {
+   "line": 168,
+   "rule": "java:S1192",
+   "detail": "literal \"Người cũ nghỉ việc\" lặp 3 lần",
+   "file": "DocApprovedSignerAdminEndBranchTest.java",
+   "commit": "cd800c83f",
+   "task": "D2",
+   "onAdded": true
+  },
+  {
+   "line": 40,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 5 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 42,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 11 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 125,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 5 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 150,
+   "rule": "java:S1192",
+   "detail": "literal \"ChoDuyet\" lặp 4 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "c8df9fa7a",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC I\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "38a9b9d54",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC HA NOI\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "38a9b9d54",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 63,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cuc I\" lặp 7 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "740be927a",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 71,
+   "rule": "java:S1192",
+   "detail": "literal \"Cuc A\" lặp 6 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9a1b0b8f9",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 81,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 8 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 85,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cuc A\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 88,
+   "rule": "java:S1192",
+   "detail": "literal \"DuThao\" lặp 4 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 90,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUING_ORG_NAME\" lặp 7 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 10 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9ceeb3f3c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 13 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9ceeb3f3c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 167,
+   "rule": "java:S1192",
+   "detail": "literal \"DangThucHien\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "91e7ba41c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 179,
+   "rule": "java:S1192",
+   "detail": "literal \"ChuaThucHien\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 295,
+   "rule": "java:S1192",
+   "detail": "literal \"Cục Dự trữ Nhà nước\" lặp 5 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 331,
+   "rule": "java:S1192",
+   "detail": "literal \"ownUnit\" lặp 5 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "7a997685a",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 111,
+   "rule": "java:S1192",
+   "detail": "literal \"12000\" lặp 5 lần",
+   "file": "StocktakeSurplusNoIncreaseTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 105,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 109,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 112,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 255,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "b7624eb28",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 258,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "b7624eb28",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 7 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 6 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 63,
+   "rule": "java:S1192",
+   "detail": "literal \"GOODS_CATEGORY_CODE\" lặp 6 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 65,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUING_ORG_NAME\" lặp 11 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 66,
+   "rule": "java:S1192",
+   "detail": "literal \"DOC_DATE\" lặp 8 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 68,
+   "rule": "java:S1192",
+   "detail": "literal \"DuThao\" lặp 4 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 73,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 5 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 73,
+   "rule": "java:S1192",
+   "detail": "literal \"ChoDuyet\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 76,
+   "rule": "java:S1192",
+   "detail": "literal \"2026-09-10\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 94,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUER_LEVEL\" lặp 8 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 98,
+   "rule": "java:S1192",
+   "detail": "literal \"Cuc A\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC A\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 108,
+   "rule": "java:S1192",
+   "detail": "literal \"docHeaderId\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 164,
+   "rule": "java:S1192",
+   "detail": "literal \"DECISION_KIND\" lặp 5 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "2cc81307c",
+   "task": "D39",
+   "onAdded": true
+  },
+  {
+   "line": 347,
+   "rule": "java:S3358 (stmt.js)",
+   "detail": "ternary lồng (câu bắt đầu dòng 343)",
+   "file": "BinCardServiceImpl.java",
+   "commit": "04ea80af8",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 54,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cục Hà Nam Ninh\" lặp 5 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 55,
+   "rule": "java:S1192",
+   "detail": "literal \"Điểm kho Nam Định\" lặp 5 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 75,
+   "rule": "java:S1192",
+   "detail": "literal \"${DON_VI}\" lặp 4 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 76,
+   "rule": "java:S1192",
+   "detail": "literal \"${DIEM_KHO}\" lặp 3 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 145,
+   "rule": "java:S1192",
+   "detail": "literal \"12000\" lặp 4 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  }
+ ]
+}

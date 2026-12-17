@@ -1,0 +1,72 @@
+[
+  {
+    "id": 37512,
+    "docNo": "BBGN/0011/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thuky",
+    "cancelLocked": true,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel can only be changed on an approved import document that can still be cancelled"
+  },
+  {
+    "id": 37880,
+    "docNo": "LNK/0015/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thutruong",
+    "cancelLocked": false,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel (luong_thutruong) is still active and can still view the warehouse of this document, so they cannot be replaced"
+  },
+  {
+    "id": 37533,
+    "docNo": "BKPN/0001/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "thuong_test",
+    "cancelLocked": true,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel can only be changed on an approved import document that can still be cancelled"
+  },
+  {
+    "id": 37371,
+    "docNo": "BKCH/0001/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "thukho_kv3",
+    "cancelLocked": true,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel can only be changed on an approved import document that can still be cancelled"
+  },
+  {
+    "id": 37508,
+    "docNo": "LNK/0008/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thutruong",
+    "cancelLocked": true,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel can only be changed on an approved import document that can still be cancelled"
+  },
+  {
+    "id": 37365,
+    "docNo": "LNK/0004/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thutruong",
+    "cancelLocked": true,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel can only be changed on an approved import document that can still be cancelled"
+  },
+  {
+    "id": 36126,
+    "docNo": "LNK/0003/2026/CC-KV3",
+    "http": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thutruong",
+    "cancelLocked": false,
+    "optionsHttp": 400,
+    "options": "The person allowed to cancel (luong_thutruong) is still active and can still view the warehouse of this document, so they cannot be replaced"
+  }
+]

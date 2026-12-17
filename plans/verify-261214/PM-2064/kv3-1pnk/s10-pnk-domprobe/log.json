@@ -1,0 +1,10 @@
+{
+  "step": "s10-pnk-domprobe",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

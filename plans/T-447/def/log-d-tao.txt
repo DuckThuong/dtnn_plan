@@ -1,0 +1,12 @@
+﻿NÚT Lưu: số= 1 getByRole= 0 disabled= false
+URL sau Lưu /document-management/38294/view
+TOAST/ERR 
+GHI tao-moi.tsv id 4400
+BLOCKED []
+CE_LOCAL hits 13 [
+  'POST http://localhost:8116/api/business-minutes/field-options/batch',
+  'POST http://localhost:8116/api/business-minutes/field-options/batch',
+  'POST http://localhost:8116/api/business-minutes/create',
+  'GET http://localhost:8116/api/business-minutes/render?code=QDNH&id=38294',
+  'POST http://localhost:8116/api/business-minutes/field-options/batch'
+]

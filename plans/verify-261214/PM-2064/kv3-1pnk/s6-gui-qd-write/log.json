@@ -1,0 +1,66 @@
+{
+  "step": "s6-gui-qd-write",
+  "user": "DEV_ACC_GIAMSAT_LUONG_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/(send|submit)[\\w-]*$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T05:10:55.497Z",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "1",
+        "CD\nCán bộ cục DTN",
+        "Quay lại",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:10:58.289Z",
+      "dlg": [
+        "Gửi sang hệ thống quản lý văn bản\n\nChứng từ sẽ được gửi sang hệ thống Quản lý văn bản để thực hiện ký duyệt. Sau khi văn bản được ký duyệt thành công, trạng thái chứng từ sẽ tự động chuyển sang \"Đã duyệt\". Bạn có chắc chắn muốn tiếp tục?\n\nHủy\nXác nhận"
+      ],
+      "dlgBtns": [
+        "",
+        "Hủy",
+        "Xác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:11:03.466Z",
+      "k": "sau-gui",
+      "url": "http://10.15.24.72:8095/document-management/38008/edit",
+      "toasts": [
+        "Đã gửi sang hệ thống quản lý văn bản ký."
+      ],
+      "dlg": []
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T05:10:58.474Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38008/submit",
+      "body": "{\"signSubmitMode\":\"INTERNAL\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T05:11:00.438Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38008/submit",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38008,\"direction\":\"IMPORT\",\"docNo\":\"396/QĐ-CDTNN\",\"planYear\":2026,\"signSubmitMode\":\"EXT_SYSTEM\",\"extSendRef\":\"QLVB-20261214-1287\",\"extSentAt\":\"2026-12-14T12:11:32.214186305+07:00\",\"method\":\"NHAP_KHAC\",\"abstractText\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"approvalStatus\":\"ChoDuyet\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"giamsat_luong\",\"createdAt\":\"2026-12-14T12:10:20+07:00\",\"updatedBy\":\"giamsat_luong\",\"updatedAt\":\"2026-12-14T12:11:32.214252516+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[],\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ nhập hàng (hình thức khác)\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"IMPORT_REASON\":\"E2E-261214 kiểm thử PM-2064\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"396/QĐ-CDTNN\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"OTHER_IMPORT\":[{\"BRANCH_UNIT_ID\":\"90055\",\"DOC_QTY\":\"10\",\"GOODS_ID\":\"28\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"0fc96402-c08f-49ee-9e42-946ac3094124\",\"timestamp\":\"2026-12-14T12:11:32.637182683+07:00\",\"duration\":1906,\"path\":\"/api/business-minutes/38008/submit\"}}"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStoreTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:21.608Z" hostname="ES-THUONGTD6" time="0.051">
+  <properties/>
+  <testcase name="notUsedWhenDisabledInAWriteTransactionOrWhenTheTokenCannotBeRead()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStoreTest" time="0.019"/>
+  <testcase name="tokenQueryReadsEveryTableTheComputationReadsThroughTheResultCache()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStoreTest" time="0.016"/>
+  <testcase name="sameTokenSharesTheMapAndAnyChangeStartsAFreshOne()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStoreTest" time="0.005"/>
+  <testcase name="clearDropsTheMap()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStoreTest" time="0.002"/>
+  <system-out><![CDATA[11:42:21.623 [Test worker] WARN vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusStore -- Không đọc được dấu thay đổi cho đệm Trạng thái thực hiện (tính như cũ): db
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,99 @@
+{
+  "mode": "write",
+  "allowWrites": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/"
+  ],
+  "steps": [],
+  "strictBlocked": [],
+  "gridInputs": [
+    {
+      "i": 0,
+      "type": "text",
+      "ph": "Nhập số serial",
+      "name": "",
+      "v": "",
+      "cls": "p-component p-inputtext"
+    },
+    {
+      "i": 1,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-xhawulvjzas",
+      "v": "",
+      "cls": "p-datepicker-input p-component p-inputtext"
+    },
+    {
+      "i": 2,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-nhhaqz3bu4i",
+      "v": "",
+      "cls": "p-datepicker-input p-component p-inputtext"
+    }
+  ],
+  "saveClickAt": "2026-12-14T03:21:26.556Z",
+  "xhrAfterSave": [
+    {
+      "at": "2026-12-14T03:21:26.591Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/create"
+    },
+    {
+      "at": "2026-12-14T03:21:28.665Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/3937/decision-tree"
+    },
+    {
+      "at": "2026-12-14T03:21:28.667Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/render?code=NHVK&id=37988"
+    },
+    {
+      "at": "2026-12-14T03:21:28.966Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=QDNH/1968/2026/KV1"
+    },
+    {
+      "at": "2026-12-14T03:21:29.052Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/field-options/batch"
+    },
+    {
+      "at": "2026-12-14T03:21:30.109Z",
+      "m": "GET",
+      "u": "/notify/api/inbox/unread-count?appCode=DTNN_WEB"
+    }
+  ],
+  "toasts": [],
+  "urlAfter": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=3937",
+  "inputsAfter": [
+    {
+      "name": "",
+      "v": "1"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "false"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "true"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "false"
+    },
+    {
+      "name": "",
+      "v": "E2E-261214-SN-2062-1"
+    }
+  ],
+  "blocked": [],
+  "allowed": [
+    {
+      "at": "2026-12-14T03:21:26.591Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create"
+    }
+  ]
+}

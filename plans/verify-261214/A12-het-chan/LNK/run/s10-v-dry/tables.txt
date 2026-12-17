@@ -1,0 +1,53 @@
+STT	
+Phiếu nhập kho — Số
+	
+Phiếu nhập kho — Ngày tháng
+	
+Tên hàng
+	
+Tên kho, địa điểm
+	
+ĐVT
+	
+Số lượng
+	
+Đơn giá đã bao gồm VAT
+	
+Thành tiền (đồng)
+	
+
+1	
+PNK/0008/2026/CC-KV3
+	
+11/12/2026
+	
+Máy phát điện 30kVA
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2
+	
+Cái
+	
+2.500
+	
+15.000.000
+	
+37.500.000.000
+	
+2	
+PNK/0014/2026/CC-KV3
+	
+11/12/2026
+	
+Máy phát điện 30kVA
+	
+Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2
+	
+Cái
+	
+2.500
+	
+15.000.000
+	
+37.500.000.000
+	
+TỔNG CỘNG						5.000		75.000.000.000	

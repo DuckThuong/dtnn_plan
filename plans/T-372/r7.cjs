@@ -1,0 +1,20 @@
+﻿const { login, OUT, WEB } = require('./ui.cjs');
+(async () => {
+  const { b, page } = await login({ user: 'luong_chicuc1', pass: 'luong_chicuc1' });
+  const net=[]; page.on('response', async r=>{ const q=r.request(); if(q.method()!=='GET' && !/search|field-options|first-step/.test(r.url())){ let t=''; try{t=(await r.text()).slice(0,300)}catch{} net.push(q.method()+' '+r.url().replace(WEB,'')+' '+r.status()+' '+t);} });
+  await page.goto(WEB + '/document-management/38206', { waitUntil: 'networkidle' }).catch(()=>{});
+  await page.waitForTimeout(3000);
+  await page.locator('button').filter({ hasText: 'Gửi trình' }).first().click();
+  await page.waitForTimeout(1500);
+  await page.locator('[role=dialog] button').filter({ hasText: 'Xác nhận' }).click();
+  await page.waitForTimeout(4000);
+  const cb = page.locator('[role=dialog] [role=combobox]');
+  await cb.first().click(); await page.waitForTimeout(1200);
+  await page.locator('[role=option]').filter({ hasText: 'e2e261114.cct' }).first().click();
+  await page.waitForTimeout(1500);
+  await cb.nth(1).click(); await page.waitForTimeout(1000);
+  console.log('role opts:', (await page.locator('[role=option]').allInnerTexts()).map(s=>s.trim()).join(' | '));
+  await page.keyboard.press('Escape');
+  await page.screenshot({ path: OUT + '/r7-chon.png' });
+  await b.close();
+})().catch((e) => { console.log('ERR', e.message.slice(0, 400)); process.exit(1); });

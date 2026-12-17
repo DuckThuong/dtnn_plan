@@ -1,0 +1,5 @@
+bang	id	ma	hanh_dong	truoc	sau	ghi_chu
+STOCK_CARD	2921	TK-2026/998	trinh ky ngoai (E2E D26)	DuThao, EXT_APPROVAL_NO null	DaDuyet, EXTERNAL, EXT_APPROVAL_NO=TK-2026/998, EXT_APPROVAL_DATE=2026-12-15	T-309 E2E 15/12 16:36; kem DOC_SIGNATURE ROLE external + DOCUMENT_LINK
+DOCUMENT	33574	e2e-261215-t309.pdf	tao moi (upload qua BE DEV)	-	EXTERNAL_APPROVAL, link STOCK_CARD 2921	van ban phe duyet ngoai
+DOCUMENT	33570	e2e-261215-t309.pdf	tao moi (upload BE local, khong co DOCUMENT_FILE)	-	rac	co the xoa
+DOCUMENT	33571	e2e-261215-t309.pdf	tao moi (upload BE local, khong co DOCUMENT_FILE)	-	rac	co the xoa

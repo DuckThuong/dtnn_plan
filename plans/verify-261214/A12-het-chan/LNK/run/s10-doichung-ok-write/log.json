@@ -1,0 +1,245 @@
+{
+  "step": "s10-doichung-ok-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/update$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/reserve-number$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T06:45:03.184Z",
+      "st": "btn:Thêm mới Bảng kê phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:06.209Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:06.358Z",
+      "st": "shot:form",
+      "r": "02-form.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:10.405Z",
+      "st": "btn:^\\s*Lưu và gửi duyệt",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:11.928Z",
+      "st": "wait:1500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:16.987Z",
+      "st": "node:Trình duyệt trong hệ thống",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:22.042Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:26.067Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:26.220Z",
+      "st": "shot:chon-nguoi-ky",
+      "r": "03-chon-nguoi-ky.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nThưởng Trưởng điểm kho — Trưởng điểm kho (Điểm kho Vũ Thư)\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:31.265Z",
+      "st": "ok:Tiếp tục",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:33.786Z",
+      "st": "wait:2500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:34.310Z",
+      "st": "fill:Mã PIN=123456",
+      "r": {
+        "ok": true
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=BKPN&treeNode=chi-cuc-1-sp_BKPN&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Gửi duyệt — Ký số\n\nVui lòng nhập mã PIN để ký số trước khi gửi duyệt bảng kê phiếu nhập kho.\n\nLoại chữ ký số\nUSB Token\nHSM – SIM PKI\nKý số từ xa (Remote Signing)\nChứng thư số\nluong_chicuc3 luong_chicuc3 — Chi cục Dự trữ Nhà nước khu vực III = Cán bộ đại diện cơ sở\nMã PIN *\nHủy\nKý số và gửi duyệt"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:39.347Z",
+      "st": "ok:Ký số và gửi duyệt",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [
+        "Gửi duyệt thành công."
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:48.362Z",
+      "st": "wait:9000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:48.525Z",
+      "st": "shot:sau-gui",
+      "r": "04-sau-gui.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:45:48.666Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Đổi người ký",
+        "Xem văn bản",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số bảng kê",
+        "Số QĐ tham chiếu",
+        "Số hợp đồng",
+        "Ngày hợp đồng",
+        "Nhà cung cấp",
+        "Đơn vị/Điểm kho",
+        "Tên hàng",
+        "Ngày lập",
+        "Từ ngày",
+        "Đến hết ngày"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:45:48.671Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ điều chuyển giữa các Chi cục\n(390/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\nĐang thực hiện\n1\nLệnh nhập kho\n2\nThông báo giao hàng\nĐã gửi\n3\nPhiếu nhập kho\n4\nNhập hàng vào kho\nHoàn thành\n5\nKNCL sau khi nhập kho\n6\nBB giao nhận\n7\nBB đối chiếu\n8\nBB xác nhận KL CVHT\n9\nBảng kê phiếu nhập kho\n9.1\nBảng kê phiếu nhập kho\n(BKPN/0003/2026/CC-KV3)\nChờ duyệt\n10\nKết thúc nhập hàng\n11\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T06:45:34.488Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/save-and-submit",
+      "body": "{\"minutes\":{\"direction\":\"IMPORT\",\"docTypeCode\":\"BKPN\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_DCNB\",\"attrs\":{\"TOTAL_QTY\":\"5000\",\"TOTAL_AMOUNT\":\"75000000000\",\"TOTAL_UOM\":\"2\",\"DOC_NO\":\"\",\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"CONTRACT_SIGN_DATE\":\"2026-12-11\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"ORG_UNIT_ID\":\"12\",\"WAREHOUSE_ID\":\"90056\",\"GOODS_ID\":\"28\",\"DOC_DATE\":\"2026-12-14\",\"START_DATE\":\"2026-12-11\",\"END_DATE\":\"2026-12-11\"},\"gridAttrs\":{\"VOUCHERS\":[{\"IMPORT_VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UOM\":\"2\",\"ACTUAL_QTY\":\"2500\",\"UNIT_PRICE\":\"15000000\",\"AMOUNT\":\"37500000000\"},{\"IMPORT_VOUCHER_NO\":\"PNK/0014/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UOM\":\"2\",\"ACTUAL_QTY\":\"2500\",\"UNIT_PRICE\":\"15000000\",\"AMOUNT\":\"37500000000\"}]},\"treeBranchKey\":\"37570:90055\"},\"submit\":{\"signSubmitMode\":\"INTERNAL\",\"signMethod\":\"REMOTE\",\"extApprovalNo\":null,\"extApprovalDate\":null,\"pin\":\"123456\",\"signers\":{\"BKPN_k2\":\"thuong_test\"}}}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T06:45:38.601Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/save-and-submit",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38021,\"direction\":\"IMPORT\",\"docNo\":\"BKPN/0003/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":90056,\"signSubmitMode\":\"INTERNAL\",\"method\":\"NHAP_DCNB\",\"contractSignDate\":\"2026-12-11\",\"startDate\":\"2026-12-11\",\"endDate\":\"2026-12-11\",\"approvalStatus\":\"ChoDuyet\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"BKPN\",\"processKey\":\"NHAP_VT_DCNB\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T13:46:07.572054898+07:00\",\"updatedBy\":\"luong_chicuc3\",\"updatedAt\":\"2026-12-14T13:46:10.546366996+07:00\",\"status\":1,\"signatures\":[{\"id\":26436,\"signRole\":\"BKPN_k1\",\"signOrder\":1,\"signerName\":\"luong_chicuc3\",\"position\":\"Cán bộ đại diện cơ sở\",\"signMode\":\"PDF\",\"signSide\":\"INTERNAL\",\"signResult\":\"SIGNED\",\"signedAt\":\"2026-12-14T13:46:10.274027+07:00\"}],\"crossRefs\":[{\"crossRefId\":43838,\"docHeaderId\":38021,\"linkDocHeaderId\":37675,\"linkDocNo\":\"15/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T13:46:07.71439053+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"TOTAL_QTY\":\"5000\",\"TOTAL_AMOUNT\":\"75000000000\",\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"GOODS_ID\":\"28\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"BKPN/0003/2026/CC-KV3\",\"CONTRACT_SIGN_DATE\":\"2026-12-11\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"ORG_UNIT_ID\":\"12\",\"START_DATE\":\"2026-12-11\",\"END_DATE\":\"2026-12-11\",\"TOTAL_UOM\":\"2\",\"WAREHOUSE_ID\":\"90056\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"VOUCHERS\":[{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"},{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0014/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"f0de790c-7f15-45a6-a9e4-fb7fefaa681f\",\"timestamp\":\"2026-12-14T13:46:11.010250015+07:00\",\"duration\":4054,\"path\":\"/api/business-minutes/save-and-submit\"}}"
+    }
+  ]
+}

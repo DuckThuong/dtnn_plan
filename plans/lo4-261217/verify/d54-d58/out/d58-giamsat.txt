@@ -1,0 +1,137 @@
+﻿
+### giamsat cây 38255 HTTP 200 
+  RESP branch 6 DTNN khu vực I started=false viewOnly=true ended=false
+  RESP branch 90055 Chi cục DTNN khu vực III started=false viewOnly=true ended=false
+  DOM không có cây
+  DOM ⊕ = 0 / 0 node
+
+### giamsat cây 37875 HTTP 200 
+  RESP branch 90055 Chi cục DTNN khu vực III started=true viewOnly=true ended=false
+  DOM ⊕ = 0 / 57 node
+   - QĐ nhập hàng (hình thức khác) (391/QĐ-CDTNN)
+   - Chi cục DTNN khu vực III (27/QĐ-CC-KV3)
+   - Quyết định giao nhiệm vụ nhập hàng cho các điểm kho (20/QĐ-CC-KV3)  {không bấm được}
+   - Kiểm tra kho 
+   - Biên bản bàn giao kho   {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu   {không bấm được}
+   - Lệnh nhập kho 
+   - Lệnh nhập kho (LNK/0015/2026/CC-KV3)
+   - Thông báo giao hàng 
+   - Thông báo giao hàng (TB-01)
+   - KTCL trước khi nhập kho 
+   - Biên bản bàn giao hồ sơ   {không bấm được}
+   - Biên bản lấy mẫu   {không bấm được}
+   - Biên bản bàn giao mẫu   {không bấm được}
+   - Phiếu kiểm tra chất lượng   {không bấm được}
+   - Bảng kê cân hàng 
+   - Bảng kê cân hàng (BKCH/0002/2026/CC-KV3)
+   - Bảng kê cân hàng (BKCH/0003/2026/CC-KV3)
+   - Bảng kê cân hàng (BKCH/0008/2026/CC-KV3)
+   - Phiếu nhập kho 
+   - Phiếu nhập kho (PNK/0015/2026/CC-KV3)
+   - Biên bản nhập đầy kho   {không bấm được}
+   - Biên bản kết thúc nhập kho   {không bấm được}
+   - KNCL sau khi nhập kho 
+   - Biên bản lấy mẫu   {không bấm được}
+   - Biên bản bàn giao mẫu   {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng   {không bấm được}
+   - BB giao nhận   {không bấm được}
+   - KNCL sau khi nhập kho 
+   - Biên bản kiểm tra độ kín lô hàng   {không bấm được}
+   - BB đối chiếu   {không bấm được}
+   - BB xác nhận KL CVHT   {không bấm được}
+   - Bảng kê phiếu nhập kho 
+   - Kết thúc nhập hàng 
+   - Báo cáo kết quả 
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+
+### giamsat cây 38204 HTTP 200 
+  RESP branch 6 DTNN khu vực I started=true viewOnly=true ended=false
+  DOM ⊕ = 0 / 61 node
+   - Quyết định giao chỉ tiêu kế hoạch nhập hàng (TEST-NHKH-LT-01/QĐ-CP)
+   - Quyết định giao chỉ tiêu kế hoạch nhập hàng (TEST-NHKH-LT-01/QĐ-BTC)
+   - Quyết định giao chỉ tiêu kế hoạch nhập hàng (T371-PM2543-NH-LT-01/QĐ-CDTNN)
+   - DTNN khu vực I (1558/QĐ-CC-HN)
+   - Kiểm tra kho 
+   - Biên bản bàn giao kho   {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu   {không bấm được}
+   - Lệnh nhập kho 
+   - Lệnh nhập kho (LNK/3144/2026/CC-HN)
+   - Thông báo giao hàng   {không bấm được}
+   - KTCL trước khi nhập kho 
+   - Biên bản bàn giao hồ sơ   {không bấm được}
+   - Biên bản lấy mẫu   {không bấm được}
+   - Biên bản bàn giao mẫu   {không bấm được}
+   - Phiếu kiểm tra chất lượng   {không bấm được}
+   - Bảng kê cân hàng   {không bấm được}
+   - Phiếu nhập kho 
+   - Phiếu nhập kho (PNK/11349/2026/CC-HN)
+   - Phiếu nhập kho (PNK/11351/2026/CC-HN)
+   - Biên bản nhập đầy kho 
+   - Biên bản nhập đầy kho (BBNĐK-0453-2026-KV1)
+   - Biên bản nhập đầy kho (BBNĐK-0455-2026-KV1)
+   - Biên bản nhập đầy kho (BBNĐK-0458-2026-KV1)
+   - Biên bản nhập đầy kho (BBNĐK-0460-2026-KV1)
+   - Biên bản nhập đầy kho (BBNĐK-0461-2026-KV1)
+   - Biên bản kết thúc nhập kho 
+   - Biên bản kết thúc nhập kho (BBKTNK-0306-2026-KV1)
+   - KNCL sau khi nhập kho 
+   - Biên bản lấy mẫu   {không bấm được}
+   - Biên bản bàn giao mẫu   {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng   {không bấm được}
+   - BB giao nhận   {không bấm được}
+   - KNCL sau khi nhập kho 
+   - Biên bản kiểm tra độ kín lô hàng   {không bấm được}
+   - BB đối chiếu   {không bấm được}
+   - BB xác nhận KL CVHT   {không bấm được}
+   - Bảng kê phiếu nhập kho   {không bấm được}
+   - Kết thúc nhập hàng 
+   - Báo cáo kết quả 
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+  POST 38255/start-execution branch 6 ⇒ 400 "Chỉ người thuộc Chi cục DTNN khu vực I và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+  POST 38255/finish-execution branch 6 ⇒ 400 "Chỉ người thuộc Chi cục DTNN khu vực I và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+  POST 38255/start-execution branch 90055 ⇒ 400 "Chỉ người thuộc Chi cục Chi cục DTNN khu vực III và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+  POST 38255/finish-execution branch 90055 ⇒ 400 "Chỉ người thuộc Chi cục Chi cục DTNN khu vực III và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+BLOCKED []

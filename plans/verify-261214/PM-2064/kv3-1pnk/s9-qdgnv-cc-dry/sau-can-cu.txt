@@ -1,0 +1,75 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+Home
+/
+Căn cứ quản lý hàng
+/
+Thêm mới
+15
+LL
+luong_chicuc3 luong_chicuc3
+Thêm mới văn bản
+Nhập/Xuất *
+Nhập hàng
+Loại hàng *
+Vật tư
+Hình thức *
+Nhập khác
+Phân loại *
+Quyết định
+Quyết định/công văn nhập hàng
+Hủy
+Đặt lại
+Xem văn bản
+Lưu và gửi duyệt
+Lưu
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Chi Cục
+Loại văn bản
+Quyết định giao nhiệm vụ nhập hàng cho các điểm kho
+Ngày ban hành
+Đơn vị ban hành
+DTNN khu vực III
+Trích yếu
+Lý do nhập
+Căn cứ thực hiện
+Số văn bản căn cứ
+396/QĐ-CDTNN
+Cấp văn bản căn cứ
+Cấp Cục
+Ngày ban hành văn bản căn cứ
+14/12/2026
+Văn bản bị thay thế
+ 
+Thông tin chi tiết
+0 dòng
+Thêm dòng
+STT	
+Tên điểm kho
+	
+Tên hàng
+	
+Số lượng
+	
+Đơn vị tính
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.

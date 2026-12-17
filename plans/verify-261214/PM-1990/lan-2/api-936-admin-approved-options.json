@@ -1,0 +1,5 @@
+{
+  "status": 400,
+  "contentType": "application/json;charset=UTF-8",
+  "text": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Only the Warehouse Administrator of the branch (edit permission on the branch itself) can change the signer of an approved document\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"6137fd29-a5f7-415c-b688-1b756330c601\"}"
+}

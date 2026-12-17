@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:20.986Z" hostname="ES-THUONGTD6" time="0.104">
+  <properties/>
+  <testcase name="beforeAnyReplacementTheFinishedBranchAndTheUpperDecisionAreCompleted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.015"/>
+  <testcase name="finishMarkOfTheBranchIsClearedOnReopenAndBackAfterTheSecondFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.014"/>
+  <testcase name="q10BasisOnlyUpperDecisionCompletesWhenEveryExistingBranchFinishedNotEveryBranchOfTheGrid()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.006"/>
+  <testcase name="ruleOffKeepsTheOldBehaviour()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.005"/>
+  <testcase name="approvedReplacementReopensTheFinishedBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.019"/>
+  <testcase name="replacementBeforeAnyFinishChangesNothing()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.016"/>
+  <testcase name="upperDecisionGoesBackToInProgressUntilEveryBranchFinishesAgain()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.008"/>
+  <testcase name="q10BasisOnlyUpperDecisionWaitsForTheBranchThatExists()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.005"/>
+  <testcase name="q10OtherKindsStillNeedEveryBranchOfTheGrid()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.004"/>
+  <testcase name="draftOrPendingReplacementDoesNotReopen()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusReopenOnReplacementTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

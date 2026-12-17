@@ -1,0 +1,6 @@
+﻿ma_ct	loai_ct	id	so_ct	nguoi_tao	thoi_gian	ghi_chu
+QDNH	QĐ kiểm kê định kỳ/đột xuất (Chi cục KV2, Muối) (D20)	38242	16/QĐ-CC-KV2	luong_chicuc2	2026-12-17 10:38:56	Ca 1: Đột xuất + trống căn cứ; DuThao
+QDNH	QĐ kiểm kê định kỳ/đột xuất (Chi cục KV2, Muối) (D20)	38243	17/QĐ-CC-KV2	luong_chicuc2	2026-12-17 10:39:44	Ca 2: Định kỳ + căn cứ 394/QĐ-CDTNN; DuThao. SAU ĐÓ 10:52:36 SỬA (PUT update) Loại KK -> Đột xuất = ca 4 (căn cứ 394 giữ nguyên)
+QDNH	QĐ kiểm kê định kỳ/đột xuất (Chi cục KV2, Muối) (D20)	38245	18/QĐ-CC-KV2	luong_chicuc2	2026-12-17 10:40:14	Ca 3: Định kỳ + trống căn cứ; DuThao
+QDNH	QĐ kiểm kê định kỳ/đột xuất (Chi cục KV2, Lương thực) (D20)	38247	19/QĐ-CC-KV2	luong_chicuc2	2026-12-17 10:48:09	PHÁT SINH NGOÀI KẾ HOẠCH (lần thử ca 4 với Lương thực: ô căn cứ không chọn được): Đột xuất + trống căn cứ, có warning, lưu 200; DuThao
+BBXNKL	BB xác nhận KLCVHT (D7)	38248	BBXNKL/0807/2026/CC-HN	admin_dtnn	2026-12-17 10:54:15	Tạo mới qua menu (QĐ 1524/QĐ-CC-HN, nhánh QĐ 1525/QĐ-CC-HN, Lương thực/Điều chuyển nội bộ); DuThao → Gửi trình INTERNAL → DaDuyet (11:10:01, PUT submit 200); lần thử trước ở QĐ 1311 bị chặn 400 do đã có BBXNKL/0806 còn hiệu lực (không tạo chứng từ)

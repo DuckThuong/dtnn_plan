@@ -1,0 +1,141 @@
+{
+  "step": "s10-tuchoi2-write",
+  "user": "DTNN_TEST_USER_1",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/reject$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/reject$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T06:47:55.604Z",
+      "st": "btn:^\\s*Từ chối",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:57.117Z",
+      "st": "wait:1500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:47:57.653Z",
+      "st": "fill:Lý do từ chối=E2E-261214 A12 tu choi ca doi chung de lap lai ca het chan",
+      "r": {
+        "ok": true
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Từ chối chứng từ\nLý do từ chối*\nHủy\nTừ chối"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:48:02.698Z",
+      "st": "ok:^Từ chối",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [
+        "Đã từ chối chứng từ."
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:48:07.722Z",
+      "st": "wait:5000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:48:07.865Z",
+      "st": "shot:sau-tu-choi",
+      "r": "02-sau-tu-choi.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:48:08.021Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38021?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "48",
+        "TK\nThưởng Trưởng điểm kho",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Xem văn bản",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số bảng kê",
+        "Số QĐ tham chiếu",
+        "Số hợp đồng",
+        "Ngày hợp đồng",
+        "Nhà cung cấp",
+        "Đơn vị/Điểm kho",
+        "Tên hàng",
+        "Ngày lập",
+        "Từ ngày",
+        "Đến hết ngày"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:48:08.024Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ điều chuyển giữa các Chi cục\n(390/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\nĐang thực hiện\n1\nLệnh nhập kho\n2\nThông báo giao hàng\nĐã gửi\n3\nPhiếu nhập kho\n4\nNhập hàng vào kho\nHoàn thành\n5\nKNCL sau khi nhập kho\n6\nBB giao nhận\n7\nBB đối chiếu\n8\nBB xác nhận KL CVHT\n9\nBảng kê phiếu nhập kho\n10\nKết thúc nhập hàng\n11\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T06:47:57.843Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38021/reject",
+      "body": "{\"reason\":\"E2E-261214 A12 tu choi ca doi chung de lap lai ca het chan\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T06:47:58.788Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38021/reject",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38021,\"direction\":\"IMPORT\",\"docNo\":\"BKPN/0003/2026/CC-KV3\",\"planYear\":2026,\"orgUnitId\":12,\"warehouseId\":90056,\"signSubmitMode\":\"INTERNAL\",\"method\":\"NHAP_DCNB\",\"contractSignDate\":\"2026-12-11\",\"startDate\":\"2026-12-11\",\"endDate\":\"2026-12-11\",\"approvalStatus\":\"TuChoi\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"BKPN\",\"processKey\":\"NHAP_VT_DCNB\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T13:46:07+07:00\",\"updatedBy\":\"thuong_test\",\"updatedAt\":\"2026-12-14T13:48:30.98830774+07:00\",\"status\":1,\"signatures\":[{\"id\":26436,\"signRole\":\"BKPN_k1\",\"signOrder\":1,\"signerName\":\"luong_chicuc3\",\"position\":\"Cán bộ đại diện cơ sở\",\"signMode\":\"PDF\",\"signSide\":\"INTERNAL\",\"signResult\":\"SIGNED\",\"signedAt\":\"2026-12-14T13:46:10.274027+07:00\"},{\"id\":26437,\"signRole\":\"BKPN_k2\",\"signOrder\":2,\"signerName\":\"Thưởng Trưởng điểm kho\",\"position\":\"Trưởng điểm kho\",\"signSide\":\"INTERNAL\",\"signResult\":\"REJECTED\",\"rejectReason\":\"E2E-261214 A12 tu choi ca doi chung de lap lai ca het chan\",\"signedAt\":\"2026-12-14T13:48:30.728795+07:00\"}],\"crossRefs\":[{\"crossRefId\":43838,\"docHeaderId\":38021,\"linkDocHeaderId\":37675,\"linkDocNo\":\"15/QĐ-CC-KV3\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T13:46:07+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"TOTAL_QTY\":\"5000\",\"TOTAL_AMOUNT\":\"75000000000\",\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"GOODS_ID\":\"28\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"BKPN/0003/2026/CC-KV3\",\"CONTRACT_SIGN_DATE\":\"2026-12-11\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"ORG_UNIT_ID\":\"12\",\"START_DATE\":\"2026-12-11\",\"END_DATE\":\"2026-12-11\",\"TOTAL_UOM\":\"2\",\"SIGN_SUBMIT_MODE\":\"INTERNAL\",\"WAREHOUSE_ID\":\"90056\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"VOUCHERS\":[{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0008/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"},{\"ACTUAL_QTY\":\"2500\",\"AMOUNT\":\"37500000000\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"IMPORT_VOUCHER_NO\":\"PNK/0014/2026/CC-KV3\",\"RECEIVE_DATE\":\"2026-12-11\",\"STORAGE_LOCATION_NAME\":\"Điểm kho Vũ Thư - Kho Vũ Thư - Nhà kho Vũ Thư - Ngăn 01 - VŨ THƯ - VT.N_Lô 2\",\"UNIT_PRICE\":\"15000000\",\"UOM\":\"2\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"e3ff570f-6d99-4680-b0dd-06543d91e148\",\"timestamp\":\"2026-12-14T13:48:31.208168276+07:00\",\"duration\":893,\"path\":\"/api/business-minutes/38021/reject\"}}"
+    }
+  ]
+}

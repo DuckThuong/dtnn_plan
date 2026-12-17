@@ -1,0 +1,126 @@
+{
+  "ca": "ac1-bbdc-khac",
+  "at": "2026-12-15T05:24:31.126Z",
+  "docHeaderId": 38131,
+  "docNo": "BBDC/0004/2026/CC-KV3",
+  "approvalStatus": "ChoDuyet",
+  "signSubmitMode": "INTERNAL",
+  "signatures": [],
+  "planHttp": 200,
+  "plan": {
+    "steps": [
+      {
+        "stepKey": "BBDC_k1",
+        "stepName": "ĐẠI DIỆN BÊN NHẬN",
+        "signRole": "CREATOR",
+        "editable": false,
+        "defaultUsername": "thukho_kv3",
+        "defaultName": "Thủ kho chi cục 3",
+        "defaultCandidates": [
+          "thukho_kv3"
+        ],
+        "optionUsernames": [
+          "thukho_kv3"
+        ],
+        "mustChoose": false,
+        "formAssigned": false
+      },
+      {
+        "stepKey": "BBDC_k2",
+        "stepName": "ĐẠI DIỆN BÊN GIAO",
+        "signRole": "DELIVERER",
+        "scopeLevel": "SITE",
+        "editable": false,
+        "defaultCandidates": [],
+        "error": "Step \"ĐẠI DIỆN BÊN GIAO\": nobody holds role DELIVERER at level SITE for unit 91,889",
+        "mustChoose": false,
+        "formAssigned": false
+      }
+    ],
+    "editors": [
+      {
+        "username": "thuong_test",
+        "fullName": "Thưởng Trưởng điểm kho",
+        "positionName": "Trưởng điểm kho",
+        "signRole": "SITE_HEAD",
+        "warehouseId": 90056,
+        "warehouseName": "Điểm kho Vũ Thư",
+        "orgUnitId": 12
+      },
+      {
+        "username": "thukho_kv3",
+        "fullName": "Thủ kho chi cục 3",
+        "positionName": "Thủ kho",
+        "signRole": "KEEPER",
+        "warehouseId": 90056,
+        "warehouseName": "Điểm kho Vũ Thư",
+        "orgUnitId": 12
+      },
+      {
+        "username": "luong_ktbq",
+        "fullName": "Luong KTBQ",
+        "positionName": "Trưởng phòng Kỹ thuật bảo quản",
+        "signRole": "QUALITY_HEAD",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 27
+      },
+      {
+        "username": "luong_ktbq_cc3",
+        "fullName": "Luong KTBQ CC3",
+        "positionName": "Trưởng phòng Kỹ thuật bảo quản",
+        "signRole": "QUALITY_HEAD",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 12
+      },
+      {
+        "username": "luong_kt_cc3",
+        "fullName": "Luong KẾ TOÁN",
+        "positionName": "Trưởng phòng TC, HC & KT (demo)",
+        "signRole": "CHIEF_ACCOUNTANT",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 12
+      },
+      {
+        "username": "luong_qlh_cc3",
+        "fullName": "Luong QLH",
+        "positionName": "Trưởng phòng KH&QLHDT (demo)",
+        "signRole": "ADMIN_FIN_HEAD",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 12
+      },
+      {
+        "username": "luong_thutruong",
+        "fullName": "Lương Thủ trưởng",
+        "positionName": "Thủ trưởng đơn vị",
+        "signRole": "BRANCH_LEADER",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 1
+      },
+      {
+        "username": "luonght3_tckt",
+        "fullName": "Phó chi cục trưởng - LuongHT3",
+        "positionName": "Phó Chi cục trưởng",
+        "signRole": "DEPUTY_BRANCH_LEADER",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 11
+      },
+      {
+        "username": "luong_chicuc3",
+        "fullName": "luong_chicuc3",
+        "positionName": "Cán bộ đại diện cơ sở",
+        "signRole": "FACILITY_REP",
+        "warehouseId": 90055,
+        "warehouseName": "Chi cục DTNN khu vực III",
+        "orgUnitId": 12
+      }
+    ],
+    "departmentScoped": false,
+    "skipNoAccount": true
+  }
+}

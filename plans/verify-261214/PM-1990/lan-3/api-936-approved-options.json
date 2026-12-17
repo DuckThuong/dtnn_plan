@@ -1,0 +1,28 @@
+{
+  "http": 200,
+  "data": {
+    "currentUser": "truongdiemkho.phucly",
+    "currentName": "Lê Văn Điểm",
+    "standing": "LOCKED",
+    "external": false,
+    "candidates": [
+      "ab27v1t2_test8_giamsat",
+      "ab27v1t2_test8_ketoantruong",
+      "ab27v1t2_test8_nguoilap",
+      "ab27v1t2_test8_quantrikho",
+      "ab27v1t2_test8_thukho",
+      "ab27v1t2_test8_thutruong",
+      "canbo_chicuc",
+      "bm26_p6_tp",
+      "bm26_test10_duyet2",
+      "bm26_test10_ktt",
+      "bm26_test10_lap7",
+      "bm26_test6_duyet",
+      "bm26_test6_duyet2",
+      "bm26_test6_ktt",
+      "bm26_test6_lanhdao"
+    ],
+    "history": [],
+    "candidatesCount": 466
+  }
+}

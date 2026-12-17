@@ -1,0 +1,1 @@
+﻿[{"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB"},{"click": "Quản lý nhập hàng", "exact": true, "nth": -1},{"click": "Nhập hàng vào kho", "exact": true, "nth": -1},{"html":"tbody tr:nth-child(2) td:nth-last-child(-n+2)","name":"row2-actions"}]

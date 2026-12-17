@@ -1,0 +1,113 @@
+{
+  "scroll0": {
+    "index": 17,
+    "totalTh": 19,
+    "th": {
+      "text": "Thao tác",
+      "cls": "cdtnn-th cdtnn-frozen-right cdtnn-th--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1195,
+      "rectRight": 1332,
+      "frozenAttr": null
+    },
+    "td": {
+      "text": "",
+      "cls": "cdtnn-td cdtnn-frozen-right cdtnn-td--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1195,
+      "rectRight": 1332,
+      "frozenAttr": null
+    },
+    "toggleTh": {
+      "text": "",
+      "cls": "cdtnn-th-col-toggle p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "0px",
+      "rectLeft": 1332,
+      "rectRight": 1384,
+      "frozenAttr": "right"
+    },
+    "wrap": {
+      "scrollLeft": 0,
+      "scrollWidth": 3162,
+      "clientWidth": 1028,
+      "rectRight": 1384
+    }
+  },
+  "scrollMid": {
+    "index": 17,
+    "totalTh": 19,
+    "th": {
+      "text": "Thao tác",
+      "cls": "cdtnn-th cdtnn-frozen-right cdtnn-th--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1195,
+      "rectRight": 1332,
+      "frozenAttr": null
+    },
+    "td": {
+      "text": "",
+      "cls": "cdtnn-td cdtnn-frozen-right cdtnn-td--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1195,
+      "rectRight": 1332,
+      "frozenAttr": null
+    },
+    "toggleTh": {
+      "text": "",
+      "cls": "cdtnn-th-col-toggle p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "0px",
+      "rectLeft": 1332,
+      "rectRight": 1384,
+      "frozenAttr": "right"
+    },
+    "wrap": {
+      "scrollLeft": 1067,
+      "scrollWidth": 3162,
+      "clientWidth": 1028,
+      "rectRight": 1384
+    }
+  },
+  "scrollEnd": {
+    "index": 17,
+    "totalTh": 19,
+    "th": {
+      "text": "Thao tác",
+      "cls": "cdtnn-th cdtnn-frozen-right cdtnn-th--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1194,
+      "rectRight": 1331,
+      "frozenAttr": null
+    },
+    "td": {
+      "text": "",
+      "cls": "cdtnn-td cdtnn-frozen-right cdtnn-td--action p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "52px",
+      "rectLeft": 1194,
+      "rectRight": 1331,
+      "frozenAttr": null
+    },
+    "toggleTh": {
+      "text": "",
+      "cls": "cdtnn-th-col-toggle p-datatable-frozen-column",
+      "position": "sticky",
+      "right": "0px",
+      "rectLeft": 1331,
+      "rectRight": 1383,
+      "frozenAttr": "right"
+    },
+    "wrap": {
+      "scrollLeft": 2134,
+      "scrollWidth": 3162,
+      "clientWidth": 1028,
+      "rectRight": 1384
+    }
+  }
+}

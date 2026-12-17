@@ -1,0 +1,1038 @@
+{
+ "generated": "2026-12-10T08:00:06.781Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapter.java",
+   "lines": 633,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setReplacementGuard",
+     "line": 68,
+     "endLine": 70,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSignDateSync",
+     "line": 76,
+     "endLine": 78,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setCertificateRegister",
+     "line": 84,
+     "endLine": 87,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setBranchKeys",
+     "line": 93,
+     "endLine": 95,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSerialProgress",
+     "line": 101,
+     "endLine": 104,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setTeamSigners",
+     "line": 110,
+     "endLine": 112,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setObjectMapper",
+     "line": 118,
+     "endLine": 120,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setPolicyService",
+     "line": 126,
+     "endLine": 128,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signerRules",
+     "line": 130,
+     "endLine": 135,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "target",
+     "line": 138,
+     "endLine": 140,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "previewWarehouse",
+     "line": 142,
+     "endLine": 149,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "previewTarget",
+     "line": 151,
+     "endLine": 174,
+     "cc": 10,
+     "params": 2
+    },
+    {
+     "name": "target",
+     "line": 180,
+     "endLine": 226,
+     "cc": 12,
+     "params": 3
+    },
+    {
+     "name": "notifyExtra",
+     "line": 236,
+     "endLine": 253,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "basisAttrs",
+     "line": 256,
+     "endLine": 267,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "menuOf",
+     "line": 274,
+     "endLine": 294,
+     "cc": 7,
+     "params": 3
+    },
+    {
+     "name": "initiatorPresign",
+     "line": 301,
+     "endLine": 313,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "skipNoAccountSteps",
+     "line": 331,
+     "endLine": 333,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "skipNoAccountSteps",
+     "line": 339,
+     "endLine": 352,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "nz",
+     "line": 354,
+     "endLine": 356,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "signerUnitId",
+     "line": 364,
+     "endLine": 367,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "signerWarehouseId",
+     "line": 369,
+     "endLine": 379,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "stepOrgIds",
+     "line": 386,
+     "endLine": 388,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "stepOrgIds",
+     "line": 390,
+     "endLine": 423,
+     "cc": 14,
+     "params": 3
+    },
+    {
+     "name": "warehouseOfSameContract",
+     "line": 430,
+     "endLine": 443,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "warehouseOfLinkedDocs",
+     "line": 449,
+     "endLine": 465,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "processVariables",
+     "line": 468,
+     "endLine": 480,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setConfiguredSigners",
+     "line": 486,
+     "endLine": 488,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "configuredSignerVariables",
+     "line": 494,
+     "endLine": 496,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "signerGridVariables",
+     "line": 524,
+     "endLine": 537,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "putSignerVar",
+     "line": 539,
+     "endLine": 546,
+     "cc": 2,
+     "params": 4
+    },
+    {
+     "name": "hasMember",
+     "line": 549,
+     "endLine": 553,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "savedGrids",
+     "line": 556,
+     "endLine": 566,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "trimmed",
+     "line": 568,
+     "endLine": 570,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "apply",
+     "line": 576,
+     "endLine": 616,
+     "cc": 14,
+     "params": 2
+    },
+    {
+     "name": "isBeforeSubmit",
+     "line": 619,
+     "endLine": 623,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "currentUsername",
+     "line": 625,
+     "endLine": 631,
+     "cc": 3,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+   "lines": 84,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+     "line": 24,
+     "rule": "java:S1192",
+     "detail": "literal \"PKTCL\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+     "line": 33,
+     "rule": "java:S1192",
+     "detail": "literal \"NHAP_DTHAU\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+     "line": 39,
+     "rule": "java:S1192",
+     "detail": "literal \"XUAT_XBAN\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+     "line": 41,
+     "rule": "java:S1192",
+     "detail": "literal \"NHAP_DCNB\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java",
+     "line": 47,
+     "rule": "java:S1192",
+     "detail": "literal \"NHAP_DCGCC\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "DocApprovalEngineAdapterSkipNoAccountTest",
+     "line": 22,
+     "endLine": 25,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "doc",
+     "line": 27,
+     "endLine": 29,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "nhapHangBatBoQuaChanKhongTaiKhoan",
+     "line": 32,
+     "endLine": 35,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "xuatHangQlclDcnbGiuLuatCu",
+     "line": 38,
+     "endLine": 43,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_nhapDcgcc_import_khongBoQuaChanKhongTaiKhoan",
+     "line": 46,
+     "endLine": 51,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_nhapDcnb_import_giuNguyenKhongBoQua",
+     "line": 54,
+     "endLine": 57,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_methodKhac_giuNguyen",
+     "line": 60,
+     "endLine": 66,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "cungLuatTheoTruongChoKeHoachXemTruoc",
+     "line": 70,
+     "endLine": 76,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongTraDuocLoaiChungTuThiKhongBat",
+     "line": 79,
+     "endLine": 82,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+   "lines": 257,
+   "findings": [
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 52,
+     "rule": "java:S112",
+     "detail": "model khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 57,
+     "rule": "java:S112",
+     "detail": "branchSteps khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 104,
+     "rule": "java:S112",
+     "detail": "engineChapNhanBpmn khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 111,
+     "rule": "java:S112",
+     "detail": "dcnbLuongThucChiKt3TachDoiQuanhBienBanGiaoNhan khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 131,
+     "rule": "java:S112",
+     "detail": "dcnbLuongThucDieuKienVaoNhomKt3 khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 145,
+     "rule": "java:S112",
+     "detail": "ac1Ac2Ac3T133BienBanGiaoNhanSauKt3VaTruocDoKin khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 166,
+     "rule": "java:S112",
+     "detail": "ac1Ac3T133ChuoiKyBbgnGiongDcnbVaDieuKienRenhanh khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 195,
+     "rule": "java:S112",
+     "detail": "kiemKeKhongCoKt1 khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 206,
+     "rule": "java:S112",
+     "detail": "nhapKhacVanCoKt1 khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 211,
+     "rule": "java:S112",
+     "detail": "dcnbVatTuChiKt3TruocBienBanGiaoNhan khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 224,
+     "rule": "java:S112",
+     "detail": "vatTuDieuKienVaoNhomKt3 khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 232,
+     "rule": "java:S112",
+     "detail": "tamGiaoNhanRePhaiVaoKt2 khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 244,
+     "rule": "java:S112",
+     "detail": "vatTuTamGiaoNhanOKt2VaKt3TruocBienBanGiaoNhan khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 64,
+     "rule": "java:S1192",
+     "detail": "literal \"grp_KHU_VUC\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 112,
+     "rule": "java:S1192",
+     "detail": "literal \"NHAP_LTM_DCNB\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 114,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBBGK\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 115,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_LNK\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 115,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_TBNH\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 115,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_PNK\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 116,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBGN\" lặp 8 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 116,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBDC\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 116,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBXNKL\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 116,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BKPN\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 116,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BCKQ\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 120,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBKTDK\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 122,
+     "rule": "java:S1192",
+     "detail": "literal \"INSPECTION_KIND=1\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 134,
+     "rule": "java:S1192",
+     "detail": "literal \"KHU_VUC_to_KTCL_SAU\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java",
+     "line": 238,
+     "rule": "java:S1192",
+     "detail": "dùng hằng sẵn có 'KT2' thay literal \"grp_KTCL_TRUOC\" (1 chỗ)",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "model",
+     "line": 52,
+     "endLine": 55,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "branchSteps",
+     "line": 57,
+     "endLine": 60,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "findArea",
+     "line": 63,
+     "endLine": 65,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "flatten",
+     "line": 67,
+     "endLine": 74,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "keys",
+     "line": 76,
+     "endLine": 78,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "allKeys",
+     "line": 80,
+     "endLine": 87,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "child",
+     "line": 89,
+     "endLine": 91,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "condition",
+     "line": 93,
+     "endLine": 95,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "engineChapNhanBpmn",
+     "line": 104,
+     "endLine": 108,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "dcnbLuongThucChiKt3TachDoiQuanhBienBanGiaoNhan",
+     "line": 111,
+     "endLine": 127,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "dcnbLuongThucDieuKienVaoNhomKt3",
+     "line": 131,
+     "endLine": 137,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1Ac2Ac3T133BienBanGiaoNhanSauKt3VaTruocDoKin",
+     "line": 145,
+     "endLine": 161,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac1Ac3T133ChuoiKyBbgnGiongDcnbVaDieuKienRenhanh",
+     "line": 166,
+     "endLine": 178,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signers",
+     "line": 181,
+     "endLine": 188,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "kiemKeKhongCoKt1",
+     "line": 195,
+     "endLine": 202,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "nhapKhacVanCoKt1",
+     "line": 206,
+     "endLine": 208,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "dcnbVatTuChiKt3TruocBienBanGiaoNhan",
+     "line": 211,
+     "endLine": 220,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "vatTuDieuKienVaoNhomKt3",
+     "line": 224,
+     "endLine": 228,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "tamGiaoNhanRePhaiVaoKt2",
+     "line": 232,
+     "endLine": 240,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "vatTuTamGiaoNhanOKt2VaKt3TruocBienBanGiaoNhan",
+     "line": 244,
+     "endLine": 255,
+     "cc": 0,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+   "lines": 166,
+   "findings": [
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 48,
+     "rule": "java:S112",
+     "detail": "xml khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 52,
+     "rule": "java:S112",
+     "detail": "model khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 56,
+     "rule": "java:S112",
+     "detail": "branchSteps khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 78,
+     "rule": "java:S112",
+     "detail": "area khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 93,
+     "rule": "java:S112",
+     "detail": "ac1T132CoDungMotSpBbgnChuoiKyGiongDcnb khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 108,
+     "rule": "java:S112",
+     "detail": "ac2T132ThuTuSequenceFlowTuKhuVucGw khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 138,
+     "rule": "java:S112",
+     "detail": "ac3T132XmlHopLeIdKhongTrungDuDi khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 44,
+     "rule": "java:S1192",
+     "detail": "dùng hằng sẵn có 'KT3_DO_KIN' thay literal \"grp_KTCL_SAU2\" (1 chỗ)",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 46,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBKTDK\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java",
+     "line": 97,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBGN\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "xml",
+     "line": 48,
+     "endLine": 50,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "model",
+     "line": 52,
+     "endLine": 54,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "branchSteps",
+     "line": 56,
+     "endLine": 59,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "flatten",
+     "line": 61,
+     "endLine": 68,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "keys",
+     "line": 70,
+     "endLine": 72,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "child",
+     "line": 74,
+     "endLine": 76,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "area",
+     "line": 78,
+     "endLine": 80,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signers",
+     "line": 82,
+     "endLine": 88,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac1T132CoDungMotSpBbgnChuoiKyGiongDcnb",
+     "line": 93,
+     "endLine": 103,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac2T132ThuTuSequenceFlowTuKhuVucGw",
+     "line": 108,
+     "endLine": 133,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac3T132XmlHopLeIdKhongTrungDuDi",
+     "line": 138,
+     "endLine": 164,
+     "cc": 6,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+   "lines": 173,
+   "findings": [
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 45,
+     "rule": "java:S112",
+     "detail": "xml khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 49,
+     "rule": "java:S112",
+     "detail": "model khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 53,
+     "rule": "java:S112",
+     "detail": "area khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 58,
+     "rule": "java:S112",
+     "detail": "branchSteps khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 92,
+     "rule": "java:S112",
+     "detail": "ac1T134ChiMotBbgnChuoiKyGiongDcnb khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 105,
+     "rule": "java:S112",
+     "detail": "ac2T134ThuTuNhanhVaNutCay khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 125,
+     "rule": "java:S112",
+     "detail": "ac2T134DieuKienRenhanh khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 140,
+     "rule": "java:S112",
+     "detail": "ac3T134XmlHopLeIdKhongTrungVaDuDi khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 94,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBGN\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java",
+     "line": 117,
+     "rule": "java:S1192",
+     "detail": "literal \"sp_BBKTDK\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "xml",
+     "line": 45,
+     "endLine": 47,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "model",
+     "line": 49,
+     "endLine": 51,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "area",
+     "line": 53,
+     "endLine": 56,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "branchSteps",
+     "line": 58,
+     "endLine": 62,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "flatten",
+     "line": 64,
+     "endLine": 71,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "keys",
+     "line": 73,
+     "endLine": 75,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "child",
+     "line": 77,
+     "endLine": 79,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "signers",
+     "line": 82,
+     "endLine": 88,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac1T134ChiMotBbgnChuoiKyGiongDcnb",
+     "line": 92,
+     "endLine": 101,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac2T134ThuTuNhanhVaNutCay",
+     "line": 105,
+     "endLine": 121,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac2T134DieuKienRenhanh",
+     "line": 125,
+     "endLine": 136,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac3T134XmlHopLeIdKhongTrungVaDuDi",
+     "line": 140,
+     "endLine": 171,
+     "cc": 7,
+     "params": 1
+    }
+   ]
+  }
+ ]
+}

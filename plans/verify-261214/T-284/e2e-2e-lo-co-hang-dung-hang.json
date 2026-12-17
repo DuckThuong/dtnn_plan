@@ -1,0 +1,193 @@
+{
+  "ca": "2e-lo-co-hang-dung-hang",
+  "label": "Lô 2875 (đang có hàng 1): dòng hàng thừa hàng 1, ROW_LOT_ID=2875, khoá 1|0",
+  "expect": "LƯU ĐƯỢC 200 Dự thảo",
+  "at": "2026-12-15T03:41:18.051Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 2875,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "722/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "998",
+        "COMPARTMENT_ID": "999",
+        "LOT_ID": "2875",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "468",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "478",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "10",
+        "DOC_DATE": "2026-12-15T09:00",
+        "WAREHOUSE_ID": "2875"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "1|25000",
+            "GOODS_ID": "1",
+            "GOODS_NAME": "Gạo",
+            "UOM": "5",
+            "UNIT_PRICE": "25000",
+            "ROW_LOT_ID": "2875",
+            "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý",
+            "BOOK_QTY": "468",
+            "ACTUAL_QTY": "468",
+            "DIFFERENCE_QTY": "0"
+          },
+          {
+            "NH_SOURCE_ROW": "0",
+            "STOCKTAKE_ITEM_KEY": "1|0",
+            "GOODS_ID": "1",
+            "GOODS_NAME": "Gạo",
+            "UOM": "5",
+            "UNIT_PRICE": "0",
+            "BOOK_QTY": "0",
+            "ACTUAL_QTY": "10",
+            "DIFFERENCE_QTY": "10",
+            "ROW_LOT_ID": "2875",
+            "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 18689,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": {
+        "overdue": false,
+        "superseded": false,
+        "docHeaderId": 38120,
+        "direction": "IMPORT",
+        "docNo": "BBKK/0618/2026/CC-HN",
+        "planYear": 2026,
+        "warehouseId": 2875,
+        "method": "NHAP_CLKK_DK",
+        "approvalStatus": "DuThao",
+        "readOnlyRecord": false,
+        "cancelLocked": false,
+        "cloneLocked": false,
+        "simSignRequired": false,
+        "docTypeCode": "BBKK",
+        "processKey": "NHAP_LTM_CLKK_DK",
+        "createdBy": "admin_dtnn",
+        "createdAt": "2026-12-15T10:41:17.1469318+07:00",
+        "status": 1,
+        "signatures": [],
+        "crossRefs": [
+          {
+            "crossRefId": 43960,
+            "docHeaderId": 38120,
+            "linkDocHeaderId": 18689,
+            "linkDocNo": "722/QĐ-CC-HN",
+            "linkType": "DECISION",
+            "seqNo": 1,
+            "createdAt": "2026-12-15T10:41:17.3030149+07:00",
+            "createdBy": "admin_dtnn",
+            "updatedAt": "2026-12-15T10:41:17.5677623+07:00",
+            "updatedBy": "admin_dtnn"
+          }
+        ],
+        "attrs": {
+          "DECISION_NO": "722/QĐ-CC-HN",
+          "BRANCH_UNIT_ID": "6",
+          "NH_SELECTED_SITE": "9",
+          "STOREHOUSE_ID": "998",
+          "COMPARTMENT_ID": "999",
+          "LOT_ID": "2875",
+          "NH_TEAM_LEADER_COUNT": "1",
+          "NH_TEAM_SECRETARY_COUNT": "1",
+          "GOODS_CATEGORY_CODE": "LT",
+          "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "468",
+          "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "478",
+          "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "10",
+          "STOCKTAKE_KIND": "TongKiemKe",
+          "DOC_DATE": "2026-12-15T09:00",
+          "WAREHOUSE_ID": "2875"
+        },
+        "gridAttrs": {
+          "STOCKTAKE_RESULT": [
+            {
+              "ACTUAL_QTY": "468",
+              "BOOK_QTY": "468",
+              "DIFFERENCE_QTY": "0",
+              "GOODS_ID": "1",
+              "GOODS_NAME": "Gạo",
+              "NH_SOURCE_ROW": "1",
+              "ROW_LOT_ID": "2875",
+              "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý",
+              "STOCKTAKE_ITEM_KEY": "1|25000",
+              "UNIT_PRICE": "25000",
+              "UOM": "5"
+            },
+            {
+              "ACTUAL_QTY": "10",
+              "BOOK_QTY": "0",
+              "DIFFERENCE_QTY": "10",
+              "GOODS_ID": "1",
+              "GOODS_NAME": "Gạo",
+              "NH_SOURCE_ROW": "0",
+              "ROW_LOT_ID": "2875",
+              "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý",
+              "STOCKTAKE_ITEM_KEY": "1|0",
+              "UNIT_PRICE": "0",
+              "UOM": "5"
+            }
+          ],
+          "STOCKTAKE_TEAM": [
+            {
+              "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+              "MEMBER_POSITION": "Kế toán trưởng (demo)",
+              "MEMBER_ROLE": "Tổ trưởng"
+            },
+            {
+              "MEMBER_NAME": "ab27v1t2_test8_thukho",
+              "MEMBER_POSITION": "Thủ kho",
+              "MEMBER_ROLE": "Thư ký"
+            }
+          ]
+        }
+      },
+      "message": "Success",
+      "meta": {
+        "traceId": "88eab3e5-238d-4ad6-af45-ea821bfb74e6",
+        "timestamp": "2026-12-15T10:41:18.0129436+07:00",
+        "duration": 2173,
+        "path": "/api/business-minutes/create"
+      }
+    }
+  },
+  "traceId": null,
+  "docHeaderId": 38120,
+  "docNo": "BBKK/0618/2026/CC-HN",
+  "message": "Success"
+}

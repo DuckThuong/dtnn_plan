@@ -1,0 +1,59 @@
+{
+  "step": "s4-probe-row",
+  "user": "DEV_ACC_GIAMSAT_LUONG_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T05:07:47.879Z",
+      "k": "loai-hang",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Lương thực",
+          "Muối",
+          "Vật tư"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:07:50.661Z",
+      "k": "hinh-thuc",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Điều chuyển nội bộ",
+          "Nhập theo kế hoạch",
+          "Nhập khác"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:07:55.528Z",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "1",
+        "CD\nCán bộ cục DTN",
+        "Quay lại",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Xóa dòng này",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:07:55.531Z",
+      "dlg": []
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

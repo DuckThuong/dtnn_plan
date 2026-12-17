@@ -1,0 +1,213 @@
+[
+  {
+    "at": "2026-12-14T06:42:56.425Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:56.426Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:56.493Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.260Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.267Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.331Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.336Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.345Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.389Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.389Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.425Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.473Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.490Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.510Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.676Z",
+    "method": "GET",
+    "url": "/category/api/bpm/read/flow-definition/NHAP_LTM_KHAC",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.726Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/37875/decision-tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:57.843Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=QDNH&id=37875",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:58.241Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:58.296Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:42:58.555Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:04.374Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=BKPN&method=NHAP_KHAC&direction=IMPORT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:04.534Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=UNIT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:04.580Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/grid-rows",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:05.060Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:05.143Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/grid-rows",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:07.265Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:10.810Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/submitter-check",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:10.843Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/approval-methods?docTypeCode=BKPN",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:17.271Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:21.864Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/signer-plan-preview",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:21.982Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=SIGN_ROLE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:27.255Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:37.263Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T06:43:39.547Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/save-and-submit",
+    "status": 400,
+    "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Đơn vị/Điểm kho: Hợp đồng × điểm kho × tên hàng này đã có Bảng kê phiếu nhập kho còn hiệu lực. Hủy hoặc từ chối bảng kê cũ nếu muốn lập lại.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"e3d94142-4350-4d0e-a1a1-cc1685bda287\"}"
+  },
+  {
+    "at": "2026-12-14T06:43:47.265Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

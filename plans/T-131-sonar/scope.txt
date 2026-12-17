@@ -1,0 +1,5 @@
+config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapter.java
+config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovalEngineAdapterSkipNoAccountTest.java
+bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeVong58Test.java
+bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT132BbgnDthauTtiepTest.java
+bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/read/service/impl/ImportTreeT134Test.java

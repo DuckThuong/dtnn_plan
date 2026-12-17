@@ -1,0 +1,141 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 28609,
+ "direction": "IMPORT",
+ "docNo": "LNK/2737/2026/CC-HN/QLHDT",
+ "approvedDate": "2026-11-23",
+ "planYear": 2026,
+ "orgUnitId": 2,
+ "warehouseId": 16,
+ "signSubmitMode": "INTERNAL",
+ "method": "NHAP_DCNB",
+ "contractSignDate": "2026-11-22",
+ "deadlineDate": "2026-12-01",
+ "approvalStatus": "DaDuyet",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canChangeCancelUser": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": false,
+ "cancelUser": "qa9.hn.cct",
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "LNK",
+ "processKey": "NHAP_LTM_DCNB",
+ "createdBy": "qa9.hn.lap",
+ "createdAt": "2026-11-23T01:19:19+07:00",
+ "updatedBy": "qa9.hn.cct",
+ "updatedAt": "2026-11-23T01:21:06+07:00",
+ "status": 1,
+ "signatures": [
+  {
+   "id": 21320,
+   "signRole": "LNK_k1",
+   "signOrder": 1,
+   "signerName": "QA9 Chuyên viên KHQLHDT HN lap",
+   "position": "Chuyên viên",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-23T01:19:39.432253+07:00"
+  },
+  {
+   "id": 21323,
+   "signRole": "LNK_k2",
+   "signOrder": 2,
+   "signerName": "QA9 Kế toán trưởng HN",
+   "position": "Kế toán trưởng",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-23T01:20:16.714716+07:00"
+  },
+  {
+   "id": 21324,
+   "signRole": "LNK_k3",
+   "signOrder": 3,
+   "signerName": "QA9 Trưởng phòng KHQLHDT HN",
+   "position": "Trưởng phòng KH&QLHDT (demo)",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-23T01:20:32.418854+07:00"
+  },
+  {
+   "id": 21325,
+   "signRole": "LNK_k4",
+   "signOrder": 4,
+   "signerName": "QA9 Trưởng phòng KTBQ HN",
+   "position": "Trưởng phòng Kỹ thuật bảo quản",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-23T01:20:49.369539+07:00"
+  },
+  {
+   "id": 21326,
+   "signRole": "LNK_k5",
+   "signOrder": 5,
+   "signerName": "QA9 Chi cục trưởng HN",
+   "position": "Chi cục trưởng",
+   "signMode": "PDF",
+   "signSide": "INTERNAL",
+   "signResult": "SIGNED",
+   "signedAt": "2026-11-23T01:21:06.236417+07:00"
+  }
+ ],
+ "crossRefs": [
+  {
+   "crossRefId": 35990,
+   "docHeaderId": 28609,
+   "linkDocHeaderId": 28603,
+   "linkDocNo": "1137/QĐ-CC-HN",
+   "linkType": "DECISION",
+   "seqNo": 1,
+   "createdAt": "2026-11-23T01:19:19+07:00",
+   "createdBy": "qa9.hn.lap"
+  }
+ ],
+ "attrs": {
+  "DECISION_NO": "1137/QĐ-CC-HN",
+  "DECISION_SIGN_DATE": "2026-11-23",
+  "CONTRACT_NO": "QA1122-NHAP-QL1-DC-01/HĐVC",
+  "CONTRACT_SIGN_DATE": "2026-11-22",
+  "SIGN_DATE": "2026-11-23",
+  "DEADLINE_DATE": "2026-12-01",
+  "NH_DECISION_SITE_KEY": "1137/QĐ-CC-HN#16",
+  "NH_TRANSFER_SITE_KEY": "1137/QĐ-CC-HN#9",
+  "BASIS_CONTENT": "[QA1122-NHAP-QL1] Căn cứ QĐ nhập kho 1136/QĐ-CC-HN, HĐ HĐ QA1122-NHAP-QL1",
+  "STOREHOUSE_ID": "16",
+  "SUPPLIER_NAME": "Công ty CP Lương thực Kinh Bắc",
+  "SUPPLIER_ADDRESS": "Số 10 Hoàng Văn Thụ, Phường Ngô Quyền, tỉnh Bắc Giang",
+  "GOODS_ITEM_COUNT_TEXT": "1",
+  "TOTAL_QTY": "2000",
+  "TOTAL_AMOUNT": "50000000",
+  "GOODS_CATEGORY_CODE": "LT",
+  "DOC_NO": "LNK/2737/2026/CC-HN/QLHDT",
+  "ORG_UNIT_ID": "2",
+  "DOC_DATE": "2026-11-23",
+  "SIGN_SUBMIT_MODE": "INTERNAL",
+  "WAREHOUSE_ID": "16"
+ },
+ "gridAttrs": {
+  "GOODS": [
+   {
+    "AMOUNT": "50000000",
+    "DOC_QTY": "2000",
+    "GOODS_ID": "1503",
+    "GOODS_NAME": "Gạo Tẻ - Hạt ngắn",
+    "TRANSFER_PRICE": "25000",
+    "TRANSFER_QUOTA_QTY": "2000",
+    "TRANSFER_REMAIN_QTY": "2000",
+    "UNIT_PRICE": "25000",
+    "UOM": "5"
+   }
+  ]
+ }
+}

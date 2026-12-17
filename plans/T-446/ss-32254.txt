@@ -1,0 +1,3 @@
+## 32254 LNK bộ=88 ĐỔI=0 | có gốc khác=76 câu cũ lệch=3 câu mới lệch=2 | cũ 7ms mới 53ms max 712ms
+   GỐC ct=1625 350/QĐ-CDTKV1->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(0)= cũ-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại mới-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại
+   GỐC ct=1626 QĐNH-2026-0001->T100-04/QĐ-CDTKV1 W=6 G=1503 U=song-xuan-test-hd2-261021 nhánh(0)= cũ-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại mới-gốc(2)=1502~Thóc tẻ các loại|1503~Gạo tẻ trắng các loại

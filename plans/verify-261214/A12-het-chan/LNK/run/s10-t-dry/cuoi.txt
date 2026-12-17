@@ -1,0 +1,118 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ điều chuyển giữa các Chi cục
+(390/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+Đang thực hiện
+1
+Lệnh nhập kho
+2
+Thông báo giao hàng
+Đã gửi
+3
+Phiếu nhập kho
+4
+Nhập hàng vào kho
+Hoàn thành
+5
+KNCL sau khi nhập kho
+6
+BB giao nhận
+7
+BB đối chiếu
+8
+BB xác nhận KL CVHT
+9
+Bảng kê phiếu nhập kho
+10
+Kết thúc nhập hàng
+11
+Báo cáo kết quả
+Quyết định/công văn nhập hàng
+Đã duyệt
+Xem văn bản
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+QĐ điều chuyển giữa các Chi cục
+Ngày ban hành
+Đơn vị ban hành
+Cục Dự trữ Nhà nước
+Trích yếu
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết điều chuyển giữa các Chi cục
+2 dòng
+STT	
+Chi cục
+	
+Đi/Đến
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+
+1	
+DTNN khu vực II
+	
+Đi
+	
+Máy phát điện 30kVA
+	
+5.000
+	
+Cái
+	
+2	
+DTNN khu vực III
+	
+Đến
+	
+Máy phát điện 30kVA
+	
+5.000
+	
+Cái
+	
+Trạng thái thực hiện: Đang thực hiện

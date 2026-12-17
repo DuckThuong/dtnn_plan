@@ -1,0 +1,7 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "Quản lý nhập hàng" (3 khớp, bấm #2)
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+SHOT 02-list-nhvk
+DUMP 02-list-nhvk
+URL[list-nhvk] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+BLOCKED []

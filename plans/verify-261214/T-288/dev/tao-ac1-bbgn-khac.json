@@ -1,0 +1,15 @@
+{
+  "ca": "ac1-bbgn-khac",
+  "expect": "AC-1: không hỏi PIN, Chờ duyệt, 0 chữ ký người lập, 1 cấp Chờ duyệt BBGN_k1 (bên nhận)",
+  "at": "2026-12-15T05:20:02.506Z",
+  "who": "luong_chicuc3",
+  "src": 38033,
+  "srcNo": "BBGN/0013/2026/CC-KV3",
+  "method": "NHAP_CLKK_DK",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Đã có Biên bản giao nhận BBGN/0013/2026/CC-KV3 còn hiệu lực cho bộ này. Chỉ lập mới khi bản đó Từ chối hoặc Đã hủy.",
+  "traceId": "3cc03cb1-0283-4b8c-9d7b-ce795c7fb3eb"
+}

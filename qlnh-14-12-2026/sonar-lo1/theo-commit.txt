@@ -1,0 +1,23 @@
+﻿d5ff6a008 | D4 | them=106 | songHEAD=106 | files=2 | findings=0 | fix(config-engine): [D4] render skipSubmitSigning xet luat tren chung 
+1e14bb7a6 | V83-R03 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V83-R03] script BBKK Ngan/Lo dau form la cha tu
+f149d3681 | D4 | them=0 | songHEAD=0 | files=0 | findings=0 | fix(category): [D4] BPMN LTM hinh thuc khac: BBGN_k2 ben ban giao = DE
+fbc8a59b7 | D4 | them=0 | songHEAD=0 | files=0 | findings=0 | fix(config-engine): [D4] script BBDC/BBGN khac: SORT_ORDER = luat ky c
+6d103e866 | D4 | them=44 | songHEAD=44 | files=2 | findings=0 | chore(config-engine): [D4] BBDC/BBGN hinh thuc khac: Gui duyet nguoi l
+bdc50ba67 | D8 | them=13 | songHEAD=13 | files=1 | findings=0 | refactor(config-engine): [D8] tach nextProgress khoi ternary long (Son
+6c98a4bb3 | V83-R03 | them=134 | songHEAD=134 | files=1 | findings=2 | chore(config-engine): [V83-R03] script ban in BBKK cot Ngan/Lo theo RO
+3056cb25d | D8 | them=138 | songHEAD=137 | files=5 | findings=0 | fix(config-engine): [D8] chan Gui duyet/Duyet/Ket thuc theo serial chi
+ccdce293f | V83-R03 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V83-R03] script BBKK buoc 6: o Ten hang dong th
+09335686a | V83-R03 | them=108 | songHEAD=108 | files=2 | findings=6 | fix(config-engine): [V83-R03] BBKK luat lo dang co hang / lo trong xet
+105049236 | D1 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [D1] script BAT/HOAN chot thang cho E2E tren DEV
+d4b2ad50e | D1 | them=4 | songHEAD=4 | files=1 | findings=0 | refactor(config-engine): [D1] DocPeriodLockGuard gom field len dau lop
+a3e836bb9 | V83-R03 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V83-R03] script BBKK cot Ngan/Lo theo tung dong
+c2ca12d35 | V83-R03 | them=253 | songHEAD=252 | files=5 | findings=5 | fix(config-engine): [V83-R03] BBKK chan Luu dong them tay thieu Ngan/L
+0ba1a6059 | V83-R03a+D22 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V83-R03a][D22] script BBKK chon vi tri tu cap N
+3390d66c1 | D1 | them=284 | songHEAD=280 | files=12 | findings=1 | fix(config-engine): [D1] chot thang chan Tu choi / Chuyen ky / Doi ngu
+77dedb325 | V83-R02 | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V83-R02] script DECISION_QTY (31711) cong dong 
+2668a75d0 | V83-R02 | them=25 | songHEAD=25 | files=2 | findings=0 | refactor(config-engine): [V83-R02] gom tham so han muc vao Ceiling, ha
+d92afa025 | V84-test | them=0 | songHEAD=0 | files=0 | findings=0 | chore(config-engine): [V84-test] script tran TRANSFER_QUOTA_QTY LNK/PN
+d86d440d9 | V83-R03a | them=18 | songHEAD=18 | files=1 | findings=0 | test(config-engine): [V83-R03a] gom hang so trong DocStocktakeUniqueGu
+f15c91008 | V83-R02 | them=95 | songHEAD=87 | files=2 | findings=0 | fix(config-engine): [V83-R02] QD giao NV DCNB can cu QD DCNB Chi cuc c
+0621ae6b3 | V83-R01 | them=201 | songHEAD=201 | files=2 | findings=6 | fix(config-engine): [V83-R01] chi tieu Ket thuc nhap hang nhanh DCNB t
+ea6cdb5e7 | V83-R03a | them=257 | songHEAD=241 | files=5 | findings=6 | fix(config-engine): [V83-R03a] BB kiem ke chan trung theo vi tri chong

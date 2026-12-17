@@ -1,0 +1,27 @@
+# 2026-12-15T08:26:54.197Z đăng nhập SSO DTNN_ADMIN_USER: azp=dtnn-client-id preferred_username=admin_dtnn sub=có
+## 2026-12-15T08:27:02.345Z [options-895] GET http://localhost:8114/api/business-minutes/895/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"f8dca1c0-80e5-4b52-bc1e-46703f8821b5"}
+## 2026-12-15T08:27:02.981Z [options-908] GET http://localhost:8114/api/business-minutes/908/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"68537ad6-fac4-4a87-89fa-ef3c716d6298"}
+## 2026-12-15T08:27:03.358Z [options-911] GET http://localhost:8114/api/business-minutes/911/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"6c5b37a3-12c3-46d4-a3df-24a1d810a88a"}
+## 2026-12-15T08:27:03.691Z [options-918] GET http://localhost:8114/api/business-minutes/918/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"91e6be43-d1ad-45ca-9e99-f3a01e6780cf"}
+## 2026-12-15T08:27:04.008Z [options-936] GET http://localhost:8114/api/business-minutes/936/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"a1141f94-97d0-478b-9631-710a92fed11d"}
+## 2026-12-15T08:27:04.330Z [options-959] GET http://localhost:8114/api/business-minutes/959/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"348f405f-10cc-4575-90b7-93249180cf67"}
+## 2026-12-15T08:27:04.722Z [options-966] GET http://localhost:8114/api/business-minutes/966/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"210226f9-d923-4427-8c46-be1b6a6c93c3"}
+## 2026-12-15T08:27:05.042Z [options-974] GET http://localhost:8114/api/business-minutes/974/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"534f67a8-f358-4d43-abd7-0bc5beb75129"}
+## 2026-12-15T08:27:05.464Z [options-980] GET http://localhost:8114/api/business-minutes/980/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"54e18d41-b3e7-4419-8d91-94ab12f52786"}
+## 2026-12-15T08:27:05.807Z [options-16336] GET http://localhost:8114/api/business-minutes/16336/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"cf90cbd0-b54f-4ab7-ab76-2efa6ba1bdb3"}
+## 2026-12-15T08:27:06.100Z [options-16346] GET http://localhost:8114/api/business-minutes/16346/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"53bebf3a-c566-4704-b175-e9c1becc431e"}
+## 2026-12-15T08:27:06.428Z [options-1692] GET http://localhost:8114/api/business-minutes/1692/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"1120abec-8a78-4efc-9d41-2f3b49188b48"}
+## 2026-12-15T08:27:06.797Z [options-1671] GET http://localhost:8114/api/business-minutes/1671/signer-admin/approved/options -> HTTP 503
+RESPONSE: {"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"20238e49-466d-4079-855f-ef219ef0d483"}

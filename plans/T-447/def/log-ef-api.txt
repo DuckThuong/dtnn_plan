@@ -1,0 +1,47 @@
+﻿### GỐC 36097 status 200 processKey NHAP_LTM_DCNB treeKey SELF:36097 root 36097
+chain: []
+peerRoots: []
+số nhánh: 1
+-- NHÁNH unit=6 tên="DTNN khu vực I" keys=branchUnitId,branchName,decisions,docs,ended,overdue,overdueDays,started,importStarted,startDocHeaderId,conditionContext,supplementaryDecisions,hiddenDocTypes,readOnly,viewOnly,branchKey,stocktakeStorehouses,lockedDocTypes,lockedReasons,contractNos
+   decisions: [{"id":36097,"no":"1524/QĐ-CC-HN","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực I","bk":"36097:6","open":true,"ap":"DaDuyet"},{"id":36102,"no":"1525/QĐ-CC-HN","kind":"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho","issuer":"Chi cục DTNN khu vực I","bk":"36097:6","open":false,"ap":"DaDuyet"}]
+   supplementary: []
+   readOnly/viewOnly/started/ended: false false true false branchKey 36097:6 start 36097
+   docs: ["36151|BBNTBQ|DaHuy|36097:6","36424|BBNDK_CL|ChoDuyet|36097:6","36590|BBLM|DaDuyet|36097:6","37560|LNK|DuThao|36097:6","37580|PNK|DaDuyet|36097:6","37727|LNK|TuChoi|36097:6","37745|LNK|DaHuy|36097:6","38148|LNK|DuThao|36097:6","36182|LNK|TuChoi|36097:6","36203|LNK|DaDuyet|36097:6","36350|BKCH|DaDuyet|36097:6","36359|PNK|DaDuyet|36097:6","36382|BBGN|DaDuyet|36097:6","36393|BBDC|DaDuyet|36097:6","36614|BKPN|DuThao|36097:6","38248|BBXNKL|DaDuyet|36097:6"]
+### GỐC 22220 status 200 processKey NHAP_VT_DCNB treeKey SELF:22220 root 22220
+chain: []
+peerRoots: []
+số nhánh: 1
+-- NHÁNH unit=6 tên="DTNN khu vực I" keys=branchUnitId,branchName,decisions,docs,ended,overdue,overdueDays,started,importStarted,startDocHeaderId,conditionContext,supplementaryDecisions,hiddenDocTypes,readOnly,viewOnly,branchKey,stocktakeStorehouses,lockedDocTypes,lockedReasons,contractNos
+   decisions: [{"id":22220,"no":"940/QĐ-CC-HN","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực I","bk":"22220:6","open":false,"ap":"DaDuyet"},{"id":22281,"no":"951/QĐ-CC-HN","kind":"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho","issuer":"Chi cục DTNN khu vực I","bk":"22220:6","open":true,"ap":"DaDuyet"}]
+   supplementary: []
+   readOnly/viewOnly/started/ended: false false true true branchKey 22220:6 start 22220
+   docs: ["23359|LNK|DaDuyet|22220:6","23366|PNK|DaDuyet|22220:6","23369|NHVK|DuThao|22220:6","23371|BKPN|DaDuyet|22220:6","23381|BBGN|DaDuyet|22220:6","23383|BBDC|DaDuyet|22220:6","23384|BCKQ|DaDuyet|22220:6"]
+### GỐC 11243 status 200 processKey NHAP_LTM_DCNB treeKey GRID:11243 root 11243
+chain: ["11243/QDNH/1947/2026/KV1"]
+peerRoots: []
+số nhánh: 0
+### GỐC 35486 status 200 processKey NHAP_LTM_DCNB treeKey GRID:22022,35486 root 22022
+chain: ["22022/1184/QĐ-TTg","35486/08/QĐ-DTNN"]
+peerRoots: []
+số nhánh: 1
+-- NHÁNH unit=90070 tên="Chi cục DTNN khu vực II" keys=branchUnitId,branchName,decisions,docs,ended,overdue,overdueDays,started,importStarted,startDocHeaderId,conditionContext,supplementaryDecisions,hiddenDocTypes,readOnly,viewOnly,branchKey,stocktakeStorehouses,lockedDocTypes,lockedReasons,contractNos
+   decisions: [{"id":37122,"no":"03/QĐ-CC-KV2","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực II","bk":"35486:90070","open":true,"ap":"DaDuyet"}]
+   supplementary: []
+   readOnly/viewOnly/started/ended: false true true false branchKey 35486:90070 start 35486
+   docs: ["37125|BKCH|ChoDuyet|35486:90070"]
+### GỐC 18673 status 200 processKey NHAP_LTM_DCNB treeKey GRID:18673 root 18673
+chain: ["18673/F1-261116-muoi-dcnb-CUC/QĐ-CDTKV1"]
+peerRoots: []
+số nhánh: 1
+-- NHÁNH unit=6 tên="DTNN khu vực I" keys=branchUnitId,branchName,decisions,docs,ended,overdue,overdueDays,started,importStarted,startDocHeaderId,conditionContext,supplementaryDecisions,hiddenDocTypes,readOnly,viewOnly,branchKey,stocktakeStorehouses,lockedDocTypes,lockedReasons,contractNos
+   decisions: [{"id":18674,"no":"F1-261116-muoi-dcnb-DCNBCC/QĐ-CCHN","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực I","open":true,"ap":"DaDuyet"},{"id":21815,"no":"893/QĐ-CC-HN","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực I","bk":"18673:6","open":true,"ap":"DaDuyet"},{"id":18724,"no":"727/QĐ-CC-HN","kind":"QĐ điều chuyển nội bộ Chi cục","issuer":"Chi cục DTNN khu vực I","bk":"18673:6","open":false,"ap":"DuThao"}]
+   supplementary: ["20431|841/QĐ-CC-HN|DaDuyet|18673:6"]
+   readOnly/viewOnly/started/ended: false false true false branchKey 18673:6 start 18673
+   docs: ["19040|TBNH|DuThao|18673:6","19066|LNK|DuThao|18673:6","19270|BKCH|DaHuy|18673:6","19273|BKCH|ChoDuyet|18673:6","19277|BKCH|DaHuy|18673:6","19282|BKCH|DuThao|18673:6","19299|PNK|DaHuy|18673:6","19300|PNK|DaHuy|18673:6"]
+BLOCKED []
+CE_LOCAL fail http://localhost:8116/api/my-work/summary route.fetch: Request context disposed.
+[2m  - → GET http://localhost:8116/api/my-work/summary[22m
+CE_LOCAL hits 2 [
+  'GET http://localhost:8116/api/import-notices/unseen',
+  'GET http://localhost:8116/api/my-work/summary'
+]

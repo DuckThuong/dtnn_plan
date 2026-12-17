@@ -1,0 +1,321 @@
+{
+ "generated": "2026-12-14T10:42:17.378Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidator.java",
+   "lines": 239,
+   "findings": [],
+   "methods": [
+    {
+     "name": "validate",
+     "line": 45,
+     "endLine": 69,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "validateAgainstExecutionDecision",
+     "line": 76,
+     "endLine": 90,
+     "cc": 4,
+     "params": 5
+    },
+    {
+     "name": "check",
+     "line": 92,
+     "endLine": 110,
+     "cc": 9,
+     "params": 7
+    },
+    {
+     "name": "checkGroup",
+     "line": 113,
+     "endLine": 140,
+     "cc": 7,
+     "params": 6
+    },
+    {
+     "name": "outgoingWithinBasis",
+     "line": 147,
+     "endLine": 155,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "parentTransfer",
+     "line": 158,
+     "endLine": 163,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "under",
+     "line": 165,
+     "endLine": 182,
+     "cc": 5,
+     "params": 3
+    },
+    {
+     "name": "lines",
+     "line": 185,
+     "endLine": 205,
+     "cc": 11,
+     "params": 3
+    },
+    {
+     "name": "line",
+     "line": 207,
+     "endLine": 219,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "location",
+     "line": 221,
+     "endLine": 233,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "text",
+     "line": 235,
+     "endLine": 237,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+   "lines": 329,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 47,
+     "rule": "java:S1192",
+     "detail": "literal \"QD-BASE\" lặp 10 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 59,
+     "rule": "java:S1192",
+     "detail": "literal \"DECISION_NO\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 68,
+     "rule": "java:S1192",
+     "detail": "literal \"GOODS_ID\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 68,
+     "rule": "java:S1192",
+     "detail": "literal \"WAREHOUSE_ID\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 91,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 145,
+     "rule": "java:S1192",
+     "detail": "literal \"MOCK-242/QĐ-CCHN\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 145,
+     "rule": "java:S1192",
+     "detail": "literal \"PARENT_DECISION_NO\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 146,
+     "rule": "java:S1192",
+     "detail": "literal \"GOODS\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 184,
+     "rule": "java:S1192",
+     "detail": "literal \"TRANSFER_DIRECTION\" lặp 10 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 206,
+     "rule": "java:S1192",
+     "detail": "literal \"1.001\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+     "line": 242,
+     "rule": "java:S1192",
+     "detail": "literal \"vượt số lượng 0\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setup",
+     "line": 40,
+     "endLine": 63,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "grid",
+     "line": 65,
+     "endLine": 71,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "own",
+     "line": 73,
+     "endLine": 75,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "row",
+     "line": 77,
+     "endLine": 79,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "basis",
+     "line": 81,
+     "endLine": 84,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "acceptsKilogramsWithinTheTenTonneExportBasis",
+     "line": 88,
+     "endLine": 100,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "convertedExportQuantityStillCannotExceedItsGoodsAndWarehouseQuota",
+     "line": 103,
+     "endLine": 118,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "allQuantityGridsUseTheBasisLimit",
+     "line": 125,
+     "endLine": 137,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "exportDecisionIsLimitedByItsSyncedExecutionDecisionNotTheBasis",
+     "line": 141,
+     "endLine": 158,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "exportDecisionWithoutSyncedExecutionDecisionKeepsTheBasisLimit",
+     "line": 161,
+     "endLine": 172,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "exportTransferIsLimitedByTheOutgoingRowsOfTheImportBasis",
+     "line": 176,
+     "endLine": 198,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "sumsSplitRowsAndDoesNotTrustClientLimit",
+     "line": 201,
+     "endLine": 209,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "doesNotBorrowQuotaFromAnotherGoodsOrBranch",
+     "line": 212,
+     "endLine": 218,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "sumsQuotaWhenChildRowIsAtAnAggregateLocation",
+     "line": 221,
+     "endLine": 227,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "validatesBuildingAndRepeatedSiteAllocationsAgainstParentSite",
+     "line": 230,
+     "endLine": 236,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "zeroAndMissingGoodsCannotBeAllocatedButNoQuantityBasisIsSkipped",
+     "line": 239,
+     "endLine": 247,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "directionsHaveSeparateCeilingsAndOrdinaryImportsUseIncomingOnly",
+     "line": 250,
+     "endLine": 265,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "importOutgoingRowsAreLimitedOnlyWhereTheBasisAssignsOutgoing",
+     "line": 269,
+     "endLine": 294,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "keepsDecimalPrecision",
+     "line": 297,
+     "endLine": 302,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "doesNotReadBasisForHiddenOrNonQuantityGridsOrUnrelatedDocuments",
+     "line": 305,
+     "endLine": 315,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "saveAndSubmitShareTheSameGuardAndUpdateExcludesItself",
+     "line": 318,
+     "endLine": 327,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

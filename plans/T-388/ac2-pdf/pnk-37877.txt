@@ -1,0 +1,62 @@
+
+
+Đơn vị: DTNN khu vực I
+Mã QHNS:
+Bộ phận: Điểm kho Điểm kho Phúc Lý
+Mẫu số C20a-HD
+PHIẾU NHẬP KHO
+Ngày 12 tháng 12 năm 2026
+Số: PNK/11344/2026/CC-HN
+- Họ, tên người giao hàng: LanVT14_Nguoi_Giao_201 
+- LanVT14_Cong_ty
+Địa chỉ: LanVT14_Ha_Noi
+- Giấy ủy quyền số ... ngày ... tháng ... năm ... của ....
+- Căn cước công dân số: 001099012345.
+- Theo hợp đồng số: QA1201-NHAP-MU1A-R2/HĐMB ký ngày 22 tháng 11 năm 2026 giữa
+DTNN   khu   vực   I   với   Công   ty   CP   Lương   thực   Kinh   Bắc;   Lệnh   nhập   kho   số
+LNK/3097/2026/CC-HN ngày 7 tháng 12 năm 2026 của DTNN khu vực I.
+- Thời gian giao, nhận hàng: ngày 12 tháng 12 năm 2026.
+- Nhập tại kho (ngăn kho): [QA10-QL-MU] 
+Ngăn muối 02 - [QA10-QL-MU] Lô muối 02
+Địa điểm: Điểm kho Phúc Lý ([QA10-QL-
+MU] Nhà kho muối)
+STT
+Tên, nhãn hiệu, quy cách, phẩm
+chất vật tư, dụng cụ, sản phẩm,
+hàng hoá
+Mã số
+Đơn vị
+tính
+Số lượng
+Đơn
+giá
+Thành
+tiền
+Theo
+chứng từ
+Thực
+nhập
+ABCD1234
+1Muối ăn - 2026 - xuất xứ trong 
+nước
+2929Kg2.00028.00016.000
+Cộngx2.0002x16.000
+- Tổng số lượng (bằng chữ): Hai Kg
+- Tổng số tiền (viết bằng chữ): Mười sáu nghìn đồng
+- Chứng  từ  kèm  theo:  Phiếu  kiểm  tra  chất  lượng  hàng  dự  trữ  quốc   gia  nhập  kho  (Số:
+PKTCL-0891-2026-CCKVI-KTBQ).
+- Phiếu nhập kho được lập thành 04 bản: 01 bản lưu; 01 bản lưu hồ sơ kho; 01 bản kế toán; 01
+bản gửi người giao hàng để thanh toán.
+NGƯỜI LẬPNGƯỜI GIAO
+HÀNG
+THỦ KHOKẾ TOÁN
+TRƯỞNG
+KT.CHI CỤC
+TRƯỞNG / PHÓ
+CHI CỤC
+TRƯỞNG
+AB27V1T2 TEST8
+ketoantruong
+LanVT14_Nguoi_G
+iao_201
+BẢN IN THEO MẪU HIỆN TẠI - CHƯA KÝ SỐ

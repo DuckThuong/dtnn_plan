@@ -1,0 +1,41 @@
+npm warn Unknown project config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Build JSON statistics output (`statsJson` option) has been disabled. The development server does not support this option.
+▲ [WARNING] Deprecation [plugin angular-sass]
+
+    src/styles.scss:2:8:
+      2 │ @import "./scss/bootstrap";
+        ╵         ^
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: https://sass-lang.com/d/import
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+      1 │ @import 'src/styles.scss';
+        ╵         ~~~~~~~~~~~~~~~~~
+
+
+▲ [WARNING] Deprecation [plugin angular-sass]
+
+    src/styles.scss:3:8:
+      3 │ @import "./scss/shared/variables.scss";
+        ╵         ^
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: https://sass-lang.com/d/import
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+      1 │ @import 'src/styles.scss';
+        ╵         ~~~~~~~~~~~~~~~~~
+
+
+3:08:43 PM [vite] http proxy error: /manager-service/cdtnn-manager/auth/sso/login?redirectUri=http://localhost:4404/auth/sso/callback
+Error: connect ETIMEDOUT 10.110.10.11:443
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

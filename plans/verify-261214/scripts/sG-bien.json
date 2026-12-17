@@ -1,0 +1,21 @@
+[
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB", "after": 14000},
+  {"url": "G1-mo-link-NHVK-37784-khong-treeRoot"},
+  {"reload": true, "after": 14000},
+  {"url": "G2-F5"},
+  {"shot": "G2-F5-NHVK-37784"},
+  {"dump": "G2-F5-NHVK-37784"},
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB"},
+  {"click": "15/QĐ-CC-KV3", "exact": true, "nth": 0, "after": 12000},
+  {"url": "G3-mo-QD-15-CC-KV3-tu-danh-sach"},
+  {"shot": "G3-QD15"},
+  {"click": "Nhập hàng vào kho", "within": "cdtnn-process-tree-panel", "exact": true, "after": 9000},
+  {"url": "G4-bam-node-NHVK-tu-cay-QD15"},
+  {"dump": "G4-node-NHVK"},
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB"},
+  {"click": "12/QĐ-CC-KV3", "exact": true, "nth": 0, "after": 12000},
+  {"url": "G5-mo-QD-12-CC-KV3"},
+  {"click": "Lệnh nhập kho", "within": "cdtnn-process-tree-panel", "exact": true, "after": 9000},
+  {"url": "G6-bam-node-Lenh-nhap-kho"},
+  {"shot": "G6-lenh-nhap-kho"}
+]

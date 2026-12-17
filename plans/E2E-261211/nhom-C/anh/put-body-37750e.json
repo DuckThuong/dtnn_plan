@@ -1,0 +1,61 @@
+{
+ "docNo": "BBXNKL/0796/2026/CC-HN",
+ "planYear": 2026,
+ "method": "NHAP_DTHAU",
+ "contractSignDate": "2026-11-18",
+ "attrs": {
+  "NH_SUM_WORKLOAD_LINES_WORK_QTY": "1",
+  "PLAN_YEAR": "2026",
+  "DECISION_NO": "891/QĐ-CC-HN",
+  "CONTRACT_NO": "QA9-QL-LT-KH/HĐDV",
+  "CONTRACT_SIGN_DATE": "2026-11-18",
+  "BUDGET_REL_CODE": "",
+  "WORK_CONTENT": "E2E-261211-C Lắp đặt thử nghiệm PM-1995",
+  "DOC_NO": "BBXNKL/0796/2026/CC-HN",
+  "DOC_DATE": "2026-12-11",
+  "WAREHOUSE_ID": "1156",
+  "STOREHOUSE_ID": "1156",
+  "WORK_LOCATION": "E2E-261211-C Kho Phúc Lý",
+  "NH_SELECTED_SITE": "9",
+  "PARTY_A_ORG": "Chi cục DTNN khu vực I",
+  "PARTY_A_REP_NAME": "T123 Duyệt",
+  "PARTY_A_REP_POSITION": "Phó Chi cục trưởng",
+  "PARTNER_ORG": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO",
+  "PARTY_B_REP_NAME": "Đại diện QA9-QL-LT",
+  "PARTY_B_REP_POSITION": "",
+  "START_DATE": "",
+  "END_DATE": "",
+  "CONFIRM_START_TIME": "",
+  "CONFIRM_END_TIME": "",
+  "CONFIRM_LOCATION": "",
+  "WORKLOAD_DESC": "E2E-261211-C mô tả khối lượng",
+  "TOTAL_QTY": "1"
+ },
+ "gridAttrs": {
+  "WORKLOAD_LINES": [
+   {
+    "UOM": "Gói",
+    "WORK_CONTENT": "E2E-261211-C hạng mục 1",
+    "WORK_QTY": "1"
+   }
+  ],
+  "ATTACHMENT": [
+   {
+    "ATTACH_FILE_NAME": "e2e-261211-c.png",
+    "ATTACH_FILE_PATH": "category/2026/12/11/e2e-261211-c_20261211144643999.png",
+    "ATTACH_FILE_SIZE": "70"
+   },
+   {
+    "ATTACH_FILE_NAME": "e2e-261211-c.pdf",
+    "ATTACH_FILE_PATH": "category/2026/12/11/e2e-261211-c_20261211144648830.pdf",
+    "ATTACH_FILE_SIZE": "193"
+   },
+   {
+    "ATTACH_FILE_NAME": "e2e-261211-c.docx",
+    "ATTACH_FILE_PATH": "category/2026/12/11/e2e-261211-c_20261211144653672.docx",
+    "ATTACH_FILE_SIZE": "1292"
+   }
+  ]
+ },
+ "docHeaderId": 37750
+}

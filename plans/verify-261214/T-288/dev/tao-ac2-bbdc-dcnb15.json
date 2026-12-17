@@ -1,0 +1,15 @@
+{
+  "ca": "ac2-bbdc-dcnb15",
+  "expect": "AC-2: như cũ — Gửi duyệt hỏi PIN, người lập ký khối của mình (submitSignPin)",
+  "at": "2026-12-15T07:26:24.229Z",
+  "who": "thukho_kv3",
+  "src": 37537,
+  "srcNo": "BBDC/0002/2026/CC-KV3",
+  "method": "NHAP_DCNB",
+  "http": 200,
+  "docHeaderId": 38146,
+  "docNo": "BBDC/0005/2026/CC-KV3",
+  "approvalStatus": "DuThao",
+  "message": "Success",
+  "traceId": null
+}

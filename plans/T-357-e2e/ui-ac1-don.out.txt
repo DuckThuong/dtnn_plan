@@ -1,0 +1,21 @@
+﻿URL http://localhost:4400/document-dynamic/import/38200?docCode=BKCH
+BUTTONS ["18","LL","LL\nluong_chicuc3 luong_chicuc3","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Mua trực tiếp rộng rãi cho mọi đối tượng","Điều chuyển nội bộ","Nhập chênh lệch kiểm kê","Nhập khác","Hủy","Xem văn bản","Lưu và gửi trình","Lưu","Thêm dòng","Thêm dòng"]
+click Chỉnh sửa false
+sua-38200 {"found":true,"label":"Ngày ký bảng kê","required":false,"input":{"readOnly":false,"disabled":true,"attrReadonly":null,"attrDisabled":"","value":"","placeholder":"","pickerClass":null,"outer":"<input pinputtext=\"\" data-p-maskable=\"\" type=\"text\" role=\"combobox\" aria-autocomplete=\"none\" aria-haspopup=\"dialog\" autocomplete=\"off\" class=\"p-datepicker-input p-component p-inputtext\" id=\"cmm-dpk-iz70ym9zr3r\" aria-expanded=\"false\" disabled=\"\" placeholder=\"\" tabindex=\"0\" autofocus=\"true\" data-p=\"\" pc540=\"\" pc541=\"\" data-pc-name=\"pcinputtext\" data-pc-extend=\"inputtext\" data-pc-section=\"root\">"}}
+URL http://localhost:4400/document-dynamic/import/create?docCode=BKCH
+them-moi {"found":true,"label":"Ngày ký bảng kê","required":false,"input":{"readOnly":false,"disabled":true,"attrReadonly":null,"attrDisabled":"","value":"","placeholder":"","pickerClass":null,"outer":"<input pinputtext=\"\" data-p-maskable=\"\" type=\"text\" role=\"combobox\" aria-autocomplete=\"none\" aria-haspopup=\"dialog\" autocomplete=\"off\" class=\"p-datepicker-input p-component p-inputtext\" id=\"cmm-dpk-ohsfm2xtr5\" aria-expanded=\"false\" disabled=\"\" placeholder=\"\" tabindex=\"0\" autofocus=\"true\" data-p=\"\" pc543=\"\" pc544=\"\" data-pc-name=\"pcinputtext\" data-pc-extend=\"inputtext\" data-pc-section=\"root\">"}}
+TRUOC 38200 {"s":200,"t":"{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38200,\"direction\":\"IMPORT\",\"docNo\":\"BKCH/0004/2026/CC-KV3\",\"planYear\":2026,\"warehouseId\":91891,\"method"}
+DELETE BKCH 38200 {"s":200,"t":"{\"message\":\"Xóa biên bản thành công\",\"meta\":{\"traceId\":\"898d6304-0837-41ee-8e3a-e31967a73e13\",\"timestamp\":\"2026-12-16T12:48:58.0315661+07:00\",\"duration\":635,\"path\":\"/api/business-minutes/delete/38200\"}}"}
+SAU 38200 {"s":400,"t":"{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"7c772053-758a-4f1d-b009-7faaeae2c8da\"}"}
+TRUOC 38201 {"s":200,"t":"{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38201,\"direction\":\"IMPORT\",\"docNo\":\"BKCH/0005/2026/CC-KV3\",\"planYear\":2026,\"warehouseId\":91891,\"method"}
+DELETE BKCH 38201 {"s":200,"t":"{\"message\":\"Xóa biên bản thành công\",\"meta\":{\"traceId\":\"d67ecd38-dbac-49a9-936d-dc09320cb4d1\",\"timestamp\":\"2026-12-16T12:48:58.8937665+07:00\",\"duration\":380,\"path\":\"/api/business-minutes/delete/38201\"}}"}
+SAU 38201 {"s":400,"t":"{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"303a4517-3c47-400e-b3ec-d20c5f14c123\"}"}
+DELETE DOCUMENT 33640 {"s":200,"t":"{\"message\":\"Success\",\"meta\":{\"traceId\":\"77413d75-a7d8-4673-b078-7a20f35d6587\",\"timestamp\":\"2026-12-16T12:48:59.3277688+07:00\",\"duration\":374,\"path\":\"/api/documents/33640\"}}"}
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=38200',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

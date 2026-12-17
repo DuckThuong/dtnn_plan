@@ -1,0 +1,30 @@
+﻿So muc: cu=23 moi=23
+Thu tu muc giong nhau: True
+Muc                                     Dai cu   Dai moi    CRC cu  Ket qua
+[Content_Types].xml                       1686      1686  CB4233FA  GIONG (ten, dai, CRC)
+_rels/                                       0         0  00000000  GIONG (ten, dai, CRC)
+_rels/.rels                                588       588  F0B4D3FC  GIONG (ten, dai, CRC)
+customXml/                                   0         0  00000000  GIONG (ten, dai, CRC)
+customXml/_rels/                             0         0  00000000  GIONG (ten, dai, CRC)
+customXml/_rels/item1.xml.rels             295       295  D5E5CA3E  GIONG (ten, dai, CRC)
+customXml/item1.xml                        262       262  D73A809E  GIONG (ten, dai, CRC)
+customXml/itemProps1.xml                   354       354  4D4CBBB5  GIONG (ten, dai, CRC)
+docProps/                                    0         0  00000000  GIONG (ten, dai, CRC)
+docProps/app.xml                          1132      1132  17DBDBF4  GIONG (ten, dai, CRC)
+docProps/core.xml                          721       721  530B8688  GIONG (ten, dai, CRC)
+word/                                        0         0  00000000  GIONG (ten, dai, CRC)
+word/_rels/                                  0         0  00000000  GIONG (ten, dai, CRC)
+word/_rels/document.xml.rels              1227      1227  121B806E  GIONG (ten, dai, CRC)
+word/fontTable.xml                        2811      2811  73A039FB  GIONG (ten, dai, CRC)
+word/numbering.xml                        5513      5513  8987D090  GIONG (ten, dai, CRC)
+word/settings.xml                         2535      2535  5F463FA3  GIONG (ten, dai, CRC)
+word/styles.xml                         349600    349600  8959CDF8  GIONG (ten, dai, CRC)
+word/stylesWithEffects.xml              438131    438131  D3827960  GIONG (ten, dai, CRC)
+word/theme/                                  0         0  00000000  GIONG (ten, dai, CRC)
+word/theme/theme1.xml                    10939     10939  B8224194  GIONG (ten, dai, CRC)
+word/webSettings.xml                       438       438  53E55AE8  GIONG (ten, dai, CRC)
+word/document.xml                        37768     37767  5D8DAECF  KHAC - CRC moi 1C2C8CBB
+SHA-256 day du / 12 ky tu dau:
+ECE28EA9306106546FB97540CE12AD76846A576D9DD9321C0961D72B2BF93E56  ECE28EA93061  PNK-261210.docx
+C0524C13F704CAE1D358D96D43B3375D697BF5A4E15C1A54216425155FD04CBD  C0524C13F704  PNK-261211.docx
+Kich thuoc: 37734 -> 37732

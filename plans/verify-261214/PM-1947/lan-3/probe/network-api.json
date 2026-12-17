@@ -1,0 +1,158 @@
+[
+  {
+    "at": "2026-12-14T03:28:52.725Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:52.749Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:52.827Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:52.899Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:53.031Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:53.695Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/19273/signer-admin/options",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.484Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.500Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.525Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.530Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.540Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.592Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.613Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.657Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.670Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.803Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.804Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.832Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/19273/decision-tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:54.883Z",
+    "method": "GET",
+    "url": "/category/api/bpm/read/flow-definition/NHAP_LTM_DCNB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:55.039Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=BKCH&id=19273",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:55.731Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/19273?includeDocument=false",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:56.742Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:28:57.935Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:29:04.574Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:29:07.447Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/19273/signer-admin/options",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T03:29:14.577Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  }
+]

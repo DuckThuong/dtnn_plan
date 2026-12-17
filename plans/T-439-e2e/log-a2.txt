@@ -1,0 +1,8 @@
+﻿
+### ChoDuyet [QA-AUTO-MU-KH] QĐ giao NV nhập muối MTT 20062
+URL /document-management/20062 khớp id true
+NÚT POPUP ["Đóng"]
+
+### BE thật (yêu cầu phải bị từ chối, không ghi)
+GET /26217/approved-file 400 Chỉ văn bản Đã duyệt mới tải được bản đã ban hành.
+GET /38245/approved-file 400 Chỉ văn bản Đã duyệt mới tải được bản đã ban hành.

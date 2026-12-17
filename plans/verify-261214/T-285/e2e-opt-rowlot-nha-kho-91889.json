@@ -1,0 +1,39 @@
+{
+  "ca": "opt-rowlot-nha-kho-91889",
+  "at": "2026-12-15T05:00:20.909Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+  },
+  "response": {
+    "http": 200,
+    "n": 4,
+    "body": {
+      "data": [
+        {
+          "value": "91891",
+          "label": "Ngăn 01 - VŨ THƯ / VT.N_Lô"
+        },
+        {
+          "value": "92272",
+          "label": "Ngăn 01 - VŨ THƯ / VT.N_Lô 2"
+        },
+        {
+          "value": "92273",
+          "label": "Ngăn 01 - VŨ THƯ / VT.N_Lô 3"
+        },
+        {
+          "value": "92274",
+          "label": "Ngăn 01 - VŨ THƯ / VT.N_Lô 4"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "8e5cc722-91f9-4fd3-98de-6022a3ff9fd2",
+        "timestamp": "2026-12-15T12:00:20.9032791+07:00",
+        "duration": 74,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=ROW_LOT_ID&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=MUOI&p.STOREHOUSE_ID=91889&p.WAREHOUSE_ID=91889"
+      }
+    }
+  }
+}

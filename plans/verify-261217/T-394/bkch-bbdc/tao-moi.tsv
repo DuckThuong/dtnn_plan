@@ -1,0 +1,5 @@
+﻿Ca	Loai chung tu	ID	So	Trang thai	Ghi chu
+D5	BKCH	38233	BKCH/0006/2026/CC-KV3	DaDuyet (qua ca D13-c)	Khong xoa duoc, LEAD don; tao qua API
+D5 doi chung	BKCH	38234	BKCH/0007/2026/CC-KV3	DA XOA (STATUS=0)	Du thao, do toi tao
+D13	DOCUMENT	33708	e2e-t419.pdf	gan vao 38233	giu cung 38233
+D13	DOCUMENT	33707	e2e-t419.pdf	DA XOA	khong gan chung tu

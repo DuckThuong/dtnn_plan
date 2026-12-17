@@ -1,0 +1,362 @@
+﻿diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java
+new file mode 100644
+index 000000000..dd6d3aaca
+--- /dev/null
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java
+@@ -0,0 +1,143 @@
++package vn.gov.gdsr.speccore.configengine.service.impl;
++
++import vn.gov.gdsr.speccore.businesscommon.service.support.ApDomainCatalog;
++import vn.gov.gdsr.speccore.configengine.entity.DocCrossRef;
++import vn.gov.gdsr.speccore.configengine.entity.DocHeader;
++import vn.gov.gdsr.speccore.configengine.repository.DocCrossRefRepository;
++import vn.gov.gdsr.speccore.configengine.repository.StockPostingRepository;
++import vn.gov.gdsr.speccore.configengine.repository.StockPostingRepository.Inventory;
++import vn.gov.gdsr.speccore.configengine.repository.StockPostingRepository.NewMovement;
++import vn.gov.gdsr.speccore.core.helper.MessageHelper;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.mockito.ArgumentCaptor;
++
++import java.math.BigDecimal;
++import java.util.ArrayList;
++import java.util.HashMap;
++import java.util.List;
++import java.util.Map;
++import java.util.Optional;
++import java.util.Set;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.anyLong;
++import static org.mockito.ArgumentMatchers.anyString;
++import static org.mockito.ArgumentMatchers.eq;
++import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.never;
++import static org.mockito.Mockito.times;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++/**
++ * D37a / J15 — H3 (bb-kk.md:71) + T4 (the-kiem-ke.md:102-103): hàng thừa (đơn giá 0, dòng thêm tay hoặc thực tế &gt; sổ sách)
++ * trên BBKK / Thẻ KK KHÔNG ghi tăng tồn; chỉ dòng thiếu mới ghi biến động ÂM (78 R15). Khoá hành vi đã có, không sửa mã.
++ */
++class StocktakeSurplusNoIncreaseTest {
++
++    private static final String RESOLUTION = "QĐ xử lý chênh lệch kiểm kê";
++    private static final long DECISION_ID = 28503L;
++    private static final long INSPECTION_ID = 28400L;
++
++    private StockPostingRepository repository;
++    private StockPostingWriter writer;
++    private final List<DocHeader> inspectionChildren = new ArrayList<>();
++    private final Map<Long, List<Map<String, String>>> results = new HashMap<>();
++    private StockStocktakeAdjustment adjustment;
++
++    @BeforeEach
++    void setUp() {
++        repository = mock(StockPostingRepository.class);
++        writer = mock(StockPostingWriter.class);
++        DocWorkflowSupport workflow = mock(DocWorkflowSupport.class);
++        DocBranchScope branchScope = mock(DocBranchScope.class);
++        ApDomainCatalog catalog = mock(ApDomainCatalog.class);
++        MessageHelper messages = mock(MessageHelper.class);
++        DocCrossRefRepository crossRefs = mock(DocCrossRefRepository.class);
++        DocReplacementResolver replacement = mock(DocReplacementResolver.class);
++        when(messages.getMessage(anyString(), any(Object[].class))).thenAnswer(i -> i.getArgument(0));
++        when(catalog.values(DocStocktakeRules.RESOLUTION_KIND_DOMAIN)).thenReturn(Set.of(RESOLUTION));
++        when(repository.headerAttr(eq(DECISION_ID), eq(List.of("DECISION_KIND")))).thenReturn(Optional.of(RESOLUTION));
++        when(repository.goodsNames(any())).thenReturn(Map.of(16L, "Gạo"));
++        when(repository.movementsOfVoucher(DECISION_ID)).thenReturn(List.of());
++        when(crossRefs.findByDocHeaderIdAndLinkType(DECISION_ID, "DECISION")).thenReturn(List.of(DocCrossRef.builder()
++                .docHeaderId(DECISION_ID).linkDocHeaderId(INSPECTION_ID).linkType("DECISION").build()));
++        when(replacement.decisionChildren(INSPECTION_ID)).thenReturn(inspectionChildren);
++        when(workflow.getAttrs(any(DocHeader.class))).thenAnswer(i -> Map.of("LOT_ID", "2764", "STOREHOUSE_ID", "16"));
++        when(workflow.getGridAttrs(anyLong())).thenAnswer(i ->
++                Map.of("STOCKTAKE_RESULT", results.getOrDefault(i.<Long>getArgument(0), List.of())));
++        when(branchScope.branchesOf(any(DocHeader.class))).thenReturn(Set.of());
++        var rules = new DocStocktakeRules(workflow, branchScope, TestExecConfig.seeded(), TestApDomain.withStocktake());
++        adjustment = new StockStocktakeAdjustment(repository, writer, catalog, messages, crossRefs, replacement, rules,
++                workflow, branchScope);
++    }
++
++    private void minutes(List<Map<String, String>> rows) {
++        inspectionChildren.add(DocHeader.builder().docHeaderId(7L).docNo("BBKK-7").docTypeCode("BBKK")
++                .direction("IMPORT").approvalStatus("DaDuyet").status(1).build());
++        results.put(7L, rows);
++    }
++
++    private static DocHeader decision() {
++        return DocHeader.builder().docHeaderId(DECISION_ID).docNo("185/QĐ-CUC-TEST").docTypeCode("QDNH")
++                .direction("IMPORT").method("NHAP_CLKK_DK").approvalStatus("DaDuyet").status(1).build();
++    }
++
++    /** Dòng thêm tay (không có NH_SOURCE_ROW), sổ sách để trống, đơn giá 0 — hàng thừa điển hình của BBKK. */
++    private static Map<String, String> manualSurplusRow(String actual) {
++        return Map.of("GOODS_ID", "16", "UNIT_PRICE", "0", "BOOK_QTY", "", "ACTUAL_QTY", actual);
++    }
++
++    private static Map<String, String> sourceRow(String price, String book, String actual) {
++        return Map.of("GOODS_ID", "16", "UNIT_PRICE", price, "BOOK_QTY", book, "ACTUAL_QTY", actual, "NH_SOURCE_ROW", "1");
++    }
++
++    @Test
++    void H3_hangThuaDonGiaKhongKhongGhiBienDongNaoCaTangLanGiam() {
++        minutes(List.of(manualSurplusRow("30"), manualSurplusRow("5")));
++
++        adjustment.sync(decision(), "u");
++
++        verify(repository, never()).insertMovement(any());
++        verify(repository, never()).lockInventory(anyLong(), anyLong());
++        verify(repository, never()).saveQuantities(anyLong(), any(), any(), anyString());
++        verify(writer, never()).consumeLots(anyLong(), anyLong(), any(), any(), any(), anyString());
++    }
++
++    @Test
++    void H3_dongThucTeLonHonSoSachCoDonGiaDuongCungKhongTangTon() {
++        minutes(List.of(sourceRow("12000", "100", "120")));
++
++        adjustment.sync(decision(), "u");
++
++        verify(repository, never()).insertMovement(any());
++        verify(repository, never()).saveQuantities(anyLong(), any(), any(), anyString());
++    }
++
++    @Test
++    void T4_chiDongThieuGhiBienDongAmCongThucTonKhongCoSoHangHangThua() {
++        minutes(List.of(sourceRow("12000", "1000", "800"), manualSurplusRow("30"), sourceRow("13000", "50", "70")));
++        when(repository.lockInventory(2764L, 16L))
++                .thenReturn(Optional.of(new Inventory(951L, new BigDecimal("1000"), BigDecimal.ZERO)));
++        when(repository.insertMovement(any())).thenReturn(1379L);
++
++        adjustment.sync(decision(), "u");
++
++        ArgumentCaptor<NewMovement> captor = ArgumentCaptor.forClass(NewMovement.class);
++        verify(repository, times(1)).insertMovement(captor.capture());
++        assertThat(captor.getValue().totalQty()).isEqualByComparingTo("-200");
++        // Tồn sau = tồn trước − phần thiếu; hàng thừa (30 + 20) không cộng vào
++        verify(repository).saveQuantities(951L, new BigDecimal("800"), BigDecimal.ZERO, "u");
++        verify(writer, times(1)).consumeLots(eq(951L), eq(1379L), eq(new BigDecimal("200")), any(), any(), eq("u"));
++    }
++
++    @Test
++    void T4_phanThieuChiXetDongThieuDongThuaKhongBuTru() {
++        assertThat(DocStocktakeRules.shortageOf(sourceRow("12000", "100", "120"))).isNull();
++        assertThat(DocStocktakeRules.shortageOf(manualSurplusRow("30"))).isNull();
++        assertThat(DocStocktakeRules.shortageOf(sourceRow("12000", "100", "100"))).isNull();
++        assertThat(DocStocktakeRules.shortageOf(sourceRow("12000", "100", "60"))).isEqualByComparingTo("40");
++    }
++}
+diff --git a/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java b/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java
+new file mode 100644
+index 000000000..e46730676
+--- /dev/null
++++ b/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java
+@@ -0,0 +1,207 @@
++package vn.gov.gdsr.speccore.inventory.service.impl;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.eq;
++import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++import java.math.BigDecimal;
++import java.time.LocalDate;
++import java.time.LocalDateTime;
++import java.util.Arrays;
++import java.util.List;
++import java.util.Map;
++import org.junit.jupiter.api.Test;
++import org.springframework.data.jpa.repository.Query;
++import vn.gov.gdsr.speccore.businesscommon.service.support.DocExecutionConfig;
++import vn.gov.gdsr.speccore.core.helper.MessageHelper;
++import vn.gov.gdsr.speccore.file.document.DocumentGenerator;
++import vn.gov.gdsr.speccore.file.document.model.DocxFillData;
++import vn.gov.gdsr.speccore.file.service.FileStorageManager;
++import vn.gov.gdsr.speccore.inventory.constants.AppConstants;
++import vn.gov.gdsr.speccore.inventory.dto.BinCardDto;
++import vn.gov.gdsr.speccore.inventory.dto.BinCardLineDto;
++import vn.gov.gdsr.speccore.inventory.dto.StockCardDto;
++import vn.gov.gdsr.speccore.inventory.entity.Warehouse;
++import vn.gov.gdsr.speccore.inventory.repository.DocTypeRepository;
++import vn.gov.gdsr.speccore.inventory.repository.StockCardRepository;
++import vn.gov.gdsr.speccore.inventory.repository.StockLedgerRepository;
++import vn.gov.gdsr.speccore.inventory.service.DocumentService;
++import vn.gov.gdsr.speccore.inventory.service.StockCardService;
++
++/**
++ * D37a / J15 — test hồi quy theo docs mới (plans/ra-soat-docs-261214/phan-3-kiem-ke-luu-kho.md): khoá hành vi ĐÃ CÓ,
++ * không sửa mã nghiệp vụ. K3a (Đơn vị in Thẻ kho), T5 (Đơn vị in Thẻ kiểm kê), K3c (Quy cách Thẻ kho), K4 (Kiểm kê cuối
++ * kỳ theo đơn giá). Hàng thừa không tăng tồn (H3/T4) nằm ở config-engine-service: StocktakeSurplusNoIncreaseTest.
++ */
++class StocktakeDocsRegressionTest {
++
++    private static MessageHelper messages() {
++        MessageHelper m = mock(MessageHelper.class);
++        when(m.getMessage(any(String.class), any(Object[].class))).thenAnswer(i -> i.getArgument(0));
++        return m;
++    }
++
++    private static Warehouse node(long id, String code, String name, String level, Long parent) {
++        return Warehouse.builder().id(id).code(code).name(name).whLevel(level).parentId(parent).status(1).build();
++    }
++
++    /** Lô 4 → Ngăn 3 → Nhà kho 2 → Điểm kho 1 → Chi cục 0 (tên khác nhau để bắt nhầm cấp). */
++    private static Map<Long, Warehouse> chain() {
++        return Map.of(
++                0L, node(0, "CC01", "Chi cục Hà Nam Ninh", WarehouseTreeHelper.BRANCH, null),
++                1L, node(1, "DK01", "Điểm kho Nam Định", WarehouseTreeHelper.SITE, 0L),
++                2L, node(2, "NK01", "Nhà kho A", WarehouseTreeHelper.CLUSTER, 1L),
++                3L, node(3, "NG01", "Ngăn 3", WarehouseTreeHelper.COMPARTMENT, 2L),
++                4L, node(4, "LO01", "Lô 4", WarehouseTreeHelper.LOT, 3L));
++    }
++
++    // ---- K3a: Đơn vị = Chi cục của Điểm kho của thẻ (79 R08) ----
++
++    @Test
++    void K3a_donViThoKhoLaTenChiCucCuaDiemKhoCuaThe() {
++        Map<Long, Warehouse> all = chain();
++        BinCardDto card = new BinCardDto();
++
++        BinCardDtoFiller.applyWarehouse(card, all.get(4L), all, "QHNS-9");
++
++        assertThat(card.getBranchName()).isEqualTo("Chi cục Hà Nam Ninh");
++        assertThat(card.getSiteName()).isEqualTo("Điểm kho Nam Định");
++        assertThat(card.getSiteCode()).isEqualTo("DK01");
++
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), card);
++        assertThat(data.getPlaceholders().get("${DON_VI}")).isEqualTo("Chi cục Hà Nam Ninh");
++        assertThat(data.getPlaceholders().get("${DIEM_KHO}")).isEqualTo("Điểm kho Nam Định");
++    }
++
++    @Test
++    void K3a_thieuChiCucThiInDongCham() {
++        BinCardDto card = new BinCardDto();
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), card);
++        assertThat(data.getPlaceholders().get("${DON_VI}")).isEqualTo("................");
++    }
++
++    // ---- T5: Thẻ kiểm kê, Đơn vị = Chi cục của Điểm kho của thẻ ----
++
++    @Test
++    void T5_donViTheKiemKeLaChiCucVaKhongPhaiTenDiemKho() {
++        StockCardDocumentService service = new StockCardDocumentService(mock(DocTypeRepository.class),
++                mock(DocExecutionConfig.class), mock(FileStorageManager.class), mock(DocumentGenerator.class),
++                mock(MessageHelper.class), mock(StockCardService.class), mock(DocumentService.class),
++                mock(StockCardRepository.class));
++        StockCardDto card = new StockCardDto();
++        card.setBranchName("Chi cục Hà Nam Ninh");
++        card.setSiteName("Điểm kho Nam Định");
++
++        DocxFillData data = service.buildFillData(card);
++
++        assertThat(data.getPlaceholders().get("${DON_VI}")).isEqualTo("Chi cục Hà Nam Ninh");
++        assertThat(data.getPlaceholders().get("${DIEM_KHO}")).isEqualTo("Điểm kho Nam Định");
++        assertThat(data.getPlaceholders().get("${DON_VI}")).isNotEqualTo(data.getPlaceholders().get("${DIEM_KHO}"));
++    }
++
++    // ---- K3c: Quy cách phẩm chất = câu cố định ----
++
++    @Test
++    void K3c_quyCachLaCauCoDinhKemSoVaNgayHopDong() {
++        BinCardDto card = new BinCardDto();
++        card.setContractNo("HD-123/2026");
++        card.setContractDate(LocalDate.of(2026, 3, 5));
++
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), card);
++
++        assertThat(data.getPlaceholders().get("${QUY_CACH}"))
++                .isEqualTo("Đúng quy định tại HĐ số HD-123/2026 ngày 05/03/2026, phụ lục hợp đồng kèm theo.");
++    }
++
++    @Test
++    void K3c_chuaCoHopDongThiInDongCham() {
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), new BinCardDto());
++
++        assertThat(data.getPlaceholders().get("${QUY_CACH}"))
++                .isEqualTo("Đúng quy định tại HĐ số ...... ngày ......, phụ lục hợp đồng kèm theo.");
++    }
++
++    // ---- K4: Kiểm kê cuối kỳ = Số lượng tồn thực tế của thẻ KK Đã duyệt, khớp đơn giá theo dòng (78 R14) ----
++
++    @Test
++    void K4_truyVanLayTonThucTeTheKiemKeDaDuyetKhopDonGiaTheoDong() {
++        assertThat(sql("latestApprovedCountQty"))
++                .contains("SELECT l.ACTUAL_QTY")
++                .contains("c.CARD_TYPE = 'COUNT_CARD'")
++                .contains("c.APPROVAL_STATUS = :approvedStatus")
++                .contains("COALESCE(l.UNIT_PRICE, c.UNIT_PRICE) = :unitPrice")
++                .contains("l.ACTUAL_QTY IS NOT NULL")
++                .contains("ORDER BY c.CUTOFF_TIME DESC");
++    }
++
++    @Test
++    void K4_moiDonGiaMotSoKiemKeRiengVaChiLayThePhuDaDuyet() {
++        StockLedgerRepository repo = mock(StockLedgerRepository.class);
++        LocalDateTime from = LocalDate.of(2026, 11, 1).atStartOfDay();
++        LocalDateTime until = LocalDate.of(2026, 12, 1).atStartOfDay();
++        when(repo.latestApprovedCountQty(eq(5L), eq(16L), eq(BinCardValues.priceKey(new BigDecimal("12000"))), any(), any(),
++                eq(AppConstants.ApprovalStatus.APPROVED))).thenReturn(List.of(new BigDecimal("800")));
++        when(repo.latestApprovedCountQty(eq(5L), eq(16L), eq(BinCardValues.priceKey(new BigDecimal("13000"))), any(), any(),
++                eq(AppConstants.ApprovalStatus.APPROVED))).thenReturn(List.of(new BigDecimal("650")));
++
++        BigDecimal a = BinCardStockHistory.latestCount(repo, 5L, 16L, BinCardValues.priceKey(new BigDecimal("12000")), from,
++                until);
++        BigDecimal b = BinCardStockHistory.latestCount(repo, 5L, 16L, BinCardValues.priceKey(new BigDecimal("13000")), from,
++                until);
++        BigDecimal none = BinCardStockHistory.latestCount(repo, 5L, 16L, BinCardValues.priceKey(new BigDecimal("14000")),
++                from, until);
++
++        assertThat(a).isEqualByComparingTo("800");
++        assertThat(b).isEqualByComparingTo("650");
++        assertThat(none).isNull(); // không có thẻ KK khớp đơn giá ⇒ để trống, không suy từ giá khác
++        verify(repo).latestApprovedCountQty(5L, 16L, BinCardValues.priceKey(new BigDecimal("12000")), from, until,
++                AppConstants.ApprovalStatus.APPROVED);
++    }
++
++    @Test
++    void K4_khongCoDonGiaHoacHangThiKhongTruyVan() {
++        StockLedgerRepository repo = mock(StockLedgerRepository.class);
++        assertThat(BinCardStockHistory.latestCount(repo, 5L, 16L, null, LocalDateTime.MIN, LocalDateTime.MAX)).isNull();
++        assertThat(BinCardStockHistory.latestCount(repo, 5L, null, BigDecimal.ONE, LocalDateTime.MIN, LocalDateTime.MAX))
++                .isNull();
++        org.mockito.Mockito.verifyNoInteractions(repo);
++    }
++
++    @Test
++    void K4_banInKiemKeCuoiKyLaSoThucTeCuaTheKiemKe() {
++        BinCardDto card = new BinCardDto();
++        card.setApprovalStatus(AppConstants.ApprovalStatus.APPROVED);
++        card.setLines(List.of(BinCardLineDto.builder().goodsId(16L).unitPrice(new BigDecimal("12000"))
++                .qty(new BigDecimal("10")).stockQty(new BigDecimal("100")).build()));
++        card.setClosingCountQty(new BigDecimal("800"));
++
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), card);
++
++        assertThat(data.getPlaceholders().get("${KIEM_KE_CUOI_KY}")).isEqualTo(BinCardValues.num(new BigDecimal("800")));
++    }
++
++    @Test
++    void K4_khongCoTheKiemKeThiKiemKeCuoiKyDeTrong() {
++        DocxFillData data = BinCardPrintData.buildFillData(messages(), new BinCardDto());
++
++        assertThat(data.getPlaceholders().get("${KIEM_KE_CUOI_KY}")).isEmpty();
++    }
++
++    @Test
++    void K4_thieuKhoaKhoNullThiKhongTruyVan() {
++        StockLedgerRepository repo = mock(StockLedgerRepository.class);
++        LocalDateTime t = LocalDate.of(2026, 1, 1).atStartOfDay();
++
++        assertThat(BinCardStockHistory.latestCount(repo, null, 7L, BigDecimal.ONE, t, t)).isNull();
++    }
++
++    private static String sql(String method) {
++        return Arrays.stream(StockLedgerRepository.class.getMethods())
++                .filter(m -> m.getName().equals(method))
++                .findFirst().orElseThrow()
++                .getAnnotation(Query.class).value();
++    }
++}

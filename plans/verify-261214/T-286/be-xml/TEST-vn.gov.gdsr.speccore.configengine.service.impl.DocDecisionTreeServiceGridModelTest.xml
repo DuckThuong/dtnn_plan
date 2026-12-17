@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:18.718Z" hostname="ES-THUONGTD6" time="0.439">
+  <properties/>
+  <testcase name="documentsCarryTheFinishExemptFlagFromExecutionStatusService()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.015"/>
+  <testcase name="openingDecisionAboveTheAnchorStopsAtItselfWithoutBranches()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.017"/>
+  <testcase name="openingAnchorDecisionGivesTheSameTree()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.023"/>
+  <testcase name="parentWithSmallestSeqNoWinsRegardlessOfRepositoryOrder()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.031"/>
+  <testcase name="branchWithoutChildDecisionIsStillListedAndNotEnded()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.013"/>
+  <testcase name="circularDecisionLinksDoNotLoopForever()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.032"/>
+  <testcase name="inactiveChildDecisionIsLeftOut()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.006"/>
+  <testcase name="openingBranchDecisionBuildsChainUpToAnchorAndOneBranchPerGridRow()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.007"/>
+  <testcase name="documentWithWarehouseOfAnotherBranchIsDroppedAndUnknownBranchIsKept()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.013"/>
+  <testcase name="branchIsEndedOnlyWhenItsHeadDecisionIsCompleted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.006"/>
+  <testcase name="branchDocWithoutContractNoKeepsItNull()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.008"/>
+  <testcase name="documentOpenedFromBranchResolvesToSameTreeAndAppearsInItsBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.013"/>
+  <testcase name="resolutionMustBeApprovedAndLinkedToThisStocktakeDecisionAndBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.111"/>
+  <testcase name="offsettingStocktakeDifferencesStillChooseTheDiscrepancyBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.029"/>
+  <testcase name="treeCarriesRootAndACacheKeySharedByDocumentsOfTheSameTree()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.022"/>
+  <testcase name="branchDocsCarryContractNoReadInOneBatch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.008"/>
+  <testcase name="onlyApprovedCompleteStocktakesCanAssertThereIsNoDifference()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.018"/>
+  <testcase name="childDecisionWithoutDerivableBranchGetsItsOwnBranchNamedByDocNo()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.014"/>
+  <testcase name="inactiveParentCutsTheChain()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceGridModelTest" time="0.021"/>
+  <system-out><![CDATA[11:42:18.877 [Test worker] WARN vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeService -- Cây Quyết định bỏ chứng từ 7 (PNK-07): kho thuộc Chi cục [20] khác nhánh 10
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

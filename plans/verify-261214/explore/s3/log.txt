@@ -1,0 +1,5 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "Quản lý nhập hàng" (3 khớp, bấm #2)
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+HTML tbody tr:nth-child(2) td:nth-last-child(-n+2) n=2
+BLOCKED []

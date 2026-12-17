@@ -1,0 +1,2 @@
+bảng	id	thao tác	giá trị trước	giá trị sau
+# 14/12/2026 — PM-2062 dừng ở bước tìm PNK (không có PNK phù hợp với tài khoản của phòng): KHÔNG tạo/sửa bản ghi nào trên DEV. Không cần script dọn.

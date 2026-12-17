@@ -1,0 +1,2615 @@
+{
+ "generated": "2026-12-15T04:27:35.277Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/dto/DocFormRenderDto.java",
+   "lines": 128,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/dto/DocHeaderDto.java",
+   "lines": 300,
+   "findings": [],
+   "methods": [
+    {
+     "name": "requestProcessKey",
+     "line": 207,
+     "endLine": 209,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+   "lines": 273,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+     "line": 203,
+     "rule": "java:S3358",
+     "detail": "ternary lồng trên cùng biểu thức (heuristic)",
+     "confidence": "heuristic",
+     "author": "thuongtd6",
+     "date": "2026-12-10",
+     "commit": "3e1383a7"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setBranchPeople",
+     "line": 62,
+     "endLine": 64,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setPeriodLock",
+     "line": 70,
+     "endLine": 72,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "canChange",
+     "line": 87,
+     "endLine": 93,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "history",
+     "line": 96,
+     "endLine": 98,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "options",
+     "line": 101,
+     "endLine": 108,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "change",
+     "line": 111,
+     "endLine": 139,
+     "cc": 7,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "changeableState",
+     "line": 142,
+     "endLine": 146,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireChangeable",
+     "line": 149,
+     "endLine": 164,
+     "cc": 4,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "external",
+     "line": 167,
+     "endLine": 169,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "candidates",
+     "line": 175,
+     "endLine": 187,
+     "cc": 4,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "signRoleHolders",
+     "line": 189,
+     "endLine": 209,
+     "cc": 8,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "stepPeople",
+     "line": 212,
+     "endLine": 221,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "cancelUnits",
+     "line": 229,
+     "endLine": 232,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "ownStepOrg",
+     "line": 235,
+     "endLine": 242,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "lastSignedStep",
+     "line": 245,
+     "endLine": 253,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "branchesOf",
+     "line": 255,
+     "endLine": 257,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "findOrThrow",
+     "line": 259,
+     "endLine": 262,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "lockOrThrow",
+     "line": 264,
+     "endLine": 271,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminService.java",
+   "lines": 281,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setPeriodLock",
+     "line": 43,
+     "endLine": 45,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setQualityDocuments",
+     "line": 52,
+     "endLine": 56,
+     "cc": 0,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "canChange",
+     "line": 59,
+     "endLine": 61,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "checker",
+     "line": 68,
+     "endLine": 71,
+     "cc": 1,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "administers",
+     "line": 77,
+     "endLine": 79,
+     "cc": 0,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setTransferOrigin",
+     "line": 85,
+     "endLine": 87,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "originBranches",
+     "line": 89,
+     "endLine": 96,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setSignerAccess",
+     "line": 107,
+     "endLine": 109,
+     "cc": 0,
+     "params": 1,
+     "author": "DuckThuong"
+    },
+    {
+     "name": "options",
+     "line": 112,
+     "endLine": 114,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "change",
+     "line": 117,
+     "endLine": 119,
+     "cc": 1,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "setFormSigners",
+     "line": 129,
+     "endLine": 131,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "formStep",
+     "line": 133,
+     "endLine": 135,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setBranchPeople",
+     "line": 141,
+     "endLine": 143,
+     "cc": 0,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "scopeOf",
+     "line": 145,
+     "endLine": 147,
+     "cc": 1,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "adminOptions",
+     "line": 149,
+     "endLine": 154,
+     "cc": 1,
+     "params": 3,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "doOptions",
+     "line": 156,
+     "endLine": 166,
+     "cc": 1,
+     "params": 1,
+     "author": "DuckThuong"
+    },
+    {
+     "name": "onFormSource",
+     "line": 173,
+     "endLine": 177,
+     "cc": 2,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "doChange",
+     "line": 179,
+     "endLine": 206,
+     "cc": 7,
+     "params": 2,
+     "author": "DuckThuong"
+    },
+    {
+     "name": "changeOnForm",
+     "line": 209,
+     "endLine": 223,
+     "cc": 3,
+     "params": 4,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "target",
+     "line": 226,
+     "endLine": 228,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "isChangeableState",
+     "line": 230,
+     "endLine": 233,
+     "cc": 1,
+     "params": 1,
+     "author": "Tuyen Ho Duc"
+    },
+    {
+     "name": "qualityInspectionDoc",
+     "line": 240,
+     "endLine": 249,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "branchesOf",
+     "line": 251,
+     "endLine": 253,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireChangeable",
+     "line": 255,
+     "endLine": 265,
+     "cc": 2,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "findOrThrow",
+     "line": 267,
+     "endLine": 270,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "lockOrThrow",
+     "line": 272,
+     "endLine": 279,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignService.java",
+   "lines": 90,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setPeriodLock",
+     "line": 31,
+     "endLine": 33,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "canReassign",
+     "line": 39,
+     "endLine": 44,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "enabled",
+     "line": 47,
+     "endLine": 49,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "options",
+     "line": 52,
+     "endLine": 57,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "reassign",
+     "line": 60,
+     "endLine": 68,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "target",
+     "line": 71,
+     "endLine": 73,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requirePendingInternal",
+     "line": 75,
+     "endLine": 79,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "lockOrThrow",
+     "line": 81,
+     "endLine": 88,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+   "lines": 1082,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+     "line": 219,
+     "rule": "java:S3776",
+     "detail": "doRenderForm: cognitive complexity ước lượng 26 > 15",
+     "confidence": "estimate",
+     "author": "hanx4",
+     "date": "2026-11-02",
+     "commit": "63363030"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+     "line": 290,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_NO\" lặp 5 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-11-27",
+     "commit": "52de3dcc"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setNumbering",
+     "line": 61,
+     "endLine": 63,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "setBranchActionGuard",
+     "line": 66,
+     "endLine": 68,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "setImportNotice",
+     "line": 74,
+     "endLine": 76,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setSignerAdmin",
+     "line": 82,
+     "endLine": 84,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setPeriodLock",
+     "line": 90,
+     "endLine": 92,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "periodLockedReasonOf",
+     "line": 94,
+     "endLine": 96,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setHandSigned",
+     "line": 105,
+     "endLine": 108,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setApproveBlocks",
+     "line": 114,
+     "endLine": 116,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setZeroQuota",
+     "line": 122,
+     "endLine": 124,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setSubmitterGuard",
+     "line": 130,
+     "endLine": 132,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "submitBlockedReasonOf",
+     "line": 135,
+     "endLine": 147,
+     "cc": 3,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "setContractLabels",
+     "line": 153,
+     "endLine": 155,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setReassign",
+     "line": 158,
+     "endLine": 160,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setImportSerialRules",
+     "line": 166,
+     "endLine": 168,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setBranchFieldLock",
+     "line": 173,
+     "endLine": 175,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setDocumentLinkRepository",
+     "line": 180,
+     "endLine": 182,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setQualityDocuments",
+     "line": 187,
+     "endLine": 189,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setVisibility",
+     "line": 194,
+     "endLine": 196,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setGoodsKinds",
+     "line": 199,
+     "endLine": 201,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "renderForm",
+     "line": 204,
+     "endLine": 206,
+     "cc": 0,
+     "params": 3,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "renderForm",
+     "line": 214,
+     "endLine": 216,
+     "cc": 0,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "doRenderForm",
+     "line": 219,
+     "endLine": 397,
+     "cc": 26,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireReadableRecord",
+     "line": 400,
+     "endLine": 411,
+     "cc": 3,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "requiredFieldIds",
+     "line": 418,
+     "endLine": 424,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "withContractLabels",
+     "line": 432,
+     "endLine": 455,
+     "cc": 5,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "copyRows",
+     "line": 458,
+     "endLine": 464,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "refreshesContractLabels",
+     "line": 467,
+     "endLine": 472,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "visibleGridAttrs",
+     "line": 475,
+     "endLine": 481,
+     "cc": 1,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "fixedExternalDocNo",
+     "line": 484,
+     "endLine": 488,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "activeSectionsByCode",
+     "line": 491,
+     "endLine": 498,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "printable",
+     "line": 505,
+     "endLine": 529,
+     "cc": 7,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "branchLockedFields",
+     "line": 531,
+     "endLine": 534,
+     "cc": 2,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "lockedByVoucher",
+     "line": 537,
+     "endLine": 540,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "labelContext",
+     "line": 543,
+     "endLine": 562,
+     "cc": 12,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "previewDisposalNumber",
+     "line": 564,
+     "endLine": 574,
+     "cc": 2,
+     "params": 2,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "putTrimmedTexts",
+     "line": 576,
+     "endLine": 585,
+     "cc": 4,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "withLabel",
+     "line": 587,
+     "endLine": 594,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "withColumnLabels",
+     "line": 596,
+     "endLine": 601,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "policyFlagAsInt",
+     "line": 603,
+     "endLine": 605,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "readOnlyRecord",
+     "line": 611,
+     "endLine": 619,
+     "cc": 4,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "finishedDeleteAllowed",
+     "line": 625,
+     "endLine": 629,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setDecisionBranchGuard",
+     "line": 635,
+     "endLine": 637,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "categoryCodeOf",
+     "line": 639,
+     "endLine": 642,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "canReassign",
+     "line": 645,
+     "endLine": 647,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "canSign",
+     "line": 649,
+     "endLine": 651,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "canHandSign",
+     "line": 653,
+     "endLine": 656,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "approveBlockedReasonOf",
+     "line": 658,
+     "endLine": 660,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "canReject",
+     "line": 662,
+     "endLine": 664,
+     "cc": 1,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "signedByCurrentUser",
+     "line": 666,
+     "endLine": 668,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "policyFlag",
+     "line": 674,
+     "endLine": 681,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "qualityPolicyOf",
+     "line": 683,
+     "endLine": 691,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "applyQualityDefaults",
+     "line": 693,
+     "endLine": 706,
+     "cc": 8,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "approvalWarningOf",
+     "line": 708,
+     "endLine": 714,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "buildLookups",
+     "line": 721,
+     "endLine": 759,
+     "cc": 7,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "isActive",
+     "line": 761,
+     "endLine": 763,
+     "cc": 1,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "fromHeader",
+     "line": 765,
+     "endLine": 767,
+     "cc": 1,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "toRuleDto",
+     "line": 769,
+     "endLine": 783,
+     "cc": 0,
+     "params": 3,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "findDocHeader",
+     "line": 785,
+     "endLine": 797,
+     "cc": 3,
+     "params": 3,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "buildRecordValues",
+     "line": 799,
+     "endLine": 826,
+     "cc": 8,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "toSectionDto",
+     "line": 828,
+     "endLine": 844,
+     "cc": 7,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "toGridDto",
+     "line": 846,
+     "endLine": 881,
+     "cc": 4,
+     "params": 7,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "resolveGridSourceKind",
+     "line": 883,
+     "endLine": 891,
+     "cc": 2,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "toFieldRenderDto",
+     "line": 893,
+     "endLine": 925,
+     "cc": 7,
+     "params": 4,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "defaultSectionColCount",
+     "line": 928,
+     "endLine": 940,
+     "cc": 3,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "resolveLabel",
+     "line": 942,
+     "endLine": 947,
+     "cc": 3,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "resolveSourceKind",
+     "line": 949,
+     "endLine": 954,
+     "cc": 3,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "unitDisplayDomain",
+     "line": 958,
+     "endLine": 965,
+     "cc": 4,
+     "params": 2,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "resolveSourceRef",
+     "line": 967,
+     "endLine": 975,
+     "cc": 4,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "isSqlSource",
+     "line": 977,
+     "endLine": 979,
+     "cc": 0,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "hideProvisionalDocNo",
+     "line": 995,
+     "endLine": 1012,
+     "cc": 5,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "resolveFieldValue",
+     "line": 1014,
+     "endLine": 1025,
+     "cc": 3,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "mapHeaderValues",
+     "line": 1027,
+     "endLine": 1048,
+     "cc": 0,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "putIfNotNull",
+     "line": 1050,
+     "endLine": 1054,
+     "cc": 1,
+     "params": 3,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "putAsString",
+     "line": 1056,
+     "endLine": 1060,
+     "cc": 1,
+     "params": 3,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "skipSubmitSigning",
+     "line": 1062,
+     "endLine": 1065,
+     "cc": 1,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "resolveSectionName",
+     "line": 1072,
+     "endLine": 1080,
+     "cc": 4,
+     "params": 2,
+     "author": "tuyenc211"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+   "lines": 3074,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2402,
+     "rule": "java:S3776",
+     "detail": "validateDynamicFields: cognitive complexity ước lượng 18 > 15",
+     "confidence": "estimate",
+     "author": "hanx4",
+     "date": "2026-11-01",
+     "commit": "837684b1"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2860,
+     "rule": "java:S3776",
+     "detail": "applyStatusReasons: cognitive complexity ước lượng 17 > 15",
+     "confidence": "estimate",
+     "author": "tranvunamgiang",
+     "date": "2026-11-25",
+     "commit": "b361973a"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2583,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual",
+     "author": "hanx4",
+     "date": "2026-11-01",
+     "commit": "48db603f"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 134,
+     "rule": "java:S6353",
+     "detail": "regex có thể viết gọn: \"^[0-9]{4}-[0-9]{2}-[0-9]{2}\"",
+     "confidence": "heuristic",
+     "author": "Truong Vu Thanh",
+     "date": "2026-11-12",
+     "commit": "87faba7e"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 500,
+     "rule": "java:S1192",
+     "detail": "literal \"METHOD\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-11-27",
+     "commit": "52de3dcc"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 702,
+     "rule": "java:S1192",
+     "detail": "literal \"DESTRUCTION_ASSESSMENT\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-03",
+     "commit": "e61aa16e"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 708,
+     "rule": "java:S1192",
+     "detail": "literal \"DIRECTION\" lặp 4 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-03",
+     "commit": "e61aa16e"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 1897,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 4 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-11-03",
+     "commit": "5ffb842f"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 45,
+     "rule": "java:S1128",
+     "detail": "import thừa vn.gov.gdsr.speccore.configengine.specification.DocHeaderSpecification",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-29",
+     "commit": "821873b7"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setConfiguredLists",
+     "line": 97,
+     "endLine": 97,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "listQuery",
+     "line": 107,
+     "endLine": 110,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "orderByAttrDesc",
+     "line": 143,
+     "endLine": 158,
+     "cc": 0,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "orderByLatestActivity",
+     "line": 164,
+     "endLine": 175,
+     "cc": 0,
+     "params": 0,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setBranchKeys",
+     "line": 228,
+     "endLine": 230,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setPeriodLock",
+     "line": 236,
+     "endLine": 238,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requirePeriodOpen",
+     "line": 241,
+     "endLine": 245,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "applyPeriodLock",
+     "line": 251,
+     "endLine": 261,
+     "cc": 4,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setWarehouseSync",
+     "line": 267,
+     "endLine": 269,
+     "cc": 0,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "saveHeaderWarehouse",
+     "line": 275,
+     "endLine": 279,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setCertificateRegister",
+     "line": 285,
+     "endLine": 288,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "setSignDeadline",
+     "line": 294,
+     "endLine": 296,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setExternalSignDateRules",
+     "line": 302,
+     "endLine": 304,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setDossierCertificates",
+     "line": 310,
+     "endLine": 312,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setPlanYears",
+     "line": 318,
+     "endLine": 320,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setRequiredGridValidator",
+     "line": 328,
+     "endLine": 330,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setValueShapeGuard",
+     "line": 333,
+     "endLine": 335,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setSignerPlans",
+     "line": 341,
+     "endLine": 343,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setHandSigned",
+     "line": 349,
+     "endLine": 351,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setReadCache",
+     "line": 357,
+     "endLine": 359,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setQlvbSource",
+     "line": 368,
+     "endLine": 370,
+     "cc": 0,
+     "params": 1,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "requireQlvbWritable",
+     "line": 372,
+     "endLine": 376,
+     "cc": 1,
+     "params": 1,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "requireNoManualPlanDecision",
+     "line": 378,
+     "endLine": 382,
+     "cc": 1,
+     "params": 2,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "setReassign",
+     "line": 388,
+     "endLine": 390,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setSignerAdmin",
+     "line": 396,
+     "endLine": 398,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setApprovedSignerAdmin",
+     "line": 404,
+     "endLine": 407,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setSubmitterGuard",
+     "line": 413,
+     "endLine": 415,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setAttachmentGuard",
+     "line": 421,
+     "endLine": 423,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setListSortResolver",
+     "line": 428,
+     "endLine": 428,
+     "cc": 0,
+     "params": 1,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "setSourceGrids",
+     "line": 434,
+     "endLine": 436,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setGridRowPolicy",
+     "line": 443,
+     "endLine": 445,
+     "cc": 0,
+     "params": 1,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "setExportSerials",
+     "line": 448,
+     "endLine": 448,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "setExportSaveSync",
+     "line": 455,
+     "endLine": 455,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "syncExportSerials",
+     "line": 457,
+     "endLine": 459,
+     "cc": 1,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "inReadPass",
+     "line": 462,
+     "endLine": 464,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setImportNotice",
+     "line": 470,
+     "endLine": 472,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "stripImportNoticeValues",
+     "line": 475,
+     "endLine": 479,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireImportNoticeNotSent",
+     "line": 482,
+     "endLine": 486,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "nextAutoDocNo",
+     "line": 492,
+     "endLine": 503,
+     "cc": 5,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "createMinutes",
+     "line": 511,
+     "endLine": 541,
+     "cc": 8,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireCarrier",
+     "line": 547,
+     "endLine": 552,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "attachCarrierForSigners",
+     "line": 561,
+     "endLine": 563,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "attachCarrierIfMissing",
+     "line": 565,
+     "endLine": 588,
+     "cc": 6,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "previewSignerPlan",
+     "line": 592,
+     "endLine": 622,
+     "cc": 13,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireClientProcessKey",
+     "line": 629,
+     "endLine": 635,
+     "cc": 3,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireProcessOfCarrier",
+     "line": 643,
+     "endLine": 657,
+     "cc": 3,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireAmong",
+     "line": 659,
+     "endLine": 666,
+     "cc": 2,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "checkValueShape",
+     "line": 669,
+     "endLine": 676,
+     "cc": 4,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "createStandalone",
+     "line": 679,
+     "endLine": 693,
+     "cc": 2,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "normalizeDestructionReportContext",
+     "line": 701,
+     "endLine": 726,
+     "cc": 15,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "requireConfiguredSelection",
+     "line": 729,
+     "endLine": 746,
+     "cc": 7,
+     "params": 3,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "resolveProcessKey",
+     "line": 748,
+     "endLine": 758,
+     "cc": 3,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "withCategoryAttr",
+     "line": 764,
+     "endLine": 774,
+     "cc": 4,
+     "params": 2,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "processNotFound",
+     "line": 776,
+     "endLine": 778,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "create",
+     "line": 780,
+     "endLine": 782,
+     "cc": 0,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "create",
+     "line": 785,
+     "endLine": 787,
+     "cc": 0,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "create",
+     "line": 790,
+     "endLine": 911,
+     "cc": 9,
+     "params": 4,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "applyCreateNumbering",
+     "line": 917,
+     "endLine": 939,
+     "cc": 8,
+     "params": 1,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "fillMissingDocNo",
+     "line": 945,
+     "endLine": 960,
+     "cc": 8,
+     "params": 1,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "updateMinutes",
+     "line": 966,
+     "endLine": 1086,
+     "cc": 9,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "renumberOnSymbolChange",
+     "line": 1092,
+     "endLine": 1103,
+     "cc": 3,
+     "params": 4,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "overlaid",
+     "line": 1106,
+     "endLine": 1112,
+     "cc": 1,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "applyImportSerialRulesOnUpdate",
+     "line": 1114,
+     "endLine": 1123,
+     "cc": 3,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "applyBusinessFields",
+     "line": 1125,
+     "endLine": 1160,
+     "cc": 8,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "applyQualityProcessKey",
+     "line": 1162,
+     "endLine": 1171,
+     "cc": 4,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "saveUpdatedChildren",
+     "line": 1173,
+     "endLine": 1198,
+     "cc": 5,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "withDerivedPlanYear",
+     "line": 1204,
+     "endLine": 1206,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "syncQualityImportLink",
+     "line": 1208,
+     "endLine": 1237,
+     "cc": 11,
+     "params": 2,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "getMinutesById",
+     "line": 1241,
+     "endLine": 1243,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "getMinutesById",
+     "line": 1247,
+     "endLine": 1249,
+     "cc": 0,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "loadMinutes",
+     "line": 1251,
+     "endLine": 1279,
+     "cc": 6,
+     "params": 2,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "deleteMinutes",
+     "line": 1285,
+     "endLine": 1337,
+     "cc": 5,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "activeDecisionChildIds",
+     "line": 1340,
+     "endLine": 1347,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "submit",
+     "line": 1353,
+     "endLine": 1384,
+     "cc": 6,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "reloadSourceGridsOfDraft",
+     "line": 1387,
+     "endLine": 1400,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "noMatchingBranchOrOriginal",
+     "line": 1407,
+     "endLine": 1417,
+     "cc": 8,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "dispatchSubmit",
+     "line": 1423,
+     "endLine": 1456,
+     "cc": 10,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "saveAndSubmit",
+     "line": 1464,
+     "endLine": 1493,
+     "cc": 11,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "checkUniqueScoped",
+     "line": 1497,
+     "endLine": 1518,
+     "cc": 6,
+     "params": 1,
+     "author": "Tuyen Ho Duc"
+    },
+    {
+     "name": "requireSubmitterIsRepresentative",
+     "line": 1526,
+     "endLine": 1540,
+     "cc": 2,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "validateStoredForSubmit",
+     "line": 1549,
+     "endLine": 1602,
+     "cc": 10,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "submitExternal",
+     "line": 1610,
+     "endLine": 1654,
+     "cc": 5,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "fixedExternalDocNo",
+     "line": 1657,
+     "endLine": 1660,
+     "cc": 1,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "listWithLabels",
+     "line": 1663,
+     "endLine": 1666,
+     "cc": 1,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "requireExternalApproval",
+     "line": 1669,
+     "endLine": 1701,
+     "cc": 11,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "submitExternalThenInternal",
+     "line": 1709,
+     "endLine": 1723,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "endWorkflowForExternalApprovalTolerant",
+     "line": 1744,
+     "endLine": 1754,
+     "cc": 3,
+     "params": 1,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "noOutgoingFlow",
+     "line": 1757,
+     "endLine": 1764,
+     "cc": 5,
+     "params": 1,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "endWorkflowForExternalApproval",
+     "line": 1766,
+     "endLine": 1776,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "submitInternal",
+     "line": 1786,
+     "endLine": 1788,
+     "cc": 0,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "submitInternal",
+     "line": 1790,
+     "endLine": 1836,
+     "cc": 15,
+     "params": 3,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "completeHandSigned",
+     "line": 1844,
+     "endLine": 1872,
+     "cc": 4,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "holdForHandSigned",
+     "line": 1874,
+     "endLine": 1876,
+     "cc": 1,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "handSignUser",
+     "line": 1878,
+     "endLine": 1880,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireHandSignUser",
+     "line": 1882,
+     "endLine": 1886,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "isPinExempt",
+     "line": 1892,
+     "endLine": 1894,
+     "cc": 0,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "requireExportApprovalAllowed",
+     "line": 1896,
+     "endLine": 1901,
+     "cc": 2,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "requireDecisionActorAllowed",
+     "line": 1903,
+     "endLine": 1907,
+     "cc": 1,
+     "params": 1,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "approve",
+     "line": 1910,
+     "endLine": 1966,
+     "cc": 11,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "reject",
+     "line": 1975,
+     "endLine": 2017,
+     "cc": 7,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireApprovalStatusForChange",
+     "line": 2024,
+     "endLine": 2037,
+     "cc": 4,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireEditableIfRejected",
+     "line": 2043,
+     "endLine": 2050,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "rejectedNotEditableKey",
+     "line": 2056,
+     "endLine": 2059,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "businessKey",
+     "line": 2062,
+     "endLine": 2064,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "cancel",
+     "line": 2070,
+     "endLine": 2072,
+     "cc": 0,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "cancel",
+     "line": 2075,
+     "endLine": 2141,
+     "cc": 11,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "clone",
+     "line": 2144,
+     "endLine": 2185,
+     "cc": 2,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "getLinks",
+     "line": 2189,
+     "endLine": 2192,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "replaceLinks",
+     "line": 2195,
+     "endLine": 2210,
+     "cc": 2,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "getDecisionTree",
+     "line": 2214,
+     "endLine": 2217,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "finishExecution",
+     "line": 2220,
+     "endLine": 2225,
+     "cc": 0,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "reopenExecution",
+     "line": 2228,
+     "endLine": 2233,
+     "cc": 0,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "checkFinishExecution",
+     "line": 2237,
+     "endLine": 2240,
+     "cc": 0,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "requireRecordWriteAccess",
+     "line": 2243,
+     "endLine": 2246,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "createdOrSignedByCurrentUser",
+     "line": 2249,
+     "endLine": 2259,
+     "cc": 4,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "setSignatureRepository",
+     "line": 2265,
+     "endLine": 2267,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireRecordAccessBeforeEngine",
+     "line": 2274,
+     "endLine": 2277,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "cancelOfferedIds",
+     "line": 2283,
+     "endLine": 2301,
+     "cc": 8,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "startBranchExecution",
+     "line": 2304,
+     "endLine": 2310,
+     "cc": 0,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "validateCrossRefs",
+     "line": 2313,
+     "endLine": 2323,
+     "cc": 5,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "loadOrThrow",
+     "line": 2325,
+     "endLine": 2330,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "loadForUpdateOrThrow",
+     "line": 2339,
+     "endLine": 2347,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "touchAndSave",
+     "line": 2349,
+     "endLine": 2353,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "toDetailDto",
+     "line": 2356,
+     "endLine": 2377,
+     "cc": 5,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "mergeDuplicateRows",
+     "line": 2380,
+     "endLine": 2385,
+     "cc": 2,
+     "params": 2,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "stripHiddenIfConfigured",
+     "line": 2391,
+     "endLine": 2396,
+     "cc": 1,
+     "params": 5,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "validateDynamicFields",
+     "line": 2402,
+     "endLine": 2452,
+     "cc": 18,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "withStoredDocNoForSource",
+     "line": 2458,
+     "endLine": 2466,
+     "cc": 2,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "validateGridRules",
+     "line": 2472,
+     "endLine": 2483,
+     "cc": 2,
+     "params": 3,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "applyQualityDocuments",
+     "line": 2486,
+     "endLine": 2516,
+     "cc": 10,
+     "params": 5,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "mergeStoredForValidation",
+     "line": 2519,
+     "endLine": 2543,
+     "cc": 5,
+     "params": 4,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "countByApprovalStatus",
+     "line": 2547,
+     "endLine": 2566,
+     "cc": 3,
+     "params": 1,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "countByStatusGroup",
+     "line": 2569,
+     "endLine": 2587,
+     "cc": 3,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "searchMinutes",
+     "line": 2594,
+     "endLine": 2596,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "searchMinutesInPass",
+     "line": 2598,
+     "endLine": 2657,
+     "cc": 14,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "pageIndexOf",
+     "line": 2666,
+     "endLine": 2668,
+     "cc": 1,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "pageSizeOf",
+     "line": 2670,
+     "endLine": 2679,
+     "cc": 3,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "searchConfiguredList",
+     "line": 2681,
+     "endLine": 2690,
+     "cc": 1,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "decorateMinutesPage",
+     "line": 2693,
+     "endLine": 2779,
+     "cc": 12,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "applySubmitBlockedReasons",
+     "line": 2786,
+     "endLine": 2791,
+     "cc": 1,
+     "params": 2,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "applySerialEditable",
+     "line": 2794,
+     "endLine": 2805,
+     "cc": 4,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "applyPolicyFlags",
+     "line": 2808,
+     "endLine": 2813,
+     "cc": 1,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "applyFinishedDraftDelete",
+     "line": 2823,
+     "endLine": 2835,
+     "cc": 2,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "applyBranchViewOnly",
+     "line": 2837,
+     "endLine": 2854,
+     "cc": 5,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "applyStatusReasons",
+     "line": 2860,
+     "endLine": 2882,
+     "cc": 17,
+     "params": 2,
+     "author": "tranvunamgiang"
+    },
+    {
+     "name": "applyCancelFlags",
+     "line": 2888,
+     "endLine": 2903,
+     "cc": 3,
+     "params": 3,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "applyCancelUserAdmin",
+     "line": 2906,
+     "endLine": 2915,
+     "cc": 4,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "rowFlags",
+     "line": 2922,
+     "endLine": 2944,
+     "cc": 3,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "lap",
+     "line": 2956,
+     "endLine": 2960,
+     "cc": 0,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "logIfSlow",
+     "line": 2962,
+     "endLine": 2967,
+     "cc": 1,
+     "params": 2,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "exportMinutes",
+     "line": 2978,
+     "endLine": 2980,
+     "cc": 0,
+     "params": 1,
+     "author": "danglinh2709"
+    },
+    {
+     "name": "exportMinutesInPass",
+     "line": 2982,
+     "endLine": 2991,
+     "cc": 4,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "listOrder",
+     "line": 2999,
+     "endLine": 3016,
+     "cc": 5,
+     "params": 1,
+     "author": "Truong Vu Thanh"
+    },
+    {
+     "name": "isDateOrderedExportList",
+     "line": 3019,
+     "endLine": 3021,
+     "cc": 0,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "exportListFileName",
+     "line": 3024,
+     "endLine": 3032,
+     "cc": 5,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "requireRecordEditingAllowed",
+     "line": 3034,
+     "endLine": 3038,
+     "cc": 1,
+     "params": 1,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "validateMinutes",
+     "line": 3041,
+     "endLine": 3051,
+     "cc": 3,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireUniqueDocNo",
+     "line": 3054,
+     "endLine": 3063,
+     "cc": 3,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "directionLabel",
+     "line": 3066,
+     "endLine": 3070,
+     "cc": 2,
+     "params": 1,
+     "author": "thuongtd6"
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuard.java",
+   "lines": 243,
+   "findings": [],
+   "methods": [
+    {
+     "name": "requireOpen",
+     "line": 68,
+     "endLine": 72,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireOpen",
+     "line": 78,
+     "endLine": 85,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireOpenNewState",
+     "line": 91,
+     "endLine": 96,
+     "cc": 1,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "requireOpenForNew",
+     "line": 102,
+     "endLine": 108,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "setTransferOrigin",
+     "line": 111,
+     "endLine": 113,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "checkStored",
+     "line": 115,
+     "endLine": 120,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "issuingBranches",
+     "line": 126,
+     "endLine": 133,
+     "cc": 3,
+     "params": 2,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "checkNewState",
+     "line": 135,
+     "endLine": 139,
+     "cc": 0,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "lockedReason",
+     "line": 145,
+     "endLine": 147,
+     "cc": 1,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "storedReason",
+     "line": 149,
+     "endLine": 153,
+     "cc": 0,
+     "params": 1,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "check",
+     "line": 156,
+     "endLine": 162,
+     "cc": 1,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "lockedMessage",
+     "line": 164,
+     "endLine": 182,
+     "cc": 4,
+     "params": 4,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "branchesOf",
+     "line": 185,
+     "endLine": 205,
+     "cc": 7,
+     "params": 4,
+     "author": "hanx4"
+    },
+    {
+     "name": "ids",
+     "line": 208,
+     "endLine": 223,
+     "cc": 7,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "businessDate",
+     "line": 225,
+     "endLine": 235,
+     "cc": 7,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "dateKeys",
+     "line": 237,
+     "endLine": 241,
+     "cc": 1,
+     "params": 1,
+     "author": "hanx4"
+    }
+   ]
+  }
+ ]
+}

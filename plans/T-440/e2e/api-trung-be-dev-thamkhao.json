@@ -1,0 +1,55 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+    "form": {
+      "code": "NHVK",
+      "gridKey": "SERIAL_PART",
+      "file": "trung.xlsx"
+    }
+  },
+  "status": 200,
+  "at": "2026-12-17T09:21:02.360Z",
+  "body": {
+    "data": {
+      "rows": [
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "BP-MF-01",
+          "SERIAL_NO": "T440-BP-001"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "BP-MF-02",
+          "SERIAL_NO": "T440-BP-002"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "BP-MF-03",
+          "SERIAL_NO": "T440-BP-003"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "PK-MF-01",
+          "SERIAL_NO": "T440-BP-004"
+        },
+        {
+          "DEVICE_SERIAL_NO": "T440-TB-001",
+          "PART_CODE": "PK-MF-01",
+          "SERIAL_NO": "T440-BP-005"
+        }
+      ],
+      "ignoredColumns": [
+        "Bảo hành từ ngày",
+        "Bảo hành đến ngày"
+      ]
+    },
+    "message": "Success",
+    "meta": {
+      "traceId": "2600aca5-1b4d-4804-92d7-da10e12a60aa",
+      "timestamp": "2026-12-17T16:21:40.671268201+07:00",
+      "duration": 1956,
+      "path": "/api/business-minutes/grid-import"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" tests="32" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:20.367Z" hostname="ES-THUONGTD6" time="0.618">
+  <properties/>
+  <testcase name="approvedOpeningDecisionAndNewDocumentsDoNotStartTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.02"/>
+  <testcase name="supplementDecisionOfAnotherBranchIsNotCompletedByThisBranchFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.009"/>
+  <testcase name="aBranchWithADecisionNotYetFinishedKeepsTheUpperDecisionOpen()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.01"/>
+  <testcase name="surplusOnlyStocktakeFinishesWithoutTheResolutionDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.013"/>
+  <testcase name="upperDecisionCompletesOnceEveryGridBranchIsFinishedThroughItsOwnDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.007"/>
+  <testcase name="anyShortageRowAmongSurplusRowsStillNeedsTheResolutionDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.008"/>
+  <testcase name="finishOnTheBranchSpawningDecisionIsRefusedWhenTheBranchAlreadyHasItsOwnDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.005"/>
+  <testcase name="branchOfTheOldCucDecisionCannotBeStartedOrFinishedOnTheReplacement()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.019"/>
+  <testcase name="ac1_stocktakeDecisionWithoutBbkkIsNotStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.026"/>
+  <testcase name="upperDecisionStaysInProgressWhileAGridBranchHasNoDecisionYet()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.007"/>
+  <testcase name="decisionWithoutAGridStillCompletesWhenItsChildrenAreAllCompleted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.006"/>
+  <testcase name="documentCreatedBeforeTheCutoffStillCountsAsStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.065"/>
+  <testcase name="approvedStocktakeWithDifferenceStillNeedsTheResolutionDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.031"/>
+  <testcase name="ac1_oneDraftBbkkPutsStocktakeDecisionAndUpperDecisionInProgress()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.034"/>
+  <testcase name="confirmedStartPutsTheWholeChainInProgress()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.091"/>
+  <testcase name="unissuedReplacementOnRunningBranchIsStillEditable()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.072"/>
+  <testcase name="directImportReplacementStartsWithItsOwnExecutionState()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.006"/>
+  <testcase name="ruleOffKeepsTheOldShortcutWhereEveryAttachedChildDecisionIsFinished()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.023"/>
+  <testcase name="selfBranchStartRequiresApprovedDecisionAndItsOwnBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.007"/>
+  <testcase name="stocktakeBranchCannotFinishWhileAMinutesIsNotApproved()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.014"/>
+  <testcase name="ac3_otherDocTypeNotInTheRuleValueDoesNotStart()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.008"/>
+  <testcase name="quotaSourceIsTheNewestApprovedVersionListingTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.011"/>
+  <testcase name="ac1_theOnlyCancelledBbkkStillKeepsInProgress()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.006"/>
+  <testcase name="expiredOldCucDecisionDoesNotHoldTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.011"/>
+  <testcase name="supplementDecisionBesideAFinishedBranchDecisionIsCompleted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.007"/>
+  <testcase name="ac3_withoutTheRuleBbkkDoesNotStartTheDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.011"/>
+  <testcase name="startOfAnotherBranchDoesNotStartThisBranchDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.007"/>
+  <testcase name="supplementDecisionStaysInProgressWhileTheBranchDecisionIsNotFinished()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.009"/>
+  <testcase name="surplusWithUnreadableRowIsStillBlocked()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.006"/>
+  <testcase name="officialLetterOfTheCucCannotStartABranchInAProcessWhereItBuildsNoTree()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.008"/>
+  <testcase name="ac1_bbkkDirectlyUnderTheCucDecisionStartsItEvenWithoutBranchDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.008"/>
+  <testcase name="finishOnTheBranchSpawningDecisionIsNotBlockedByAnotherBranchDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusImportStartTest" time="0.016"/>
+  <system-out><![CDATA[11:42:20.459 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ sinh nhánh docHeaderId=8, Chi cục=30
+11:42:20.463 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ sinh nhánh docHeaderId=1, Chi cục=10
+11:42:20.855 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ tự phát sinh docHeaderId=7, Chi cục=10
+11:42:20.909 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ sinh nhánh docHeaderId=8, Chi cục=10
+11:42:20.961 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ sinh nhánh docHeaderId=1, Chi cục=10
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

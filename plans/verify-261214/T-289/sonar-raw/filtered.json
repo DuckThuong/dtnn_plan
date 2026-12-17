@@ -1,0 +1,1662 @@
+[
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+  "line": 223,
+  "rule": "java:S3358",
+  "detail": "ternary lồng trên cùng biểu thức (heuristic)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 219,
+  "rule": "java:S3776",
+  "detail": "doRenderForm: cognitive complexity ước lượng 26 > 15",
+  "conf": "estimate",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 290,
+  "rule": "java:S1192",
+  "detail": "literal \"DOC_NO\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 2402,
+  "rule": "java:S3776",
+  "detail": "validateDynamicFields: cognitive complexity ước lượng 18 > 15",
+  "conf": "estimate",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 2860,
+  "rule": "java:S3776",
+  "detail": "applyStatusReasons: cognitive complexity ước lượng 17 > 15",
+  "conf": "estimate",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 2583,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 134,
+  "rule": "java:S6353",
+  "detail": "regex có thể viết gọn: \"^[0-9]{4}-[0-9]{2}-[0-9]{2}\"",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 500,
+  "rule": "java:S1192",
+  "detail": "literal \"METHOD\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 702,
+  "rule": "java:S1192",
+  "detail": "literal \"DESTRUCTION_ASSESSMENT\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 708,
+  "rule": "java:S1192",
+  "detail": "literal \"DIRECTION\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 1897,
+  "rule": "java:S1192",
+  "detail": "literal \"EXPORT\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 45,
+  "rule": "java:S1128",
+  "detail": "import thừa vn.gov.gdsr.speccore.configengine.specification.DocHeaderSpecification",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+  "line": 150,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+  "line": 180,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+  "line": 367,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRules.java",
+  "line": 382,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 368,
+  "rule": "java:S1168",
+  "detail": "serialDocs trả null thay collection rỗng",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 113,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 254,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java",
+  "line": 119,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java",
+  "line": 141,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "c2ca12d35",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java",
+  "line": 47,
+  "rule": "java:S6353",
+  "detail": "regex có thể viết gọn: \"\n            WITH t AS (SELECT CASE WHEN REGEXP_LIKE(:docDat\"",
+  "conf": "heuristic",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java",
+  "line": 85,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java",
+  "line": 93,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 216,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 220,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 230,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 233,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 73,
+  "rule": "java:S1192",
+  "detail": "literal \"WAREHOUSE_ID\" lặp 7 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 112,
+  "rule": "java:S1192",
+  "detail": "literal \"BKPN-1\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 112,
+  "rule": "java:S1192",
+  "detail": "literal \"DaDuyet\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 113,
+  "rule": "java:S1192",
+  "detail": "literal \"CONTRACT_NO\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 114,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS_ID\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 115,
+  "rule": "java:S1192",
+  "detail": "literal \"BKPN-2\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 118,
+  "rule": "java:S1192",
+  "detail": "literal \"BKPN-3\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 125,
+  "rule": "java:S1192",
+  "detail": "literal \"IMPORT\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 149,
+  "rule": "java:S1192",
+  "detail": "literal \"cast(\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+  "line": 176,
+  "rule": "java:S1192",
+  "detail": "literal \"warehouseId\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+  "line": 92,
+  "rule": "java:S1192",
+  "detail": "literal \"tdk.b\" lặp 12 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+  "line": 149,
+  "rule": "java:S1192",
+  "detail": "literal \"businessMinutes.signerAdmin.forbidden\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+  "line": 186,
+  "rule": "java:S1192",
+  "detail": "literal \"PKTCL\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+  "line": 280,
+  "rule": "java:S1192",
+  "detail": "literal \"BKCH_k0\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignServiceTest.java",
+  "line": 38,
+  "rule": "java:S1192",
+  "detail": "literal \"NHAP_X\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignServiceTest.java",
+  "line": 39,
+  "rule": "java:S1192",
+  "detail": "literal \"docTypeCode\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignServiceTest.java",
+  "line": 39,
+  "rule": "java:S1192",
+  "detail": "literal \"BBBGHSO\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignServiceTest.java",
+  "line": 56,
+  "rule": "java:S1192",
+  "detail": "literal \"thukho.b\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerReassignServiceTest.java",
+  "line": 56,
+  "rule": "java:S1192",
+  "detail": "literal \"Nghỉ phép\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 45,
+  "rule": "java:S1192",
+  "detail": "literal \"QDDCNB\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 46,
+  "rule": "java:S1192",
+  "detail": "literal \"QDGNV\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 84,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS_ID\" lặp 7 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 84,
+  "rule": "java:S1192",
+  "detail": "literal \"DOC_QTY\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 86,
+  "rule": "java:S1192",
+  "detail": "literal \"WH_ASSIGN\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java",
+  "line": 87,
+  "rule": "java:S1192",
+  "detail": "literal \"WAREHOUSE_ID\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": "0621ae6b3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 53,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 135,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 145,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 154,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 164,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 207,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 212,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 225,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 232,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 242,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 57,
+  "rule": "java:S1192",
+  "detail": "literal \"ACTUAL_QTY\" lặp 19 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 58,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL\" lặp 18 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 59,
+  "rule": "java:S1192",
+  "detail": "literal \"LOT_QTY\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 83,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_LOT\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 83,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_NO\" lặp 27 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 85,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_TYPE\" lặp 22 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 87,
+  "rule": "java:S1192",
+  "detail": "literal \"PNK-1\" lặp 34 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 89,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_ENTERED_QTY\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 89,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_PROGRESS\" lặp 10 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 89,
+  "rule": "java:S1192",
+  "detail": "literal \"HoanThanh\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 110,
+  "rule": "java:S1192",
+  "detail": "literal \"SERIAL_PART\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 177,
+  "rule": "java:S1192",
+  "detail": "literal \"IMPORT\" lặp 10 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 184,
+  "rule": "java:S1192",
+  "detail": "literal \"HuyTheoPhieu\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 212,
+  "rule": "java:S1192",
+  "detail": "literal \"SELECT v.APPROVAL_STATUS\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 221,
+  "rule": "java:S1192",
+  "detail": "literal \"branchKinds\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 226,
+  "rule": "java:S1192",
+  "detail": "literal \"ChoDuyet\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 251,
+  "rule": "java:S1192",
+  "detail": "literal \"workflow\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 253,
+  "rule": "java:S1192",
+  "detail": "literal \"serial-progress.type-grids\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 253,
+  "rule": "java:S1192",
+  "detail": "literal \"1:SERIAL_LOT,2:SERIAL,3:SERIAL\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 263,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 288,
+  "rule": "java:S1192",
+  "detail": "literal \"NHVK-7\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 402,
+  "rule": "java:S1192",
+  "detail": "literal \"PNK-VT\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialRulesTest.java",
+  "line": 403,
+  "rule": "java:S1192",
+  "detail": "literal \"NHAP_VT_DTHAU\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 86,
+  "rule": "java:S1192",
+  "detail": "literal \"RECEIVE_DATE\" lặp 34 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 86,
+  "rule": "java:S1192",
+  "detail": "literal \"2026-10-15\" lặp 17 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 86,
+  "rule": "java:S1192",
+  "detail": "literal \"LOT_ID\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 130,
+  "rule": "java:S1192",
+  "detail": "literal \"periodLock.validation.docLocked|10/2026\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": "3390d66c1",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 154,
+  "rule": "java:S1192",
+  "detail": "literal \"DOC_DATE\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 161,
+  "rule": "java:S1192",
+  "detail": "literal \"2026-10-05\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java",
+  "line": 206,
+  "rule": "java:S1192",
+  "detail": "literal \"2026-11-15\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 41,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "c2ca12d35",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 87,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "c2ca12d35",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 113,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 148,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 43,
+  "rule": "java:S1192",
+  "detail": "literal \"required 2\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": "c2ca12d35",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 58,
+  "rule": "java:S1192",
+  "detail": "literal \"ACTUAL_QTY\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": "c2ca12d35",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 123,
+  "rule": "java:S1192",
+  "detail": "literal \"goodsNotInLot 2\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java",
+  "line": 126,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS_ID\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "09335686a",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+  "line": 52,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+  "line": 54,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+  "line": 93,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+  "line": 118,
+  "rule": "SQL-SINK",
+  "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+  "conf": "manual",
+  "sha": "ea6cdb5e7",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceBbkkRowLotTest.java",
+  "line": 91,
+  "rule": "java:S1192",
+  "detail": "literal \"${NGAN_LO}\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": "6c98a4bb3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceBbkkRowLotTest.java",
+  "line": 115,
+  "rule": "java:S1192",
+  "detail": "literal \"Lô 01\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": "6c98a4bb3",
+  "lo1": true
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 17,
+  "rule": "java:S1192",
+  "detail": "literal \"DIRECTION='EXPORT'\" lặp 8 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 18,
+  "rule": "java:S1192",
+  "detail": "literal \"CUSTOM\" lặp 100 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 18,
+  "rule": "java:S1192",
+  "detail": "literal \"rejectOnlyUnsigned\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 18,
+  "rule": "java:S1192",
+  "detail": "literal \"DIRECTION\" lặp 30 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 18,
+  "rule": "java:S1192",
+  "detail": "literal \"EXPORT\" lặp 24 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 19,
+  "rule": "java:S1192",
+  "detail": "literal \"IMPORT\" lặp 32 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 64,
+  "rule": "java:S1192",
+  "detail": "literal \"METHOD\" lặp 7 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 80,
+  "rule": "java:S1192",
+  "detail": "literal \"ACTION_POLICY\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 147,
+  "rule": "java:S1192",
+  "detail": "literal \"REMOTE\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 219,
+  "rule": "java:S1192",
+  "detail": "literal \"{\\\"readOnlyRecord\\\":true}\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 240,
+  "rule": "java:S1192",
+  "detail": "literal \"DIRECTION = 'IMPORT'\" lặp 7 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 246,
+  "rule": "java:S1192",
+  "detail": "literal \"{\\\"pinExempt\\\":true}\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 423,
+  "rule": "java:S1192",
+  "detail": "literal \"not json\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 475,
+  "rule": "java:S1192",
+  "detail": "literal \"{\\\"listClone\\\":true}\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 532,
+  "rule": "java:S1192",
+  "detail": "literal \"numberingOnSave\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+  "line": 535,
+  "rule": "java:S1192",
+  "detail": "literal \"lossNormGrids\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 51,
+  "rule": "java:S1192",
+  "detail": "literal \"QD-BASE\" lặp 11 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 63,
+  "rule": "java:S1192",
+  "detail": "literal \"DECISION_NO\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 72,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS_ID\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 72,
+  "rule": "java:S1192",
+  "detail": "literal \"WAREHOUSE_ID\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 95,
+  "rule": "java:S1192",
+  "detail": "literal \"EXPORT\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 149,
+  "rule": "java:S1192",
+  "detail": "literal \"MOCK-242/QĐ-CCHN\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 149,
+  "rule": "java:S1192",
+  "detail": "literal \"PARENT_DECISION_NO\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 150,
+  "rule": "java:S1192",
+  "detail": "literal \"GOODS\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 188,
+  "rule": "java:S1192",
+  "detail": "literal \"TRANSFER_DIRECTION\" lặp 13 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/DocBasisQuantityValidatorTest.java",
+  "line": 246,
+  "rule": "java:S1192",
+  "detail": "literal \"vượt số lượng 0\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 55,
+  "rule": "java:S1192",
+  "detail": "literal \"REPORT_INSTANCE\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 56,
+  "rule": "java:S1192",
+  "detail": "literal \"bc-cl-site\" lặp 13 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 56,
+  "rule": "java:S1192",
+  "detail": "literal \"thukho.nhakhoa2\" lặp 39 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 56,
+  "rule": "java:S1192",
+  "detail": "literal \"v0.pdf\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 79,
+  "rule": "java:S1192",
+  "detail": "literal \"REPORT_INSTANCE:51\" lặp 45 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 118,
+  "rule": "java:S1192",
+  "detail": "literal \"nguoiLap\" lặp 14 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 118,
+  "rule": "java:S1192",
+  "detail": "literal \"Người lập biểu\" lặp 6 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 119,
+  "rule": "java:S1192",
+  "detail": "literal \"truongDiemKho\" lặp 25 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 119,
+  "rule": "java:S1192",
+  "detail": "literal \"tdk.phucly\" lặp 24 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 121,
+  "rule": "java:S1192",
+  "detail": "literal \"v1.pdf\" lặp 11 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 128,
+  "rule": "java:S1192",
+  "detail": "literal \"approved\" lặp 11 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 140,
+  "rule": "java:S1192",
+  "detail": "literal \"giamSat\" lặp 12 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 157,
+  "rule": "java:S1192",
+  "detail": "literal \"NGƯỜI LẬP\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 178,
+  "rule": "java:S1192",
+  "detail": "literal \"TRƯỞNG ĐIỂM KHO\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 240,
+  "rule": "java:S1192",
+  "detail": "literal \"nguoi.khac\" lặp 4 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 311,
+  "rule": "java:S1192",
+  "detail": "literal \"approval.roleScopeEmpty\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 333,
+  "rule": "java:S1192",
+  "detail": "literal \"TDK.PhucLy\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 342,
+  "rule": "java:S1192",
+  "detail": "literal \"sai số liệu\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 379,
+  "rule": "java:S1192",
+  "detail": "literal \"lanhDao\" lặp 11 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 379,
+  "rule": "java:S1192",
+  "detail": "literal \"ld.cuc\" lặp 14 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 380,
+  "rule": "java:S1192",
+  "detail": "literal \"v2.pdf\" lặp 3 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "scan",
+  "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+  "line": 617,
+  "rule": "java:S1192",
+  "detail": "literal \"REMOTE\" lặp 5 lần",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 371,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 353)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 862,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 857)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 902,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 897)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 904,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 897)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/DocFormRenderService.java",
+  "line": 919,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 897)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 674,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 672)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+  "line": 753,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 751)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 217,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 212)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 220,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 212)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 225,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 212)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ },
+ {
+  "src": "stmt",
+  "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportSerialVoucherService.java",
+  "line": 432,
+  "rule": "java:S3358",
+  "detail": "ternary lồng (câu bắt đầu dòng 422)",
+  "conf": "heuristic",
+  "sha": null,
+  "lo1": false
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8124/api/business-minutes/grid-import",
+    "form": {
+      "code": "NHVK",
+      "gridKey": "SERIAL_PART",
+      "file": "trung.xlsx"
+    }
+  },
+  "status": 400,
+  "at": "2026-12-17T09:44:16.938Z",
+  "body": {
+    "title": "Validation failed",
+    "status": 400,
+    "detail": "Tệp có dòng trùng, chưa nhập dữ liệu. Dòng 5, 6: Mã bộ phận PK-MF-01 bị trùng (T440-TB-001).",
+    "code": "BUSINESS_VALIDATION_FAILED",
+    "traceId": "7b6a5bcb-46f1-4d1a-a13b-e2ba888a6d39"
+  }
+}

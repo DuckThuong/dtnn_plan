@@ -1,0 +1,65 @@
+STT	
+Tên, quy cách hàng hóa
+	
+Ký hiệu
+	
+Đơn vị tính
+	
+Số lượng
+	
+Đơn giá
+	
+Thành tiền
+	
+Ghi chú
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA_1
+	
+Cái
+	
+10
+	
+0
+	
+0
+	
+—
+	
+=====
+STT	
+Nội dung
+	
+Tên file
+	
+
+
+Chưa có dòng dữ liệu nào.
+=====
+STT	
+Bước ký
+	
+Người ký
+
+1	
+Người viết
+	
+luong_chicuc3
+Chân ký cố định — không đổi được người ký.
+
+2	
+Phòng TCKT
+	
+Chọn người ký
+Chưa có tài khoản ký khả dụng trong phòng ban của bước này.
+Người ký vắng — ủy quyền cho người khác
+Bước ký "Phòng TCKT" chưa có người giữ vai — không gửi duyệt được.
+
+3	
+Thủ trưởng
+	
+Lương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)
+Người ký vắng — ủy quyền cho người khác

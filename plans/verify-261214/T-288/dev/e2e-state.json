@@ -1,0 +1,46 @@
+{
+  "ac1-bbgn-khac": {
+    "docHeaderId": 38133,
+    "who": "DEV_ACC_THUKHO_KV3",
+    "method": "NHAP_KHAC",
+    "code": "BBGN",
+    "attached": true
+  },
+  "ac2-bbgn-dcnb": {
+    "docHeaderId": 37493,
+    "who": "DEV_ACC_THUKHO_KV3",
+    "method": "NHAP_DCNB",
+    "code": "BBGN",
+    "attached": true
+  },
+  "ac2-bbdc-dcnb": {
+    "docHeaderId": 37396,
+    "who": "DEV_ACC_THUKHO_KV3",
+    "method": "NHAP_DCNB",
+    "code": "BBDC",
+    "attached": true
+  },
+  "ac1-bbdc-khac": {
+    "docHeaderId": 38131,
+    "who": "DEV_ACC_THUKHO_KV3",
+    "method": "NHAP_KHAC",
+    "code": "BBDC",
+    "attached": true
+  },
+  "ac2-bbgn-dcnb15": {
+    "docHeaderId": 38145,
+    "docNo": "BBGN/0015/2026/CC-KV3",
+    "who": "DEV_ACC_THUKHO_KV3",
+    "src": 37512,
+    "method": "NHAP_DCNB",
+    "code": "BBGN"
+  },
+  "ac2-bbdc-dcnb15": {
+    "docHeaderId": 38146,
+    "docNo": "BBDC/0005/2026/CC-KV3",
+    "who": "DEV_ACC_THUKHO_KV3",
+    "src": 37537,
+    "method": "NHAP_DCNB",
+    "code": "BBDC"
+  }
+}

@@ -1,0 +1,31 @@
+﻿
+### giamsat cây 38255 HTTP 200 
+  RESP branch 6 DTNN khu vực I started=false viewOnly=true ended=false
+  RESP branch 90055 Chi cục DTNN khu vực III started=false viewOnly=true ended=false
+  DOM ⊕ = 0 / 25 node
+   - QĐ nhập hàng (hình thức khác) (401/QĐ-CDTNN)
+   - DTNN khu vực I   {không bấm được}
+   - Chi cục DTNN khu vực III   {không bấm được}
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+BLOCKED []

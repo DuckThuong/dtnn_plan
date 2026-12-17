@@ -1,0 +1,21 @@
+{
+  "ca": "opt-item-lo-2426",
+  "at": "2026-12-15T03:40:43.065Z",
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8114/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998&p.COMPARTMENT_ID=999&p.LOT_ID=2426&p.ROW_LOT_ID=2426"
+  },
+  "response": {
+    "http": 200,
+    "body": {
+      "data": [],
+      "message": "Success",
+      "meta": {
+        "traceId": "9a6c60ec-1dd8-44c6-b9ff-0394a6d2a587",
+        "timestamp": "2026-12-15T10:40:43.0425138+07:00",
+        "duration": 224,
+        "path": "/api/business-minutes/field-options?code=BBKK&fieldKey=STOCKTAKE_ITEM_KEY&gridKey=STOCKTAKE_RESULT&p.DOC_DATE=2026-12-15T09%3A00&p.GOODS_CATEGORY_CODE=LT&p.STOREHOUSE_ID=998&p.COMPARTMENT_ID=999&p.LOT_ID=2426&p.ROW_LOT_ID=2426"
+      }
+    }
+  }
+}

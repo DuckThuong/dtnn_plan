@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:19.693Z" hostname="ES-THUONGTD6" time="0.059">
+  <properties/>
+  <testcase name="attributesAndGridsOfEachHeaderAreReadOnlyOncePerBuild()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.01"/>
+  <testcase name="everyConfiguredLevelValueIsABranchRegardlessOfCaseOrSpaces()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.005"/>
+  <testcase name="branchIsNamedByWarehouseWhenKnownAndByDocNoOtherwise()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.005"/>
+  <testcase name="levelThatMerelyContainsAConfiguredValueIsNotABranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.003"/>
+  <testcase name="openingAnyBranchLevelDecisionShowsParentChainAndAllSiblingBranches()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.012"/>
+  <testcase name="documentKeepsAllBranchesAsSiblingsWhenOpenedFromItsBranchDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.008"/>
+  <testcase name="documentsOfAnotherBranchAreDroppedFromBranchLevelDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.005"/>
+  <testcase name="blankConfiguredValuesFallBackToGridModel()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceIssuerLevelTest" time="0.004"/>
+  <system-out><![CDATA[11:42:19.746 [Test worker] WARN vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeService -- Cây Quyết định bỏ chứng từ 8 (LXK-B): kho thuộc Chi cục [20] khác nhánh 10
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

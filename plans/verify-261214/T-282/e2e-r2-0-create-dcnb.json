@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:39:16.986Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "POST",
+  "url": "http://localhost:8114/api/business-minutes/create",
+  "status": 200,
+  "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38105,\"direction\":\"IMPORT\",\"docNo\":\"14/QĐ-CC-KV2\",\"planYear\":2026,\"method\":\"NHAP_DCNB\",\"abstractText\":\"E2E-261214 T-282 QD DCNB Chi cuc khong can cu\",\"approvalStatus\":\"DuThao\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_LTM_DCNB\",\"createdBy\":\"luong_chicuc2\",\"createdAt\":\"2026-12-15T08:39:15.651505+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[],\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"QĐ điều chuyển nội bộ Chi cục\",\"ISSUING_ORG_NAME\":\"Chi cục DTNN khu vực II\",\"ABSTRACT\":\"E2E-261214 T-282 QD DCNB Chi cuc khong can cu\",\"GOODS_CATEGORY_CODE\":\"MUOI\",\"DOC_NO\":\"14/QĐ-CC-KV2\",\"DOC_DATE\":\"2026-12-15\"},\"gridAttrs\":{\"INTERNAL_TRANSFER\":[{\"DOC_QTY\":\"300\",\"GOODS_ID\":\"52\",\"TRANSFER_DIRECTION\":\"DEN\",\"UOM\":\"5\",\"WAREHOUSE_ID\":\"100016\"},{\"DOC_QTY\":\"300\",\"GOODS_ID\":\"52\",\"TRANSFER_DIRECTION\":\"DEN\",\"UOM\":\"5\",\"WAREHOUSE_ID\":\"100030\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"5ec8dbb1-f747-431b-8fea-d4e8f934db61\",\"timestamp\":\"2026-12-15T08:39:16.7532468+07:00\",\"duration\":2073,\"path\":\"/api/business-minutes/create\"}}"
+}

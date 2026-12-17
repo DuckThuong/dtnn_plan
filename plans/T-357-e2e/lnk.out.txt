@@ -1,0 +1,9 @@
+﻿LNK 37402 | PUT /business-minutes/37402/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+LNK 37418 | PUT /business-minutes/37418/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Ngày phê duyệt không được lớn hơn ngày hiện tại."
+LNK 30549 | PUT /business-minutes/30549/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Có giá trị đến hết ngày phải lớn hơn hoặc bằng Ngày ký lệnh nhập kho."
+LNK 36093 | PUT /business-minutes/36093/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Chỉ người thuộc Chi cục Chi cục DTNN khu vực III và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

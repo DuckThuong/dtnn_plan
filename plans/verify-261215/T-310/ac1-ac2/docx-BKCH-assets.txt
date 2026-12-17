@@ -1,0 +1,44 @@
+﻿Tep: C:\Users\thuongtd6\Desktop\FPT\DTNN\code\backend\tools\import-alignment\assets\BKCH.docx
+So doan: 78
+--- 40 doan dau ---
+[1] ĐƠN VỊ: ${ORG_UNIT}
+[2] Mã QHNS: ${BUDGET_REL_CODE}
+[3] Mẫu số C85-HĐ
+[4] (Ban hành theo Thông tư số 108/2018/TT-BTC
+[5] ngày 15/11/2018 của Bộ Tài chính)
+[7] BẢNG KÊ CÂN HÀNG
+[8] (Dùng cho nhập)
+[9] Số: ${DOC_NO}
+[10] - Họ và tên thủ kho: ${SIGN_KEEPER}
+[11] - Loại kho: ${WAREHOUSE_TYPE}    Ngăn kho: ${COMPARTMENT_ID} - ${LOT_ID}
+[12] - Địa điểm: ${WAREHOUSE_ADDRESS}
+[13] - Tên hàng: ${GOODS_ID}    Đơn vị tính: ${UOM}
+[14] - Tên, địa chỉ người giao: ${DELIVERER_NAME} - ${DELIVERER_ORG}, ${DELIVERER_ADDRESS}
+[15] Theo hợp đồng số ${CONTRACT_NO} ${CONTRACT_SIGN_DATE}
+[16] - Ngày tháng nhập: ${HANDOVER_TIME}    Số xe: ${VEHICLE_NO}    Rơ moóc: ${TRAILER_NO}
+[17] Phương pháp cân: Cân giám định
+[18] Số TT mã cân
+[19] Số bao bì
+[20] Trọng lượng cả bì (kg)
+[21] ${WEIGH_WEIGH_CODE}
+[22] ${WEIGH_BAG_QTY}
+[23] ${WEIGH_GROSS_WEIGHT}
+[24] Cộng
+[25] ${TOTAL_WEIGH_BAGS}
+[26] ${GROSS_WEIGHT_TOTAL}
+[28] - Ấn định:
+[29] 1 - Tổng trọng lượng kể cả bao bì: ${GROSS_WEIGHT_TOTAL} kg
+[30] 2 - Trọng lượng 01 vỏ bao bì: ${BAG_TARE_WEIGHT} kg
+[31] 3 - Tổng trọng lượng vỏ bao bì: ${TARE_WEIGHT_TOTAL} kg
+[32] 4 - Tổng trọng lượng hàng đã trừ bì (viết bằng số): ${NET_WEIGHT_TOTAL} kg; viết bằng chữ: ${NET_WEIGHT_TOTAL_TEXT} kg
+[33] Phương pháp cân: Không qua cân
+[34] STT lần đếm (A)
+[35] Số bao (1)
+[36] Trọng lượng vỏ 1 bao bì (2)
+[37] Tổng trọng lượng vỏ bao bì (3)=(1)x(2)
+[38] Trọng lượng 1 bao cả bì (4)
+[39] Tổng trọng lượng hàng cả bì (5)=(1)x(4)
+[40] Trọng lượng hàng đã trừ bì (6)=(5)-(3)
+--- Doan chua QHNS / BUDGET_REL_CODE / Don vi ---
+[2] Mã QHNS: ${BUDGET_REL_CODE}
+Raw count 'QHNS' in xml: 1; 'BUDGET_REL_CODE': 1

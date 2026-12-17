@@ -1,0 +1,500 @@
+{
+  "steps": [
+    {
+      "step": "1-qd-3937",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/3937?docCode=QDNH&mode=view&goods=VT&method=NHAP_DTHAU",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /config-engine/api/business-minutes/3937/decision-tree",
+        "GET /config-engine/api/business-minutes/render?code=QDNH&id=3937",
+        "GET /category/api/doc-type/tree",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DTHAU",
+        "GET /category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+        "POST /config-engine/api/business-minutes/field-options/batch"
+      ],
+      "inputs": [
+        {
+          "ph": "",
+          "v": "G3-261030-DTHAUVT-CUC/QĐ-CDTKV1",
+          "ro": false,
+          "dis": true,
+          "name": "DOC_NO"
+        },
+        {
+          "ph": "",
+          "v": "20/10/2026",
+          "ro": false,
+          "dis": true,
+          "name": "cmm-dpk-rjm86oyfhe"
+        },
+        {
+          "ph": "",
+          "v": "G3 test — QĐ giao chỉ tiêu KH nhập DTHAUVT",
+          "ro": false,
+          "dis": true,
+          "name": "ABSTRACT"
+        },
+        {
+          "ph": "",
+          "v": "",
+          "ro": false,
+          "dis": true,
+          "name": "cmm-dpk-w65s6zv5nai"
+        },
+        {
+          "ph": "",
+          "v": "",
+          "ro": false,
+          "dis": true,
+          "name": "cmm-dpk-t5gsu99i0rr"
+        },
+        {
+          "ph": "",
+          "v": "",
+          "ro": false,
+          "dis": true,
+          "name": "cmm-dpk-ecatacpceql"
+        }
+      ],
+      "buttons": [
+        {
+          "t": "Thu gọn menu",
+          "dis": false
+        },
+        {
+          "t": "Tìm kiếm nhanh",
+          "dis": false
+        },
+        {
+          "t": "99+",
+          "dis": false
+        },
+        {
+          "t": "AD\nadmin dtnn",
+          "dis": false
+        },
+        {
+          "t": "Quay lại",
+          "dis": false
+        },
+        {
+          "t": "Lương thực",
+          "dis": false
+        },
+        {
+          "t": "Muối",
+          "dis": false
+        },
+        {
+          "t": "Vật tư",
+          "dis": false
+        },
+        {
+          "t": "Nhập theo kế hoạch",
+          "dis": false
+        },
+        {
+          "t": "Điều chuyển nội bộ",
+          "dis": false
+        },
+        {
+          "t": "Nhập khác",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Lệnh nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Thông báo giao hàng",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB giao nhận",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB đối chiếu",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB xác nhận KL CVHT",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Bảng kê phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Xem văn bản",
+          "dis": false
+        },
+        {
+          "t": "Chọn cột hiển thị",
+          "dis": false
+        }
+      ]
+    },
+    {
+      "step": "2-nhanh-1968",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/11530?docCode=QDNH&mode=view&goods=VT&method=NHAP_DTHAU&treeRoot=3937",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=QDNH&id=11530",
+        "GET /category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "inputs": [
+        {
+          "ph": "",
+          "v": "QDNH/1968/2026/KV1",
+          "ro": false,
+          "dis": true,
+          "name": "DOC_NO"
+        },
+        {
+          "ph": "",
+          "v": "05/11/2026",
+          "ro": false,
+          "dis": true,
+          "name": "cmm-dpk-rk5y35l0tu"
+        },
+        {
+          "ph": "",
+          "v": "000000000",
+          "ro": false,
+          "dis": true,
+          "name": "ABSTRACT"
+        }
+      ],
+      "buttons": [
+        {
+          "t": "Thu gọn menu",
+          "dis": false
+        },
+        {
+          "t": "Tìm kiếm nhanh",
+          "dis": false
+        },
+        {
+          "t": "99+",
+          "dis": false
+        },
+        {
+          "t": "AD\nadmin dtnn",
+          "dis": false
+        },
+        {
+          "t": "Quay lại",
+          "dis": false
+        },
+        {
+          "t": "Lương thực",
+          "dis": false
+        },
+        {
+          "t": "Muối",
+          "dis": false
+        },
+        {
+          "t": "Vật tư",
+          "dis": false
+        },
+        {
+          "t": "Nhập theo kế hoạch",
+          "dis": false
+        },
+        {
+          "t": "Điều chuyển nội bộ",
+          "dis": false
+        },
+        {
+          "t": "Nhập khác",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Lệnh nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Thông báo giao hàng",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB giao nhận",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB đối chiếu",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB xác nhận KL CVHT",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Bảng kê phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Xem văn bản",
+          "dis": false
+        },
+        {
+          "t": "Chọn cột hiển thị",
+          "dis": false
+        }
+      ]
+    },
+    {
+      "step": "3-node-NHVK",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=3937",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DTHAU&direction=IMPORT",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=QDNH/1968/2026/KV1",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "inputs": [],
+      "buttons": [
+        {
+          "t": "Thu gọn menu",
+          "dis": false
+        },
+        {
+          "t": "Tìm kiếm nhanh",
+          "dis": false
+        },
+        {
+          "t": "99+",
+          "dis": false
+        },
+        {
+          "t": "AD\nadmin dtnn",
+          "dis": false
+        },
+        {
+          "t": "Quay lại",
+          "dis": false
+        },
+        {
+          "t": "Lương thực",
+          "dis": false
+        },
+        {
+          "t": "Muối",
+          "dis": false
+        },
+        {
+          "t": "Vật tư",
+          "dis": false
+        },
+        {
+          "t": "Nhập theo kế hoạch",
+          "dis": false
+        },
+        {
+          "t": "Điều chuyển nội bộ",
+          "dis": false
+        },
+        {
+          "t": "Nhập khác",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Lệnh nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Thông báo giao hàng",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB giao nhận",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB đối chiếu",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB xác nhận KL CVHT",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Bảng kê phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Tải file mẫu",
+          "dis": true
+        },
+        {
+          "t": "Nhập từ Excel",
+          "dis": true
+        },
+        {
+          "t": "Lưu",
+          "dis": true
+        }
+      ]
+    },
+    {
+      "step": "4-chon-PNK-01",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=3937",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DTHAU&direction=IMPORT",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=QDNH/1968/2026/KV1",
+        "POST /config-engine/api/business-minutes/grid-rows",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "inputs": [
+        {
+          "ph": "",
+          "v": "1",
+          "ro": false,
+          "dis": true,
+          "name": "ACTUAL_QTY"
+        },
+        {
+          "ph": "",
+          "v": "false",
+          "ro": false,
+          "dis": false,
+          "name": "SERIAL_TYPE"
+        },
+        {
+          "ph": "",
+          "v": "true",
+          "ro": false,
+          "dis": false,
+          "name": "SERIAL_TYPE"
+        },
+        {
+          "ph": "",
+          "v": "false",
+          "ro": false,
+          "dis": false,
+          "name": "SERIAL_TYPE"
+        }
+      ],
+      "buttons": [
+        {
+          "t": "Thu gọn menu",
+          "dis": false
+        },
+        {
+          "t": "Tìm kiếm nhanh",
+          "dis": false
+        },
+        {
+          "t": "99+",
+          "dis": false
+        },
+        {
+          "t": "AD\nadmin dtnn",
+          "dis": false
+        },
+        {
+          "t": "Quay lại",
+          "dis": false
+        },
+        {
+          "t": "Lương thực",
+          "dis": false
+        },
+        {
+          "t": "Muối",
+          "dis": false
+        },
+        {
+          "t": "Vật tư",
+          "dis": false
+        },
+        {
+          "t": "Nhập theo kế hoạch",
+          "dis": false
+        },
+        {
+          "t": "Điều chuyển nội bộ",
+          "dis": false
+        },
+        {
+          "t": "Nhập khác",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Lệnh nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Thông báo giao hàng",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB giao nhận",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB đối chiếu",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới BB xác nhận KL CVHT",
+          "dis": false
+        },
+        {
+          "t": "Thêm mới Bảng kê phiếu nhập kho",
+          "dis": false
+        },
+        {
+          "t": "Tải file mẫu",
+          "dis": false
+        },
+        {
+          "t": "Nhập từ Excel",
+          "dis": false
+        },
+        {
+          "t": "Lưu",
+          "dis": false
+        },
+        {
+          "t": "Chọn cột hiển thị",
+          "dis": false
+        },
+        {
+          "t": "Thêm thiết bị",
+          "dis": false
+        }
+      ]
+    }
+  ],
+  "blocked": []
+}

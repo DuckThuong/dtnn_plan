@@ -1,0 +1,15 @@
+﻿TRƯỚC BKCH 37351 {"no":"BKCH/0786/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-07","SIGN_DATE":null}
+TRƯỚC LNK 37418 {"no":"LNK/3114/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-08","SIGN_DATE":null}
+upload 200 → documentId 33636
+CA AC3-a (< Ngày lập) | PUT /business-minutes/37351/submit extApprovalDate=2026-12-09 ⇒ HTTP 200 | message: "Success"
+  sau ca a {"no":"BKCH/0786/2026/CC-HN","st":"DaDuyet","mode":"EXTERNAL","DOC_DATE":"2026-12-07","SIGN_DATE":"2026-12-09"}
+CA AC3-b (> hôm nay) | PUT /business-minutes/37351/submit extApprovalDate=2026-12-17 ⇒ HTTP 400 | message: "Không thể thực hiện thao tác này vì chứng từ đang ở trạng thái Đã duyệt. Thao tác chỉ áp dụng cho chứng từ ở trạng thái Dự thảo hoặc Từ chối."
+  sau ca b {"no":"BKCH/0786/2026/CC-HN","st":"DaDuyet","mode":"EXTERNAL","DOC_DATE":"2026-12-07","SIGN_DATE":"2026-12-09"}
+upload 200 → documentId 33637
+CA LNK (tương lai) | PUT /business-minutes/37418/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Ngày phê duyệt không được lớn hơn ngày hiện tại."
+  sau ca LNK {"no":"LNK/3114/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-08","SIGN_DATE":null}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

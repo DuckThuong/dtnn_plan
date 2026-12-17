@@ -1,0 +1,7 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DTHAU
+CLICK "Quản lý nhập hàng" (3 khớp, bấm #2)
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+SHOT F1-danh-sach-NHVK-admin
+DUMP F1-danh-sach-NHVK-admin
+HTML tbody tr td.cdtnn-td--action n=10
+BLOCKED []

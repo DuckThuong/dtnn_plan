@@ -1,0 +1,53 @@
+Đơn vị: DTNN khu vực I Mẫu số: S21-H
+Mã QHNS: ................
+Điểm kho: DK-HN-01 — Điểm kho Phúc Lý
+THẺ KHO
+Kho Phúc Lý › Nhà kho A2 · E2E1114R2-LK Ngăn lt-khac · E2E1114R2-LK Lô lt-khac
+Điểm kho Phúc Lý
+Ngày lập thẻ: 14/11/2026 Số tờ: 01
+- Tên vật liệu, dụng cụ (hàng hóa): Gạo tẻ - Đông Xuân - 2026 Xuất xứ: Việt NAM — Ký hiệu: 6968 — Năm sản xuất: 2026
+- Quy cách, phẩm chất: Đúng quy định tại HĐ số E2E1114R2-LK-lt-khac/HĐMB ngày 20/10/2026, phụ lục hợp đồng kèm theo. Đơn vị tính: Kg
+Ngày
+tháng ghi
+sổ
+(A)
+Chứng từ
+Diễn giải
+(E)
+Ngày nhập,
+xuất
+(F)
+Số lượng
+Ký xác nhận
+của kế toán (G)
+Ngày tháng
+(B)
+Nhập
+(C)
+Xuất
+(D)
+Nhập
+(1)
+Xuất
+(2)
+Tồn
+(3)
+Tồn đầu kỳ 0
+14/11/2026 PNK/1817/2026/CC-
+HN
+Nhập kho theo phiếu
+PNK/1817/2026/CC-HN 14/11/2026 600 600
+Cộng phát sinh 600 0 600
+Kiểm kê cuối kỳ 590
+- Thẻ này có 01 trang
+- Ngày lập thẻ: 14/11/2026
+- Sổ không in dòng ghi giảm chênh lệch kiểm kê; tồn trên sổ có thể lệch tồn trên màn trong ca kiểm kê
+Ngày …… tháng …… năm 2026
+THỦ KHO KẾ TOÁN TRƯỞNG PHÓ CHI CỤC TRƯỞNG
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)Thủ kho ký
+Phạm Văn Thủ
+Kế toán trưởng ký
+Demo - Kế toán trưởng CC Hà Nội
+Phó Chi cục trưởng ký
+T123 Duyệt
+--- trang 1 ---

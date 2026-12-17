@@ -1,0 +1,21 @@
+STT	
+Tên điểm kho
+	
+Tên hàng
+	
+Số lượng
+	
+Đơn vị tính
+	
+Thao tác
+	
+
+1	
+Điểm kho Vũ Thư
+	
+Máy phát điện 30kVA
+	
+	
+Cái
+	
+	

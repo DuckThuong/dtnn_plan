@@ -1,0 +1,53 @@
+STT	
+Tên, nhãn hiệu, quy cách phẩm chất hàng hóa (B)
+	
+Mã số (C)
+	
+Đơn vị tính (D)
+	
+Số lượng theo chứng từ (1)
+	
+Số lượng thực nhập (2)
+	
+Đơn giá (3)
+	
+Thành tiền (4)
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA_1
+	
+Cái
+	
+10
+	
+	
+0
+	
+0
+	
+Tổng				10	10		0	
+=====
+STT	
+Nội dung chứng từ
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.
+=====
+STT	
+Nội dung
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.

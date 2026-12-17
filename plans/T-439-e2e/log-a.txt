@@ -1,0 +1,33 @@
+﻿
+### DuThao E2E D20 T-425 ca 3 38245
+URL /document-management/38245 khớp id true
+NÚT POPUP ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+TẢI (tệp văn bản) → 18-QĐ-CC-KV2.docx | 47412 byte | đầu tệp "PK\u0003\u0004"
+[mô phỏng đã tải lên] NÚT ["Gửi trình","Tải file Word","Tải lên file Word","Gỡ file Word","Đóng","Đính kèm"]
+[sau Gỡ] NÚT ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"] CALLS ["GET /config-engine/api/business-minutes/38245/draft-word/status header màn=x-doc-screen:DOCUMENT_MANAGEMENT","DELETE /config-engine/api/business-minutes/38245/draft-word header màn=x-doc-screen:DOCUMENT_MANAGEMENT"]
+
+### ChoDuyet [QA1122-NHAP-LT] CV cấp Cục nhập lương thực theo kế hoạch 26217
+URL /document-management/26254 khớp id false
+NÚT POPUP ["Tải file","In","Đóng"]
+TẢI (tệp văn bản) → Quyết định_công văn nhập hàng 67_CV-CUC-TEST.pdf | 63479 byte | đầu tệp "%PDF"
+
+### TuChoi TESTUC-N5-VTKHAC-QD-02 13008
+URL /document-management/13008 khớp id true
+NÚT POPUP ["Đóng"]
+
+### BE thật (yêu cầu phải bị từ chối, không ghi)
+GET /26217/approved-file 400 Chỉ văn bản Đã duyệt mới tải được bản đã ban hành.
+GET /38245/approved-file 400 Chỉ văn bản Đã duyệt mới tải được bản đã ban hành.
+DELETE /26217/draft-word 400 Chỉ văn bản ở trạng thái Dự thảo mới được gỡ file Word đã tải lên.
+DELETE /38204/draft-word 400 Chỉ văn bản ở trạng thái Dự thảo mới được gỡ file Word đã tải lên.
+DELETE /38245/draft-word 400 Văn bản không có file Word tải lên nào để gỡ.
+GET approved-file 38255 200 application/pdf;charset=UTF-8 111409
+GET approved-file 38204 200 application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=UTF-8 47741
+BLOCKED []
+CE_LOCAL hits 56 [
+  'GET http://localhost:8104/api/business-minutes/13008/signer-plan',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/13008/render?attachment=false&view=true&hideUnissuedDocNo=true',
+  'GET http://localhost:8104/api/documents/by-object?objectType=DOC_HEADER&objectId=13008&role=ATTACHMENT'
+]

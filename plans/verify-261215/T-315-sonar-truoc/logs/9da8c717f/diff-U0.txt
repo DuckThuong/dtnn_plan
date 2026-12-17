@@ -1,0 +1,65 @@
+﻿diff --git a/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java b/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java
+index d1b227b39..99533d4ad 100644
+--- a/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java
++++ b/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java
+@@ -346 +346 @@ public class BinCardServiceImpl extends BaseServiceImpl<StockCard, Long, StockCa
+-                    request == null ? null : request.getExtApprovalNo(),
++                    entity.getCardNo(), // [D26] Số văn bản trình ký ngoài = số thẻ (không nhận số client gửi)
+diff --git a/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java b/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java
+new file mode 100644
+index 000000000..838530d64
+--- /dev/null
++++ b/inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java
+@@ -0,0 +1,52 @@
++package vn.gov.gdsr.speccore.inventory.service.impl;
++
++import static org.assertj.core.api.Assertions.assertThatThrownBy;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.eq;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++import java.util.List;
++import java.util.Optional;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.api.extension.ExtendWith;
++import org.mockito.InjectMocks;
++import org.mockito.Mock;
++import org.mockito.junit.jupiter.MockitoExtension;
++import org.springframework.test.util.ReflectionTestUtils;
++import vn.gov.gdsr.speccore.inventory.constants.AppConstants;
++import vn.gov.gdsr.speccore.inventory.entity.StockCard;
++import vn.gov.gdsr.speccore.inventory.model.request.DocSubmitRequestDto;
++import vn.gov.gdsr.speccore.inventory.repository.StockCardRepository;
++
++/** [D26] AC-2: Thẻ kho trình ký ngoài — Số văn bản = số thẻ, bỏ qua số client gửi. */
++@ExtendWith(MockitoExtension.class)
++class BinCardExternalDocNoTest {
++    @Mock
++    private StockCardRepository repo;
++    @Mock
++    private StockCardWorkflowSupport stockCardWorkflowSupport;
++    @InjectMocks
++    private BinCardServiceImpl service;
++
++    @Test
++    void ac2TrinhKyNgoaiLaySoVanBanLaSoThe() {
++        ReflectionTestUtils.setField(service, "repo", repo);
++        StockCard card = new StockCard();
++        card.setStockCardId(9L);
++        card.setCardType("STOCK_CARD");
++        card.setCardNo("TK-2026-0001");
++        card.setVoucherNo("PN-001");
++        when(repo.findByIdForUpdate(9L)).thenReturn(Optional.of(card));
++        when(repo.save(any(StockCard.class))).thenThrow(new IllegalStateException("dừng sau submit"));
++        DocSubmitRequestDto request = new DocSubmitRequestDto();
++        request.setSignSubmitMode(AppConstants.SignSubmitMode.EXTERNAL);
++        request.setExtApprovalNo("SO-CLIENT-GUI");
++        request.setDocumentIds(List.of(1L));
++
++        assertThatThrownBy(() -> service.submitBinCard(9L, request)).isInstanceOf(IllegalStateException.class);
++
++        verify(stockCardWorkflowSupport).submit(eq(card), eq("binCard"), eq(AppConstants.SignSubmitMode.EXTERNAL),
++                eq("TK-2026-0001"), any(), eq(List.of(1L)));
++    }
++}

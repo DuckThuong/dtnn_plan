@@ -1,0 +1,846 @@
+{
+ "generated": "2026-12-15T10:10:00.107Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java",
+   "lines": 40,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java",
+   "lines": 336,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setUnitAccess",
+     "line": 75,
+     "endLine": 77,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setReadCache",
+     "line": 80,
+     "endLine": 82,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ownUnitScoped",
+     "line": 90,
+     "endLine": 92,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "search",
+     "line": 95,
+     "endLine": 97,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "searchAll",
+     "line": 104,
+     "endLine": 106,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "doSearchAll",
+     "line": 108,
+     "endLine": 130,
+     "cc": 7,
+     "params": 1
+    },
+    {
+     "name": "doSearch",
+     "line": 132,
+     "endLine": 151,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "rowsOf",
+     "line": 154,
+     "endLine": 167,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "needsExecutionStatus",
+     "line": 170,
+     "endLine": 172,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "getById",
+     "line": 180,
+     "endLine": 186,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "listDonViBanHanh",
+     "line": 193,
+     "endLine": 195,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "listDonViBanHanh",
+     "line": 198,
+     "endLine": 213,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "exportTable",
+     "line": 216,
+     "endLine": 225,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "toRow",
+     "line": 229,
+     "endLine": 231,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "toRow",
+     "line": 233,
+     "endLine": 240,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "inScope",
+     "line": 242,
+     "endLine": 244,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "buildSpecification",
+     "line": 247,
+     "endLine": 251,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "baseSpecification",
+     "line": 253,
+     "endLine": 266,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "withExecutionStatus",
+     "line": 274,
+     "endLine": 293,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "displayedExecutionStatus",
+     "line": 296,
+     "endLine": 298,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "issuerFilter",
+     "line": 300,
+     "endLine": 306,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "docTypeCodes",
+     "line": 309,
+     "endLine": 315,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "directionFilter",
+     "line": 317,
+     "endLine": 319,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "rejectReasonOf",
+     "line": 322,
+     "endLine": 334,
+     "cc": 5,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java",
+   "lines": 219,
+   "findings": [],
+   "methods": [
+    {
+     "name": "DocumentManagementSpecification",
+     "line": 31,
+     "endLine": 32,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "exportUnitScope",
+     "line": 35,
+     "endLine": 37,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "exportUnitScope",
+     "line": 40,
+     "endLine": 59,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "valuesIn",
+     "line": 61,
+     "endLine": 68,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "issuerNames",
+     "line": 70,
+     "endLine": 73,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "inDocTypes",
+     "line": 76,
+     "endLine": 80,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "planSourced",
+     "line": 86,
+     "endLine": 89,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "inScope",
+     "line": 92,
+     "endLine": 95,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "idIn",
+     "line": 98,
+     "endLine": 102,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "executionTracked",
+     "line": 108,
+     "endLine": 113,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "keyword",
+     "line": 116,
+     "endLine": 125,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "documentNoLike",
+     "line": 127,
+     "endLine": 131,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "attrEquals",
+     "line": 134,
+     "endLine": 138,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "attrEqualsOrDefault",
+     "line": 144,
+     "endLine": 156,
+     "cc": 4,
+     "params": 3
+    },
+    {
+     "name": "attrDateBetween",
+     "line": 162,
+     "endLine": 178,
+     "cc": 9,
+     "params": 3
+    },
+    {
+     "name": "documentNoLike",
+     "line": 185,
+     "endLine": 198,
+     "cc": 0,
+     "params": 4
+    },
+    {
+     "name": "attrExists",
+     "line": 200,
+     "endLine": 209,
+     "cc": 0,
+     "params": 5
+    },
+    {
+     "name": "like",
+     "line": 211,
+     "endLine": 213,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "isBlank",
+     "line": 215,
+     "endLine": 217,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+   "lines": 372,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 62,
+     "rule": "java:S1192",
+     "detail": "literal \"CHI CUC I\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 62,
+     "rule": "java:S1192",
+     "detail": "literal \"CHI CUC HA NOI\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 63,
+     "rule": "java:S1192",
+     "detail": "literal \"Chi cuc I\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 71,
+     "rule": "java:S1192",
+     "detail": "literal \"Cuc A\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 81,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 8 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 85,
+     "rule": "java:S1192",
+     "detail": "literal \"Chi cuc A\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 88,
+     "rule": "java:S1192",
+     "detail": "literal \"DuThao\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 90,
+     "rule": "java:S1192",
+     "detail": "literal \"ISSUING_ORG_NAME\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 107,
+     "rule": "java:S1192",
+     "detail": "literal \"IMPORT\" lặp 10 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 107,
+     "rule": "java:S1192",
+     "detail": "literal \"DaDuyet\" lặp 13 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 167,
+     "rule": "java:S1192",
+     "detail": "literal \"DangThucHien\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 179,
+     "rule": "java:S1192",
+     "detail": "literal \"ChuaThucHien\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 295,
+     "rule": "java:S1192",
+     "detail": "literal \"Cục Dự trữ Nhà nước\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+     "line": 331,
+     "rule": "java:S1192",
+     "detail": "literal \"ownUnit\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "issuerDropdownIsScopedOnInitialLoadAndUsesOneCurrentNamePerUnit",
+     "line": 59,
+     "endLine": 75,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "exportIssuerOptionsAndWriteFlagsFollowTheSameUnitScope",
+     "line": 77,
+     "endLine": 93,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "setUp",
+     "line": 96,
+     "endLine": 102,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "searchMarksPlanSource",
+     "line": 106,
+     "endLine": 116,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "getById",
+     "line": 120,
+     "endLine": 135,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "header",
+     "line": 137,
+     "endLine": 145,
+     "cc": 0,
+     "params": 4
+    },
+    {
+     "name": "request",
+     "line": 147,
+     "endLine": 155,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "searchMapsRows",
+     "line": 159,
+     "endLine": 183,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "searchMarksSuperseded",
+     "line": 187,
+     "endLine": 200,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "searchDefaultsAndClamp",
+     "line": 204,
+     "endLine": 214,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "filtersByExecutionStatus",
+     "line": 218,
+     "endLine": 236,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "executionStatusFilterValidation",
+     "line": 240,
+     "endLine": 250,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "searchAllAppliesNewFilters",
+     "line": 254,
+     "endLine": 266,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "rejectReason",
+     "line": 270,
+     "endLine": 289,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "listDonVi",
+     "line": 293,
+     "endLine": 301,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "listDonViScopedToChiCucAndCuc",
+     "line": 305,
+     "endLine": 315,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "normalizeIssuingOrgName",
+     "line": 319,
+     "endLine": 324,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "queriesRunWithOwnUnitFlag",
+     "line": 328,
+     "endLine": 354,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "docTypesFromPhanLoaiCatalog",
+     "line": 358,
+     "endLine": 370,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+   "lines": 272,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 105,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 109,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 112,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 255,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 258,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 62,
+     "rule": "java:S1192",
+     "detail": "literal \"IMPORT\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 62,
+     "rule": "java:S1192",
+     "detail": "literal \"DaDuyet\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 63,
+     "rule": "java:S1192",
+     "detail": "literal \"GOODS_CATEGORY_CODE\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 65,
+     "rule": "java:S1192",
+     "detail": "literal \"ISSUING_ORG_NAME\" lặp 11 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 66,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_DATE\" lặp 8 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 68,
+     "rule": "java:S1192",
+     "detail": "literal \"DuThao\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 73,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 73,
+     "rule": "java:S1192",
+     "detail": "literal \"ChoDuyet\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 76,
+     "rule": "java:S1192",
+     "detail": "literal \"2026-09-10\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 94,
+     "rule": "java:S1192",
+     "detail": "literal \"ISSUER_LEVEL\" lặp 8 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 98,
+     "rule": "java:S1192",
+     "detail": "literal \"Cuc A\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 107,
+     "rule": "java:S1192",
+     "detail": "literal \"CHI CUC A\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 108,
+     "rule": "java:S1192",
+     "detail": "literal \"docHeaderId\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+     "line": 164,
+     "rule": "java:S1192",
+     "detail": "literal \"DECISION_KIND\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "DocumentManagementSpecificationIT",
+     "line": 51,
+     "endLine": 54,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "seed",
+     "line": 57,
+     "endLine": 88,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "exportVisibilityIncludesOwnIssuerAndOnlyParentAllocationsForTheCurrentBranch",
+     "line": 91,
+     "endLine": 113,
+     "cc": 2,
+     "params": 0
+    },
+    {
+     "name": "departmentSeesOnlyHigherLevelAllocationsToItselfAndInheritedChainDoesNotGrantAccess",
+     "line": 116,
+     "endLine": 132,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "inScopeIncludesPlanSourced",
+     "line": 136,
+     "endLine": 142,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "base",
+     "line": 144,
+     "endLine": 147,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "onlyDecisionsActive",
+     "line": 151,
+     "endLine": 153,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "emptyTypesMatchNothing",
+     "line": 157,
+     "endLine": 159,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "loaiVanBan",
+     "line": 163,
+     "endLine": 171,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "idInAndExecutionTracked",
+     "line": 175,
+     "endLine": 181,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "direction",
+     "line": 185,
+     "endLine": 189,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "keyword",
+     "line": 193,
+     "endLine": 198,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "documentNoIgnoresInternalExportNumber",
+     "line": 202,
+     "endLine": 208,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "documentNoMatchesAutoNumberedExport",
+     "line": 212,
+     "endLine": 217,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "attrFilters",
+     "line": 221,
+     "endLine": 229,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "dateRange",
+     "line": 233,
+     "endLine": 241,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "combined",
+     "line": 245,
+     "endLine": 251,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ids",
+     "line": 253,
+     "endLine": 259,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "header",
+     "line": 261,
+     "endLine": 265,
+     "cc": 0,
+     "params": 6
+    },
+    {
+     "name": "attr",
+     "line": 267,
+     "endLine": 270,
+     "cc": 0,
+     "params": 3
+    }
+   ]
+  }
+ ]
+}

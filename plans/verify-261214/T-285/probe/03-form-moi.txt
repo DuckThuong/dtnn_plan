@@ -1,0 +1,106 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+LQ
+Luong QLH
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Mua trực tiếp rộng rãi cho mọi đối tượng
+Điều chuyển nội bộ
+Nhập chênh lệch kiểm kê
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+Chi cục DTNN khu vực III
+(04/QĐ-CC-KV3)
+Chưa thực hiện
+1
+Biên bản kiểm kê
+1.1
+Biên bản kiểm kê
+Biên bản kiểm kê
+Hủy
+Đặt lại
+Xem văn bản
+Lưu và gửi duyệt
+Lưu
+Căn cứ lập biên bản
+Số QĐ kiểm kê
+04/QĐ-CC-KV3
+Loại kiểm kê
+Định kỳ
+Thông tin kiểm kê
+Số BB kiểm kê
+Ngày kiểm kê
+Chi cục
+ 
+Đơn vị/vị trí lưu kho
+Chọn Đơn vị/vị trí lưu kho
+Tổ kiểm kê
+0 dòng
+STT	
+Họ và tên
+	
+Chức vụ
+	
+Vai trò
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở dưới bảng để nhập dữ liệu.
+Thêm dòng
+Kết quả kiểm kê
+0 dòng
+STT	
+Ngăn/Lô
+	
+Tên hàng
+	
+ĐVT
+	
+Đơn giá
+	
+Số lượng sổ sách
+	
+Số lượng thực tế
+	
+Chênh lệch
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở dưới bảng để nhập dữ liệu.
+Thêm dòng
+File đính kèm
+0 dòng
+STT	
+Nội dung text
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở dưới bảng để nhập dữ liệu.
+Thêm dòng

@@ -1,0 +1,32 @@
+﻿# Trích log BE LOCAL config-engine-service (bootRun, cổng 8124, commit 885412591). Chỉ dòng grid-import; đã bỏ header request (cookie/authorization).
+# 16:20:58-16:21:00 = ca 1, ca 2 (API thẳng) · 16:21:35, 16:22:02 = lượt UI hỏng do Playwright route không mang thân multipart (không tính) · 16:22:55 = ca 3 · 16:23:21 và 16:24:13 = ca 4 (chạy 2 lần)
+2026-12-17T16:20:58.748+07:00 INFO trace=2dac382a-ffb2-4603-8d23-f35aee95f131 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:21:00.093+07:00 ERROR trace=2dac382a-ffb2-4603-8d23-f35aee95f131 GlobalExceptionHandler | Tệp có dòng trùng, chưa nhập dữ liệu. Dòng 5, 6: Mã bộ phận PK-MF-01 bị trùng (T440-TB-001).
+2026-12-17T16:21:00.136+07:00 INFO trace=2dac382a-ffb2-4603-8d23-f35aee95f131 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=400 | Time=1389 ms
+2026-12-17T16:21:00.151+07:00 INFO trace=7ecc9d24-387e-476e-b806-ea0a2aa915c0 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:21:00.303+07:00 INFO trace=7ecc9d24-387e-476e-b806-ea0a2aa915c0 DocGridImportService | Đọc Excel nhập lưới SERIAL_PART: 4 dòng, bỏ qua cột [Bảo hành từ ngày, Bảo hành đến ngày]
+2026-12-17T16:21:00.322+07:00 INFO trace=7ecc9d24-387e-476e-b806-ea0a2aa915c0 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=171 ms
+2026-12-17T16:21:35.240+07:00 INFO trace=240f484b-88ce-4829-b434-5ed60a6eb086 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:21:35.260+07:00 ERROR trace=240f484b-88ce-4829-b434-5ed60a6eb086 GlobalExceptionHandler | Vui lòng chọn tệp Excel để nhập.
+2026-12-17T16:21:35.272+07:00 INFO trace=240f484b-88ce-4829-b434-5ed60a6eb086 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=400 | Time=32 ms
+2026-12-17T16:22:02.012+07:00 INFO trace=3c00779d-e5dd-4054-acb4-c01082573b73 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:22:02.151+07:00 ERROR trace=3c00779d-e5dd-4054-acb4-c01082573b73 GlobalExceptionHandler | Vui lòng chọn tệp Excel để nhập.
+2026-12-17T16:22:02.170+07:00 INFO trace=3c00779d-e5dd-4054-acb4-c01082573b73 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=400 | Time=158 ms
+2026-12-17T16:22:55.897+07:00 INFO trace=7cbf8bcf-b575-4e5a-86a2-6dcb3c6d9e16 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:22:56.163+07:00 INFO trace=7cbf8bcf-b575-4e5a-86a2-6dcb3c6d9e16 DocGridImportService | Đọc Excel nhập lưới SERIAL: 5 dòng, bỏ qua cột [Mã bộ phận, Serial bộ phận]
+2026-12-17T16:22:56.174+07:00 INFO trace=7cbf8bcf-b575-4e5a-86a2-6dcb3c6d9e16 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=277 ms
+2026-12-17T16:22:56.192+07:00 INFO trace=d77df656-ff9b-442b-a3c6-a5e78b48e2d5 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:22:56.267+07:00 ERROR trace=d77df656-ff9b-442b-a3c6-a5e78b48e2d5 GlobalExceptionHandler | Tệp có dòng trùng, chưa nhập dữ liệu. Dòng 5, 6: Mã bộ phận PK-MF-01 bị trùng (T440-TB-001).
+2026-12-17T16:22:56.272+07:00 INFO trace=d77df656-ff9b-442b-a3c6-a5e78b48e2d5 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=400 | Time=80 ms
+2026-12-17T16:23:21.427+07:00 INFO trace=8242bff9-9c2b-4810-b0b8-6ac7c634fff8 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:23:21.533+07:00 INFO trace=8242bff9-9c2b-4810-b0b8-6ac7c634fff8 DocGridImportService | Đọc Excel nhập lưới SERIAL: 4 dòng, bỏ qua cột [Mã bộ phận, Serial bộ phận]
+2026-12-17T16:23:21.537+07:00 INFO trace=8242bff9-9c2b-4810-b0b8-6ac7c634fff8 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=110 ms
+2026-12-17T16:23:21.552+07:00 INFO trace=2efa3ee0-57e3-4fb9-a252-ebce9a092fe4 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:23:21.615+07:00 INFO trace=2efa3ee0-57e3-4fb9-a252-ebce9a092fe4 DocGridImportService | Đọc Excel nhập lưới SERIAL_PART: 4 dòng, bỏ qua cột [Bảo hành từ ngày, Bảo hành đến ngày]
+2026-12-17T16:23:21.620+07:00 INFO trace=2efa3ee0-57e3-4fb9-a252-ebce9a092fe4 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=68 ms
+2026-12-17T16:24:13.658+07:00 INFO trace=f3234dd4-3760-4283-9da0-7c25f077d673 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:24:13.804+07:00 INFO trace=f3234dd4-3760-4283-9da0-7c25f077d673 DocGridImportService | Đọc Excel nhập lưới SERIAL: 4 dòng, bỏ qua cột [Mã bộ phận, Serial bộ phận]
+2026-12-17T16:24:13.815+07:00 INFO trace=f3234dd4-3760-4283-9da0-7c25f077d673 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=157 ms
+2026-12-17T16:24:13.841+07:00 INFO trace=f27e208c-258b-4980-83fe-6037ab666800 LoggingFilter | -> [START] POST /api/business-minutes/grid-import
+2026-12-17T16:24:14.049+07:00 INFO trace=f27e208c-258b-4980-83fe-6037ab666800 DocGridImportService | Đọc Excel nhập lưới SERIAL_PART: 4 dòng, bỏ qua cột [Bảo hành từ ngày, Bảo hành đến ngày]
+2026-12-17T16:24:14.058+07:00 INFO trace=f27e208c-258b-4980-83fe-6037ab666800 LoggingFilter | <- [END] POST /api/business-minutes/grid-import | Status=200 | Time=217 ms

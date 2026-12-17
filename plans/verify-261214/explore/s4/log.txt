@@ -1,0 +1,10 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+CLICK "Quản lý nhập hàng" (3 khớp, bấm #2)
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+CLICK css tbody tr:nth-child(2) button[aria-label="Xem"] #0
+URL[L-open] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=sp_NHVK
+SHOT L-open
+DUMP L-open
+BUTTONS[L-open] ["Thu gọn menu","Tìm kiếm nhanh","14","LL luong_chicuc3 luong_chicuc3","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","1 QĐ điều chuyển giữa các Chi cục (390/QĐ-CDTNN) Đang thực hiện","2 Chi cục DTNN khu vực III (15/QĐ-CC-KV3) Đang thực hiện","1 QĐ điều chuyển nội bộ Chi cục (12/QĐ-CC-KV3) Đang thực hiện","2 Lệnh nhập kho","Thêm mới Lệnh nhập kho","3 Thông báo giao hàng Đã gửi","Thêm mới Thông báo giao hàng","4 Phiếu nhập kho","Thêm mới Phiếu nhập kho","5 Nhập hàng vào kho Hoàn thành","6 KNCL sau khi nhập kho","Thêm mới BB giao nhận","Thêm mới BB đối chiếu","Thêm mới BB xác nhận KL CVHT","Thêm mới Bảng kê phiếu nhập kho","11 Kết thúc nhập hàng","12 Báo cáo kết quả","Tải file mẫu","Nhập từ Excel","Lưu","Chọn cột hiển thị"]
+HTML cdtnn-process-tree-panel, [class*=process-tree] n=1
+BLOCKED []

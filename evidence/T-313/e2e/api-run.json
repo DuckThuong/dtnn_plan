@@ -1,0 +1,68 @@
+[
+  {
+    "method": "GET",
+    "url": "/config-engine/api/document-management/don-vi",
+    "body": "",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 5755,
+    "pageRows": 10
+  },
+  {
+    "method": "GET",
+    "url": "/config-engine/api/document-management/don-vi",
+    "body": "",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 5755,
+    "pageRows": 10
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{\"keyword\":\"\",\"nhapXuat\":null,\"loaiHang\":null,\"hinhThuc\":null,\"phanLoai\":null,\"loaiVanBan\":\"Quyết định giao chỉ tiêu kế hoạch nhập hàng\",\"documentNo\":\"\",\"ngayTu\":null,\"ngayDen\":null,\"donViBanHanh\":null,\"trangThai\":null,\"trangThaiThucHien\":null},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 166,
+    "pageRows": 10
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{\"keyword\":\"\",\"nhapXuat\":null,\"loaiHang\":null,\"hinhThuc\":null,\"phanLoai\":null,\"loaiVanBan\":\"Quyết định giao chỉ tiêu kế hoạch nhập hàng\",\"documentNo\":\"\",\"ngayTu\":null,\"ngayDen\":null,\"donViBanHanh\":null,\"trangThai\":null,\"trangThaiThucHien\":\"ChuaThucHien\"},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 61,
+    "pageRows": 10
+  },
+  {
+    "method": "GET",
+    "url": "/config-engine/api/document-management/don-vi",
+    "body": "",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 5755,
+    "pageRows": 10
+  },
+  {
+    "method": "POST",
+    "url": "/config-engine/api/document-management/search",
+    "body": "{\"filter\":{\"keyword\":\"\",\"nhapXuat\":null,\"loaiHang\":null,\"hinhThuc\":null,\"phanLoai\":null,\"loaiVanBan\":\"Quyết định giao chỉ tiêu kế hoạch nhập hàng\",\"documentNo\":\"\",\"ngayTu\":null,\"ngayDen\":null,\"donViBanHanh\":null,\"trangThai\":null,\"trangThaiThucHien\":null},\"pagination\":{\"page\":1,\"size\":10}}",
+    "status": 200,
+    "totalElements": 166,
+    "pageRows": 10
+  }
+]

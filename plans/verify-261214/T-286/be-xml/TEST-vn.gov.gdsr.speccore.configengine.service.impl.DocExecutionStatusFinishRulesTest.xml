@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:20.057Z" hostname="ES-THUONGTD6" time="0.302">
+  <properties/>
+  <testcase name="stocktakeReportRuleDoesNotTouchNonStocktakeBranches()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.172"/>
+  <testcase name="finishBlockingDocsListsPendingThenDraftsWithTheSameExemptionsAsFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.011"/>
+  <testcase name="finishBlockingDocsSkipsDraftsWhenTheRuleIsOffAndIsEmptyForExport()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.004"/>
+  <testcase name="draftDocumentBlocksImportFinishOnlyWhenTheRuleIsOn()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.007"/>
+  <testcase name="draftsWithoutApprovalFlowSerialEntriesAndAfterFinishDocsAreNotCountedAsDrafts()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.008"/>
+  <testcase name="draftOfSameProcessOrQualityProcessStillBlocksFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.01"/>
+  <testcase name="systemAttrOfExternalApproverCannotBeWrittenByClient()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.007"/>
+  <testcase name="transferRootedHeadNeedsAnApprovedOpeningDocumentOfTheConfiguredKind()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.011"/>
+  <testcase name="serialEntryInProgressBlocksFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.01"/>
+  <testcase name="otherImportProcessOnlyWhenBothAreDifferentImportProcesses()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.002"/>
+  <testcase name="exportFinishIgnoresTheImportDraftRule()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.005"/>
+  <testcase name="selfRootedHeadOfTheOpeningKindStartsAsBefore()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.004"/>
+  <testcase name="requireFinishableRunsTheSameChecksWithoutWritingTheFinishMark()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.011"/>
+  <testcase name="everyStorehouseWithApprovedMinutesNeedsAnApprovedStocktakeReport()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.018"/>
+  <testcase name="importProcessIsDecidedByMenuConfigNotByNamePrefix()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.004"/>
+  <testcase name="draftOfAnotherImportProcessLinkedByDecisionDoesNotBlockFinish()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusFinishRulesTest" time="0.006"/>
+  <system-out><![CDATA[11:42:20.229 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.2298935
+11:42:20.251 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.2515665
+11:42:20.263 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.2637804
+11:42:20.292 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ tự phát sinh docHeaderId=1, Chi cục=10
+11:42:20.297 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.2974091
+11:42:20.303 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.3034094
+11:42:20.309 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.3094029
+11:42:20.316 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bắt đầu thực hiện nhập hàng: QĐ tự phát sinh docHeaderId=1, Chi cục=10
+11:42:20.339 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.3394038
+11:42:20.347 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Kết thúc nhập hàng: docHeaderId=1, lúc=2026-12-15T11:42:20.3474084
+11:42:20.357 [Test worker] WARN vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bỏ chứng từ 2 (quy trình NHAP_VT_KHAC) khỏi nhánh QĐ 1 (quy trình NHAP_LTM_CLKK_DK): liên kết DECISION khác quy trình nhập
+11:42:20.358 [Test worker] WARN vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Bỏ chứng từ 2 (quy trình NHAP_VT_KHAC) khỏi nhánh QĐ 1 (quy trình NHAP_LTM_CLKK_DK): liên kết DECISION khác quy trình nhập
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

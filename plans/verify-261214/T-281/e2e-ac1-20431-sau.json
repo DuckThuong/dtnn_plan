@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:36:04.445Z",
+  "account": "DTNN_ADMIN",
+  "method": "GET",
+  "url": "http://localhost:8124/api/business-minutes/20431/finish-execution/check",
+  "status": 200,
+  "body": "{\"data\":{\"shortfalls\":[{\"goodsId\":52,\"goodsName\":\"Muoi Iot\",\"uom\":\"5\",\"quota\":100,\"imported\":0,\"missing\":100}],\"openDocs\":[]},\"message\":\"Success\",\"meta\":{\"traceId\":\"966ea178-b522-4b61-ae9d-de8542d728a5\",\"timestamp\":\"2026-12-15T08:36:04.3866827+07:00\",\"duration\":1799,\"path\":\"/api/business-minutes/20431/finish-execution/check\"}}"
+}

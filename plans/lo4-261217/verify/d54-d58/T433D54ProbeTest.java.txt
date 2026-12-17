@@ -1,0 +1,118 @@
+package vn.gov.gdsr.speccore.configengine.service.impl;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyLong;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.Mockito.lenient;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
+
+import java.io.ByteArrayOutputStream;
+import java.time.LocalDateTime;
+import java.util.List;
+import java.util.Optional;
+import org.apache.pdfbox.pdmodel.PDDocument;
+import org.apache.pdfbox.pdmodel.PDPage;
+import org.apache.pdfbox.pdmodel.PDPageContentStream;
+import org.apache.pdfbox.pdmodel.font.PDType1Font;
+import org.apache.pdfbox.text.PDFTextStripper;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.junit.jupiter.MockitoExtension;
+import vn.gov.gdsr.speccore.bpm.client.service.WorkflowReadFacadeService;
+import vn.gov.gdsr.speccore.configengine.constants.AppConstants;
+import vn.gov.gdsr.speccore.configengine.dto.DocRenderedFileDto;
+import vn.gov.gdsr.speccore.configengine.entity.DocHeader;
+import vn.gov.gdsr.speccore.configengine.entity.DocSignature;
+import vn.gov.gdsr.speccore.configengine.repository.*;
+import vn.gov.gdsr.speccore.configengine.service.*;
+import vn.gov.gdsr.speccore.core.helper.MessageHelper;
+import vn.gov.gdsr.speccore.file.document.DocumentGenerator;
+import vn.gov.gdsr.speccore.file.document.pdf.PdfConverter;
+import vn.gov.gdsr.speccore.file.service.FileStorageManager;
+import vn.gov.gdsr.speccore.file.service.FileStorageService;
+
+/** T-433 D54 — test TẠM (không commit): văn bản gửi QLVB bằng bản Word tải lên, QLVB trả Từ chối / Hủy ⇒ Xem văn bản ra tệp nào. */
+@ExtendWith(MockitoExtension.class)
+class T433D54ProbeTest {
+    private static final String SENT = "generated-docs/sent-from-uploaded-word.pdf";
+    private static final LocalDateTime AT = LocalDateTime.of(2026, 12, 17, 14, 0, 0);
+    @Mock private DocHeaderRepository docHeaderRepository;
+    @Mock private DocumentLinkRepository documentLinkRepository;
+    @Mock private DocumentFileRepository documentFileRepository;
+    @Mock private DocumentRepository documentRepository;
+    @Mock private DocSignatureRepository docSignatureRepository;
+    @Mock private FileStorageManager fileStorageManager;
+    @Mock private FileStorageService storage;
+    @Mock private DocTypeConfigService docTypeConfigService;
+    @Mock private DocAttrRepository docAttrRepository;
+    @Mock private DocColumnAttrs columnAttrs;
+    @Mock private DocGridAttrRepository docGridAttrRepository;
+    @Mock private DocContentService docContentService;
+    @Mock private DocTypePolicyService docTypePolicyService;
+    @Mock private DocOptionLabelResolver optionLabelResolver;
+    @Mock private DocumentGenerator documentGenerator;
+    @Mock private PdfConverter pdfConverter;
+    @Mock private MessageHelper messageHelper;
+    @InjectMocks private DocTemplateRenderServiceImpl service;
+
+    private void given(String status, LocalDateTime updatedAt) throws Exception {
+        DocHeader h = new DocHeader();
+        h.setDocHeaderId(540L); h.setDocTypeCode("QDNH"); h.setDocNo("401/QD-CDTNN");
+        h.setApprovalStatus(status); h.setSignSubmitMode("EXT_SYSTEM"); h.setCurrentFileKey(SENT); h.setUpdatedAt(updatedAt);
+        lenient().when(docHeaderRepository.findActiveById(540L)).thenReturn(Optional.of(h));
+        lenient().when(fileStorageManager.getDefault()).thenReturn(storage);
+        lenient().when(storage.get(any(), org.mockito.ArgumentMatchers.eq(SENT))).thenReturn(pdf());
+        lenient().when(documentLinkRepository.findByObjectTypeAndObjectIdAndLinkRoleOrderByLinkIdDesc(anyString(), anyLong(), anyString()))
+                .thenReturn(List.of());
+        lenient().when(docSignatureRepository.findByOwnerTableAndOwnerIdOrderBySignOrderAscIdAsc(any(), any())).thenReturn(List.of(
+                DocSignature.builder().signRole("EXT_SYSTEM").signSide("EXTERNAL").signResult("REJECTED").signerName("QLVB").signedAt(AT).build()));
+        service.setRejectedViewStamp(new DocRejectedViewStamp(docSignatureRepository, mock(WorkflowReadFacadeService.class)));
+    }
+
+    private String view() throws Exception {
+        DocRenderedFileDto f = service.generateForView(540L, true);
+        try (PDDocument d = PDDocument.load(f.getContent())) {
+            String t = new PDFTextStripper().getText(d);
+            System.out.println("T433-PROBE file=" + f.getFileName() + " text=" + t.replaceAll("\\s+", " "));
+            return t;
+        }
+    }
+
+    @Test
+    void tuChoi_xemRaBanTaiLen() throws Exception {
+        given(AppConstants.ApprovalStatus.REJECTED, AT.minusMinutes(5));
+        assertThat(view()).contains("T433-WORD-TAI-LEN");
+        verify(documentGenerator, never()).fillToPdf(any(), any(), anyString());
+    }
+
+    @Test
+    void daHuy_xemRaBanTaiLen() throws Exception {
+        given(AppConstants.ApprovalStatus.CANCELLED, AT);
+        assertThat(view()).contains("T433-WORD-TAI-LEN");
+        verify(documentGenerator, never()).fillToPdf(any(), any(), anyString());
+    }
+
+    /** Ghi nhận biên: đầu chứng từ bị cập nhật > 60 giây sau khi Từ chối. */
+    @Test
+    void bien_tuChoi_capNhatSauHon60Giay() throws Exception {
+        given(AppConstants.ApprovalStatus.REJECTED, AT.plusMinutes(5));
+        String r;
+        try { r = view().contains("T433-WORD-TAI-LEN") ? "BAN TAI LEN" : "KHAC"; } catch (Exception e) { r = "KHONG doc ban tai len, di duong dung mau (" + e.getClass().getSimpleName() + ")"; }
+        System.out.println("T433-PROBE bien60s: " + r);
+    }
+
+    private static byte[] pdf() throws Exception {
+        try (PDDocument doc = new PDDocument(); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
+            PDPage p = new PDPage(); doc.addPage(p);
+            try (PDPageContentStream s = new PDPageContentStream(doc, p)) {
+                s.beginText(); s.setFont(PDType1Font.HELVETICA, 12); s.newLineAtOffset(50, 600); s.showText("T433-WORD-TAI-LEN"); s.endText();
+            }
+            doc.save(out); return out.toByteArray();
+        }
+    }
+}

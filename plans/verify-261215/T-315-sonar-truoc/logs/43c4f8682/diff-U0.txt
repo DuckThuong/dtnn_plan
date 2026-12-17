@@ -1,0 +1,142 @@
+﻿diff --git a/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java
+new file mode 100644
+index 000000000..9aa07dd41
+--- /dev/null
++++ b/config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java
+@@ -0,0 +1,136 @@
++package vn.gov.gdsr.speccore.configengine.service.impl;
++
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import vn.gov.gdsr.speccore.configengine.entity.DocAttr;
++import vn.gov.gdsr.speccore.configengine.entity.DocCrossRef;
++import vn.gov.gdsr.speccore.configengine.entity.DocHeader;
++import vn.gov.gdsr.speccore.configengine.repository.DocAttrRepository;
++import vn.gov.gdsr.speccore.configengine.repository.DocCrossRefRepository;
++import vn.gov.gdsr.speccore.configengine.repository.DocHeaderRepository;
++import vn.gov.gdsr.speccore.configengine.service.DocAttrService;
++import vn.gov.gdsr.speccore.core.helper.MessageHelper;
++
++import java.util.HashMap;
++import java.util.List;
++import java.util.Map;
++import java.util.Optional;
++import java.util.Set;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.anyLong;
++import static org.mockito.ArgumentMatchers.anyString;
++import static org.mockito.ArgumentMatchers.eq;
++import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.when;
++
++/**
++ * D36 · AC-3: Trạng thái thực hiện của chính QĐ xử lý chênh lệch kiểm kê (BA chốt vòng 76 R04, 11/12/2026) — Chưa thực hiện cho tới
++ * khi bấm ⊕ "Bắt đầu thực hiện nhập hàng" tại node QĐ xử lý (dù nhánh đã có Biên bản kiểm kê), Đang thực hiện sau ⊕, Hoàn thành
++ * khi Kết thúc nhập hàng. Cây: QĐ kiểm kê (1) → BBKK (6) và QĐ xử lý chênh lệch (7).
++ */
++class DocExecutionStatusResolutionBadgeTest {
++
++    private static final String DECISION = "DECISION";
++    private static final String STARTED = "EXEC_STARTED_BRANCHES";
++    private static final String FINISHED_AT = "EXEC_FINISHED_AT";
++    private static final String RESOLUTION_KIND = "QĐ xử lý chênh lệch kiểm kê";
++
++    private final Map<Long, DocHeader> headers = new HashMap<>();
++    private final Map<Long, Long> parentOf = new HashMap<>();
++    private final Map<Long, Map<String, String>> attrs = new HashMap<>();
++    private final Map<Long, Map<String, String>> fields = new HashMap<>();
++    private DocExecutionStatusService service;
++
++    @BeforeEach
++    @SuppressWarnings("unchecked")
++    void setUp() {
++        DocHeaderRepository headerRepo = mock(DocHeaderRepository.class);
++        DocCrossRefRepository crossRefRepo = mock(DocCrossRefRepository.class);
++        DocAttrRepository attrRepo = mock(DocAttrRepository.class);
++        DocAttrService docAttrService = mock(DocAttrService.class);
++        MessageHelper messages = mock(MessageHelper.class);
++        when(messages.getMessage(anyString())).thenAnswer(i -> i.getArgument(0));
++        when(messages.getMessage(anyString(), any(Object[].class))).thenAnswer(i -> i.getArgument(0));
++        when(headerRepo.findActiveById(anyLong())).thenAnswer(i -> Optional.ofNullable(headers.get(i.<Long>getArgument(0))));
++        when(headerRepo.findById(anyLong())).thenAnswer(i -> Optional.ofNullable(headers.get(i.<Long>getArgument(0))));
++        when(headerRepo.existsActiveById(anyLong())).thenAnswer(i -> headers.containsKey(i.<Long>getArgument(0)));
++        when(headerRepo.findAllById(org.mockito.ArgumentMatchers.anyCollection())).thenAnswer(i ->
++                ((java.util.Collection<Long>) i.getArgument(0)).stream().map(headers::get).filter(java.util.Objects::nonNull).toList());
++        when(crossRefRepo.findByDocHeaderIdAndLinkType(anyLong(), eq(DECISION))).thenAnswer(i -> {
++            Long parent = parentOf.get(i.<Long>getArgument(0));
++            return parent == null ? List.of() : List.of(link(i.getArgument(0), parent));
++        });
++        when(crossRefRepo.findByLinkDocHeaderIdAndLinkType(anyLong(), eq(DECISION))).thenAnswer(i -> parentOf.entrySet()
++                .stream().filter(e -> e.getValue().equals(i.<Long>getArgument(0)))
++                .map(e -> link(e.getKey(), e.getValue())).toList());
++        when(crossRefRepo.findByDocHeaderIdAndLinkType(anyLong(), eq("REPLACED_DOC"))).thenReturn(List.of());
++        when(crossRefRepo.findByLinkDocHeaderIdAndLinkType(anyLong(), eq("REPLACED_DOC"))).thenReturn(List.of());
++        when(attrRepo.findByDocHeaderIdAndFieldKey(anyLong(), anyString())).thenAnswer(i -> {
++            String value = attrs.getOrDefault(i.<Long>getArgument(0), Map.of()).get(i.<String>getArgument(1));
++            return value == null ? null : DocAttr.builder().fieldKey(i.getArgument(1)).value(value).build();
++        });
++        DocWorkflowSupport workflow = mock(DocWorkflowSupport.class);
++        when(workflow.getAttrs(any(DocHeader.class))).thenAnswer(i ->
++                fields.getOrDefault(i.<DocHeader>getArgument(0).getDocHeaderId(), Map.of()));
++        when(workflow.getGridAttrs(anyLong())).thenReturn(Map.of());
++        DocBranchScope branchScope = mock(DocBranchScope.class);
++        when(branchScope.branchesOf(any(DocHeader.class))).thenReturn(Set.of(10L));
++
++        var c = new DocExecutionCollaborators(crossRefRepo, headerRepo, workflow, branchScope);
++        c.exec.set("doc-type-codes", "QDNH");
++        service = new DocExecutionStatusService(headerRepo, c.exec, attrRepo, docAttrService, messages, workflow, branchScope,
++                new com.fasterxml.jackson.databind.ObjectMapper(), c.replacement, c.basisLinks, c.branchKinds,
++                c.stocktakeRules);
++        List<String[]> rows = new java.util.ArrayList<>();
++        rows.add(new String[]{"IMPORT_BRANCH_RULE", "STARTED_BY_DOC_TYPE", "BBKK"});
++        org.springframework.test.util.ReflectionTestUtils.setField(service, "branchKinds",
++                DocBranchKindsRootLimitAndKindGroupTest.kindsOf(rows));
++
++        add(1L, "QDNH", null, "QĐ kiểm kê định kỳ/đột xuất");
++        add(6L, "BBKK", 1L, null);
++        headers.get(6L).setCreatedAt(java.time.LocalDateTime.parse("2026-12-01T00:00:00"));
++        add(7L, "QDNH", 1L, RESOLUTION_KIND);
++    }
++
++    private static DocCrossRef link(Long from, Long to) {
++        return DocCrossRef.builder().docHeaderId(from).linkDocHeaderId(to).linkType(DECISION).build();
++    }
++
++    private void add(Long id, String docType, Long parent, String kind) {
++        headers.put(id, DocHeader.builder().docHeaderId(id).docTypeCode(docType).docNo(docType + "-" + id).direction("IMPORT")
++                .processKey("NHAP_LTM_CLKK_DK").approvalStatus("DaDuyet").status(1).build());
++        if (parent != null) {
++            parentOf.put(id, parent);
++        }
++        if (kind != null) {
++            fields.put(id, Map.of("DECISION_KIND", kind));
++        }
++    }
++
++    private String status(Long id) {
++        return service.statusOf(headers.get(id));
++    }
++
++    @Test
++    void ac3_resolutionBeforeThePlusButtonIsNotStartedEvenThoughBranchAlreadyHasBbkk() {
++        assertThat(status(7L)).isEqualTo("ChuaThucHien");
++        // QĐ kiểm kê đã Đang thực hiện nhờ BBKK — không kéo QĐ xử lý theo
++        assertThat(status(1L)).isEqualTo("DangThucHien");
++    }
++
++    @Test
++    void ac3_resolutionIsInProgressOnceThePlusButtonStartedItsBranch() {
++        attrs.put(7L, Map.of(STARTED, "10"));
++
++        assertThat(status(7L)).isEqualTo("DangThucHien");
++    }
++
++    @Test
++    void ac3_resolutionIsCompletedWhenTheImportIsFinished() {
++        attrs.put(7L, Map.of(STARTED, "10", FINISHED_AT, "2026-12-11T10:00:00"));
++
++        assertThat(status(7L)).isEqualTo("HoanThanh");
++    }
++}

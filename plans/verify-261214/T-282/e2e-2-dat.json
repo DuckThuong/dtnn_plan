@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-14T10:53:55.932Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "POST",
+  "url": "http://localhost:8114/api/business-minutes/create",
+  "status": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Số lượng nhập (bảng Thông tin chi tiết, dòng 1) tổng Số lượng nhập của chứng từ là 1.000, vượt SL theo quyết định 300 (còn lại tối đa 300)\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"9723def2-b6d8-43e9-8fca-4d9458d96b2c\"}"
+}

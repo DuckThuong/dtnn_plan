@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:40:07.667Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "PUT",
+  "url": "http://localhost:8114/api/business-minutes/38105/submit",
+  "status": 503,
+  "body": "{\"title\":\"Error occurred\",\"status\":503,\"detail\":\"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.\",\"code\":\"SERVICE_UNAVAILABLE\",\"traceId\":\"3af716a8-b46e-47e8-ad31-2b1b024f0084\"}"
+}

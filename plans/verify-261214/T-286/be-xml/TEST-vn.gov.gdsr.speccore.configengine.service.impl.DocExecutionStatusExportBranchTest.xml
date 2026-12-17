@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:19.753Z" hostname="ES-THUONGTD6" time="0.187">
+  <properties/>
+  <testcase name="branchWithoutDocumentsIsNotStartedAndSoIsItsParent()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.163"/>
+  <testcase name="openExportBranchWritesFlagOnce()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.003"/>
+  <testcase name="openExportBranchRejectsImportAndCompletedDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.002"/>
+  <testcase name="importChildDecisionAloneDoesNotStartTheParent()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.006"/>
+  <testcase name="openedFlagIsSystemAttribute()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.002"/>
+  <testcase name="parentCompletesWhenEveryBranchFinished()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.002"/>
+  <testcase name="savedDocumentStartsOnlyItsOwnBranchAndRollsUp()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.002"/>
+  <testcase name="openingDocumentSetDoesNotStartTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusExportBranchTest" time="0.003"/>
+  <system-out><![CDATA[11:42:19.919 [Test worker] INFO vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusService -- Mở bộ hồ sơ xuất hàng: QĐ Chi cục docHeaderId=2
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

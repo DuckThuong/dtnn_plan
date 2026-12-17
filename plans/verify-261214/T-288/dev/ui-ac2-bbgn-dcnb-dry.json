@@ -1,0 +1,59 @@
+{
+  "ca": "ac2-bbgn-dcnb",
+  "mode": "dry",
+  "at": "2026-12-15T05:27:10.278Z",
+  "docHeaderId": 37493,
+  "pinAsked": false,
+  "writes": [],
+  "blocked": [],
+  "steps": [
+    {
+      "label": "mo-chung-tu",
+      "file": "ui-ac2-bbgn-dcnb-d-00-mo-chung-tu.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/37493?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_DCNB",
+      "dialogs": []
+    },
+    {
+      "label": "sau-bam-gui-duyet",
+      "file": "ui-ac2-bbgn-dcnb-d-01-sau-bam-gui-duyet.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/37493?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_DCNB",
+      "dialogs": []
+    },
+    {
+      "label": "ket-thuc",
+      "file": "ui-ac2-bbgn-dcnb-d-02-ket-thuc.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/37493?docCode=BBGN&mode=view&goods=MUOI&method=NHAP_DCNB",
+      "dialogs": []
+    }
+  ],
+  "netlog": [
+    "GET 200 /config-engine/api/import-notices/unseen",
+    "GET 200 /category/api/menu-item/sidebar",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /config-engine/api/my-work/summary",
+    "GET 200 /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "GET 200 /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "GET 200 /config-engine/api/import-notices/unseen",
+    "GET 200 /category/api/menu-item/sidebar",
+    "GET 200 /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "GET 200 /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /category/api/menu-item/tree",
+    "GET 400 /config-engine/api/business-minutes/37493/decision-tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "GET 200 /category/api/doc-type/tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_MUOI",
+    "GET 400 /config-engine/api/business-minutes/37493/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/render?code=BBGN&id=37493",
+    "GET 200 /category/api/bpm/read/flow-definition/NHAP_LTM_DCNB",
+    "GET 400 /config-engine/api/business-minutes/37493/decision-tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=CROP_SEASON",
+    "POST 200 /config-engine/api/business-minutes/grid-rows",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch",
+    "GET 400 /config-engine/api/business-minutes/37493/submit-channel",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+  ]
+}

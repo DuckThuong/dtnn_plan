@@ -1,0 +1,8 @@
+# T-349 — Câu hỏi BA (PM-2540 Phần B)
+
+> Mọi nhận định về SIT dưới đây là **suy luận, chưa kiểm chứng trên SIT** (không truy cập được Oracle SIT, NJS-510). Không xử lý dữ liệu SIT.
+
+1. **Vị trí node QĐ cũ/mới.** `0-thiet-ke-tong-quan.md:500` chốt: bản bị thay là node chỉ đọc đứng ngay dưới node Chi cục, văn bản hiện hành ở chính node Chi cục (nghĩa là QĐ mới nằm TRÊN QĐ cũ). Jira/AC PM-2540 ghi "node mới nằm sau node cũ". Giữ theo md hay đổi thứ tự (cũ trước, mới sau)?
+2. **Dữ liệu cũ lọt luật chặn** (kiểu 07/QĐ-CC-KV1: có QĐ Chi cục Đã duyệt cùng Loại·Căn cứ·Đơn vị ban hành, mà QĐ thứ hai được lưu/duyệt mà không chọn Văn bản bị thay thế — vd lập trước khi có luật chặn, hoặc khác nhóm Loại văn bản lúc đó). [Suy luận từ code `DocReplacementGuard`/`DocDecisionTreeService`, chưa kiểm trên SIT]: hai QĐ cùng Đã duyệt, không có liên kết REPLACED_DOC, nên không bên nào "đã bị thay thế" ⇒ cây có thể hiện **2 node QĐ song song** trong cùng nhánh (cả hai đều là node mở nhánh), không có cảnh báo. Hỏi: cây nên hiện thế nào (2 node song song / cảnh báo / chặn tạo chứng từ cho tới khi chọn 1 QĐ thay thế)? Có cần BA chốt cách xử lý dữ liệu cũ (script gắn REPLACED_DOC) không?
+3. **Ô "Số QĐ giao NV nhập hàng" của Lệnh nhập kho** (và các chứng từ tương tự dùng cùng nguồn): danh sách hiện còn QĐ đã bị thay thế (vd 20/QĐ-CC-KV3 dù đã có 27/QĐ-CC-KV3 thay). Có áp luật "không còn chọn được làm căn cứ" cho ô này không, hay chỉ cho "Số văn bản căn cứ" của QĐ?
+4. **Nhánh QĐ cũ đã Kết thúc rồi mới lập QĐ thay thế**: md nói thay thế sẽ mở lại nhánh (quan-ly-van-ban.md:324) — cần BA xác nhận node cũ/mới hiển thị thế nào sau khi mở lại (chưa kiểm trên local vì Kết thúc không hoàn tác).

@@ -1,0 +1,26 @@
+{
+  "direction": "IMPORT",
+  "docTypeCode": "QDNH",
+  "menuCode": "NHAP_HANG_QT",
+  "categoryCode": "MUOI",
+  "method": "NHAP_DCNB",
+  "processKey": "NHAP_LTM_DCNB",
+  "abstractText": "E2E-261214 T-282 QD DCNB Chi cuc khong can cu",
+  "planYear": 2026,
+  "attrs": {
+    "PHAN_LOAI": "QD",
+    "ISSUER_LEVEL": "4",
+    "DECISION_KIND": "QĐ điều chuyển nội bộ Chi cục",
+    "ISSUING_ORG_NAME": "Chi cục DTNN khu vực II",
+    "ABSTRACT": "E2E-261214 T-282 QD DCNB Chi cuc khong can cu",
+    "GOODS_CATEGORY_CODE": "MUOI",
+    "DOC_NO": "E2E-261214-T282/QĐ-CC-KV2",
+    "DOC_DATE": "2026-12-15"
+  },
+  "gridAttrs": {
+    "INTERNAL_TRANSFER": [
+      { "TRANSFER_DIRECTION": "DEN", "GOODS_ID": "52", "UOM": "5", "WAREHOUSE_ID": "100016", "DOC_QTY": "300" },
+      { "TRANSFER_DIRECTION": "DEN", "GOODS_ID": "52", "UOM": "5", "WAREHOUSE_ID": "100030", "DOC_QTY": "300" }
+    ]
+  }
+}

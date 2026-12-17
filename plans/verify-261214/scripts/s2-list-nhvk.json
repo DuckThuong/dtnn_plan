@@ -1,0 +1,8 @@
+[
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB"},
+  {"click": "Quản lý nhập hàng", "exact": true, "nth": -1},
+  {"click": "Nhập hàng vào kho", "exact": true, "nth": -1},
+  {"shot": "02-list-nhvk"},
+  {"dump": "02-list-nhvk"},
+  {"url": "list-nhvk"}
+]

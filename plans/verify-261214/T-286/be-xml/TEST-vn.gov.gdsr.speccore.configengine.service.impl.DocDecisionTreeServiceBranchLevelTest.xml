@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:15.427Z" hostname="ES-THUONGTD6" time="1.649">
+  <properties/>
+  <testcase name="replacedExportBranchDecisionMovesNodeToNewVersionWithoutSecondBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="1.434"/>
+  <testcase name="onlyBranchLevelExportDecisionIsBranchHead()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.012"/>
+  <testcase name="branchLevelExportDecisionIsTheBranchOpeningDocumentOfItsBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.015"/>
+  <testcase name="documentLinkedToBranchLevelDecisionAppearsInThatBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.013"/>
+  <testcase name="importReplacedDecisionKeepsApprovedAndIsRetiredExceptBranchRoot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.009"/>
+  <testcase name="rootBranchDecisionSuppliesProcessKeyWhenChainIsEmpty()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.007"/>
+  <testcase name="openingHigherLevelDecisionShowsItsBranchLevelDescendantsAsBranches()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.016"/>
+  <testcase name="importDecisionsWithSameLevelFieldKeepGridModel()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.018"/>
+  <testcase name="openingBranchLevelDecisionShowsParentChainAndSiblingBranches()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.01"/>
+  <testcase name="withoutConfiguredFieldKeepsGridModel()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.01"/>
+  <testcase name="exportBranchShowsDocumentSetOnlyAfterOpenedOrHavingDocuments()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.046"/>
+  <testcase name="listMarksReplacedDecisionIncludingImportPeerRootButNotDraftReplacementOrOtherTypes()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.012"/>
+  <testcase name="openingDocumentOfReplacedVersionShowsBranchOfNewVersion()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.012"/>
+  <testcase name="draftReplacementDoesNotMoveTheBranchYet()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.012"/>
+  <testcase name="chainAnchorProcessKeyIsKeptWhenTheChainExists()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceBranchLevelTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,52 @@
+[
+ {
+  "m": "GET",
+  "u": "/config-engine/api/business-minutes/render?code=LNK&method=NHAP_KHAC&direction=IMPORT",
+  "ms": 120
+ },
+ {
+  "m": "GET",
+  "u": "/category/api/ap-domain/by-type-active?type=UNIT",
+  "ms": 254
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 566
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 55
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 108
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 48
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 34
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 33
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "ms": 49
+ },
+ {
+  "m": "GET",
+  "u": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+  "ms": 29
+ }
+]

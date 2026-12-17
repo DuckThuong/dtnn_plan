@@ -1,0 +1,86 @@
+[
+  {
+    "t": "2026-12-16T08:25:06.107Z",
+    "kind": "init",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=LT&method=NHAP_DTHAU&treeRoot=30811",
+    "decisionNo": "1313/QĐ-CC-HN"
+  },
+  {
+    "t": "2026-12-16T08:25:07.324Z",
+    "kind": "options",
+    "field": "Số hợp đồng",
+    "n": 15,
+    "texts": [
+      "QA1127R2-RT-G-DT/HĐMB",
+      "QA1129-QL-LT1-01/HĐMB",
+      "QA1129-QL-LT1-02/HĐMB",
+      "QA1129-QL-LT1-03/HĐMB",
+      "QA1129-QL-LT1-04/HĐMB",
+      "QA1129-QL-LT1-05/HĐMB",
+      "QA1201-LT2/HĐMB",
+      "QA1201-QL-LT1-01/HĐMB"
+    ]
+  },
+  {
+    "t": "2026-12-16T08:25:10.941Z",
+    "kind": "step",
+    "step": "chọn Số hợp đồng",
+    "value": "QA1129-QL-LT1-01/HĐMB"
+  },
+  {
+    "t": "2026-12-16T08:25:10.946Z",
+    "kind": "rows",
+    "after": "chọn HĐ",
+    "rows": [
+      "1 | Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - x | — | INPUT[]=0 | 25.000 | 0 | INPUT[Ghi chú]= | ",
+      "Chưa có dòng dữ liệu nào. Bấm Thêm dòng "
+    ]
+  },
+  {
+    "t": "2026-12-16T08:25:12.624Z",
+    "kind": "options",
+    "field": "kho",
+    "n": 180,
+    "texts": [
+      "DTNN khu vực I",
+      "Điểm kho Phúc Lý",
+      "[QA10-QL-MU] Nhà kho muối",
+      "Kho [SEED XHCL 20261130]",
+      "E2E1114BLK NK BG lt-dcnb",
+      "E2E1114BLK NK BG lt-dcnb7",
+      "E2E1114BLK NK BG lt-dcnb8",
+      "E2E1114BLK NK BG lt-dthau",
+      "E2E1114BLK NK BG lt-dthau2",
+      "E2E1114BLK NK BG lt-dthau7"
+    ]
+  },
+  {
+    "t": "2026-12-16T08:25:12.637Z",
+    "kind": "step",
+    "step": "chọn kho",
+    "value": "E2E1114BLK NK BG lt-dthau"
+  },
+  {
+    "t": "2026-12-16T08:25:18.490Z",
+    "kind": "step",
+    "step": "điền bắt buộc",
+    "value": "hạn=31/12/2026 căn cứ=Căn cứ test T-381"
+  },
+  {
+    "t": "2026-12-16T08:25:19.509Z",
+    "kind": "step",
+    "step": "ô Số QĐ",
+    "value": "disabled"
+  },
+  {
+    "t": "2026-12-16T08:25:19.520Z",
+    "kind": "na",
+    "ca": "E4",
+    "why": "ô Số QĐ bị khoá (disabled) khi tạo từ cây tiến trình ⇒ không đổi được"
+  },
+  {
+    "t": "2026-12-16T08:25:19.520Z",
+    "kind": "error",
+    "msg": "N/A E4"
+  }
+]

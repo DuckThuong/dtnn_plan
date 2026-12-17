@@ -1,0 +1,90 @@
+[
+ {
+  "m": "GET",
+  "u": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+  "s": 200,
+  "body": null,
+  "len": 620,
+  "snip": "{\"data\":[{\"id\":3732,\"type\":\"GRID_SOURCE_ROW_KEY\",\"code\":\"BBGN.GOODS\",\"name\":\"BBGN · lưới Danh sách hàng hóa\",\"value\":\"GOODS_ID,UNIT_PRICE\",\"description\":\"CODE = LOẠI_CT.LƯỚI; VALUE = cột khoá nhận diện dòng khi Dự thảo nạp lại lưới nguồn SQL (BBGN: tên hàng × đơn giá, md bien-ban-giao-nhan.md:109). Thêm lưới khác = thêm dòng.\",\"status\":1,\"createdAt\":\"2026-11-10T01:17:49+07:00\",\"createdBy\":\"song-xuan-nh1521-s\"}],\"message\":\"Success\",\"meta\":{\"traceId\":\"58e39227-eb42-4358-92ff-c2866932b5dc\",\"timestamp\":\"2026-12-11T10:49:53.471338402+07:00\",\"duration\":3,\"path\":\"/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY\"}}"
+ },
+ {
+  "m": "GET",
+  "u": "/config-engine/api/business-minutes/render?code=LNK&method=NHAP_DCNB&direction=IMPORT",
+  "s": 200,
+  "body": null,
+  "len": 19771,
+  "snip": "{\"data\":{\"code\":\"LNK\",\"docGroup\":\"ORDER\",\"name\":\"Lệnh nhập kho\",\"description\":\"LNK\",\"status\":1,\"colCount\":2,\"requireApproval\":1,\"allowEditOnReject\":0,\"allowCancelWhilePending\":0,\"readOnlyRecord\":false,\"finishedDeleteAllowed\":false,\"previewFields\":[],\"skipSubmitSigning\":false,\"canSign\":false,\"canReassign\":false,\"canChangeSigner\":false,\"canReject\":false,\"signedByCurrentUser\":false,\"canHandSign\":false,\"branchLockedFields\":[],\"printable\":true,\"fields\":[{\"docTypeFieldId\":32232,\"fieldKey\":\"DECISION_NO\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":1,\"colSpan\":1,\"label\":\"Số QĐ điều chuyển / giao NV nhập hàng\",\"ruleBaseLabel\":\"Số QĐ giao NV nhập hàng\",\"widget\":\"SELECT\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DIRECTION?,PROCESS_INSTANCE_ID?,METHOD?\",\"clearOnParentChange\":1,\"readonlyWhen\":\"DIRECTION='IMPORT'\",\"defaultExpr\":\"SOURCE_VALUE()\",\"status\":1,\"dataType\":\"STRING\",\"linkType\":\"DECISION\",\"isRequired\":true},{\"docTypeFieldId\":32233,\"fieldKey\":\"DECISION_SIGN_DATE\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":2,\"colSpan\":1,\"label\":\"Ngày ký QĐ\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"status\":1,\"dataType\":\"DATE\",\"isRequired\":false},{\"docTypeFieldId\":32234,\"fieldKey\":\"CONTRACT_NO\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":3,\"colSpan\":1,\"label\":\"Số hợp đồng\",\"widget\":\"SELECT\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"readonlyWhen\":\"FALSE\",\"status\":1,\"dataType\":\"STRING\",\"isRequired\":true},{\"docTypeFieldId\":32235,\"fieldKey\":\"CONTRACT_SIGN_DATE\",\"s"
+ },
+ {
+  "m": "GET",
+  "u": "/config-engine/api/business-minutes/render?code=LNK&method=NHAP_DCNB&direction=IMPORT",
+  "s": 200,
+  "body": null,
+  "len": 19771,
+  "snip": "{\"data\":{\"code\":\"LNK\",\"docGroup\":\"ORDER\",\"name\":\"Lệnh nhập kho\",\"description\":\"LNK\",\"status\":1,\"colCount\":2,\"requireApproval\":1,\"allowEditOnReject\":0,\"allowCancelWhilePending\":0,\"readOnlyRecord\":false,\"finishedDeleteAllowed\":false,\"previewFields\":[],\"skipSubmitSigning\":false,\"canSign\":false,\"canReassign\":false,\"canChangeSigner\":false,\"canReject\":false,\"signedByCurrentUser\":false,\"canHandSign\":false,\"branchLockedFields\":[],\"printable\":true,\"fields\":[{\"docTypeFieldId\":32232,\"fieldKey\":\"DECISION_NO\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":1,\"colSpan\":1,\"label\":\"Số QĐ điều chuyển / giao NV nhập hàng\",\"ruleBaseLabel\":\"Số QĐ giao NV nhập hàng\",\"widget\":\"SELECT\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DIRECTION?,PROCESS_INSTANCE_ID?,METHOD?\",\"clearOnParentChange\":1,\"readonlyWhen\":\"DIRECTION='IMPORT'\",\"defaultExpr\":\"SOURCE_VALUE()\",\"status\":1,\"dataType\":\"STRING\",\"linkType\":\"DECISION\",\"isRequired\":true},{\"docTypeFieldId\":32233,\"fieldKey\":\"DECISION_SIGN_DATE\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":2,\"colSpan\":1,\"label\":\"Ngày ký QĐ\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"status\":1,\"dataType\":\"DATE\",\"isRequired\":false},{\"docTypeFieldId\":32234,\"fieldKey\":\"CONTRACT_NO\",\"sectionCode\":\"S01_INFO\",\"sortOrder\":3,\"colSpan\":1,\"label\":\"Số hợp đồng\",\"widget\":\"SELECT\",\"sourceKind\":\"SQL\",\"dependsOn\":\"DECISION_NO\",\"clearOnParentChange\":1,\"readonlyWhen\":\"FALSE\",\"status\":1,\"dataType\":\"STRING\",\"isRequired\":true},{\"docTypeFieldId\":32235,\"fieldKey\":\"CONTRACT_SIGN_DATE\",\"s"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"DECISION_NO\",\"gridKey\":null,\"params\":{\"DIRECTION\":\"IMPORT\",\"METHOD\":\"NHAP_DCNB\"}},{\"fieldKey\":\"DECISION_SIGN_DATE\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"}},{\"fieldKey\":\"CONTRACT_NO\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"}},{\"fieldKey\":\"WAREHOUSE_ID\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"}},{\"fieldKey\":\"ORG_UNIT_ID\",\"gridKey\":null,\"params\":{}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"METHOD\":\"NHAP_DCNB\"}}],\"prefetch\":true}",
+  "len": 2358,
+  "snip": "{\"data\":[{\"fieldKey\":\"DECISION_NO\",\"params\":{\"DIRECTION\":\"IMPORT\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"12/QĐ-CC-KV3\",\"label\":\"12/QĐ-CC-KV3\"},{\"value\":\"15/QĐ-CC-KV3\",\"label\":\"15/QĐ-CC-KV3\"},{\"value\":\"11/QĐ-CC-KV3\",\"label\":\"11/QĐ-CC-KV3\"},{\"value\":\"02/QĐ-CC-KV3\",\"label\":\"02/QĐ-CC-KV3\"},{\"value\":\"03/QĐ-CC-KV3\",\"label\":\"03/QĐ-CC-KV3\"},{\"value\":\"04/QĐ-CC-KV3\",\"label\":\"04/QĐ-CC-KV3\"},{\"value\":\"01/QĐ-CC-KV3\",\"label\":\"01/QĐ-CC-KV3\"}]},{\"fieldKey\":\"DECISION_SIGN_DATE\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"},\"options\":[{\"value\":\"2026-12-11\",\"label\":\"2026-12-11\"}]},{\"fieldKey\":\"CONTRACT_NO\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"},\"options\":[{\"value\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"label\":\"TEST_390-QĐ-CDTNN/HĐVC\"}]},{\"fieldKey\":\"WAREHOUSE_ID\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\"},\"options\":[{\"value\":\"90058\",\"label\":\"Kho Vũ Thư\",\"parentId\":\"90056\",\"selectable\":false},{\"value\":\"90056\",\"label\":\"Điểm kho Vũ Thư\",\"parentId\":\"90055\",\"selectable\":false},{\"value\":\"90055\",\"label\":\"Chi cục DTNN khu vực III\",\"parentId\":\"5\",\"selectable\":false},{\"value\":\"91889\",\"label\":\"Nhà kho Vũ Thư\",\"parentId\":\"90058\",\"selectable\":true}]},{\"fieldKey\":\"ORG_UNIT_ID\",\"params\":{},\"options\":[{\"value\":\"12\",\"label\":\"Chi cục Dự trữ Nhà nước khu vực III\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"28\",\"label\":\"Máy phát điện 30kVA\"}]},{\"fieldKey\":\"CONTRACT_SIGN_DATE\",\"params\":{\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\"},\"options\":[{\"value\":\"2026"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"METHOD\":\"NHAP_DCNB\"}},{\"fieldKey\":\"STOREHOUSE_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"ORG_UNIT_ID\",\"gridKey\":null,\"params\":{\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"NH_DECISION_SITE_KEY\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"NH_TRANSFER_SITE_KEY\",\"gridKey\":null,\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"METHOD\":\"NHAP_DCNB\"}}],\"prefetch\":true}",
+  "len": 1218,
+  "snip": "{\"data\":[{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"28\",\"label\":\"Máy phát điện 30kVA\"}]},{\"fieldKey\":\"STOREHOUSE_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"91889\",\"label\":\"Nhà kho Vũ Thư\"}]},{\"fieldKey\":\"ORG_UNIT_ID\",\"params\":{\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"12\",\"label\":\"Chi cục Dự trữ Nhà nước khu vực III\"}]},{\"fieldKey\":\"NH_DECISION_SITE_KEY\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"15/QĐ-CC-KV3#91889\",\"label\":\"15/QĐ-CC-KV3#91889\"}]},{\"fieldKey\":\"NH_TRANSFER_SITE_KEY\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"15/QĐ-CC-KV3#90056\",\"label\":\"15/QĐ-CC-KV3#90056\"}]},{\"fieldKey\":\"GOODS_ID\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"28\",\"label\":\"Máy phát điện 30kVA\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"d7d19d9d-b113-49dc-bd1f-20387cad8b5b\",\"timestamp\":\"2026-12-11T10:49:55.578305893+07:00\",\"duration\":24,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"GOODS_SYMBOL\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\"}},{\"fieldKey\":\"TRANSFER_PRICE\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"}},{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\"}},{\"fieldKey\":\"UOM\",\"gridKey\":\"GOODS\",\"params\":{\"GOODS_ID\":\"28\"}},{\"fieldKey\":\"CONTRACT_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"GOODS_ID\":\"28\",\"WAREHOUSE_ID\":\"91889\"}},{\"fieldKey\":\"TRANSFER_QUOTA_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"}},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"}}],\"prefetch\":true}",
+  "len": 1602,
+  "snip": "{\"data\":[{\"fieldKey\":\"GOODS_SYMBOL\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\"},\"options\":[{\"value\":\"MRXCAHKD30kVA\",\"label\":\"MRXCAHKD30kVA\"}]},{\"fieldKey\":\"TRANSFER_PRICE\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[]},{\"fieldKey\":\"GOODS_NAME\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\"},\"options\":[{\"value\":\"Máy phát điện 30kVA\",\"label\":\"Máy phát điện 30kVA\"}]},{\"fieldKey\":\"UOM\",\"gridKey\":\"GOODS\",\"params\":{\"GOODS_ID\":\"28\"},\"options\":[{\"value\":\"2\",\"label\":\"Cái\"}]},{\"fieldKey\":\"CONTRACT_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"GOODS_ID\":\"28\",\"WAREHOUSE_ID\":\"91889\"},\"options\":[{\"value\":\"5000\",\"label\":\"5000\"}]},{\"fieldKey\":\"TRANSFER_QUOTA_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"5000\",\"label\":\"5000\"}]},{\"fieldKey\":\"UNIT_PRICE\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\"},\"options\":[{\"value\":\"25000\",\"label\":\"25,000\",\"defaultChoice\":false},{\"value\":\"30000\",\"label\":\"30,000 (giả lập)\",\"defaultChoice\":false}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"bfa0d933-8339-4482-b4ee-e75c75d934e8\",\"timestamp\":\"20"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\"}},{\"fieldKey\":\"TRANSFER_REMAIN_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"TRANSFER_QUOTA_QTY\":\"5000\",\"NH_TRANSFER_SITE_KEY\":\"15/QĐ-CC-KV3#90056\",\"GOODS_ID\":\"28\"}}],\"prefetch\":true}",
+  "len": 616,
+  "snip": "{\"data\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\"},\"options\":[{}]},{\"fieldKey\":\"TRANSFER_REMAIN_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"TRANSFER_QUOTA_QTY\":\"5000\",\"NH_TRANSFER_SITE_KEY\":\"15/QĐ-CC-KV3#90056\",\"GOODS_ID\":\"28\"},\"options\":[{\"value\":\"5000\",\"label\":\"5000\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"81a36713-e9bd-4f31-9d64-4eabf1f3a6cd\",\"timestamp\":\"2026-12-11T10:49:55.976118491+07:00\",\"duration\":36,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\",\"TRANSFER_REMAIN_QTY\":\"5000\"}}],\"prefetch\":true}",
+  "len": 478,
+  "snip": "{\"data\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\",\"TRANSFER_REMAIN_QTY\":\"5000\"},\"options\":[{\"value\":\"5000\",\"label\":\"5000\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"4e4042c0-3020-4481-9339-0f366456df53\",\"timestamp\":\"2026-12-11T10:49:56.044428195+07:00\",\"duration\":31,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"AMOUNT\",\"gridKey\":\"GOODS\",\"params\":{\"DOC_QTY\":\"5000\",\"UNIT_PRICE\":\"25000\"}}],\"prefetch\":true}",
+  "len": 345,
+  "snip": "{\"data\":[{\"fieldKey\":\"AMOUNT\",\"gridKey\":\"GOODS\",\"params\":{\"DOC_QTY\":\"5000\",\"UNIT_PRICE\":\"25000\"},\"options\":[{\"value\":\"125000000\",\"label\":\"125000000\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"162ac2d8-6baf-494b-affe-55a63401517f\",\"timestamp\":\"2026-12-11T10:49:56.089542234+07:00\",\"duration\":9,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"NH_CONTRACT_SITE_KEY\",\"gridKey\":null,\"params\":{\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS__GOODS_ID\":\"28\"}}],\"prefetch\":true}",
+  "len": 427,
+  "snip": "{\"data\":[{\"fieldKey\":\"NH_CONTRACT_SITE_KEY\",\"params\":{\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS__GOODS_ID\":\"28\"},\"options\":[{\"value\":\"TEST_390-QĐ-CDTNN/HĐVC#90056\",\"label\":\"TEST_390-QĐ-CDTNN/HĐVC#90056\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"3b8b249d-26eb-4349-923b-3f4bda77b8ca\",\"timestamp\":\"2026-12-11T10:49:56.106429932+07:00\",\"duration\":10,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ },
+ {
+  "m": "POST",
+  "u": "/config-engine/api/business-minutes/field-options/batch",
+  "s": 200,
+  "body": "{\"code\":\"LNK\",\"items\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\",\"NH_CONTRACT_SITE_KEY\":\"TEST_390-QĐ-CDTNN/HĐVC#90056\",\"TRANSFER_REMAIN_QTY\":\"5000\"}}],\"prefetch\":true}",
+  "len": 532,
+  "snip": "{\"data\":[{\"fieldKey\":\"DOC_QTY\",\"gridKey\":\"GOODS\",\"params\":{\"DECISION_NO\":\"15/QĐ-CC-KV3\",\"CONTRACT_NO\":\"TEST_390-QĐ-CDTNN/HĐVC\",\"WAREHOUSE_ID\":\"91889\",\"GOODS_ID\":\"28\",\"METHOD\":\"NHAP_DCNB\",\"CONTRACT_QTY\":\"5000\",\"NH_CONTRACT_SITE_KEY\":\"TEST_390-QĐ-CDTNN/HĐVC#90056\",\"TRANSFER_REMAIN_QTY\":\"5000\"},\"options\":[{\"value\":\"5000\",\"label\":\"5000\"}]}],\"message\":\"Success\",\"meta\":{\"traceId\":\"7c33afa9-5e94-44ff-a3c3-a146f5bf93fa\",\"timestamp\":\"2026-12-11T10:49:56.191959442+07:00\",\"duration\":28,\"path\":\"/api/business-minutes/field-options/batch\"}}"
+ }
+]

@@ -1,0 +1,53 @@
+{
+  "mode": "probe",
+  "allowWrites": [],
+  "steps": [],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T06:37:57.596Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"NHVK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"VOUCHER_NO\":\"PNK/0016/2026/CC-KV3\",\"ACTUAL_QTY\":\"10\",\"GOODS_ID\":\"28\",\"SERIAL_TYPE\":\"2\",\"DECISION_NO\":\"23/QĐ-CC-KV3\",\"SERIAL_ENTERED_QTY\":\"1\",\"SERIAL_PROGRESS\":\"\",\"PLAN_YEAR\":\"2026\",\"STOREHOUSE_ID\":\"91889\"},\"gridAttrs\":{\"SERIAL\":[{\"SERIAL_NO\":\"E2E-261214-SN-2064-1\",\"WARRANTY_START_DATE\":\"\",\"WARRANTY_END_DATE\":\"\"}],\"SERIAL_LOT\":[],\"SERIAL_PART\":[]}}"
+    }
+  ],
+  "gridInputs": [
+    {
+      "i": 0,
+      "type": "text",
+      "ph": "Nhập số serial",
+      "name": "",
+      "v": ""
+    },
+    {
+      "i": 1,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-djbyfbg89gh",
+      "v": ""
+    },
+    {
+      "i": 2,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-kkuvaryiaf",
+      "v": ""
+    }
+  ],
+  "saveClickAt": "2026-12-14T06:37:57.560Z",
+  "xhrAfterSave": [
+    {
+      "at": "2026-12-14T06:37:57.596Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/create"
+    },
+    {
+      "at": "2026-12-14T06:38:01.044Z",
+      "m": "GET",
+      "u": "/notify/api/inbox/unread-count?appCode=DTNN_WEB"
+    }
+  ],
+  "toasts": [],
+  "urlAfter": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+  "blocked": [],
+  "allowed": []
+}

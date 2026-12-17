@@ -1,0 +1,80 @@
+{
+  "ca": "H2-nha-kho-sau-lo",
+  "label": "BB Lô 1223 có trước → lưu BB NHÀ KHO 1221 (tổ tiên của Lô) cùng QĐ 910",
+  "at": "2026-12-15T01:41:36.729Z",
+  "expect": "400 warehouseTaken",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8104/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 1221,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "910/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "1221",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "0",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "10",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-14T10:00",
+        "WAREHOUSE_ID": "1221"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "ACTUAL_QTY": "10",
+            "BOOK_QTY": "0",
+            "DIFFERENCE_QTY": "0",
+            "GOODS_ID": "49",
+            "GOODS_NAME": "Gao te",
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "49|0",
+            "UNIT_PRICE": "0",
+            "UOM": "5"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 21922,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "This location, or a location containing it or inside it (warehouse / compartment / lot), already has stocktake record BBKK/0613/2026/CC-HN (location: E2E1114BLK Lô BG lt-dcnb8) under decision 910/QĐ-CC-HN (not Rejected or Cancelled). Each location is allowed only one stocktake record.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "345b8164-36da-4d6f-b5e2-078966045026"
+    }
+  },
+  "traceId": "345b8164-36da-4d6f-b5e2-078966045026",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "This location, or a location containing it or inside it (warehouse / compartment / lot), already has stocktake record BBKK/0613/2026/CC-HN (location: E2E1114BLK Lô BG lt-dcnb8) under decision 910/QĐ-CC-HN (not Rejected or Cancelled). Each location is allowed only one stocktake record."
+}

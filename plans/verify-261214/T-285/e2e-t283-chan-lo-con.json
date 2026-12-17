@@ -1,0 +1,85 @@
+{
+  "ca": "t283-chan-lo-con",
+  "label": "BB Nhà kho 91889 (Dự thảo) có trước ⇒ tạo BB Lô con 92272 cùng QĐ 04",
+  "expect": "CHẶN \"Vị trí này…\"",
+  "at": "2026-12-15T05:01:06.304Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 92272,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "04/QĐ-CC-KV3",
+        "BRANCH_UNIT_ID": "90055",
+        "NH_SELECTED_SITE": "90056",
+        "STOREHOUSE_ID": "91889",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "MUOI",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "5000",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "5000",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-15T09:00",
+        "WAREHOUSE_ID": "92272",
+        "WAREHOUSE_ADDRESS": "E2E-261215-r03",
+        "COMPARTMENT_ID": "91890",
+        "LOT_ID": "92272"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "28|15000000",
+            "GOODS_ID": "28",
+            "GOODS_NAME": "Máy phát điện 30kVA",
+            "UOM": "2",
+            "UNIT_PRICE": "15000000",
+            "ROW_LOT_ID": "92272",
+            "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 2",
+            "BOOK_QTY": "5000",
+            "ACTUAL_QTY": "5000",
+            "DIFFERENCE_QTY": "0"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "luong_chicuc3",
+            "MEMBER_POSITION": "Chi cục trưởng (E2E)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "luong_qlh_cc3",
+            "MEMBER_POSITION": "Quản lý hàng (E2E)",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 37367,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "You do not have permission for this document or row.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "6a6886a0-193d-422e-b1e1-dd9e6e990b90"
+    }
+  },
+  "traceId": "6a6886a0-193d-422e-b1e1-dd9e6e990b90",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "You do not have permission for this document or row."
+}

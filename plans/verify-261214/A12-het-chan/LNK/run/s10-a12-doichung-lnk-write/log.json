@@ -1,0 +1,144 @@
+{
+  "step": "s10-a12-doichung-lnk-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/update$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T07:39:07.992Z",
+      "st": "btn:^\\s*Gửi duyệt\\s*$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:39:10.019Z",
+      "st": "wait:2000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:15.066Z",
+      "st": "node:Trình duyệt trong hệ thống",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:20.112Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nĐang tải các bước ký…\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:24.130Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:24.271Z",
+      "st": "shot:chon-nguoi-ky",
+      "r": "02-chon-nguoi-ky.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:29.328Z",
+      "st": "ok:Tiếp tục|Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [
+        "Lỗi\nHttp failure response for /config-engine/api/business-minutes/38024/signers: 0 Unknown Error"
+      ],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:32.358Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:32.488Z",
+      "st": "shot:pin",
+      "r": "03-pin.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:39:32.496Z",
+      "st": "fill:Mã PIN=123456",
+      "r": {
+        "ok": false,
+        "m": {
+          "ok": false,
+          "found": 0
+        }
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nLuong KẾ TOÁN — Trưởng phòng TC, HC & KT (demo) (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    }
+  ],
+  "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.p-dialog:visible button, .p-confirmdialog:visible button').filter({ hasText: /Ký số và gửi duyệt/ }).last()\u001b[22m\n",
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T07:39:24.302Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38024/signers",
+      "body": "{\"LNK_k2\":\"luong_kt_cc3\",\"LNK_k5\":\"luong_thutruong\"}"
+    }
+  ],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

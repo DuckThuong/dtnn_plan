@@ -1,0 +1,174 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+15
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ nhập hàng (hình thức khác)
+(396/QĐ-CDTNN)
+Đang thực hiện
+2
+DTNN khu vực III
+(23/QĐ-CC-KV3)
+Đang thực hiện
+1
+Kiểm tra kho
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+4
+KTCL định kỳ (VTTB)
+5
+KTCL đột xuất (VTTB)
+6
+KTCL trước khi nhập kho
+7
+Phiếu nhập kho
+7.1
+Phiếu nhập kho
+8
+Nhập hàng vào kho
+9
+KNCL sau khi nhập kho
+10
+BB giao nhận
+11
+BB đối chiếu
+12
+BB xác nhận KL CVHT
+13
+Bảng kê phiếu nhập kho
+14
+Kết thúc nhập hàng
+15
+Báo cáo kết quả
+Phiếu nhập kho
+Hủy
+Đặt lại
+Xem văn bản
+Lưu và gửi duyệt
+Lưu
+Năm kế hoạch
+2026
+Số QĐ giao NV nhập hàng
+23/QĐ-CC-KV3
+Ngày ký QĐ giao NV nhập hàng
+14/12/2026
+Số hợp đồng
+E2E-261214-396/HĐMB
+Ngày ký hợp đồng
+14/12/2026
+Mã QHNS
+Biên bản lấy mẫu
+ 
+Số phiếu nhập kho
+Ngày nhập kho
+Ngày nhập kho không được để trống
+Ngày ký phiếu
+Nợ
+Có
+Đơn vị cung cấp hàng
+CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO
+Đơn vị/vị trí lưu kho
+Chọn Đơn vị/vị trí lưu kho
+
+⚠ Đơn vị/vị trí lưu kho không được để trống
+
+Tích lượng kho sử dụng (kg)
+
+⚠ Tích lượng kho sử dụng (kg) không được để trống
+
+Thời gian giao, nhận hàng
+Thời gian giao, nhận hàng không được để trống
+Họ và tên người giao hàng
+Số CMT/CCCD
+Đơn vị/Công ty (của người giao hàng)
+Địa chỉ
+Giấy ủy quyền số
+Ngày giấy ủy quyền
+Người ủy quyền
+Chi tiết hàng hóa
+1 dòng
+STT	
+Tên, nhãn hiệu, quy cách phẩm chất hàng hóa (B)
+	
+Mã số (C)
+	
+Đơn vị tính (D)
+	
+Số lượng theo chứng từ (1)
+	
+Số lượng thực nhập (2)
+	
+Đơn giá (3)
+	
+Thành tiền (4)
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA_1
+	
+Cái
+	
+10
+	
+	
+0
+	
+0
+	
+Tổng				10	10		0	
+Chứng từ kèm theo
+0 dòng
+Thêm dòng
+STT	
+Nội dung chứng từ
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.
+Ghi chú
+Ghi chú
+Tài liệu đính kèm
+0 dòng
+Thêm dòng
+STT	
+Nội dung
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.

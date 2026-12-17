@@ -1,0 +1,12 @@
+﻿DocApprovedSignerAdmin.java:203 java:S3358 blame=3e1383a70 D1line=False method=signRoleHolders cc=8 D1linesInMethod=0 :: 
+DocFormRenderService.java:219 java:S3776 blame=63363030a D1line=False method=doRenderForm cc=26 D1linesInMethod=10 :: 
+DocFormRenderService.java:290 java:S1192 blame=52de3dcc0 D1line=False method=doRenderForm cc=26 D1linesInMethod=10 :: 
+DocHeaderServiceImpl.java:2402 java:S3776 blame=837684b12 D1line=False method=validateDynamicFields cc=18 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:2860 java:S3776 blame=b361973ab D1line=False method=applyStatusReasons cc=17 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:2583 SQL-SINK blame=48db603f1 D1line=False method=countByStatusGroup cc=3 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:134 java:S6353 blame=87faba7e3 D1line=False method= cc= D1linesInMethod= :: 
+DocHeaderServiceImpl.java:500 java:S1192 blame=52de3dcc0 D1line=False method=nextAutoDocNo cc=5 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:702 java:S1192 blame=e61aa16e4 D1line=False method=normalizeDestructionReportContext cc=15 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:708 java:S1192 blame=e61aa16e4 D1line=False method=normalizeDestructionReportContext cc=15 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:1897 java:S1192 blame=5ffb842f6 D1line=False method=requireExportApprovalAllowed cc=2 D1linesInMethod=0 :: 
+DocHeaderServiceImpl.java:45 java:S1128 blame=821873b75 D1line=False method= cc= D1linesInMethod= :: 

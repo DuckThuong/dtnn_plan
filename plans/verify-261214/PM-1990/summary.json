@@ -1,0 +1,68 @@
+[
+  {
+    "label": "37537-luong_chicuc3",
+    "id": 37537,
+    "detailHttp": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thuky",
+    "optionsHttp": 400,
+    "optionsSnippet": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"The person allowed to cancel can only be changed on an approved import document that can still be cancelled\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"2e074b55-19d5-4167-a2c5-7cc7605d5e25\"}",
+    "btnTestId": 0,
+    "btnText": 0,
+    "docNoOnPage": null
+  },
+  {
+    "label": "37537-admin",
+    "id": 37537,
+    "detailHttp": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "luong_thuky",
+    "optionsHttp": 400,
+    "optionsSnippet": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"The person allowed to cancel can only be changed on an approved import document that can still be cancelled\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"e3b93d12-0603-415b-8d56-1b1137f59488\"}",
+    "btnTestId": 0,
+    "btnText": 0,
+    "docNoOnPage": null
+  },
+  {
+    "label": "23441-admin",
+    "id": 23441,
+    "detailHttp": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "linhdt101",
+    "optionsHttp": 400,
+    "optionsSnippet": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Only the Warehouse Administrator of the branch (edit permission on the branch itself) can change the signer of an approved document\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"63c40bb9-4137-4574-800e-a71cc9a8a096\"}",
+    "btnTestId": 0,
+    "btnText": 0,
+    "docNoOnPage": [
+      "BBDC/0881/2026/CC-HN"
+    ]
+  },
+  {
+    "label": "36393-admin",
+    "id": 36393,
+    "detailHttp": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "qa1201.lt2a.tdkgiao",
+    "optionsHttp": 400,
+    "optionsSnippet": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Only the Warehouse Administrator of the branch (edit permission on the branch itself) can change the signer of an approved document\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"6e7171a1-f1d7-430f-862f-233abb7c81ab\"}",
+    "btnTestId": 0,
+    "btnText": 0,
+    "docNoOnPage": [
+      "BBDC/1022/2026/CC-HN"
+    ]
+  },
+  {
+    "label": "936-admin",
+    "id": 936,
+    "detailHttp": 200,
+    "canChangeCancelUser": false,
+    "cancelUser": "truongdiemkho.phucly",
+    "optionsHttp": 400,
+    "optionsSnippet": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Only the Warehouse Administrator of the branch (edit permission on the branch itself) can change the signer of an approved document\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"d7dd6d1b-2258-46d9-872f-59f88eff7906\"}",
+    "btnTestId": 0,
+    "btnText": 0,
+    "docNoOnPage": [
+      "BBDC/0021/2026/CC-HN"
+    ]
+  }
+]

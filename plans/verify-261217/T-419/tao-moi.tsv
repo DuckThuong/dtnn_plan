@@ -1,0 +1,5 @@
+﻿loai	id	ma	don	tinh_trang_cuoi
+DOC_HEADER	38233	BKCH/0006/2026/CC-KV3	luong_chicuc3	DaDuyet (ky ngoai ngay 2026-12-17, ca D13-c). KHONG xoa duoc (da duyet) -> LEAD don. Tao luc D5 (Giam sat trong)
+DOC_HEADER	38234	BKCH/0007/2026/CC-KV3	luong_chicuc3	DuThao -> DA XOA 17/12 (DELETE /business-minutes/delete/38234 HTTP 200, STATUS=0, DB con dong)
+DOCUMENT	33707	e2e-t419.pdf	luong_chicuc3	DA XOA 17/12 (DELETE /documents/33707 HTTP 200, DB khong con)
+DOCUMENT	33708	e2e-t419.pdf	luong_chicuc3	gan vao 38233, giu lai di theo 38233 (LEAD don cung 38233)

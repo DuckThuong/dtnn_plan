@@ -1,0 +1,19 @@
+﻿Thu muc: C:\Users\thuongtd6\Desktop\FPT\DTNN\code\backend\config-engine-service\build\test-results\test
+So tep xml: 436
+TONG tests=3319 failures=0 errors=0 skipped=69
+Tep moi nhat: 12/15/2026 15:24:33
+Tep cu nhat: 12/15/2026 15:24:33
+Testsuite DocumentManagement:
+vn.gov.gdsr.speccore.configengine.service.impl.DocumentManagementAccessTest tests=11 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:05.604Z
+vn.gov.gdsr.speccore.configengine.service.impl.DocumentManagementExcelWriterTest tests=1 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:05.655Z
+vn.gov.gdsr.speccore.configengine.service.impl.DocumentManagementMapperTest tests=14 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:05.881Z
+vn.gov.gdsr.speccore.configengine.service.impl.DocumentManagementServiceImplTest tests=16 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:06.074Z
+vn.gov.gdsr.speccore.configengine.service.impl.DocumentManagementSourcePolicyTest tests=3 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:06.126Z
+vn.gov.gdsr.speccore.configengine.specification.DocumentManagementSpecificationIT tests=14 failures=0 errors=0 skipped=0 timestamp=2026-12-15T08:24:32.238Z
+Log co '--tests': False
+Dau log:
+Starting a Gradle Daemon, 19 busy and 1 incompatible and 6 stopped Daemons could not be reused, use --status for details
+> Task :bpm-client:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :library:lib-cache:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :library:lib-common:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :library:lib-common:compileKotlin NO-SOURCE

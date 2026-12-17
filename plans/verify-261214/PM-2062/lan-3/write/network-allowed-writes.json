@@ -1,0 +1,8 @@
+[
+  {
+    "at": "2026-12-14T03:21:26.591Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/create",
+    "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"NHVK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_DTHAU\",\"attrs\":{\"VOUCHER_NO\":\"PNK/ZZT1968-01/2026/CC-HN\",\"ACTUAL_QTY\":\"1\",\"GOODS_ID\":\"26\",\"SERIAL_TYPE\":\"2\",\"DECISION_NO\":\"QDNH/1968/2026/KV1\",\"SERIAL_ENTERED_QTY\":\"1\",\"SERIAL_PROGRESS\":\"\",\"PLAN_YEAR\":\"2026\",\"STOREHOUSE_ID\":\"16\"},\"gridAttrs\":{\"SERIAL\":[{\"SERIAL_NO\":\"E2E-261214-SN-2062-1\",\"WARRANTY_START_DATE\":\"\",\"WARRANTY_END_DATE\":\"\"}],\"SERIAL_LOT\":[],\"SERIAL_PART\":[]}}"
+  }
+]

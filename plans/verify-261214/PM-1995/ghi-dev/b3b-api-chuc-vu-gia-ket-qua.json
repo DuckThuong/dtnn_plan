@@ -1,0 +1,15 @@
+{
+  "tag": "b3b-api-chuc-vu-gia",
+  "sentAt": "2026-12-14T02:37:38.636Z",
+  "sent": {
+    "PARTY_A_REP_NAME": "T123 Duyệt",
+    "PARTY_A_REP_POSITION": "Chi cục trưởng"
+  },
+  "status": 200,
+  "message": "Success",
+  "respAttrs": {
+    "PARTY_A_REP_NAME": "T123 Duyệt",
+    "PARTY_A_REP_POSITION": "Phó Chi cục trưởng"
+  },
+  "blocked": []
+}

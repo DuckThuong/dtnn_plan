@@ -1,0 +1,6 @@
+loai	id	ma	trang_thai_cuoi	don
+BKCH (Chi cuc KV3, kho 91891, luong_chicuc3)	38199	BKCH/0003/2026/CC-KV3	DaDuyet (EXTERNAL, Ngay phe duyet 2026-12-16, SIGN_DATE=2026-12-16) — Da duyet, GIU LAI	khong don (giu lam du lieu E2E PM-2547 AC-3)
+DOCUMENT (file ky ngoai)	33641	t357-bkch.pdf	gan vao 38199	giu lai, di theo 38199
+DOCUMENT (PDF hong, bi tu choi)	33640	t357-bkch.pdf	DA XOA 16/12 12:48 (DELETE /documents/33640 HTTP 200, traceId 77413d75-a7d8-4673-b078-7a20f35d6587); DB khong con dong	da don
+BKCH (Chi cuc KV3, luong_chicuc3)	38200	BKCH/0004/2026/CC-KV3	DA XOA 16/12 12:48 (DELETE /business-minutes/delete/38200 HTTP 200 'Xoa bien ban thanh cong', traceId 898d6304-0837-41ee-8e3a-e31967a73e13); DB STATUS=0	da don
+BKCH (Chi cuc KV3, luong_chicuc3)	38201	BKCH/0005/2026/CC-KV3	DA XOA 16/12 12:48 (DELETE /business-minutes/delete/38201 HTTP 200, traceId d67ecd38-dbac-49a9-936d-dc09320cb4d1); DB STATUS=0	da don

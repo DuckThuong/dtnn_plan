@@ -1,0 +1,73 @@
+{
+  "ca": "ac1-nap-nha-kho-91889-muoi",
+  "at": "2026-12-15T05:00:20.594Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "GOODS_CATEGORY_CODE": "MUOI",
+        "MENU_CODE": "NHAP_HANG_QT",
+        "STOREHOUSE_ID": "91889",
+        "WAREHOUSE_ID": "91889"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 3,
+    "body": {
+      "data": [
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "8|12000",
+          "GOODS_ID": "8",
+          "GOODS_NAME": "Gạo tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "12000",
+          "ROW_LOT_ID": "92273",
+          "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 3",
+          "BOOK_QTY": "10000",
+          "ACTUAL_QTY": "10000",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "52|10000",
+          "GOODS_ID": "52",
+          "GOODS_NAME": "Muoi Iot",
+          "UOM": "5",
+          "UNIT_PRICE": "10000",
+          "ROW_LOT_ID": "91891",
+          "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô",
+          "BOOK_QTY": "20000",
+          "ACTUAL_QTY": "20000",
+          "DIFFERENCE_QTY": "0"
+        },
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "28|15000000",
+          "GOODS_ID": "28",
+          "GOODS_NAME": "Máy phát điện 30kVA",
+          "UOM": "2",
+          "UNIT_PRICE": "15000000",
+          "ROW_LOT_ID": "92272",
+          "ROW_LOT_NAME": "Ngăn 01 - VŨ THƯ / VT.N_Lô 2",
+          "BOOK_QTY": "5000",
+          "ACTUAL_QTY": "5000",
+          "DIFFERENCE_QTY": "0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "d6222e77-ae28-4a13-8c65-fba8fcc8ae28",
+        "timestamp": "2026-12-15T12:00:20.5604761+07:00",
+        "duration": 88,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

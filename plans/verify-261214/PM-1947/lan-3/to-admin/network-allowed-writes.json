@@ -1,0 +1,8 @@
+[
+  {
+    "at": "2026-12-14T03:58:37.200Z",
+    "method": "PUT",
+    "url": "/config-engine/api/business-minutes/19273/signer-admin",
+    "body": "{\"username\":\"admin_dtnn\"}"
+  }
+]

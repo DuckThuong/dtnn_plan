@@ -1,0 +1,124 @@
+URL: http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB
+
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+Home
+/
+Quản lý nhập hàng
+14
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+Quyết định/công văn nhập hàng
+Lệnh nhập kho
+Quản lý chất lượng hàng
+Quản lý nhập hàng
+Tổng kết nhập hàng
+Báo cáo kết quả
+Lọc nâng cao
+Thông báo giao hàng
+Phiếu nhập kho
+Nhập hàng vào kho
+Danh sách thông báo giao hàng
+Xuất danh sách
+	STT	
+Mã thông báo
+	
+Chi cục
+	
+Nội dung thông báo
+	
+Thời gian nhập hàng — Từ ngày giờ
+	
+Thời gian nhập hàng — Đến ngày giờ
+	
+Điểm kho gửi tới
+	
+Ngày giờ gửi
+	
+Trạng thái
+	
+Thao tác
+	
+
+
+	1	
+—
+	
+Chi cục DTNN khu vực III
+	
+aa
+	
+11/12/2026 13:45
+	
+15/12/2026 13:45
+	
+DK-KV3-VT - Điểm kho Vũ Thư
+	
+—
+	
+Dự thảo
+	
+	
+
+	2	
+—
+	
+Chi cục DTNN khu vực III
+	
+https://jira.fis.com.vn/browse/DTNN_2026_PM-2017https://jira.fis.com.vn/browse/DTNN_2026_PM-2017https://jira.fis.com.vn/browse/DTNN_2026_PM-2017https://jira.fis.com.vn/browse/DTNN_2026_PM-2017https://jira.fis.com.vn/browse/DTNN_2026_PM-2017https://jira.fis.com.vn/browse/DTNN_2026_PM-2017
+	
+18/12/2026 13:44
+	
+31/12/2026 13:44
+	
+DK-KV3-VT - Điểm kho Vũ Thư
+	
+—
+	
+Dự thảo
+	
+	
+
+	3	
+TB-01/15/QĐ-CC-KV3
+	
+Chi cục DTNN khu vực III
+	
+api, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registry, write_virtual_registry, ai_featuresapi, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registry, write_virtual_registry, ai_featuresapi, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registry, write_virtual_registry, ai_featuresapi, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registry, write_virtual_registry, ai_featuresapi, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registry, write_virtual_registry, ai_featuresapi, read_api, read_user, create_runner, manage_runner, k8s_proxy, self_rotate, read_repository, write_repository, read_virtual_registr
+	
+11/12/2026 13:41
+	
+11/12/2026 13:41
+	
+DK-KV3-VT - Điểm kho Vũ Thư
+	
+11/12/2026 13:42
+	
+Đã gửi
+	
+	
+Tổng số: 3 bản ghi
+10
+1

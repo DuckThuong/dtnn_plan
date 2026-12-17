@@ -1,0 +1,15 @@
+{
+  "ca": "loc-ac2-bbgn-dcnb",
+  "expect": "AC-2 (local): Gửi duyệt VẪN hỏi PIN (submitSignPin)",
+  "at": "2026-12-15T07:41:55.352Z",
+  "who": "thukho_kv3",
+  "src": 38145,
+  "srcNo": "BBGN/0015/2026/CC-KV3",
+  "method": "NHAP_DCNB",
+  "http": 400,
+  "docHeaderId": null,
+  "docNo": null,
+  "approvalStatus": null,
+  "message": "Chưa có Phiếu nhập kho Đã duyệt của lô và số hợp đồng đã chọn — chưa lập được Biên bản giao nhận.",
+  "traceId": "3217765b-dccc-40e9-bc87-712558e8f9c1"
+}

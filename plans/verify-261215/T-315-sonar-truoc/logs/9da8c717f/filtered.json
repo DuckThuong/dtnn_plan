@@ -1,0 +1,33 @@
+{
+ "perFile": [
+  {
+   "file": "inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java",
+   "base": "BinCardServiceImpl.java",
+   "kind": "main",
+   "total": 974,
+   "added": {
+    "9da8c717f": 1
+   }
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java",
+   "base": "BinCardExternalDocNoTest.java",
+   "kind": "test",
+   "total": 53,
+   "added": {
+    "9da8c717f": 52
+   }
+  }
+ ],
+ "findings": [
+  {
+   "line": 347,
+   "rule": "java:S3358 (stmt.js)",
+   "detail": "ternary lồng (câu bắt đầu dòng 343)",
+   "file": "BinCardServiceImpl.java",
+   "commit": "04ea80af8",
+   "task": null,
+   "onAdded": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+﻿[
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/35923/signer-admin/approved/options",
+        "name":  "options-35923",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/35975/signer-admin/approved/options",
+        "name":  "options-35975",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/908/signer-admin/approved/options",
+        "name":  "options-908",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/918/signer-admin/approved/options",
+        "name":  "options-918",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/895/signer-admin/approved/options",
+        "name":  "options-895",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/1671/signer-admin/approved/options",
+        "name":  "options-1671",
+        "max":  600
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/1692/signer-admin/approved/options",
+        "name":  "options-1692",
+        "max":  600
+    }
+]

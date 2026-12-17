@@ -1,0 +1,119 @@
+﻿
+### chicuc3 cây 38255 HTTP 200 
+  RESP branch 90055 Chi cục DTNN khu vực III started=false viewOnly=false ended=false
+  DOM ⊕ = 1 / 24 node
+   - QĐ nhập hàng (hình thức khác) (401/QĐ-CDTNN)
+   - Chi cục DTNN khu vực III   [⊕ Thêm mới Bắt đầu thực hiện nhập hàng]  {không bấm được}
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+
+### chicuc3 cây 37875 HTTP 200 
+  RESP branch 90055 Chi cục DTNN khu vực III started=true viewOnly=false ended=false
+  DOM ⊕ = 20 / 57 node
+   - QĐ nhập hàng (hình thức khác) (391/QĐ-CDTNN)
+   - Chi cục DTNN khu vực III (27/QĐ-CC-KV3)
+   - Quyết định giao nhiệm vụ nhập hàng cho các điểm kho (20/QĐ-CC-KV3)  {không bấm được}
+   - Kiểm tra kho 
+   - Biên bản bàn giao kho   [⊕ Thêm mới Biên bản bàn giao kho]  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu   [⊕ Thêm mới Biên bản nghiệm thu bảo quản lần đầu]  {không bấm được}
+   - Lệnh nhập kho   [⊕ Thêm mới Lệnh nhập kho]
+   - Lệnh nhập kho (LNK/0015/2026/CC-KV3)
+   - Thông báo giao hàng   [⊕ Thêm mới Thông báo giao hàng]
+   - Thông báo giao hàng (TB-01)
+   - KTCL trước khi nhập kho 
+   - Biên bản bàn giao hồ sơ   [⊕ Thêm mới Biên bản bàn giao hồ sơ]  {không bấm được}
+   - Biên bản lấy mẫu   [⊕ Thêm mới Biên bản lấy mẫu]  {không bấm được}
+   - Biên bản bàn giao mẫu   [⊕ Thêm mới Biên bản bàn giao mẫu]  {không bấm được}
+   - Phiếu kiểm tra chất lượng   [⊕ Thêm mới Phiếu kiểm tra chất lượng]  {không bấm được}
+   - Bảng kê cân hàng   [⊕ Thêm mới Bảng kê cân hàng]
+   - Bảng kê cân hàng (BKCH/0002/2026/CC-KV3)
+   - Bảng kê cân hàng (BKCH/0003/2026/CC-KV3)
+   - Bảng kê cân hàng (BKCH/0008/2026/CC-KV3)
+   - Phiếu nhập kho   [⊕ Thêm mới Phiếu nhập kho]
+   - Phiếu nhập kho (PNK/0015/2026/CC-KV3)
+   - Biên bản nhập đầy kho   [⊕ Thêm mới Biên bản nhập đầy kho]  {không bấm được}
+   - Biên bản kết thúc nhập kho   [⊕ Thêm mới Biên bản kết thúc nhập kho]  {không bấm được}
+   - KNCL sau khi nhập kho 
+   - Biên bản lấy mẫu   [⊕ Thêm mới Biên bản lấy mẫu]  {không bấm được}
+   - Biên bản bàn giao mẫu   [⊕ Thêm mới Biên bản bàn giao mẫu]  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng   [⊕ Thêm mới Phiếu kiểm nghiệm chất lượng]  {không bấm được}
+   - BB giao nhận   [⊕ Thêm mới BB giao nhận]  {không bấm được}
+   - KNCL sau khi nhập kho 
+   - Biên bản kiểm tra độ kín lô hàng   [⊕ Thêm mới Biên bản kiểm tra độ kín lô hàng]  {không bấm được}
+   - BB đối chiếu   [⊕ Thêm mới BB đối chiếu]  {không bấm được}
+   - BB xác nhận KL CVHT   [⊕ Thêm mới BB xác nhận KL CVHT]  {không bấm được}
+   - Bảng kê phiếu nhập kho   [⊕ Thêm mới Bảng kê phiếu nhập kho]
+   - Kết thúc nhập hàng 
+   - Báo cáo kết quả 
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+
+### chicuc3 cây 38204 HTTP 400 {"title":"Validation failed","status":400,"detail":"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.","code":"BUSINESS_VALIDATION_FAILED","traceId":"7a8ac5bb-1d79-430e-a4f6-074c8183f690"}
+  DOM ⊕ = 0 / 22 node
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+  POST 38255/start-execution branch 6 ⇒ 400 "Chỉ người thuộc Chi cục DTNN khu vực I và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+  POST 38255/finish-execution branch 6 ⇒ 400 "Chỉ người thuộc Chi cục DTNN khu vực I và có quyền thao tác mới thực hiện được; người dùng cấp Cục chỉ xem."
+  POST 38255/start-execution branch 90055 ⇒ 400 "Chi cục DTNN khu vực III chưa có Quyết định giao nhiệm vụ nhập hàng cho các điểm kho đã duyệt. Vui lòng lập và phê duyệt văn bản ở màn Căn cứ quản lý hàng trước khi bắt đầu."
+  POST 38255/finish-execution branch 90055 ⇒ 400 "Chỉ kết thúc nhập hàng được khi quyết định đang ở trạng thái \"Đang thực hiện\". Quyết định này đang ở trạng thái \"Chưa thực hiện\"."
+BLOCKED []

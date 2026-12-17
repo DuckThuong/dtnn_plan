@@ -1,0 +1,2 @@
+HTTP 200
+{"data":[],"message":"Success","meta":{"traceId":"b6e9b3ef-111d-4bf2-ba58-1bcc6260b9fe","timestamp":"2026-12-17T14:36:45.900350049+07:00","duration":63,"path":"/api/business-minutes/grid-rows"}}

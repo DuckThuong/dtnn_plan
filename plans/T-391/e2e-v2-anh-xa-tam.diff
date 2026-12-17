@@ -1,0 +1,13 @@
+﻿diff --git a/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/repository/LotCardRepository.java b/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/repository/LotCardRepository.java
+index 03efa0b44..2d110553b 100644
+--- a/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/repository/LotCardRepository.java
++++ b/inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/repository/LotCardRepository.java
+@@ -51,7 +51,7 @@ public class LotCardRepository {
+                                        'GOODS_CATEGORY_CODE', 'GOODS_CLASS')
+                   WHERE h.STATUS = 1 AND h.APPROVAL_STATUS = :approved AND h.DOC_TYPE_CODE IN (:docTypes)%s
+                   GROUP BY h.DOC_HEADER_ID, h.DOC_NO, h.START_DATE, h.END_DATE, h.BRANCH_KEY, h.PROCESS_KEY) c
+-            WHERE UPPER(COALESCE(c.CATEGORY_CODE, c.GOODS_CLASS)) = :categoryCode
++            WHERE DECODE(UPPER(COALESCE(c.CATEGORY_CODE, c.GOODS_CLASS)), 'LT', '01', 'MUOI', '04', UPPER(COALESCE(c.CATEGORY_CODE, c.GOODS_CLASS))) = :categoryCode
+               AND COALESCE(c.LOT_ID, c.COMPARTMENT_ID) IN (SELECT TO_CHAR(vw.WAREHOUSE_ID) FROM V_NH_WAREHOUSE vw)%s
+             """;
+ 

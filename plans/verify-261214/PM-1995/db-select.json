@@ -1,0 +1,12 @@
+{
+  "ngay": "2026-12-14",
+  "DOC_FIELD_RULE_14110": { "DOC_TYPE_FIELD_ID": 5482, "RULE_KIND": "ACTION_POLICY", "STATUS": 1, "SORT_ORDER": 935, "APPLY_WHEN": "DIRECTION = 'IMPORT'", "RULE_PARAM": "{\"sourceRefreshOnParentChange\":[\"PARTY_A_REP_POSITION\"]}", "CREATED_AT": "2026-12-11 10:19" },
+  "BBXNKL_sua_sau_2026-12-11_15:00": [
+    { "id": 37750, "STATUS": 0, "UPDATED_AT": "2026-12-11 15:13", "REP_NAME": "T123 Duyệt", "REP_POS": "Chi cục trưởng" },
+    { "id": 37760, "STATUS": 0, "UPDATED_AT": "2026-12-11 15:26", "REP_NAME": "T123 Duyệt", "REP_POS": "Chi cục trưởng" },
+    { "id": 37761, "STATUS": 0, "UPDATED_AT": "2026-12-11 15:34", "REP_NAME": "T123 Duyệt", "REP_POS": "Phó Chi cục trưởng" },
+    { "id": 37762, "STATUS": 0, "UPDATED_AT": "2026-12-11 15:36", "REP_NAME": "T123 Duyệt", "REP_POS": "Phó Chi cục trưởng" }
+  ],
+  "ghi_chu_1": "Không có BBXNKL nào được lưu sau commit c1a9f1452 (2026-12-11 16:10) => không có dữ liệu thụ động chứng minh BE sửa.",
+  "DOC_HEADER_14093_sau_kiem": { "UPDATED_AT": "2026-11-18 09:00", "PARTY_A_REP_NAME": "song-xuan-test-g1-261029", "PARTY_A_REP_POSITION": "Chi cục trưởng", "ghi_chu": "không đổi — request PUT /business-minutes/update đã bị chặn" }
+}

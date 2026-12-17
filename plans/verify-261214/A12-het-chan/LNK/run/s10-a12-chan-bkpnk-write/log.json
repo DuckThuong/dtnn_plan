@@ -1,0 +1,160 @@
+{
+  "step": "s10-a12-chan-bkpnk-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/update$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T07:00:12.318Z",
+      "st": "btn:^\\s*Gửi duyệt\\s*$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:14.341Z",
+      "st": "wait:2000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:14.529Z",
+      "st": "shot:sau-bam-gui",
+      "r": "02-sau-bam-gui.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:19.655Z",
+      "st": "node:Trình duyệt trong hệ thống",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:24.761Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:28.777Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:28.942Z",
+      "st": "shot:chon-nguoi-ky",
+      "r": "03-chon-nguoi-ky.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:33.975Z",
+      "st": "ok:Tiếp tục",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nBước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được.\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:37.002Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nBước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được.\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:37.157Z",
+      "st": "shot:sau-tiep-tuc",
+      "r": "04-sau-tiep-tuc.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nBước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được.\nHủy\nTiếp tục"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:00:37.166Z",
+      "st": "fill:Mã PIN=123456",
+      "r": {
+        "ok": false,
+        "m": {
+          "ok": false,
+          "found": 0
+        }
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38022?docCode=BKPN&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Chọn người ký các cấp duyệt\nMỗi cấp duyệt ứng với một vai trò ký. Chọn người ký trong danh sách người dùng có vai trò đó; chỉ người được chọn mới phê duyệt/từ chối được ở cấp tương ứng.\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNGƯỜI LẬP\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nTRƯỞNG ĐIỂM KHO\n\t\nChọn người ký\nChưa tìm được người ký theo vai — cần chọn\nBước ký \"TRƯỞNG ĐIỂM KHO\" chưa có người giữ vai — không gửi duyệt được.\nHủy\nTiếp tục"
+      ]
+    }
+  ],
+  "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.p-dialog:visible button, .p-confirmdialog:visible button').filter({ hasText: /Ký số và gửi duyệt/ }).last()\u001b[22m\n",
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

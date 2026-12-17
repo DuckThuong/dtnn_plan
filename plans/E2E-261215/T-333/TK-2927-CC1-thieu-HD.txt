@@ -1,0 +1,48 @@
+Đơn vị: DTNN khu vực I Mẫu số: S21-H
+Mã QHNS: ................
+Điểm kho: DK-HN-01 — Điểm kho Phúc Lý
+THẺ KHO
+Kho Phúc Lý › Nhà kho A2 · TEST-AUTO-A Ngăn LT · TEST-AUTO-A Lô LT
+Điểm kho Phúc Lý
+Ngày lập thẻ: 14/12/2026 Số tờ: 01
+- Tên vật liệu, dụng cụ (hàng hóa): Gao te — Ký hiệu: GAO_01 — Năm sản xuất: 2026
+- Quy cách, phẩm chất: Đúng quy định tại HĐ số ...... ngày ......, phụ lục hợp đồng kèm theo. Đơn vị tính: Kg
+Ngày
+tháng ghi
+sổ
+(A)
+Chứng từ
+Diễn giải
+(E)
+Ngày nhập,
+xuất
+(F)
+Số lượng
+Ký xác nhận
+của kế toán (G)
+Ngày tháng
+(B)
+Nhập
+(C)
+Xuất
+(D)
+Nhập
+(1)
+Xuất
+(2)
+Tồn
+(3)
+Tồn đầu kỳ 94
+12/12/2026 PXK/2782/2026/CC-
+HN
+Xuất kho theo phiếu
+PXK/2782/2026/CC-HN 12/12/2026 1 93
+Cộng phát sinh 0 1 93
+Kiểm kê cuối kỳ
+- Thẻ này có 01 trang
+- Ngày lập thẻ: 14/12/2026
+- Sổ không in dòng ghi giảm chênh lệch kiểm kê; tồn trên sổ có thể lệch tồn trên màn trong ca kiểm kê
+Ngày …… tháng …… năm 2026
+THỦ KHO KẾ TOÁN TRƯỞNG PHÓ CHI CỤC TRƯỞNG
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)Thủ kho ký Kế toán trưởng ký Phó Chi cục trưởng ký
+--- trang 1 ---

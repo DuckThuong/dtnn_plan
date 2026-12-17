@@ -1,0 +1,77 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 38214,
+ "direction": "IMPORT",
+ "docNo": "LNK/3149/2026/CC-HN",
+ "planYear": 2026,
+ "warehouseId": 1156,
+ "method": "NHAP_DTHAU",
+ "contractSignDate": "2026-11-20",
+ "deadlineDate": "2026-12-31",
+ "approvalStatus": "DuThao",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": false,
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "LNK",
+ "processKey": "NHAP_LTM_DTHAU",
+ "createdBy": "admin_dtnn",
+ "createdAt": "2026-12-16T15:22:18+07:00",
+ "updatedBy": "admin_dtnn",
+ "updatedAt": "2026-12-17T13:45:15+07:00",
+ "status": 1,
+ "signatures": [],
+ "crossRefs": [
+  {
+   "crossRefId": 44061,
+   "docHeaderId": 38214,
+   "linkDocHeaderId": 30812,
+   "linkDocNo": "1313/QĐ-CC-HN",
+   "linkType": "DECISION",
+   "seqNo": 1,
+   "createdAt": "2026-12-16T15:22:18+07:00",
+   "createdBy": "admin_dtnn"
+  }
+ ],
+ "attrs": {
+  "DECISION_NO": "1313/QĐ-CC-HN",
+  "DECISION_SIGN_DATE": "2026-11-28",
+  "CONTRACT_NO": "QA1129-QL-LT1-02/HĐMB",
+  "CONTRACT_SIGN_DATE": "2026-11-20",
+  "DEADLINE_DATE": "2026-12-31",
+  "PAYMENT_METHOD": "Chuyển khoản",
+  "NH_DECISION_SITE_KEY": "1313/QĐ-CC-HN#1156",
+  "NH_CONTRACT_SITE_KEY": "QA1129-QL-LT1-02/HĐMB#9",
+  "NH_TRANSFER_SITE_KEY": "1313/QĐ-CC-HN#9",
+  "BASIS_CONTENT": "Căn cứ test T-381",
+  "STOREHOUSE_ID": "1156",
+  "SUPPLIER_NAME": "Ông Lưu Quang Văn, Công ty CP Lương thực Kinh Bắc QA1129",
+  "SUPPLIER_ADDRESS": "Số 10 Hoàng Văn Thụ, Phường Ngô Quyền, tỉnh Bắc Giang",
+  "GOODS_ITEM_COUNT_TEXT": "1",
+  "TOTAL_QTY": "3000",
+  "TOTAL_AMOUNT": "75000000",
+  "GOODS_CATEGORY_CODE": "LT",
+  "DOC_NO": "LNK/3149/2026/CC-HN",
+  "PLAN_YEAR": "2026",
+  "DOC_DATE": "2026-12-16",
+  "WAREHOUSE_ID": "1156"
+ },
+ "gridAttrs": {
+  "GOODS": [
+   {
+    "AMOUNT": "75000000",
+    "CONTRACT_QTY": "3000",
+    "DOC_QTY": "3000",
+    "GOODS_ID": "9",
+    "LINE_NOTE": "GC-1712-V1712-866379",
+    "UNIT_PRICE": "25000"
+   }
+  ]
+ }
+}

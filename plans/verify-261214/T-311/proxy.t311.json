@@ -1,0 +1,92 @@
+﻿{
+    "//":  [
+               "Proxy CHá»ˆ dÃ¹ng cho `ng serve`. Báº£n production náº±m á»Ÿ projects/dtnn/nginx.conf â€” sá»­a á»Ÿ Ä‘Ã¢y",
+               "thÃ¬ pháº£i sá»­a cáº£ bÃªn Ä‘Ã³, 2 file khÃ´ng tá»± Ä‘á»“ng bá»™.",
+               "",
+               "âš ï¸ Tiá»n tá»‘ PHáº¢I cÃ³ gáº¡ch chÃ©o cuá»‘i. Viáº¿t `/report/api` (thiáº¿u `/`) lÃ  khá»›p luÃ´n ROUTE Angular",
+               "`/report/api-config` theo tiá»n tá»‘ chuá»—i -\u003e gÃµ tháº³ng URL hoáº·c F5 táº¡i mÃ n Ä‘Ã³ bá»‹ Ä‘em Ä‘i proxy",
+               "sang gateway vÃ  tráº£ vá» JSON lá»—i thay vÃ¬ trang. ÄÃ£ dÃ­nh tháº­t, báº¯t Ä‘Æ°á»£c khi smoke test 26/08.",
+               "CÃ¹ng má»™t cÃ¡i báº«y vá»›i `/category/` vs `/category/ap-domain` Ä‘Ã£ ghi trong nginx.conf."
+           ],
+    "/category/api/":  {
+                           "target":  "http://10.15.24.72:8091",
+                           "secure":  false,
+                           "changeOrigin":  true,
+                           "logLevel":  "debug",
+                           "pathRewrite":  {
+                                               "^/category":  ""
+                                           }
+                       },
+    "/report/api/":  {
+                         "target":  "http://10.15.24.72:8001",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "logLevel":  "debug"
+                     },
+    "/config-engine/api/":  {
+                                "target":  "http://localhost:8104",
+                                "secure":  false,
+                                "changeOrigin":  true,
+                                "logLevel":  "debug",
+                                "pathRewrite":  {
+                                                    "^config-engine":  ""
+                                                }
+                            },
+    "/import/api/":  {
+                         "target":  "http://localhost:8104",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "logLevel":  "debug",
+                         "pathRewrite":  {
+                                             "^import":  ""
+                                         }
+                     },
+    "/export/api/":  {
+                         "target":  "http://localhost:8104",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "logLevel":  "debug",
+                         "pathRewrite":  {
+                                             "^export":  ""
+                                         }
+                     },
+    "/inventory/api/":  {
+                            "target":  "http://10.15.24.72:8001",
+                            "secure":  false,
+                            "changeOrigin":  true,
+                            "logLevel":  "debug"
+                        },
+    "/notify/api/":  {
+                         "target":  "http://10.15.24.72:8097",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "pathRewrite":  {
+                                             "^/notify":  ""
+                                         },
+                         "logLevel":  "debug"
+                     },
+    "/data-api/api/":  {
+                           "target":  "http://10.15.24.72:8001",
+                           "secure":  false,
+                           "changeOrigin":  true,
+                           "logLevel":  "debug"
+                       },
+    "/jobrunr/api/":  {
+                          "target":  "http://10.15.24.72:8001",
+                          "secure":  false,
+                          "changeOrigin":  true,
+                          "logLevel":  "debug"
+                      },
+    "/audit-config/api/":  {
+                               "target":  "http://10.15.24.72:8001",
+                               "secure":  false,
+                               "changeOrigin":  true,
+                               "logLevel":  "debug"
+                           },
+    "/manager-service/":  {
+                              "target":  "http://10.15.24.72:8001",
+                              "secure":  false,
+                              "changeOrigin":  true,
+                              "logLevel":  "debug"
+                          }
+}

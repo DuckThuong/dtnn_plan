@@ -1,0 +1,17 @@
+﻿
+### CHỨNG TỪ DuThao BKCH/0005/2026/CC-KV3 38201
+URL /document-dynamic/import/38201
+LỖI locator.waitFor: Timeout 90000ms exceeded. Call log: [2m  - waiting for locator('button').filter({ hasText: /^\s*Xem văn bản\s*$/ }).first() to be visible[22m
+
+### CHỨNG TỪ ChoDuyet BKCH/0008/2026/CC-KV3 38249
+URL /document-dynamic/import/38249
+NÚT POPUP ["Tải file","Đóng"]
+preview-export-pdf → Bảng kê cân hàng (nhập) BKCH_0008_2026_CC-KV3.pdf | 91792 byte | đầu tệp "%PDF"
+BLOCKED []
+CE_LOCAL hits 12 [
+  'GET http://localhost:8104/api/business-minutes/38249?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=38249',
+  'GET http://localhost:8104/api/business-minutes/38249?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/38249/render?attachment=false&view=true'
+]

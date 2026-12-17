@@ -1,0 +1,134 @@
+[
+  {
+    "label": "13106-view",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/13106?docCode=BBDC&mode=view",
+    "hasHeader": true,
+    "cells": [
+      {
+        "text": "",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "width": 240,
+        "height": 38,
+        "title": null
+      },
+      {
+        "text": "PNK/0476/2026/CC-HN, PNK/0603/2026/CC-HN, PNK/0604/2026/CC-HN, PNK/0633/2026/CC-HN, PNK/0637/2026/CC-HN, PNK/0727/2026/CC-HN, PNK/0728/2026/CC-HN, PNK/0729/2026/CC-HN, PNK/0730/2026/CC-HN, PNK/0829/2026/CC-HN, PNK/1036/2026/CC-HN, PNK/1099/2026/CC-HN, PNK/1219/2026/CC-HN",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 273,
+        "clientHeight": 273,
+        "width": 240,
+        "height": 289,
+        "title": null
+      }
+    ],
+    "pnkInputs": [],
+    "mode": "view"
+  },
+  {
+    "label": "37537-view",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37537?docCode=BBDC&mode=view&goods=MUOI&method=NHAP_DCNB&treeRoot=37342",
+    "hasHeader": true,
+    "cells": [
+      {
+        "text": "",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "width": 240,
+        "height": 38,
+        "title": null
+      },
+      {
+        "text": "PNK/0003/2026/CC-KV3, PNK/0007/2026/CC-KV3",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 42,
+        "clientHeight": 42,
+        "width": 240,
+        "height": 58,
+        "title": null
+      }
+    ],
+    "pnkInputs": [],
+    "mode": "view"
+  },
+  {
+    "label": "37277-edit",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37277?docCode=BBDC&mode=edit",
+    "hasHeader": true,
+    "cells": [
+      {
+        "text": "",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "width": 240,
+        "height": 38,
+        "title": null
+      },
+      {
+        "text": "PNK/1499/2026/CC-HN, PNK/1506/2026/CC-HN, PNK/1507/2026/CC-HN, PNK/1508/2026/CC-HN, PNK/1527/2026/CC-HN, PNK/1528/2026/CC-HN, PNK/1530/2026/CC-HN, PNK/1531/2026/CC-HN, PNK/1532/2026/CC-HN, PNK/1533/2026/CC-HN, PNK/1534/2026/CC-HN, PNK/1547/2026/CC-HN, PNK/1548/2026/CC-HN, PNK/1549/2026/CC-HN, PNK/1564/2026/CC-HN, PNK/1569/2026/CC-HN, PNK/2302/2026/CC-HN",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 357,
+        "clientHeight": 357,
+        "width": 240,
+        "height": 373,
+        "title": null
+      }
+    ],
+    "pnkInputs": [],
+    "mode": "edit"
+  },
+  {
+    "label": "16338-edit",
+    "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/16338?docCode=BBDC&mode=edit",
+    "hasHeader": true,
+    "cells": [
+      {
+        "text": "",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "width": 240,
+        "height": 38,
+        "title": null
+      },
+      {
+        "text": "PNK/0220/2026/CC-HN, PNK/0224/2026/CC-HN, PNK/0241/2026/CC-HN, PNK/0244/2026/CC-HN, PNK/0247/2026/CC-HN, PNK/0250/2026/CC-HN/QLCL, PNK/0253/2026/CC-HN/QLCL, PNK/0256/2026/CC-HN/QLCL",
+        "whiteSpace": "normal",
+        "textOverflow": "clip",
+        "scrollWidth": 215,
+        "clientWidth": 215,
+        "scrollHeight": 168,
+        "clientHeight": 168,
+        "width": 240,
+        "height": 184,
+        "title": null
+      }
+    ],
+    "pnkInputs": [],
+    "mode": "edit"
+  }
+]

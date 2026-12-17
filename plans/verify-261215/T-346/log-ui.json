@@ -1,0 +1,160 @@
+[
+  {
+    "t": "2026-12-15T10:32:15.781Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=38148",
+    "GOODS_rows0": {
+      "AMOUNT": "25000",
+      "CONTRACT_QTY": "2000",
+      "DOC_QTY": "1",
+      "GOODS_ID": "16",
+      "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "GOODS_SYMBOL": "GTHN_02",
+      "LINE_NOTE": "PM2543-ghi-chu-test",
+      "TRANSFER_QUOTA_QTY": "2000",
+      "TRANSFER_REMAIN_QTY": "1999",
+      "UNIT_PRICE": "25000",
+      "UOM": "5"
+    }
+  },
+  {
+    "kind": "headers",
+    "headers": [
+      "STT",
+      "Tên, quy cách hàng hóa",
+      "Đơn vị tính",
+      "Số lượng",
+      "Đơn giá",
+      "Thành tiền",
+      "Ghi chú",
+      "STT",
+      "Nội dung",
+      "Tên file",
+      "Thao tác"
+    ]
+  },
+  {
+    "kind": "row1-inputs",
+    "inputs": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "ph": "",
+        "ro": false,
+        "dis": false,
+        "val": "1",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "ph": "",
+        "ro": false,
+        "dis": false,
+        "val": "PM2543-ghi-chu-test",
+        "aria": "Ghi chú"
+      }
+    ]
+  },
+  {
+    "kind": "step",
+    "step": "đã nhập Ghi chú",
+    "value": "PM2543-UI-0001"
+  },
+  {
+    "t": "2026-12-15T10:32:20.783Z",
+    "kind": "request",
+    "method": "PUT",
+    "url": "/config-engine/api/business-minutes/update",
+    "body": {
+      "docHeaderId": 38148,
+      "gridAttrsGOODS": [
+        {
+          "AMOUNT": "25000",
+          "CONTRACT_QTY": "2000",
+          "DOC_QTY": "1",
+          "GOODS_ID": "16",
+          "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+          "GOODS_SYMBOL": "",
+          "LINE_NOTE": "PM2543-UI-0001",
+          "TRANSFER_QUOTA_QTY": "2000",
+          "TRANSFER_REMAIN_QTY": "1999",
+          "UNIT_PRICE": "25000",
+          "UOM": "5"
+        }
+      ]
+    }
+  },
+  {
+    "t": "2026-12-15T10:32:23.378Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/update",
+    "GOODS_rows0": {
+      "AMOUNT": "25000",
+      "CONTRACT_QTY": "2000",
+      "DOC_QTY": "1",
+      "GOODS_ID": "16",
+      "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "GOODS_SYMBOL": "",
+      "LINE_NOTE": "PM2543-UI-0001",
+      "TRANSFER_QUOTA_QTY": "2000",
+      "TRANSFER_REMAIN_QTY": "1999",
+      "UNIT_PRICE": "25000",
+      "UOM": "5"
+    }
+  },
+  {
+    "t": "2026-12-15T10:32:24.453Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=38148",
+    "GOODS_rows0": {
+      "AMOUNT": "25000",
+      "CONTRACT_QTY": "2000",
+      "DOC_QTY": "1",
+      "GOODS_ID": "16",
+      "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "GOODS_SYMBOL": "GTHN_02",
+      "LINE_NOTE": "PM2543-UI-0001",
+      "TRANSFER_QUOTA_QTY": "2000",
+      "TRANSFER_REMAIN_QTY": "1999",
+      "UNIT_PRICE": "25000",
+      "UOM": "5"
+    }
+  },
+  {
+    "t": "2026-12-15T10:32:27.756Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=38148",
+    "GOODS_rows0": {
+      "AMOUNT": "25000",
+      "CONTRACT_QTY": "2000",
+      "DOC_QTY": "1",
+      "GOODS_ID": "16",
+      "GOODS_NAME": "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "GOODS_SYMBOL": "GTHN_02",
+      "LINE_NOTE": "PM2543-UI-0001",
+      "TRANSFER_QUOTA_QTY": "2000",
+      "TRANSFER_REMAIN_QTY": "1999",
+      "UNIT_PRICE": "25000",
+      "UOM": "5"
+    }
+  },
+  {
+    "kind": "view-row1-cells",
+    "cells": [
+      "1",
+      "16",
+      "Kg",
+      "1",
+      "25.000",
+      "25.000",
+      "PM2543-UI-0001",
+      "",
+      "Chưa có dòng dữ liệu nào."
+    ]
+  }
+]

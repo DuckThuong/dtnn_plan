@@ -1,0 +1,383 @@
+{
+ "generated": "2026-12-15T10:09:58.848Z",
+ "files": [
+  {
+   "file": "inventory-service/src/main/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardServiceImpl.java",
+   "lines": 974,
+   "findings": [],
+   "methods": [
+    {
+     "name": "processedDateOf",
+     "line": 133,
+     "endLine": 144,
+     "cc": 4,
+     "params": 3
+    },
+    {
+     "name": "setSigningFreezer",
+     "line": 185,
+     "endLine": 187,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "summarize",
+     "line": 209,
+     "endLine": 211,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancelForVoucher",
+     "line": 221,
+     "endLine": 241,
+     "cc": 4,
+     "params": 3
+    },
+    {
+     "name": "updateBinCard",
+     "line": 244,
+     "endLine": 264,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "setApprovedSignerAdmin",
+     "line": 270,
+     "endLine": 272,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancelUserOf",
+     "line": 275,
+     "endLine": 277,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "cancelDelegates",
+     "line": 280,
+     "endLine": 283,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "applyCancelUserAdmin",
+     "line": 286,
+     "endLine": 294,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "getBinCardById",
+     "line": 298,
+     "endLine": 300,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "findBinCard",
+     "line": 303,
+     "endLine": 310,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signerPlan",
+     "line": 314,
+     "endLine": 316,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "saveSigners",
+     "line": 319,
+     "endLine": 324,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "submitBinCard",
+     "line": 327,
+     "endLine": 357,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "approveBinCard",
+     "line": 360,
+     "endLine": 377,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "rejectBinCard",
+     "line": 380,
+     "endLine": 395,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "cancelBinCard",
+     "line": 398,
+     "endLine": 410,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "searchBinCards",
+     "line": 414,
+     "endLine": 444,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "isAllowedPageSize",
+     "line": 447,
+     "endLine": 449,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requirePageSize",
+     "line": 451,
+     "endLine": 455,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "exportBinCards",
+     "line": 459,
+     "endLine": 481,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "voucherPriceOf",
+     "line": 484,
+     "endLine": 486,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "openingByVoucherDate",
+     "line": 490,
+     "endLine": 493,
+     "cc": 0,
+     "params": 4
+    },
+    {
+     "name": "applyRunningStock",
+     "line": 495,
+     "endLine": 497,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "getBookPrices",
+     "line": 501,
+     "endLine": 513,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "getBook",
+     "line": 527,
+     "endLine": 586,
+     "cc": 10,
+     "params": 5
+    },
+    {
+     "name": "bookSpec",
+     "line": 589,
+     "endLine": 594,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "bookOpening",
+     "line": 603,
+     "endLine": 616,
+     "cc": 2,
+     "params": 5
+    },
+    {
+     "name": "bookHeader",
+     "line": 619,
+     "endLine": 637,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "closingCountOf",
+     "line": 640,
+     "endLine": 649,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "getPrintInfo",
+     "line": 653,
+     "endLine": 666,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "loadOrThrow",
+     "line": 670,
+     "endLine": 674,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "loadForUpdateOrThrow",
+     "line": 677,
+     "endLine": 681,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "filterOf",
+     "line": 683,
+     "endLine": 685,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "sortOf",
+     "line": 693,
+     "endLine": 701,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "buildSpec",
+     "line": 703,
+     "endLine": 718,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "enrich",
+     "line": 721,
+     "endLine": 791,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "cancelledOnBehalf",
+     "line": 797,
+     "endLine": 802,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "vouchersOf",
+     "line": 808,
+     "endLine": 819,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "viewDocument",
+     "line": 824,
+     "endLine": 854,
+     "cc": 7,
+     "params": 1
+    },
+    {
+     "name": "previewDocument",
+     "line": 859,
+     "endLine": 864,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "renderForSigning",
+     "line": 873,
+     "endLine": 877,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "renderDocument",
+     "line": 880,
+     "endLine": 882,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "renderCard",
+     "line": 884,
+     "endLine": 886,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "renderCard",
+     "line": 892,
+     "endLine": 906,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "renderAndStoreDocument",
+     "line": 910,
+     "endLine": 922,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "hasSigningFile",
+     "line": 925,
+     "endLine": 929,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "findExternalSigned",
+     "line": 932,
+     "endLine": 940,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "findStored",
+     "line": 942,
+     "endLine": 949,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "loadTemplate",
+     "line": 956,
+     "endLine": 968,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "fileName",
+     "line": 970,
+     "endLine": 972,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/BinCardExternalDocNoTest.java",
+   "lines": 53,
+   "findings": [],
+   "methods": [
+    {
+     "name": "ac2TrinhKyNgoaiLaySoVanBanLaSoThe",
+     "line": 33,
+     "endLine": 51,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

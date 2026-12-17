@@ -1,0 +1,20 @@
+﻿> TAB ["AD\nadmin dtnn","Lương thực và thực phẩm thiết yếu","Muối trắng","Vật tư","Lọc nâng cao","Xuất danh sách","Thêm mới","1"]
+> LIST [[2919,"TKK-2026/127","DaDuyet",null],[2918,"TKK-2026/126","DaDuyet",null],[2917,"TKK-2026/125","DaDuyet",null],[2916,"TKK-2026/124","DaDuyet",null],[2911,"TKK-2026/123","DaDuyet",null],[2910,"TKK-2026/122","DaDuyet",null],[2909,"TKK-2026/121","DaDuyet",null],[2907,"TKK-2026/120","ChoDuyet",null],[2906,"TKK-2026/119","ChoDuyet",null],[2649,"TKK-2026/113","ChoDuyet",null]]
+> NUT DONG DaDuyet TKK-2026/127 ["Xem","Thao tác khác"]
+> NUT DONG ChoDuyet TKK-2026/120 ["Xem","Thao tác khác"]
+> FORM THE CU TKK-2026/127 nut: ["","Xem văn bản","Hủy văn bản"] so input ghi chu 0 QHNS "" disabled true CHAIN ""
+BLOCKED []
+> TAB ["AD\nadmin dtnn","Lương thực và thực phẩm thiết yếu","Muối trắng","Vật tư","Lọc nâng cao","Xuất danh sách","Thêm mới","1"]
+> LIST [[2935,"CT-THE-KK/0001/CC-KV3","DuThao","QHNS-TKK-20-KY-TU-01"],[2654,"TKK-2026/118","ChoDuyet",null],[2653,"TKK-2026/117","TuChoi",null],[2651,"TKK-2026/115","ChoDuyet",null],[2650,"TKK-2026/114","ChoDuyet",null],[2646,"TKK-2026/110","ChoDuyet",null],[2642,"TKK-2026/106","ChoDuyet",null],[2639,"TKK-2026/103","ChoDuyet",null],[1289,"TKK-2026/101","DaHuy",null],[1288,"TKK-2026/100","TuChoi",null]]
+> NUT DONG ChoDuyet TKK-2026/118 ["Xem","Thao tác khác"]
+> NUT DONG TuChoi TKK-2026/117 ["Xem","Thao tác khác"]
+> NUT DONG DuThao CT-THE-KK/0001/CC-KV3 ["Xem","Cập nhật","Xóa","Thao tác khác"]
+> FORM THE CU TKK-2026/118 nut: ["","Xem văn bản","Đổi người ký"] so input ghi chu 0 QHNS "" disabled true CHAIN "Chuỗi ký số: ✓ Thủ kho (Thủ kho Chou Chou, 30/11/2026) → ⏳ Kế toán trưởng → Tổ trưởng"
+BLOCKED []
+> TAB ["AD\nadmin dtnn","Lương thực và thực phẩm thiết yếu","Muối trắng","Vật tư","Lọc nâng cao","Xuất danh sách","Thêm mới","1"]
+> LIST [[2652,"TKK-2026/116","ChoDuyet",null],[2648,"TKK-2026/112","ChoDuyet",null],[2647,"TKK-2026/111","TuChoi",null],[2640,"TKK-2026/104","ChoDuyet",null],[854,"TKK-2026/074","DaDuyet",null],[780,"TKK-2026/062","DaDuyet",null],[637,"TKK-2026/045","DaHuy",null],[636,"TKK-2026/044","TuChoi",null],[634,"TKK-2026/042","ChoDuyet",null],[635,"TKK-2026/043","DaDuyet",null]]
+> NUT DONG DaDuyet TKK-2026/074 ["Xem","Thao tác khác"]
+> NUT DONG ChoDuyet TKK-2026/116 ["Xem","Thao tác khác"]
+> NUT DONG TuChoi TKK-2026/111 ["Xem","Thao tác khác"]
+> FORM THE CU TKK-2026/116 nut: ["","Xem văn bản","Đổi người ký"] so input ghi chu 0 QHNS "" disabled true CHAIN "Chuỗi ký số: ✓ Thủ kho (Thủ kho Chou Chou, 30/11/2026) → ⏳ Kế toán trưởng → Tổ trưởng"
+BLOCKED []

@@ -1,0 +1,75 @@
+{
+ "at": "2026-12-15T08:41:53.194Z",
+ "prefix": "DTNN_ADMIN",
+ "rowFlagsHttp": 200,
+ "rows": [
+  {
+   "id": 35923,
+   "http": 200,
+   "docNo": "PNK/2379/2026/CC-HN",
+   "type": "PNK",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": true
+  },
+  {
+   "id": 35975,
+   "http": 200,
+   "docNo": "BKPN/0346/2026/CC-HN",
+   "type": "BKPN",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": true
+  },
+  {
+   "id": 37600,
+   "http": 200,
+   "docNo": "BCKQ/1168/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 36685,
+   "http": 200,
+   "docNo": "BCKQ/1163/2026/CC-HN/QLHDT",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": false,
+   "locked": false,
+   "cancelUser": "qa9.hn.phocct"
+  },
+  {
+   "id": 1671,
+   "http": 200,
+   "docNo": "BCKQ/0037/2026/KV1",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "thuong_test"
+  },
+  {
+   "id": 1692,
+   "http": 200,
+   "docNo": "BCKQ/0038/2026/CC-HN",
+   "type": "BCKQ",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "thuong_test"
+  },
+  {
+   "id": 895,
+   "http": 200,
+   "docNo": "BBDC/0016/2026/CC-HN",
+   "type": "BBDC",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "truongdiemkho.phucly"
+  }
+ ]
+}

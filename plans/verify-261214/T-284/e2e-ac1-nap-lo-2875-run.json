@@ -1,0 +1,46 @@
+{
+  "ca": "ac1-nap-lo-2875-run",
+  "at": "2026-12-15T03:41:14.480Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "STOREHOUSE_ID": "998",
+        "COMPARTMENT_ID": "999",
+        "LOT_ID": "2875"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 1,
+    "body": {
+      "data": [
+        {
+          "NH_SOURCE_ROW": "1",
+          "STOCKTAKE_ITEM_KEY": "1|25000",
+          "GOODS_ID": "1",
+          "GOODS_NAME": "Gạo",
+          "UOM": "5",
+          "UNIT_PRICE": "25000",
+          "ROW_LOT_ID": "2875",
+          "ROW_LOT_NAME": "Ngăn test Kho Phúc Lý / Lô 03 phúc lý",
+          "BOOK_QTY": "468",
+          "ACTUAL_QTY": "468",
+          "DIFFERENCE_QTY": "0"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "9c132ed7-768e-489a-b456-3174a20211ab",
+        "timestamp": "2026-12-15T10:41:14.4637077+07:00",
+        "duration": 67,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

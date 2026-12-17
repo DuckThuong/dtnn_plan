@@ -1,0 +1,60 @@
+import { computed, type Signal } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import type { TranslateService } from '@ngx-translate/core';
+import {
+  DOCUMENT_MANAGEMENT_EXEC_STATUS_META,
+  DOCUMENT_MANAGEMENT_STATUS_META,
+  type DocumentManagementOption,
+  NHAP_XUAT,
+} from '../constants/document-management.const';
+
+export interface DocumentManagementLabelItem {
+  value: string;
+  labelKey: string;
+}
+
+export const NHAP_XUAT_ITEMS: readonly DocumentManagementLabelItem[] = [
+  { value: NHAP_XUAT.NHAP, labelKey: 'documentManagement.nhapXuat.nhap' },
+  { value: NHAP_XUAT.XUAT, labelKey: 'documentManagement.nhapXuat.xuat' },
+];
+
+export const TRANG_THAI_ITEMS: readonly DocumentManagementLabelItem[] = Object.entries(
+  DOCUMENT_MANAGEMENT_STATUS_META,
+).map(([value, meta]) => ({ value, labelKey: meta.labelKey }));
+
+export const TRANG_THAI_THUC_HIEN_ITEMS: readonly DocumentManagementLabelItem[] = Object.entries(
+  DOCUMENT_MANAGEMENT_EXEC_STATUS_META,
+).map(([value, meta]) => ({ value, labelKey: meta.labelKey }));
+
+/**
+ * Ô lọc Loại văn bản (quan-ly-van-ban.md:22, 131-152): `value` = giá trị BE lưu ở `DOC_ATTR.DECISION_KIND` (khớp nguồn ô
+ * Loại văn bản của form — DOC_TYPE_FIELD DECISION_KIND), `label` = tên hiển thị. Hai loại kiểm kê đã đổi tên "Quyết định …"
+ * (md:142) nhưng giá trị lưu vẫn là "QĐ …" nên chỉ nhãn đổi theo, không đổi `value`. Văn bản xuất không có Loại văn bản.
+ */
+export const LOAI_VAN_BAN_OPTIONS: DocumentManagementOption[] = [
+  { value: 'Quyết định giao chỉ tiêu kế hoạch nhập hàng', label: 'Quyết định giao chỉ tiêu kế hoạch nhập hàng' },
+  { value: 'Quyết định giao nhiệm vụ nhập hàng cho các điểm kho', label: 'Quyết định giao nhiệm vụ nhập hàng cho các điểm kho' },
+  { value: 'Quyết định nhập kho', label: 'Quyết định nhập kho' },
+  { value: 'QĐ nhập hàng (hình thức khác)', label: 'QĐ nhập hàng (hình thức khác)' },
+  { value: 'QĐ điều chuyển giữa các Chi cục', label: 'QĐ điều chuyển giữa các Chi cục' },
+  { value: 'QĐ điều chuyển nội bộ Chi cục', label: 'QĐ điều chuyển nội bộ Chi cục' },
+  { value: 'QĐ kiểm kê từ Cục', label: 'Quyết định kiểm kê từ Cục' },
+  { value: 'QĐ kiểm kê định kỳ/đột xuất', label: 'QĐ kiểm kê định kỳ/đột xuất' },
+  { value: 'QĐ xử lý chênh lệch kiểm kê', label: 'Quyết định xử lý chênh lệch kiểm kê' },
+  { value: 'Công văn nhập hàng', label: 'Công văn nhập hàng' },
+  { value: 'Tờ trình nhập hàng', label: 'Tờ trình nhập hàng' },
+];
+
+/**
+ * Option có nhãn lấy từ i18n. `translate.stream` chờ từ điển nạp xong rồi mới phát, nên không rơi
+ * về chính key như `instant` gọi quá sớm. **Phải gọi trong injection context** (dùng `toSignal`).
+ */
+export const translatedOptions = (
+  translate: TranslateService,
+  items: readonly DocumentManagementLabelItem[],
+): Signal<DocumentManagementOption[]> => {
+  const labels = toSignal(translate.stream(items.map((i) => i.labelKey)), {
+    initialValue: {} as Record<string, string>,
+  });
+  return computed(() => items.map((i) => ({ value: i.value, label: labels()[i.labelKey] ?? '' })));
+};

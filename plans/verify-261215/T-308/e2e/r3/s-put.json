@@ -1,0 +1,38 @@
+﻿[
+    {
+        "body":  {
+                     "reason":  "E2E T-308 D2 15/12",
+                     "username":  "qa-r2-lta-truongdiem"
+                 },
+        "method":  "PUT",
+        "path":  "/business-minutes/35923/signer-admin/approved",
+        "name":  "put-35923-PNK-nhanh-ket-thuc"
+    },
+    {
+        "body":  {
+                     "reason":  "E2E T-308 D2 15/12",
+                     "username":  "qa-r2-lta-truongdiem"
+                 },
+        "method":  "PUT",
+        "path":  "/business-minutes/35975/signer-admin/approved",
+        "name":  "put-35975-BKPN-nhanh-ket-thuc"
+    },
+    {
+        "body":  {
+                     "reason":  "E2E T-308 D2 15/12",
+                     "username":  "qa-r2-lta-truongdiem"
+                 },
+        "method":  "PUT",
+        "path":  "/business-minutes/918/signer-admin/approved",
+        "name":  "put-918-BBDC-nhanh-chua-ket-thuc"
+    },
+    {
+        "body":  {
+                     "reason":  "E2E T-308 D2 15/12",
+                     "username":  "qa-r2-lta-phocct"
+                 },
+        "method":  "PUT",
+        "path":  "/business-minutes/1692/signer-admin/approved",
+        "name":  "put-1692-BCKQ-nhanh-ket-thuc"
+    }
+]

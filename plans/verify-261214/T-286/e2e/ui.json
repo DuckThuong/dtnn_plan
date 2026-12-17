@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-15T04:38:13.001Z",
+  "nodeFound": 1,
+  "nodeId": "chi-cuc-1-sp_NHVK",
+  "nodeHtml": "<div _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-row\" data-node-id=\"chi-cuc-1-sp_NHVK\" role=\"button\" tabindex=\"0\"><div _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-rail\"><span _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-circle wf-tree-circle--sub wf-tree-circle--pending\">8</span></div><div _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-body\"><div _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-label-line\"><span _ngcontent-ng-c2060145883=\"\" class=\"wf-tree-label-text\">Nhập hàng vào kho<!--container--></span><!--container--><!--container--><!--container--><!--container--><!--container--></div></div></div>",
+  "nodeText": "8\nNhập hàng vào kho",
+  "nodeHasBadge": false,
+  "nodeFilled": true,
+  "labelFontWeight": "500",
+  "itemClass": "wf-tree-item wf-tree-item--level-1 is-doc-filled",
+  "afterUrl": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_KHAC&treeRoot=18483",
+  "autoOpenPnk": true,
+  "inputsPnk": [],
+  "khongApDungShown": true,
+  "chuaChonPhieu": false,
+  "api": [
+    {
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/18483/decision-tree",
+      "s": 200,
+      "serial": [
+        "\"voucherNo\":\"PNK/1854/2026/CC-HN\"",
+        "\"progressStatus\":\"KhongApDung\""
+      ]
+    },
+    {
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=E2E1114R2-VT-vt-khac2-GNV/Q%C4%90-CCHN",
+      "s": 200,
+      "serial": [
+        "\"serialApplicable\":false"
+      ]
+    },
+    {
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=E2E1114R2-VT-vt-khac2-GNV/Q%C4%90-CCHN",
+      "s": 200,
+      "serial": [
+        "\"serialApplicable\":false"
+      ]
+    }
+  ],
+  "blocked": []
+}

@@ -1,0 +1,19 @@
+﻿S1168 | 3390d66c1 | DocPeriodLockGuard.java | 168 | return null;
+S1168 | 3390d66c1 | DocPeriodLockGuard.java | 173 | return null;
+S1168 | 3390d66c1 | DocPeriodLockGuard.java | 181 | return null;
+S1168 | 3056cb25d | DocSerialProgress.java | 519 | return null;
+S2077 | 09335686a | DocStocktakeRowLotGuard.java | 119 | () -> new HashSet<>(jdbc.queryForList(OCCUPIED_GOODS_SQL, params, Long.class)));
+S2077 | c2ca12d35 | DocStocktakeRowLotGuard.java | 141 | () -> new HashSet<>(jdbc.queryForList(SUBTREE_SQL, Map.of("wh", root), Long.class)));
+S1168 | c2ca12d35 | DocStocktakeRowLotGuard.java | 146 | return null;
+S1168 | c2ca12d35 | DocStocktakeRowLotGuard.java | 154 | return null;
+S1168 | c2ca12d35 | DocStocktakeRowLotGuard.java | 162 | return null;
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuard.java | 85 | List<String> names = DataScopeContext.runUnscoped(() -> jdbc.queryForList(NAME_SQL,
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuard.java | 93 | Set<Long> ids = new LinkedHashSet<>(jdbc.queryForList(OVERLAP_SQL, Map.of("wh", warehouseId), Long.class));
+S1168 | ea6cdb5e7 | DocStocktakeUniqueGuard.java | 103 | return null;
+S2077 | c2ca12d35 | DocStocktakeRowLotGuardTest.java | 41 | when(jdbc.queryForList(eq(DocStocktakeRowLotGuard.SUBTREE_SQL), anyMap(), eq(Long.class)))
+S2077 | 09335686a | DocStocktakeRowLotGuardTest.java | 113 | when(jdbc.queryForList(eq(DocStocktakeRowLotGuard.OCCUPIED_GOODS_SQL),
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuardTest.java | 52 | when(jdbc.queryForList(eq(DocStocktakeUniqueGuard.OVERLAP_SQL), anyMap(), eq(Long.class)))
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuardTest.java | 54 | when(jdbc.queryForList(eq(DocStocktakeUniqueGuard.NAME_SQL), anyMap(), eq(String.class)))
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuardTest.java | 93 | when(jdbc.queryForList(eq(DocStocktakeUniqueGuard.OVERLAP_SQL), anyMap(), eq(Long.class)))
+S2077 | ea6cdb5e7 | DocStocktakeUniqueGuardTest.java | 118 | when(jdbc.queryForList(eq(DocStocktakeUniqueGuard.OVERLAP_SQL), anyMap(), eq(Long.class)))
+tong dong lo1 1650

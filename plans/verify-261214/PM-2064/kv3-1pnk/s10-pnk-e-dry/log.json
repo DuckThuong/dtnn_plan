@@ -1,0 +1,39 @@
+{
+  "step": "s10-pnk-e-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T06:18:49.356Z",
+      "st": "btn:Thêm mới Phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:18:52.886Z",
+      "st": "wait:3500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:18:57.923Z",
+      "st": "node:Chọn Đơn vị/vị trí lưu kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    }
+  ],
+  "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.p-tree-toggler').nth(2)\u001b[22m\n",
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

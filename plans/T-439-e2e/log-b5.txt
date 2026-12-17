@@ -1,0 +1,13 @@
+﻿
+### CHỨNG TỪ DaHuy BBDC/1045/2026/CC-HN 38258
+URL /document-dynamic/import/38258
+NÚT POPUP ["Tải file","Đóng"]
+preview-export-pdf → Biên bản đối chiếu BBDC_1045_2026_CC-HN.pdf | 61191 byte | đầu tệp "%PDF"
+BLOCKED []
+CE_LOCAL hits 8 [
+  'GET http://localhost:8104/api/business-minutes/38258/decision-tree',
+  'GET http://localhost:8104/api/business-minutes/38258?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/render?code=BBDC&id=38258',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/38258/render?attachment=false&view=true'
+]

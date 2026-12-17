@@ -1,0 +1,125 @@
+{
+  "acc": "DTNN_ADMIN_USER",
+  "before": {
+    "api": {
+      "method": "POST",
+      "url": "/config-engine/api/document-management/search",
+      "body": "{\"filter\":{},\"pagination\":{\"page\":1,\"size\":10}}",
+      "status": 200,
+      "totalElements": 5755,
+      "pageRows": 10
+    },
+    "ui": {
+      "rows": 10,
+      "paginator": "Tất cả danh sách: 5755 10 1 2 3 ... 574 575 576"
+    }
+  },
+  "kind": {
+    "value": "Quyết định giao chỉ tiêu kế hoạch nhập hàng",
+    "api": {
+      "method": "POST",
+      "url": "/config-engine/api/document-management/search",
+      "body": "{\"filter\":{\"keyword\":\"\",\"nhapXuat\":null,\"loaiHang\":null,\"hinhThuc\":null,\"phanLoai\":null,\"loaiVanBan\":\"Quyết định giao chỉ tiêu kế hoạch nhập hàng\",\"documentNo\":\"\",\"ngayTu\":null,\"ngayDen\":null,\"donViBanHanh\":null,\"trangThai\":null,\"trangThaiThucHien\":null},\"pagination\":{\"page\":1,\"size\":10}}",
+      "status": 200,
+      "totalElements": 166,
+      "pageRows": 10
+    },
+    "ui": {
+      "rows": 10,
+      "paginator": "Tất cả danh sách: 166 10 1 2 3 ... 15 16 17"
+    },
+    "colLoai": 10
+  },
+  "exec": {
+    "value": "Chưa thực hiện",
+    "api": {
+      "method": "POST",
+      "url": "/config-engine/api/document-management/search",
+      "body": "{\"filter\":{\"keyword\":\"\",\"nhapXuat\":null,\"loaiHang\":null,\"hinhThuc\":null,\"phanLoai\":null,\"loaiVanBan\":\"Quyết định giao chỉ tiêu kế hoạch nhập hàng\",\"documentNo\":\"\",\"ngayTu\":null,\"ngayDen\":null,\"donViBanHanh\":null,\"trangThai\":null,\"trangThaiThucHien\":\"ChuaThucHien\"},\"pagination\":{\"page\":1,\"size\":10}}",
+      "status": 200,
+      "totalElements": 61,
+      "pageRows": 10
+    },
+    "ui": {
+      "rows": 10,
+      "paginator": "Tất cả danh sách: 61 10 1 2 3 4 5 6 7"
+    }
+  },
+  "reset": {
+    "api": {
+      "method": "POST",
+      "url": "/config-engine/api/document-management/search",
+      "body": "{\"filter\":{},\"pagination\":{\"page\":1,\"size\":10}}",
+      "status": 200,
+      "totalElements": 5755,
+      "pageRows": 10
+    },
+    "ui": {
+      "rows": 10,
+      "paginator": "Tất cả danh sách: 5755 10 1 2 3 ... 574 575 576"
+    },
+    "loaiText": "Tất cả",
+    "ttthText": "Tất cả",
+    "loaiHasValue": false,
+    "ttthHasValue": false
+  },
+  "download": {
+    "rowsWithDownloadIcon": 1,
+    "rowText": "1 Nhập hàng Lương thực Nhập theo kế hoạch Quyết định Quyết định giao chỉ tiêu kế hoạch nhập hàng TEST-NHKH-LT-01/QĐ-CDTNN Cấp Cục 05/12/2026 Cục Dự trữ Nhà nước TEST_ QĐ cấp Cục giao chỉ tiêu kế hoạch nhập lương thực năm 2026 cho Chi cục DTNN khu vực III TEST-NHKH-LT-01/QĐ-BTC Cấp Bộ 03/12/2026 Đã d",
+    "actionCell": [
+      {
+        "icon": "p-button-icon pi pi-eye",
+        "aria": "Xem",
+        "title": ""
+      },
+      {
+        "icon": "p-button-icon pi pi-download",
+        "aria": "Tải file",
+        "title": ""
+      }
+    ],
+    "file": {
+      "name": "TEST-NHKH-LT-01_QĐ-CDTNN.pdf",
+      "bytes": 57770,
+      "path": "C:\\Users\\thuongtd6\\Desktop\\FPT\\DTNN\\evidence\\T-313\\e2e\\download\\TEST-NHKH-LT-01_QĐ-CDTNN.pdf",
+      "magic": "%PDF-"
+    },
+    "api": []
+  },
+  "frozen": {
+    "before": {
+      "th": {
+        "text": "",
+        "cls": "cdtnn-th-col-toggle p-datatable-frozen-column",
+        "position": "sticky",
+        "right": "0px",
+        "rect": 1384
+      },
+      "td": {
+        "text": "",
+        "cls": "cdtnn-td-col-toggle p-datatable-frozen-column",
+        "position": "sticky",
+        "right": "0px",
+        "rect": 1384
+      },
+      "wrap": {
+        "cls": "p-datatable-table-container",
+        "scrollWidth": 3117,
+        "clientWidth": 1028,
+        "rectRight": 1384
+      }
+    },
+    "afterScrollEnd": {
+      "scrollLeft": 2089,
+      "tdRight": 1383.296875,
+      "wrapRight": 1384
+    },
+    "afterScrollMid": {
+      "scrollLeft": 1044,
+      "tdRight": 1384,
+      "wrapRight": 1384,
+      "tdPosition": "sticky",
+      "tdRightCss": "0px"
+    }
+  }
+}

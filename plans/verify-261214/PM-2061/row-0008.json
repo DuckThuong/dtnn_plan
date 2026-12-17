@@ -1,0 +1,52 @@
+{
+  "before": [
+    {
+      "t": "Tải file mẫu",
+      "dis": true
+    },
+    {
+      "t": "Nhập từ Excel",
+      "dis": true
+    },
+    {
+      "t": "Lưu",
+      "dis": true
+    }
+  ],
+  "after": [
+    {
+      "t": "Tải file mẫu",
+      "dis": false
+    },
+    {
+      "t": "Nhập từ Excel",
+      "dis": true
+    },
+    {
+      "t": "Lưu",
+      "dis": true
+    }
+  ],
+  "radios": [
+    {
+      "v": "true",
+      "checked": true,
+      "dis": true,
+      "label": ""
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": true,
+      "label": ""
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": true,
+      "label": ""
+    }
+  ],
+  "template": "C:\\Users\\thuongtd6\\Desktop\\FPT\\DTNN\\plans\\verify-261214\\PM-2061\\template-0008-Mau_serial_lo.xlsx",
+  "blocked": []
+}

@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-15T10:09:59.550Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExecutionStatusResolutionBadgeTest.java",
+   "lines": 137,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 48,
+     "endLine": 95,
+     "cc": 4,
+     "params": 0
+    },
+    {
+     "name": "link",
+     "line": 97,
+     "endLine": 99,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "add",
+     "line": 101,
+     "endLine": 110,
+     "cc": 2,
+     "params": 4
+    },
+    {
+     "name": "status",
+     "line": 112,
+     "endLine": 114,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac3_resolutionBeforeThePlusButtonIsNotStartedEvenThoughBranchAlreadyHasBbkk",
+     "line": 117,
+     "endLine": 121,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac3_resolutionIsInProgressOnceThePlusButtonStartedItsBranch",
+     "line": 124,
+     "endLine": 128,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac3_resolutionIsCompletedWhenTheImportIsFinished",
+     "line": 131,
+     "endLine": 135,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

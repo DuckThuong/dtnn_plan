@@ -1,0 +1,36 @@
+﻿## PNK 34136 luong 315 kho 100016 (nguoi giamsat_luong)
+  CU   (1 dong, 1730ms) 
+  MOI  (1 dong, 945ms) 
+## PNK 34136 luong 315 (khong loc kho)
+  CU   (1 dong, 2224ms) 
+  MOI  (1 dong, 67ms) 
+## LNK 32260 gia 245->1947
+  CU   (0 dong, 156ms) 
+  MOI  (0 dong, 2645ms) 
+## LNK 32330 gia 245->1947
+  CU   (0 dong, 3ms) 
+  MOI  (0 dong, 896ms) 
+## PNK 34132 gia 245->1947
+  CU   (0 dong, 809ms) 
+  MOI  (1 dong, 1216ms) 1515~Muối ăn
+## PNK 34133 gia 245->1947
+  CU   (0 dong, 4ms) 
+  MOI  (0 dong, 709ms) 
+## PNK 34139 gia 245->1947
+  CU   (0 dong, 1032ms) 
+  MOI  (0 dong, 1371ms) 
+## BKCH 32693 918->103 goc
+  CU   (0 dong, 150ms) 
+  MOI  (19 dong, 692ms) demo.ktv.hn02~Demo - KTV bảo quản Đông Anh | demo.thukho.hn02~Demo - Thủ kho Đông Anh | linhdt101~Linh Dang | luonght3_tckt~Phó chi cục trưởng - LuongHT3 | qa20.r2b.ketoan~QA20R2B ketoan | qa20.r2b.ktv~QA20R2B ktv | qa20.r2b.lanhdao~QA20R2B lanhdao | qa20.r2b.nguoilap~QA20R2B nguoilap | qa20.r2b.thukho~QA20R2B thukho | qa20.r2b.truongdoan~QA20R2B truongdoan | qa20.vte.thukho6~QA20VTE thukho6 | qa9.hn.giamsat2~QA9 Giám sát cân hàng Đông Anh | qa9.hn.ktv2~QA9 KTV bảo quản Đông Anh | qa9.pq.hnchixem007421~QA9 PQ hnchixem | qa9.hn.thukho2~QA9 Thủ kho Đông Anh | qa9.hn.tdk2~QA9 Trưởng điểm kho Đông Anh | thukhodiemkho~Thủ kho điểm kho | truongdonvi~Trưởng đơn vị | xh1118vte_thukho6~XH1118VTE thuk
+## BKCH 32693 918->103 so nhanh
+  CU   (19 dong, 41ms) demo.ktv.hn02~Demo - KTV bảo quản Đông Anh | demo.thukho.hn02~Demo - Thủ kho Đông Anh | linhdt101~Linh Dang | luonght3_tckt~Phó chi cục trưởng - LuongHT3 | qa20.r2b.ketoan~QA20R2B ketoan | qa20.r2b.ktv~QA20R2B ktv | qa20.r2b.lanhdao~QA20R2B lanhdao | qa20.r2b.nguoilap~QA20R2B nguoilap | qa20.r2b.thukho~QA20R2B thukho | qa20.r2b.truongdoan~QA20R2B truongdoan | qa20.vte.thukho6~QA20VTE thukho6 | qa9.hn.giamsat2~QA9 Giám sát cân hàng Đông Anh | qa9.hn.ktv2~QA9 KTV bảo quản Đông Anh | qa9.pq.hnchixem007421~QA9 PQ hnchixem | qa9.hn.thukho2~QA9 Thủ kho Đông Anh | qa9.hn.tdk2~QA9 Trưởng điểm kho Đông Anh | thukhodiemkho~Thủ kho điểm kho | truongdonvi~Trưởng đơn vị | xh1118vte_thukho6~XH1118VTE thuk
+  MOI  (19 dong, 120ms) demo.ktv.hn02~Demo - KTV bảo quản Đông Anh | demo.thukho.hn02~Demo - Thủ kho Đông Anh | linhdt101~Linh Dang | luonght3_tckt~Phó chi cục trưởng - LuongHT3 | qa20.r2b.ketoan~QA20R2B ketoan | qa20.r2b.ktv~QA20R2B ktv | qa20.r2b.lanhdao~QA20R2B lanhdao | qa20.r2b.nguoilap~QA20R2B nguoilap | qa20.r2b.thukho~QA20R2B thukho | qa20.r2b.truongdoan~QA20R2B truongdoan | qa20.vte.thukho6~QA20VTE thukho6 | qa9.hn.giamsat2~QA9 Giám sát cân hàng Đông Anh | qa9.hn.ktv2~QA9 KTV bảo quản Đông Anh | qa9.pq.hnchixem007421~QA9 PQ hnchixem | qa9.hn.thukho2~QA9 Thủ kho Đông Anh | qa9.hn.tdk2~QA9 Trưởng điểm kho Đông Anh | thukhodiemkho~Thủ kho điểm kho | truongdonvi~Trưởng đơn vị | xh1118vte_thukho6~XH1118VTE thuk
+## LNK 32242 kho theo 918/103 (thuong_test)
+  CU   (0 dong, 40ms) 
+  MOI  (0 dong, 541ms) 
+## LNK 32242 kho theo 918 nhanh
+  CU   (0 dong, 51ms) 
+  MOI  (0 dong, 83ms) 
+## LNK 32242 kho 315/QĐ-DTNN giamsat_luong
+  CU   (16 dong, 47ms) 92269~Kho ĐK6.KV2~100001~0 | 100001~ĐK6.KV2~90070~0 | 90070~Chi cục DTNN khu vực II~5~0 | 100002~Nhà Kho I1~92269~1 | 100007~Nhà Kho I2~92269~1 | 100012~Nhà kho I3~92269~1 | 100016~ĐK3.KV2~90070~0 | 100017~Nhà kho K1~100016~1 | 100018~Nhà kho K2~100016~1 | 100019~Nhà kho K3~100016~1 | 100020~Nhà kho K4~100016~1 | 100025~Nhà kho K5~100016~1 | 100030~ĐK4.KV2~90070~0 | 100031~Nhà kho K1~100030~1 | 100032~Nhà kho K2~100030~1 | 100037~Nhà kho K3~100030~1
+  MOI  (16 dong, 342ms) 92269~Kho ĐK6.KV2~100001~0 | 100001~ĐK6.KV2~90070~0 | 90070~Chi cục DTNN khu vực II~5~0 | 100002~Nhà Kho I1~92269~1 | 100007~Nhà Kho I2~92269~1 | 100012~Nhà kho I3~92269~1 | 100016~ĐK3.KV2~90070~0 | 100017~Nhà kho K1~100016~1 | 100018~Nhà kho K2~100016~1 | 100019~Nhà kho K3~100016~1 | 100020~Nhà kho K4~100016~1 | 100025~Nhà kho K5~100016~1 | 100030~ĐK4.KV2~90070~0 | 100031~Nhà kho K1~100030~1 | 100032~Nhà kho K2~100030~1 | 100037~Nhà kho K3~100030~1

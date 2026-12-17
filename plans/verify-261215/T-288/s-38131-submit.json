@@ -1,0 +1,1 @@
+[{"name":"submit INTERNAL","method":"PUT","path":"/config-engine/api/business-minutes/38131/submit","body":{"signSubmitMode":"INTERNAL"},"max":2500},{"name":"detail after","method":"GET","path":"/config-engine/api/business-minutes/38131","max":800},{"name":"plan after","method":"GET","path":"/config-engine/api/business-minutes/38131/signer-plan","max":800}]

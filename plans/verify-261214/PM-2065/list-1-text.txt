@@ -1,0 +1,89 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+Home
+/
+Quản lý nhập hàng
+14
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+Quyết định/công văn nhập hàng
+Lệnh nhập kho
+Quản lý chất lượng hàng
+Quản lý nhập hàng
+Tổng kết nhập hàng
+Báo cáo kết quả
+Lọc nâng cao
+Thông báo giao hàng
+Phiếu nhập kho
+Nhập hàng vào kho
+Danh sách nhập hàng vào kho
+Xuất danh sách
+STT	
+Số phiếu nhập kho
+	
+Số QĐ mở nhánh
+	
+Kiểu quản lý serial
+	
+Số lượng thực nhập
+	
+Số lượng đã nhập serial
+	
+Trạng thái
+	
+Thao tác
+	
+
+1	
+PNK/0014/2026/CC-KV3
+	
+15/QĐ-CC-KV3
+	
+Quản lý serial theo lô hàng
+	
+2.500
+	
+2.500
+	
+Hoàn thành
+	
+	
+2	
+PNK/0008/2026/CC-KV3
+	
+15/QĐ-CC-KV3
+	
+Quản lý serial theo lô hàng
+	
+2.500
+	
+2.500
+	
+Hoàn thành
+	
+	
+Tổng số: 2 bản ghi
+10
+1

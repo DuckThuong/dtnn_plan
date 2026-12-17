@@ -1,0 +1,336 @@
+{
+  "ca": "ca3-dcnb-hdvc",
+  "dec": "04/QĐ-CC-KV2",
+  "contract": "QDNH315-01/HĐVC",
+  "expect": "ĐCNB không lọc theo HĐ vận chuyển — như ca3-dcnb-chua-chon-hd",
+  "at": "2026-12-15T07:12:33.569Z",
+  "user": "admin_dtnn",
+  "http": 200,
+  "count": 46,
+  "ids": [
+    "92269",
+    "100001",
+    "90070",
+    "100002",
+    "100003",
+    "100004",
+    "100005",
+    "100006",
+    "100007",
+    "100008",
+    "100009",
+    "100010",
+    "100011",
+    "100012",
+    "100013",
+    "100014",
+    "100015",
+    "100016",
+    "100017",
+    "100018",
+    "100019",
+    "100020",
+    "100021",
+    "100022",
+    "100023",
+    "100024",
+    "100025",
+    "100026",
+    "100027",
+    "100028",
+    "100029",
+    "100030",
+    "100031",
+    "100032",
+    "100033",
+    "100034",
+    "100035",
+    "100036",
+    "100037",
+    "100038",
+    "100039",
+    "100040",
+    "100041",
+    "91884",
+    "91883",
+    "92271"
+  ],
+  "options": [
+    {
+      "value": "92269",
+      "label": "Kho ĐK6.KV2",
+      "parentId": "100001",
+      "selectable": false
+    },
+    {
+      "value": "100001",
+      "label": "ĐK6.KV2",
+      "parentId": "90070",
+      "selectable": false
+    },
+    {
+      "value": "90070",
+      "label": "Chi cục DTNN khu vực II",
+      "parentId": "5",
+      "selectable": false
+    },
+    {
+      "value": "100002",
+      "label": "Nhà Kho I1",
+      "parentId": "92269",
+      "selectable": false
+    },
+    {
+      "value": "100003",
+      "label": "Ngăn kho I1/1",
+      "parentId": "100002",
+      "selectable": false
+    },
+    {
+      "value": "100004",
+      "label": "Ngăn kho I1/2",
+      "parentId": "100002",
+      "selectable": false
+    },
+    {
+      "value": "100005",
+      "label": "Ngăn kho I1/3",
+      "parentId": "100002",
+      "selectable": false
+    },
+    {
+      "value": "100006",
+      "label": "Ngăn kho I1/4",
+      "parentId": "100002",
+      "selectable": false
+    },
+    {
+      "value": "100007",
+      "label": "Nhà Kho I2",
+      "parentId": "92269",
+      "selectable": false
+    },
+    {
+      "value": "100008",
+      "label": "Ngăn kho I2/1",
+      "parentId": "100007",
+      "selectable": false
+    },
+    {
+      "value": "100009",
+      "label": "Ngăn kho I2/2",
+      "parentId": "100007",
+      "selectable": false
+    },
+    {
+      "value": "100010",
+      "label": "Ngăn kho I2/3",
+      "parentId": "100007",
+      "selectable": false
+    },
+    {
+      "value": "100011",
+      "label": "Ngăn kho I2/4",
+      "parentId": "100007",
+      "selectable": false
+    },
+    {
+      "value": "100012",
+      "label": "Nhà kho I3",
+      "parentId": "92269",
+      "selectable": false
+    },
+    {
+      "value": "100013",
+      "label": "Ngăn kho I3/1",
+      "parentId": "100012",
+      "selectable": false
+    },
+    {
+      "value": "100014",
+      "label": "Ngăn kho I3/2",
+      "parentId": "100012",
+      "selectable": false
+    },
+    {
+      "value": "100015",
+      "label": "Ngăn kho I3/3",
+      "parentId": "100012",
+      "selectable": false
+    },
+    {
+      "value": "100016",
+      "label": "ĐK3.KV2",
+      "parentId": "90070",
+      "selectable": false
+    },
+    {
+      "value": "100017",
+      "label": "Nhà kho K1",
+      "parentId": "100016",
+      "selectable": false
+    },
+    {
+      "value": "100018",
+      "label": "Nhà kho K2",
+      "parentId": "100016",
+      "selectable": false
+    },
+    {
+      "value": "100019",
+      "label": "Nhà kho K3",
+      "parentId": "100016",
+      "selectable": false
+    },
+    {
+      "value": "100020",
+      "label": "Nhà kho K4",
+      "parentId": "100016",
+      "selectable": false
+    },
+    {
+      "value": "100021",
+      "label": "Ngăn kho K4/1",
+      "parentId": "100020",
+      "selectable": false
+    },
+    {
+      "value": "100022",
+      "label": "Ngăn kho K4/2",
+      "parentId": "100020",
+      "selectable": false
+    },
+    {
+      "value": "100023",
+      "label": "Ngăn kho K4/3",
+      "parentId": "100020",
+      "selectable": false
+    },
+    {
+      "value": "100024",
+      "label": "Ngăn kho K4/4",
+      "parentId": "100020",
+      "selectable": false
+    },
+    {
+      "value": "100025",
+      "label": "Nhà kho K5",
+      "parentId": "100016",
+      "selectable": false
+    },
+    {
+      "value": "100026",
+      "label": "Ngăn kho K5/1",
+      "parentId": "100025",
+      "selectable": false
+    },
+    {
+      "value": "100027",
+      "label": "Ngăn kho K5/2",
+      "parentId": "100025",
+      "selectable": false
+    },
+    {
+      "value": "100028",
+      "label": "Ngăn kho K5/3",
+      "parentId": "100025",
+      "selectable": false
+    },
+    {
+      "value": "100029",
+      "label": "Ngăn kho K5/4",
+      "parentId": "100025",
+      "selectable": false
+    },
+    {
+      "value": "100030",
+      "label": "ĐK4.KV2",
+      "parentId": "90070",
+      "selectable": false
+    },
+    {
+      "value": "100031",
+      "label": "Nhà kho K1",
+      "parentId": "100030",
+      "selectable": false
+    },
+    {
+      "value": "100032",
+      "label": "Nhà kho K2",
+      "parentId": "100030",
+      "selectable": false
+    },
+    {
+      "value": "100033",
+      "label": "Ngăn kho K2/1",
+      "parentId": "100032",
+      "selectable": false
+    },
+    {
+      "value": "100034",
+      "label": "Ngăn kho K2/2",
+      "parentId": "100032",
+      "selectable": false
+    },
+    {
+      "value": "100035",
+      "label": "Ngăn kho K2/3",
+      "parentId": "100032",
+      "selectable": false
+    },
+    {
+      "value": "100036",
+      "label": "Ngăn kho K2/4",
+      "parentId": "100032",
+      "selectable": false
+    },
+    {
+      "value": "100037",
+      "label": "Nhà kho K3",
+      "parentId": "100030",
+      "selectable": false
+    },
+    {
+      "value": "100038",
+      "label": "Ngăn kho K3/1",
+      "parentId": "100037",
+      "selectable": false
+    },
+    {
+      "value": "100039",
+      "label": "Ngăn kho K3/2",
+      "parentId": "100037",
+      "selectable": false
+    },
+    {
+      "value": "100040",
+      "label": "Ngăn kho K3/3",
+      "parentId": "100037",
+      "selectable": false
+    },
+    {
+      "value": "100041",
+      "label": "Ngăn kho K3/4",
+      "parentId": "100037",
+      "selectable": false
+    },
+    {
+      "value": "91884",
+      "label": "Lô DK6.KV2 - 02",
+      "parentId": "100004",
+      "selectable": true
+    },
+    {
+      "value": "91883",
+      "label": "Lô kho DK.KV2",
+      "parentId": "100003",
+      "selectable": true
+    },
+    {
+      "value": "92271",
+      "label": "Lô kho I2/1 [DK6.KV2-I2-N1-L1]",
+      "parentId": "100008",
+      "selectable": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:12.497Z" hostname="ES-THUONGTD6" time="0.115">
+  <properties/>
+  <testcase name="maHangNganLoTrongFileKhongKhopChiKiemKhiCoGiaTri()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.004"/>
+  <testcase name="khongCoTrongKhoKhacMatHangKhacViTri()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.002"/>
+  <testcase name="daDungOPhieuKhacKemSoPhieuVaTrungTrongFile()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.005"/>
+  <testcase name="fileMauMauNhapSerialMotDongTieuDeDung4Cot()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.08"/>
+  <testcase name="quaSoLuongPhieuBaoLoiVuotVaVanKiemTungDong()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.004"/>
+  <testcase name="cayKhoLaySerialTheoNhanhVaNhanRaNganLo()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.007"/>
+  <testcase name="fileHopLeKhongCoLoi()" classname="vn.gov.gdsr.speccore.configengine.service.DocSerialImportValidatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

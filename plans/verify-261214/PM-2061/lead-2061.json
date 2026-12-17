@@ -1,0 +1,10 @@
+{
+  "file": "lead-import-11-12-2026.xlsx",
+  "row": "1 PNK/2278/2026/CC-HN 30/11/2026 Điểm kho Phúc Lý Kho Phúc Lý Nhà kho A2 QA1129-NHAP-VT1 Ngăn 1 / QA1129-NHAP-VT1 Lô 1 Phao tròn cứu sinh - 2026 - xuất xứ trong nước 100 0 100 Dự thảo",
+  "importStatus": 400,
+  "importBody": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Không đọc được tệp Excel. Vui lòng kiểm tra lại tệp.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"89abcddf-f075-4ccf-be97-f1b4b47bfe56\"}",
+  "toasts": [],
+  "around": "không thấy serial E2E trên màn",
+  "dialogs": [],
+  "blocked": []
+}

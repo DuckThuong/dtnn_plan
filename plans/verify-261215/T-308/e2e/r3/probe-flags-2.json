@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-15T08:42:17.316Z",
+ "prefix": "DTNN_ADMIN",
+ "rowFlagsHttp": 200,
+ "rows": [
+  {
+   "id": 908,
+   "http": 200,
+   "docNo": "BBDC/0017/2026/CC-HN",
+   "type": "BBDC",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "truongdiemkho.phucly"
+  },
+  {
+   "id": 918,
+   "http": 200,
+   "docNo": "BBDC/0019/2026/CC-HN",
+   "type": "BBDC",
+   "st": "DaDuyet",
+   "can": true,
+   "locked": false,
+   "cancelUser": "truongdiemkho.phucly"
+  }
+ ]
+}

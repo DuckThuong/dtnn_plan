@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-15T10:31:25.710Z",
+  "web": "http://localhost:4400",
+  "backend": "config-engine local :8104",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER (tên biến)",
+  "cases": {
+    "a": {
+      "id": 37405,
+      "issuerLevel": "4",
+      "request": {
+        "method": "PUT",
+        "url": "/config-engine/api/business-minutes/update",
+        "headers": "X-Doc-Screen: DOCUMENT_MANAGEMENT",
+        "PARENT_DECISION_NO": null
+      },
+      "response": {
+        "status": 400,
+        "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Quyết định xuất cấp Chi Cục phải có Số văn bản căn cứ (QĐ cấp Cục chiều Xuất Đã duyệt, cùng Hình thức, cùng Loại hàng).\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"6fc6cd3d-4679-4331-8ac3-b6820d0f6ad8\"}"
+      },
+      "pass": true
+    },
+    "c_before": {},
+    "c": {
+      "id": 37405,
+      "method": "XUAT_DCNB (đổi tạm trong request)",
+      "issuerLevel": "4",
+      "request": {
+        "method": "PUT",
+        "url": "/config-engine/api/business-minutes/update",
+        "headers": "X-Doc-Screen: DOCUMENT_MANAGEMENT",
+        "PARENT_DECISION_NO": null
+      },
+      "response": {
+        "status": 400,
+        "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"QĐ xuất điều chuyển nội bộ phải có Số văn bản căn cứ (QĐ điều chuyển Đã duyệt, cùng Loại hàng).\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"e9aed225-a7f7-4a21-9fd0-58969ee36e73\"}"
+      },
+      "pass": true
+    },
+    "b": {
+      "request": {
+        "method": "POST",
+        "url": "/config-engine/api/business-minutes/create",
+        "headers": "X-Doc-Screen: DOCUMENT_MANAGEMENT",
+        "khuon": 37405,
+        "METHOD": "XUAT_CTRO",
+        "EXPORT_DIRECTIVE": "Khác",
+        "ISSUER_LEVEL": "4",
+        "PARENT_DECISION_NO": null
+      },
+      "response": {
+        "status": 200,
+        "message": "Success",
+        "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38173,\"direction\":\"EXPORT\",\"docNo\":\"26/QĐ-CC-KV3\",\"method\":\"XUAT_CTRO\",\"abstractText\":\"T311 D42 E2E ca (b) - bản thử, xoá được\",\"approvalStatus\":\"DuThao\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDXH\",\"processKey\":\"XUAT_LTM_CTRO\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-15T17:31:27.8521917+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[],\"attrs\":{\"GOODS_CATEGORY_CODE\":\"LT\",\"EXPORT_DIRECTIVE\":\"Khác\",\"PARENT_ISSUER_LEVEL\":\"3\",\"METHOD\":\"XUAT_CTRO\",\"LY_DO_XUAT\":\"Hỗ trợ Tết\",\"EXPORT_DIRECTIVE_CONTENT\":\"T311 D42 E2E ca (b) Cứu trợ + Khác\",\"ABSTRACT\":\"T311 D42 E2E ca (b) - bản thử, xoá được\",\"INSPECTION_FROM_DATE\":\"2026-12-15\",\"INSPECTION_TO_DATE\":\"2026-12-22\",\"DOC_NO\":\"26/QĐ-CC-KV3\",\"ISSUER_LEVEL\":\"4\",\"ISSUING_ORG_NAME\":\"Chi cục DTNN khu vực III\",\"EXPORT_PLAN_TYPE\":\"Xuất cấp\"},\"gridAttrs\":{\"GOODS\":[{\"BRANCH_UNIT_ID\":\"90055\",\"DOC_QTY\":\"1\",\"EXEC_FROM_DATE\":\"2026-12-15\",\"EXEC_TO_DATE\":\"2026-12-22\",\"GOODS_CLASS\":\"LTM\",\"GOODS_ID\":\"133\",\"UOM\":\"0\",\"WAREHOUSE_ID\":\"90056\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"8c9d17bd-7a59-4a83-b3b8-d919bb90c604\",\"timestamp\":\"2026-12-15T17:31:28.3378962+07:00\",\"duration\":901,\"path\":\"/api/business-minutes/create\"}}"
+      },
+      "createdId": null,
+      "pass": true
+    }
+  },
+  "original37405": {
+    "method": "XUAT_XBAN",
+    "EXPORT_DIRECTIVE": "Quyết định/Công văn xuất",
+    "GOODS": [
+      {
+        "BRANCH_UNIT_ID": "90055",
+        "DOC_QTY": "1",
+        "GOODS_CLASS": "LTM",
+        "GOODS_ID": "133",
+        "UOM": "0",
+        "WAREHOUSE_ID": "90056"
+      }
+    ]
+  }
+}

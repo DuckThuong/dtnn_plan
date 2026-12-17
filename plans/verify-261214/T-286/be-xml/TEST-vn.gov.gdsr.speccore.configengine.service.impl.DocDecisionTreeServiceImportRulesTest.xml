@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:19.254Z" hostname="ES-THUONGTD6" time="0.437">
+  <properties/>
+  <testcase name="kindsNotLimitedKeepBuildingTheTreeInEveryProcess()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.033"/>
+  <testcase name="approvedOpeningDecisionAndNewDocumentsDoNotStartTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.014"/>
+  <testcase name="draftReplacementIsNotShownAsPeerRoot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.012"/>
+  <testcase name="ac3_otherFormsKeepStartTargetAndImportStartedFollowsStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.012"/>
+  <testcase name="officialLetterOfTheCucBuildsBranchesOnlyInTheProcessesListingIt()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.014"/>
+  <testcase name="serialImportNodeStatusFollowsEnteredSerials()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.029"/>
+  <testcase name="branchOfTheAllocationGridStartsOnItsCucDecisionAlsoUnderAPeerRoot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.007"/>
+  <testcase name="selfRaisedDecisionBasedOnACucDecisionStillStartsOnItselfNotOnTheChainRoot()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.011"/>
+  <testcase name="ac2_stocktakeDecisionNotApprovedYetKeepsTheBranchNotStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.016"/>
+  <testcase name="selfRaisedDecisionBranchIsTheIssuerBranchNotTheFirstWarehouseOfTheGrid()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.006"/>
+  <testcase name="previousRoundReportIsFlaggedAndCancelLockedEvenOnARunningBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.06"/>
+  <testcase name="documentOfOldDataKeepsItsBranchStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.005"/>
+  <testcase name="documentsOfAFinishedBranchAreCancelLockedExceptAfterFinishTypes()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.008"/>
+  <testcase name="startAndDocumentsRecordedOnTheCucDecisionBeforeTheChangeStillCount()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.008"/>
+  <testcase name="ac2_approvedResolutionBecomesTheStartTargetUntilStarted()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.011"/>
+  <testcase name="rejectedMinutesNoLongerHoldTheConclusion()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.011"/>
+  <testcase name="officialLetterOfTheChiCucOpensItsBranchLikeTheAssignmentDecision()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.019"/>
+  <testcase name="replacedCucDecisionStaysAPeerRootAndSharedChiCucIsReadOnlyUnderTheNewOne()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.021"/>
+  <testcase name="stocktakeDecisionsOfSeveralChiCucUnderOneCucBasisAreItsBranchesFromEitherEnd()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.012"/>
+  <testcase name="ac2_draftResolutionIsNotAStartTarget()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.021"/>
+  <testcase name="surplusOnlyBranchIsMarkedWithoutShortage()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.02"/>
+  <testcase name="stocktakeCucDecisionIsOnlyABasisAndDoesNotBranchFromItsChiCucGrid()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.006"/>
+  <testcase name="branchStartsOnlyWhenItsChiCucIsInTheStartedMarker()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.013"/>
+  <testcase name="selfRaisedDecisionWithoutBasisStartsOnItself()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.006"/>
+  <testcase name="selfRaisedDecisionAlsoNeedsTheStartConfirmation()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.007"/>
+  <testcase name="ac2_stocktakeBranchWithoutResolutionHasNoStartTargetButShowsMinutesAtOnce()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.013"/>
+  <testcase name="stocktakeConclusionWaitsForEveryMinutesOfTheBranch()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocDecisionTreeServiceImportRulesTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,7 @@
+{
+  "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/36125?docCode=QDNH&mode=view&goods=VT&method=NHAP_DTHAU",
+  "toast": [
+    ""
+  ],
+  "cons": []
+}

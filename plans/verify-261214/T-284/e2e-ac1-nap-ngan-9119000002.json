@@ -1,0 +1,30 @@
+{
+  "ca": "ac1-nap-ngan-9119000002",
+  "at": "2026-12-15T03:39:30.697Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BBKK",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DOC_DATE": "2026-12-15T09:00",
+        "COMPARTMENT_ID": "9119000002"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 0,
+    "body": {
+      "data": [],
+      "message": "Success",
+      "meta": {
+        "traceId": "ee30d9fe-8337-4279-95eb-194b4bef3fca",
+        "timestamp": "2026-12-15T10:39:30.6892451+07:00",
+        "duration": 117,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

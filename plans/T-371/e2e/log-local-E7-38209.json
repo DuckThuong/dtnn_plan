@@ -1,0 +1,113 @@
+[
+  {
+    "t": "2026-12-16T08:34:48.455Z",
+    "kind": "view-truoc",
+    "rows": [
+      "1 | Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - x | — | 2.000 | 25.000 | 50.000.000 | GC-T381-E1-900314 | ",
+      "Chưa có dòng dữ liệu nào."
+    ],
+    "cells": [
+      "1",
+      "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "—",
+      "2.000",
+      "25.000",
+      "50.000.000",
+      "GC-T381-E1-900314",
+      "",
+      "Chưa có dòng dữ liệu nào."
+    ]
+  },
+  {
+    "t": "2026-12-16T08:34:56.739Z",
+    "kind": "edit-mo",
+    "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/38209?docCode=LNK&mode=edit&goods=LT&method=NHAP_DTHAU&treeRoot=30811",
+    "rows": [
+      "1 | Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - x | — | INPUT[]=2.000 | 25.000 | 50.000.000 | INPUT[Ghi chú]=GC-T381-E1-900314 | ",
+      "Chưa có dòng dữ liệu nào. Bấm Thêm dòng "
+    ],
+    "hd": "QA1129-QL-LT1-01/HĐMB",
+    "hdDisabled": "",
+    "buttons": [
+      "AD\nadmin dtnn",
+      "Lương thực",
+      "Muối",
+      "Vật tư",
+      "Nhập theo kế hoạch",
+      "Mua trực tiếp rộng rãi cho mọi đối tượng",
+      "Điều chuyển nội bộ",
+      "Nhập chênh lệch kiểm kê",
+      "Nhập khác",
+      "Hủy",
+      "Xem văn bản",
+      "Lưu và gửi trình",
+      "Lưu",
+      "Thêm dòng"
+    ]
+  },
+  {
+    "t": "2026-12-16T08:34:56.946Z",
+    "kind": "step",
+    "step": "Ghi chú cũ (DOM)",
+    "value": "GC-T381-E1-900314"
+  },
+  {
+    "t": "2026-12-16T08:34:58.580Z",
+    "kind": "step",
+    "step": "Ghi chú ngay trước Lưu (DOM)",
+    "value": "GC-T381-E7-096934",
+    "noted": "GC-T381-E7-096934"
+  },
+  {
+    "t": "2026-12-16T08:34:59.156Z",
+    "kind": "request",
+    "method": "PUT",
+    "url": "/config-engine/api/business-minutes/update",
+    "body": {
+      "docHeaderId": 38209,
+      "attrs": {
+        "CONTRACT_NO": "QA1129-QL-LT1-01/HĐMB",
+        "DECISION_NO": "1313/QĐ-CC-HN"
+      },
+      "GOODS": [
+        {
+          "AMOUNT": "50000000",
+          "CONTRACT_QTY": "2000",
+          "DOC_QTY": "2000",
+          "GOODS_ID": "16",
+          "LINE_NOTE": "GC-T381-E7-096934",
+          "UNIT_PRICE": "25000",
+          "GOODS_SYMBOL": ""
+        }
+      ]
+    }
+  },
+  {
+    "t": "2026-12-16T08:35:00.804Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/update",
+    "raw": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38209,\"direction\":\"IMPORT\",\"docNo\":\"LNK/3145/2026/CC-HN\",\"plan"
+  },
+  {
+    "t": "2026-12-16T08:35:07.060Z",
+    "kind": "toast",
+    "toast": [],
+    "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/38209?docCode=LNK&mode=view&goods=LT&method=NHAP_DTHAU&treeRoot=30811"
+  },
+  {
+    "t": "2026-12-16T08:35:15.859Z",
+    "kind": "view-sau",
+    "cells": [
+      "1",
+      "Gạo Tẻ - Hạt ngắn - Đông Xuân - 2026 - xuất xứ trong nước",
+      "—",
+      "2.000",
+      "25.000",
+      "50.000.000",
+      "GC-T381-E7-096934",
+      "",
+      "Chưa có dòng dữ liệu nào."
+    ]
+  }
+]

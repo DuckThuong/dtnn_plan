@@ -1,0 +1,146 @@
+[
+  {
+    "at": "2026-12-14T07:33:02.067Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:02.098Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:02.098Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.034Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.035Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.039Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.048Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.078Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.121Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.155Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.168Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.380Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.425Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.429Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38008/decision-tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.464Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.530Z",
+    "method": "GET",
+    "url": "/category/api/bpm/read/flow-definition/NHAP_VT_KHAC",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:03.887Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=38024",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:04.158Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=UNIT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:10.838Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:10.909Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38024/submit-channel",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:14.893Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/approval-methods?id=38024",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:23.645Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38024/signer-plan",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:24.200Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=SIGN_ROLE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T07:33:26.293Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38024/signer-plan",
+    "status": 200
+  }
+]

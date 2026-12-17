@@ -1,0 +1,13 @@
+# 2026-12-15T08:43:36.192Z đăng nhập SSO DTNN_ADMIN_USER: azp=dtnn-client-id preferred_username=admin_dtnn sub=có
+## 2026-12-15T08:43:36.496Z [put-35923-PNK-nhanh-ket-thuc] PUT http://localhost:8114/api/business-minutes/35923/signer-admin/approved -> HTTP 400
+BODY: {"reason":"E2E T-308 D2 15/12","username":"qa-r2-lta-truongdiem"}
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Chỉ đổi người ký ở bản Đã duyệt của chứng từ nhập còn Hủy được","code":"BUSINESS_VALIDATION_FAILED","traceId":"c2de6159-e9ff-4917-ab9b-e5b1e5ad99c0"}
+## 2026-12-15T08:43:36.684Z [put-35975-BKPN-nhanh-ket-thuc] PUT http://localhost:8114/api/business-minutes/35975/signer-admin/approved -> HTTP 400
+BODY: {"reason":"E2E T-308 D2 15/12","username":"qa-r2-lta-truongdiem"}
+RESPONSE: {"title":"Validation failed","status":400,"detail":"Chỉ đổi người ký ở bản Đã duyệt của chứng từ nhập còn Hủy được","code":"BUSINESS_VALIDATION_FAILED","traceId":"262989f1-d5b6-42be-bcc1-35e74f710fb0"}
+## 2026-12-15T08:43:37.750Z [put-918-BBDC-nhanh-chua-ket-thuc] PUT http://localhost:8114/api/business-minutes/918/signer-admin/approved -> HTTP 200
+BODY: {"reason":"E2E T-308 D2 15/12","username":"qa-r2-lta-truongdiem"}
+RESPONSE: {"data":{"fromUser":"truongdiemkho.phucly","toUser":"qa-r2-lta-truongdiem","toName":"LTA Truong diem kho"},"message":"Success","meta":{"traceId":"98777a9f-0cbe-4a99-9ac8-d0e47b8869b1","timestamp":"2026-12-15T15:43:37.7392252+07:00","duration":1045,"path":"/api/business-minutes/918/signer-admin/approved"}}
+## 2026-12-15T08:43:38.616Z [put-1692-BCKQ-nhanh-ket-thuc] PUT http://localhost:8114/api/business-minutes/1692/signer-admin/approved -> HTTP 200
+BODY: {"reason":"E2E T-308 D2 15/12","username":"qa-r2-lta-phocct"}
+RESPONSE: {"data":{"fromUser":"thuong_test","toUser":"qa-r2-lta-phocct","toName":"LTA Pho Chi cuc truong"},"message":"Success","meta":{"traceId":"8521dccb-3170-4807-9e7a-8e9f33635e48","timestamp":"2026-12-15T15:43:38.6115826+07:00","duration":853,"path":"/api/business-minutes/1692/signer-admin/approved"}}

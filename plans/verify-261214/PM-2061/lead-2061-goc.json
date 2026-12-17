@@ -1,0 +1,10 @@
+{
+  "file": "lead-goc.xlsx",
+  "row": "1 PNK/2278/2026/CC-HN 30/11/2026 Điểm kho Phúc Lý Kho Phúc Lý Nhà kho A2 QA1129-NHAP-VT1 Ngăn 1 / QA1129-NHAP-VT1 Lô 1 Phao tròn cứu sinh - 2026 - xuất xứ trong nước 100 0 100 Dự thảo",
+  "importStatus": 400,
+  "importBody": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Tệp không có dòng dữ liệu nào bên dưới dòng tiêu đề.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"cb80f598-1174-4ecb-a420-deeddc87980b\"}",
+  "toasts": [],
+  "around": "không thấy serial E2E trên màn",
+  "dialogs": [],
+  "blocked": []
+}

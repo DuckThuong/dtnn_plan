@@ -1,0 +1,65 @@
+{
+  "step": "s6-gui-qd-38009-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/(send|submit)[\\w-]*$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T05:20:41.919Z",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:20:44.672Z",
+      "dlg": [
+        "Gửi sang hệ thống quản lý văn bản\n\nChứng từ sẽ được gửi sang hệ thống Quản lý văn bản để thực hiện ký duyệt. Sau khi văn bản được ký duyệt thành công, trạng thái chứng từ sẽ tự động chuyển sang \"Đã duyệt\". Bạn có chắc chắn muốn tiếp tục?\n\nHủy\nXác nhận"
+      ],
+      "dlgBtns": [
+        "",
+        "Hủy",
+        "Xác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:20:49.856Z",
+      "k": "sau-gui",
+      "url": "http://10.15.24.72:8095/document-management/38009/edit",
+      "toasts": [
+        "Đã gửi sang hệ thống quản lý văn bản ký."
+      ],
+      "dlg": []
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T05:20:44.857Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38009/submit",
+      "body": "{\"signSubmitMode\":\"INTERNAL\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T05:20:46.818Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/38009/submit",
+      "status": 200,
+      "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38009,\"direction\":\"IMPORT\",\"docNo\":\"23/QĐ-CC-KV3\",\"planYear\":2026,\"signSubmitMode\":\"EXT_SYSTEM\",\"extSendRef\":\"QLVB-20261214-1288\",\"extSentAt\":\"2026-12-14T12:21:18.6561879+07:00\",\"method\":\"NHAP_KHAC\",\"abstractText\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"approvalStatus\":\"ChoDuyet\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T12:20:23+07:00\",\"updatedBy\":\"luong_chicuc3\",\"updatedAt\":\"2026-12-14T12:21:18.656260781+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43826,\"docHeaderId\":38009,\"linkDocHeaderId\":38008,\"linkDocNo\":\"396/QĐ-CDTNN\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T12:20:23+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\",\"ISSUING_ORG_NAME\":\"DTNN khu vực III\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"DECISION_NO\":\"396/QĐ-CDTNN\",\"PARENT_DECISION_LEVEL\":\"3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"23/QĐ-CC-KV3\",\"PHAN_LOAI\":\"QD\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"WH_ASSIGN\":[{\"DECISION_QTY\":\"10\",\"DOC_QTY\":\"10\",\"GOODS_ID\":\"28\",\"UOM\":\"2\",\"WAREHOUSE_ID\":\"90056\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"f0cf675b-7452-443d-8c47-9b194ba68c90\",\"timestamp\":\"2026-12-14T12:21:19.041792706+07:00\",\"duration\":1911,\"path\":\"/api/business-minutes/38009/submit\"}}"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿[
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/37600/signer-admin/approved/options",
+        "name":  "options-BCKQ-ket-thuc-37600",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/36685/signer-admin/approved/options",
+        "name":  "options-BCKQ-ket-thuc-36685",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/4318/signer-admin/approved/options",
+        "name":  "options-BCKQ-ket-thuc-4318",
+        "max":  400
+    },
+    {
+        "body":  {
+                     "reason":  "E2E T-308 D2 15/12",
+                     "username":  "qa-r2-lta-phocct"
+                 },
+        "method":  "PUT",
+        "path":  "/business-minutes/37600/signer-admin/approved",
+        "name":  "put-BCKQ-37600",
+        "max":  400
+    }
+]

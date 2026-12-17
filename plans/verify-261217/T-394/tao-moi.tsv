@@ -1,0 +1,7 @@
+viec	loai	id	ma	tao_boi	tinh_trang_cuoi
+T-418	DOC_HEADER (QD kiem ke dinh ky)	38235	1559/QĐ-CC-HN	luong_chicuc1	Da duyet (QLVB gia lap EXT_SEND_REF QLVB-20261217-0004); 1 dong Phuc Ly x Muoi an -> CAN DON
+T-418	BBKK	-	(khong luu)	luong_chicuc1	Chi mo form, khong luu
+T-419	DOC_HEADER (BKCH)	38233	BKCH/0006/2026/CC-KV3	luong_chicuc3	DaDuyet (ky ngoai 2026-12-17) -> khong xoa duoc qua API, CAN DON
+T-419	DOCUMENT	33708	e2e-t419.pdf	luong_chicuc3	Gan vao 38233 -> don cung 38233
+T-419	DOC_HEADER (BKCH)	38234	BKCH/0007/2026/CC-KV3	luong_chicuc3	DA XOA 17/12
+T-419	DOCUMENT	33707	e2e-t419.pdf	luong_chicuc3	DA XOA 17/12

@@ -1,0 +1,22 @@
+﻿
+### CÂY T371-PM2543-NH-LT-01/QĐ-CDTNN 38204
+URL /document-dynamic/menu/NHAP_HANG_QT/38204?docCode=QDNH&mode=view&goods=LT&method=NHAP_DTHAU&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DLT%26method%3DNHAP_DTHAU%26tab%3Dgrp_KHU_VUC
+CÂY 1 | Quyết định giao chỉ tiêu kế hoạch nhập hàng | (TEST-NHKH-LT-01/QĐ-CP) | Đang thực hiện | 2 | Quyết định giao chỉ tiêu kế hoạch nhập hàng | (TEST-NHKH-LT-01/QĐ-BTC) | Đang thực hiện | 3 | Quyết định giao chỉ tiêu kế hoạch nhập hàng | (T371-PM2543-NH-LT-01/QĐ-CDTNN) | Đang thực hiện | 4 | DTNN khu
+URL mở QĐ /document-dynamic/menu/NHAP_HANG_QT/38204?docCode=QDNH&mode=view&goods=LT&method=NHAP_DTHAU&treeRoot=38049 khớp id true
+NÚT POPUP ["Tải file","Đóng"]
+preview-export-pdf → Quyết định_công văn nhập hàng T371-PM2543-NH-LT-01_QĐ-CDTNN.pdf | 105208 byte | đầu tệp "%PDF"
+
+### CÂY 401/QĐ-CDTNN 38255
+URL /document-dynamic/menu/NHAP_HANG_QT/38255?docCode=QDNH&mode=view&goods=LT&method=NHAP_KHAC&returnUrl=%2Fdocument-dynamic%2Fmenu%2FNHAP_HANG_QT%3Fgoods%3DLT%26method%3DNHAP_KHAC%26tab%3Dgrp_KHU_VUC
+CÂY 1 | QĐ nhập hàng (hình thức khác) | (401/QĐ-CDTNN) | Chưa thực hiện | 2 | DTNN khu vực I | Chưa thực hiện | 3 | Chi cục DTNN khu vực III | Chưa thực hiện
+URL mở QĐ /document-dynamic/menu/NHAP_HANG_QT/38255?docCode=QDNH&mode=view&goods=LT&method=NHAP_KHAC&treeRoot=38255 khớp id true
+NÚT POPUP ["Tải file","In","Đóng"]
+preview-download-word → Quyết định_công văn nhập hàng 401_QĐ-CDTNN.pdf | 111409 byte | đầu tệp "%PDF"
+BLOCKED []
+CE_LOCAL hits 47 [
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=38255',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/38255/render?attachment=false&view=true',
+  'GET http://localhost:8104/api/documents/by-object?objectType=DOC_HEADER&objectId=38255&role=ATTACHMENT',
+  'GET http://localhost:8104/api/business-minutes/38255/approved-file'
+]

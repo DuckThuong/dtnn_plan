@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-15T07:23:31.946Z",
+  "account": "DTNN_ADMIN_USER",
+  "web": "http://10.15.24.72:8095",
+  "cases": [
+    {
+      "root": 38006,
+      "goods": "MUOI",
+      "qdxl": "398/QĐ-CDTNN",
+      "expect": "Đang thực hiện (EXEC_STARTED_BRANCHES=90055, chưa EXEC_FINISHED_AT)",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38006?docCode=QDNH&mode=view&goods=MUOI&method=NHAP_CLKK_DK",
+      "png": "d36-cay-38006.png",
+      "nodeText": "3\nQĐ xử lý chênh lệch kiểm kê\n(398/QĐ-CDTNN)\nHoàn thành",
+      "apis": [
+        {
+          "url": "/config-engine/api/business-minutes/38006/decision-tree",
+          "http": 200,
+          "snippet": "06:90055\",\"previousRound\":false},{\"docHeaderId\":38035,\"docNo\":\"BCKQ/0003/2026/CC-KV3\",\"docTypeCode\":\"BCKQ\",\"approvalStatus\":\"ChoDuyet\",\"finishExempt\":true,\"cancelLocked\":false,\"branchKey\":\"38006:90055\",\"previousRound\":false}],\"ended\":true,\"overdue\":false,\"overdueDays\":0,\"started\":true,\"importStarted\":true,\"startDocHeaderId\":38020,\"conditionContext\":{\"STOCKTAKE_STOREHOUSE_DIFFERENCE\":\"true\",\"STOCKTAKE_STOREHOUSE_NO_DIFFERENCE\":\"false\",\"STOCKTAKE_HAS_DIFFERENCE\":\"true\",\"STOCKTAKE_HAS_SHORTAGE\":\"true\",\"STOCKTAKE_RESOLUTION_APPROVED\":\"true\"},\"supplementaryDecisions\":[{\"docHeaderId\":38020,\"docNo\":\"398/QĐ-CDTNN\",\"docTypeCode\":\"QDNH\",\"executionStatus\":\"HoanThanh\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ xử lý chênh lệch kiểm kê\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"Mong muốn: Hiển thị thông báo lỗi đúng với điều kiện nghiệp vụ, yêu cầu phải khai báo đồng thời Tổ trưởng và Thư ký. Không hiển thị thông báo \\\"Vui lòng thêm ít nhất 1 dòng cho Tổ kiểm kê.\\\"\",\"PROCESSING_CONTENT\":\"Mong muốn: Hiển thị thông báo lỗi đúng với điều kiện nghiệp vụ, yêu cầu phải khai báo đồng thời Tổ trưởng và Thư ký. Không hiển thị thông báo \\\"Vui lòng thêm ít nhất 1 dòng cho Tổ kiểm kê.\\\"\",\"IMPORT_REASON\":\"Mong muốn: Hiển thị thông báo lỗi đúng với điều kiện nghiệp vụ, yêu cầu phải khai báo đồng thời Tổ trưởng và Thư ký. Không hiển thị thông báo \\\"Vui lòng thêm ít nhất 1 dòng cho Tổ kiểm kê.\\\"\",\"DECISION_NO\":\"22/QĐ-CC-KV3\",\"PARENT_DECISION_LEVEL\":\"4\",\"DECISION_SIGN_DATE"
+        }
+      ]
+    },
+    {
+      "root": 36754,
+      "goods": "LT",
+      "qdxl": "314/QĐ-DTNN",
+      "expect": "Đang thực hiện theo luật dữ liệu cũ: ⊕ ghi trên QĐ căn cứ 36754 (EXEC_STARTED_BRANCHES=6, 03/12 09:41)",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/36754?docCode=QDNH&mode=view&goods=LT&method=NHAP_CLKK_DK",
+      "png": "d36-cay-36754.png",
+      "nodeText": "3\nQĐ xử lý chênh lệch kiểm kê\n(314/QĐ-DTNN)\nĐang thực hiện",
+      "apis": [
+        {
+          "url": "/config-engine/api/business-minutes/36754/decision-tree",
+          "http": 200,
+          "snippet": "usRound\":false},{\"docHeaderId\":38027,\"docNo\":\"PKNCL-0006-2026-TCDT\",\"docTypeCode\":\"PKNCL\",\"approvalStatus\":\"DuThao\",\"inspectionKind\":\"1\",\"finishExempt\":false,\"cancelLocked\":false,\"branchKey\":\"36754:6\",\"previousRound\":false}],\"ended\":false,\"overdue\":false,\"overdueDays\":0,\"started\":true,\"importStarted\":true,\"startDocHeaderId\":36770,\"conditionContext\":{\"STOCKTAKE_STOREHOUSE_DIFFERENCE\":\"true\",\"STOCKTAKE_STOREHOUSE_NO_DIFFERENCE\":\"false\",\"STOCKTAKE_HAS_DIFFERENCE\":\"true\",\"STOCKTAKE_HAS_SHORTAGE\":\"true\",\"STOCKTAKE_RESOLUTION_APPROVED\":\"true\"},\"supplementaryDecisions\":[{\"docHeaderId\":36770,\"docNo\":\"314/QĐ-DTNN\",\"docTypeCode\":\"QDNH\",\"executionStatus\":\"DangThucHien\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ xử lý chênh lệch kiểm kê\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"[E2E-T2] QĐ xử lý chênh lệch kiểm kê: ghi giảm 1 kg Thóc tẻ thiếu tại E2E Lô 03\",\"DECISION_NO\":\"18/QĐ-CC-HN\",\"PARENT_DECISION_LEVEL\":\"4\",\"DECISION_SIGN_DATE\":\"2026-12-03\",\"GOODS_CATEGORY_CODE\":\"LT\",\"DOC_NO\":\"314/QĐ-DTNN\",\"EXT_APPROVAL_DATE\":\"2026-12-03\",\"EXT_APPROVAL_NO\":\"1245/QĐ-QLVB\",\"SIGN_SUBMIT_MODE\":\"EXT_SYSTEM\",\"DOC_DATE\":\"2026-12-03\"},\"approvalStatus\":\"DaDuyet\",\"approvalStatusName\":\"Đã duyệt\",\"expired\":false,\"branchOpening\":false,\"leading\":false,\"branchKey\":\"36754:6\"}],\"hiddenDocTypes\":[\"BBKTDK\"],\"readOnly\":false,\"viewOnly\":false,\"branchKey\":\"36754:6\",\"stocktakeStorehouses\":[{\"storehouseId\":\"16\",\"storehouseName\":\"Nhà kho A2\",\"minutesApproved\":true,\"conditionContext\":{\"STOCK"
+        }
+      ]
+    },
+    {
+      "root": 17184,
+      "goods": "MUOI",
+      "qdxl": "58/QĐ-HNN",
+      "expect": "Chưa thực hiện (2 BBKK, không có cờ ⊕/Kết thúc ở QĐ xử lý lẫn QĐ gốc) — trừ khi rơi vào luật dữ liệu cũ (chứng từ lập trước mốc legacy)",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/17184?docCode=QDNH&mode=view&goods=MUOI&method=NHAP_CLKK_DK",
+      "png": "d36-cay-17184.png",
+      "nodeText": "3\nQĐ xử lý chênh lệch kiểm kê\n(58/QĐ-HNN)\nĐang thực hiện",
+      "apis": [
+        {
+          "url": "/config-engine/api/business-minutes/17184/decision-tree",
+          "http": 200,
+          "snippet": "ound\":false},{\"docHeaderId\":19231,\"docNo\":\"PKNCL-0267-2026-KV1-KTBQ\",\"docTypeCode\":\"PKNCL\",\"approvalStatus\":\"DaHuy\",\"inspectionKind\":\"1\",\"finishExempt\":false,\"cancelLocked\":false,\"branchKey\":\"17184:6\",\"previousRound\":false}],\"ended\":false,\"overdue\":false,\"overdueDays\":0,\"started\":true,\"importStarted\":true,\"startDocHeaderId\":18037,\"conditionContext\":{\"STOCKTAKE_STOREHOUSE_DIFFERENCE\":\"true\",\"STOCKTAKE_STOREHOUSE_NO_DIFFERENCE\":\"false\",\"STOCKTAKE_HAS_DIFFERENCE\":\"true\",\"STOCKTAKE_HAS_SHORTAGE\":\"true\",\"STOCKTAKE_RESOLUTION_APPROVED\":\"true\"},\"supplementaryDecisions\":[{\"docHeaderId\":18037,\"docNo\":\"58/QĐ-HNN\",\"docTypeCode\":\"QDNH\",\"executionStatus\":\"DangThucHien\",\"attrs\":{\"GOODS_CATEGORY_CODE\":\"MUOI\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước khu vực Hà Nam Ninh\",\"ABSTRACT\":\"E2E1114R2KK XLCL muoi-kk ok\",\"DECISION_KIND\":\"QĐ xử lý chênh lệch kiểm kê\",\"ISSUER_LEVEL\":\"3\",\"DECISION_NO\":\"E2E1114R2-KK-muoi-kk-KK/QĐ-CCHN\",\"PHAN_LOAI\":\"QD\",\"PROCESSING_CONTENT\":\"E2E1114R2KK: nhập bù số lượng thiếu theo báo cáo đề xuất xử lý\",\"IMPORT_REASON\":\"E2E1114R2KK: nhập chênh lệch kiểm kê\",\"DOC_NO\":\"58/QĐ-HNN\",\"EXT_APPROVAL_DATE\":\"2026-11-15\",\"EXT_APPROVAL_NO\":\"0303/QĐ-QLVB\",\"SIGN_SUBMIT_MODE\":\"EXT_SYSTEM\",\"DOC_DATE\":\"2026-11-15\"},\"approvalStatus\":\"DaDuyet\",\"approvalStatusName\":\"Đã duyệt\",\"expired\":false,\"branchOpening\":false,\"leading\":false}],\"hiddenDocTypes\":[\"BBKTDK\"],\"readOnly\":false,\"viewOnly\":false,\"branchKey\":\"17184:6\",\"stocktakeStorehouses\":[{\"storehouseId\":\"1365\",\"storehouseName\":\"E2E1114R2KK NK m"
+        }
+      ]
+    }
+  ],
+  "blockedWrites": []
+}

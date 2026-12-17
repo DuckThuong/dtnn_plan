@@ -1,0 +1,10 @@
+[
+  {
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=37880",
+    "status": 200,
+    "hasDisplayDomainKey": true,
+    "uomFields": [
+      "{\"docTypeFieldId\":32257,\"fieldKey\":\"UOM\",\"sectionCode\":\"S03_GOODS\",\"sortOrder\":5,\"colSpan\":1,\"label\":\"Đơn vị tính\",\"widget\":\"LABEL\",\"sourceKind\":\"SQL\",\"displayDomain\":\"UNIT\",\"dependsOn\":\"GOODS_ID\",\"clearOnParentChange\":1,\"readonlyWhen\":\"ALWAYS\",\"status\":1,\"dataType\":\"CODE\",\"isRequired\":false}"
+    ]
+  }
+]

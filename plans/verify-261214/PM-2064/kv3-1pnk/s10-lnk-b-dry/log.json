@@ -1,0 +1,121 @@
+{
+  "step": "s10-lnk-b-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T06:10:16.428Z",
+      "st": "btn:Thêm mới Lệnh nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:10:19.446Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:10:22.242Z",
+      "st": "pick:^Số hợp đồng$=E2E-261214",
+      "r": {
+        "ok": true,
+        "opts": [
+          "E2E-261214-396/HĐMB"
+        ]
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:10:54.976Z",
+      "st": "probe:^Căn cứ$",
+      "r": {
+        "m": {
+          "ok": true,
+          "tagName": "TEXTAREA",
+          "cls": "w-full input-validation p-component p-textarea ng-untouched ng-pristine ng-valid"
+        },
+        "opts": [],
+        "shot": "02-probe.png",
+        "dlgText": ""
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:10:55.806Z",
+      "st": "esc:",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:10:55.969Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=LNK&treeNode=chi-cuc-1-sp_LNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ",
+        "Số hợp đồng",
+        "Ngày ký HĐ",
+        "Số lệnh",
+        "Ngày lập",
+        "Ngày ký lệnh nhập kho",
+        "Có giá trị đến hết ngày",
+        "Hình thức thanh toán",
+        "Căn cứ",
+        "Đơn vị/vị trí lưu kho",
+        "Nhà cung cấp",
+        "Địa chỉ nhà cung cấp"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:10:55.972Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n2.1\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n8\nNhập hàng vào kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

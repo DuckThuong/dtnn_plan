@@ -1,0 +1,4638 @@
+{
+ "generated": "2026-12-17T02:13:13.840Z",
+ "files": [
+  {
+   "file": "bpm-client/src/main/java/vn/gov/gdsr/speccore/bpm/client/dto/TaskViewDto.java",
+   "lines": 80,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "bpm-service/src/main/java/vn/gov/gdsr/speccore/bpm/task/model/TaskView.java",
+   "lines": 91,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "bpm-service/src/main/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImpl.java",
+   "lines": 412,
+   "findings": [
+    {
+     "file": "bpm-service/src/main/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImpl.java",
+     "line": 30,
+     "rule": "java:S2143",
+     "detail": "dùng Date/Calendar/SimpleDateFormat",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/main/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImpl.java",
+     "line": 403,
+     "rule": "java:S2143",
+     "detail": "dùng Date/Calendar/SimpleDateFormat",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/main/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImpl.java",
+     "line": 182,
+     "rule": "java:S1192",
+     "detail": "literal \"Không tìm thấy task: \" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setAssignmentTimes",
+     "line": 68,
+     "endLine": 70,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "searchTasks",
+     "line": 74,
+     "endLine": 107,
+     "cc": 8,
+     "params": 3
+    },
+    {
+     "name": "getTask",
+     "line": 111,
+     "endLine": 115,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "activeTaskByBusinessKey",
+     "line": 119,
+     "endLine": 124,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "activeTasksByBusinessKey",
+     "line": 128,
+     "endLine": 151,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "candidateGroups",
+     "line": 155,
+     "endLine": 172,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "claim",
+     "line": 175,
+     "endLine": 187,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "reassign",
+     "line": 191,
+     "endLine": 218,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "complete",
+     "line": 221,
+     "endLine": 245,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "buildLocalVars",
+     "line": 269,
+     "endLine": 295,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "buildQuery",
+     "line": 299,
+     "endLine": 317,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "toView",
+     "line": 319,
+     "endLine": 321,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "toView",
+     "line": 323,
+     "endLine": 335,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "resolveBusinessKeys",
+     "line": 342,
+     "endLine": 350,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "resolveInstances",
+     "line": 353,
+     "endLine": 373,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "resolveBusinessKey",
+     "line": 380,
+     "endLine": 394,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "requireText",
+     "line": 396,
+     "endLine": 400,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "toOffsetDateTime",
+     "line": 403,
+     "endLine": 408,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImplProcessStartTest.java",
+   "lines": 85,
+   "findings": [
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImplProcessStartTest.java",
+     "line": 10,
+     "rule": "java:S2143",
+     "detail": "dùng Date/Calendar/SimpleDateFormat",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImplProcessStartTest.java",
+     "line": 30,
+     "rule": "java:S2143",
+     "detail": "dùng Date/Calendar/SimpleDateFormat",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "bpm-service/src/test/java/vn/gov/gdsr/speccore/bpm/task/service/impl/TaskFacadeServiceImplProcessStartTest.java",
+     "line": 31,
+     "rule": "java:S2143",
+     "detail": "dùng Date/Calendar/SimpleDateFormat",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 38,
+     "endLine": 52,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "search",
+     "line": 54,
+     "endLine": 56,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1ProcessStartedAtLaLucLuongBatDauKhongPhaiLucTaoBuoc",
+     "line": 59,
+     "endLine": 72,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1EngineLoiThiProcessStartedAtNullTaskVanTraVe",
+     "line": 75,
+     "endLine": 83,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocAssignedSignerAccess.java",
+   "lines": 194,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setVisibility",
+     "line": 43,
+     "endLine": 45,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setTransferOrigin",
+     "line": 52,
+     "endLine": 58,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "runSigned",
+     "line": 77,
+     "endLine": 79,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "run",
+     "line": 82,
+     "endLine": 84,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "runSignerAdmin",
+     "line": 91,
+     "endLine": 93,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "read",
+     "line": 96,
+     "endLine": 100,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "run",
+     "line": 102,
+     "endLine": 124,
+     "cc": 10,
+     "params": 3
+    },
+    {
+     "name": "isSignerOf",
+     "line": 127,
+     "endLine": 129,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "signerOf",
+     "line": 131,
+     "endLine": 135,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "setCancelDelegation",
+     "line": 141,
+     "endLine": 143,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancelDelegate",
+     "line": 146,
+     "endLine": 149,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "originViewer",
+     "line": 157,
+     "endLine": 167,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "granted",
+     "line": 169,
+     "endLine": 181,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "hasSigned",
+     "line": 183,
+     "endLine": 187,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "readGranted",
+     "line": 190,
+     "endLine": 192,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminService.java",
+   "lines": 340,
+   "findings": [],
+   "methods": [
+    {
+     "name": "setPeriodLock",
+     "line": 43,
+     "endLine": 45,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setQualityDocuments",
+     "line": 52,
+     "endLine": 56,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "canChange",
+     "line": 59,
+     "endLine": 61,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "checker",
+     "line": 68,
+     "endLine": 71,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "administers",
+     "line": 79,
+     "endLine": 85,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "originChangeStep",
+     "line": 92,
+     "endLine": 102,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "administerChecker",
+     "line": 105,
+     "endLine": 107,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "setTransferOrigin",
+     "line": 113,
+     "endLine": 115,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "originBranches",
+     "line": 117,
+     "endLine": 124,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "originStepOpen",
+     "line": 127,
+     "endLine": 136,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "stepLabel",
+     "line": 139,
+     "endLine": 145,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "setSignerAccess",
+     "line": 156,
+     "endLine": 158,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "options",
+     "line": 161,
+     "endLine": 163,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "change",
+     "line": 166,
+     "endLine": 168,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "setFormSigners",
+     "line": 178,
+     "endLine": 180,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "formStep",
+     "line": 182,
+     "endLine": 184,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "setBranchPeople",
+     "line": 190,
+     "endLine": 192,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "scopeOf",
+     "line": 194,
+     "endLine": 196,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "adminOptions",
+     "line": 198,
+     "endLine": 203,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "doOptions",
+     "line": 205,
+     "endLine": 215,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "onFormSource",
+     "line": 222,
+     "endLine": 226,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "doChange",
+     "line": 228,
+     "endLine": 255,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "changeOnForm",
+     "line": 258,
+     "endLine": 272,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "target",
+     "line": 275,
+     "endLine": 277,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "isChangeableState",
+     "line": 279,
+     "endLine": 282,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "qualityInspectionDoc",
+     "line": 289,
+     "endLine": 298,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "branchesOf",
+     "line": 300,
+     "endLine": 302,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireChangeable",
+     "line": 304,
+     "endLine": 324,
+     "cc": 9,
+     "params": 1
+    },
+    {
+     "name": "findOrThrow",
+     "line": 326,
+     "endLine": 329,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "lockOrThrow",
+     "line": 331,
+     "endLine": 338,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRules.java",
+   "lines": 126,
+   "findings": [],
+   "methods": [
+    {
+     "name": "requireValid",
+     "line": 47,
+     "endLine": 49,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "requireUpperBound",
+     "line": 57,
+     "endLine": 60,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "evaluate",
+     "line": 62,
+     "endLine": 86,
+     "cc": 8,
+     "params": 4
+    },
+    {
+     "name": "signDateCompare",
+     "line": 88,
+     "endLine": 100,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "hasOwnMessage",
+     "line": 102,
+     "endLine": 104,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "withApprovalDateLabel",
+     "line": 106,
+     "endLine": 118,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "putIfPresent",
+     "line": 120,
+     "endLine": 124,
+     "cc": 2,
+     "params": 3
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotals.java",
+   "lines": 106,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotals.java",
+     "line": 73,
+     "rule": "java:S1168",
+     "detail": "printSpec trả null thay collection rỗng",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotals.java",
+     "line": 81,
+     "rule": "java:S1168",
+     "detail": "printSpec trả null thay collection rỗng",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "quantityText",
+     "line": 28,
+     "endLine": 30,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "unitText",
+     "line": 32,
+     "endLine": 34,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "DocGridUnitTotals",
+     "line": 37,
+     "endLine": 38,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "compute",
+     "line": 46,
+     "endLine": 68,
+     "cc": 8,
+     "params": 4
+    },
+    {
+     "name": "printSpec",
+     "line": 71,
+     "endLine": 85,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "parse",
+     "line": 87,
+     "endLine": 96,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "format",
+     "line": 99,
+     "endLine": 104,
+     "cc": 0,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+   "lines": 3144,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 1833,
+     "rule": "java:S3776",
+     "detail": "submitInternal: cognitive complexity ước lượng 17 > 15",
+     "confidence": "estimate"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2452,
+     "rule": "java:S3776",
+     "detail": "validateDynamicFields: cognitive complexity ước lượng 18 > 15",
+     "confidence": "estimate"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2913,
+     "rule": "java:S3776",
+     "detail": "applyStatusReasons: cognitive complexity ước lượng 17 > 15",
+     "confidence": "estimate"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 2635,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 136,
+     "rule": "java:S6353",
+     "detail": "regex có thể viết gọn: \"^[0-9]{4}-[0-9]{2}-[0-9]{2}\"",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 510,
+     "rule": "java:S1192",
+     "detail": "literal \"METHOD\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 561,
+     "rule": "java:S1192",
+     "detail": "literal \"INSPECTION_KIND\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 731,
+     "rule": "java:S1192",
+     "detail": "literal \"DESTRUCTION_ASSESSMENT\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 737,
+     "rule": "java:S1192",
+     "detail": "literal \"DIRECTION\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 1947,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderServiceImpl.java",
+     "line": 47,
+     "rule": "java:S1128",
+     "detail": "import thừa vn.gov.gdsr.speccore.configengine.specification.DocHeaderSpecification",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setConfiguredLists",
+     "line": 99,
+     "endLine": 99,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "listQuery",
+     "line": 109,
+     "endLine": 112,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "orderByAttrDesc",
+     "line": 145,
+     "endLine": 160,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "orderByLatestActivity",
+     "line": 166,
+     "endLine": 177,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "setBranchKeys",
+     "line": 230,
+     "endLine": 232,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setPeriodLock",
+     "line": 238,
+     "endLine": 240,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requirePeriodOpen",
+     "line": 243,
+     "endLine": 247,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "applyPeriodLock",
+     "line": 253,
+     "endLine": 263,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "setWarehouseSync",
+     "line": 269,
+     "endLine": 271,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "saveHeaderWarehouse",
+     "line": 277,
+     "endLine": 281,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "setCertificateRegister",
+     "line": 287,
+     "endLine": 290,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSignDeadline",
+     "line": 296,
+     "endLine": 298,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setExternalSignDateRules",
+     "line": 304,
+     "endLine": 306,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setDossierCertificates",
+     "line": 312,
+     "endLine": 314,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setPlanYears",
+     "line": 320,
+     "endLine": 322,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setRequiredGridValidator",
+     "line": 330,
+     "endLine": 332,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setValueShapeGuard",
+     "line": 335,
+     "endLine": 337,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSignerPlans",
+     "line": 343,
+     "endLine": 345,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setHandSigned",
+     "line": 351,
+     "endLine": 353,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setReadCache",
+     "line": 359,
+     "endLine": 361,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setQlvbSource",
+     "line": 370,
+     "endLine": 372,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireQlvbWritable",
+     "line": 374,
+     "endLine": 378,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireNoManualPlanDecision",
+     "line": 380,
+     "endLine": 384,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "setReassign",
+     "line": 390,
+     "endLine": 392,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSignerAdmin",
+     "line": 398,
+     "endLine": 400,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setApprovedSignerAdmin",
+     "line": 406,
+     "endLine": 409,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setOrphanProcessGuard",
+     "line": 415,
+     "endLine": 417,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSubmitterGuard",
+     "line": 423,
+     "endLine": 425,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setAttachmentGuard",
+     "line": 431,
+     "endLine": 433,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setListSortResolver",
+     "line": 438,
+     "endLine": 438,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSourceGrids",
+     "line": 444,
+     "endLine": 446,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setGridRowPolicy",
+     "line": 453,
+     "endLine": 455,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setExportSerials",
+     "line": 458,
+     "endLine": 458,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setExportSaveSync",
+     "line": 465,
+     "endLine": 465,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "syncExportSerials",
+     "line": 467,
+     "endLine": 469,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "inReadPass",
+     "line": 472,
+     "endLine": 474,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "setImportNotice",
+     "line": 480,
+     "endLine": 482,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "stripImportNoticeValues",
+     "line": 485,
+     "endLine": 489,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "requireImportNoticeNotSent",
+     "line": 492,
+     "endLine": 496,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "nextAutoDocNo",
+     "line": 502,
+     "endLine": 513,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "createMinutes",
+     "line": 521,
+     "endLine": 552,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "applyBeforeExportDirection",
+     "line": 559,
+     "endLine": 569,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "requireCarrier",
+     "line": 575,
+     "endLine": 580,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "attachCarrierForSigners",
+     "line": 589,
+     "endLine": 591,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "attachCarrierIfMissing",
+     "line": 593,
+     "endLine": 616,
+     "cc": 6,
+     "params": 3
+    },
+    {
+     "name": "previewSignerPlan",
+     "line": 620,
+     "endLine": 651,
+     "cc": 14,
+     "params": 1
+    },
+    {
+     "name": "requireClientProcessKey",
+     "line": 658,
+     "endLine": 664,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "requireProcessOfCarrier",
+     "line": 672,
+     "endLine": 686,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "requireAmong",
+     "line": 688,
+     "endLine": 695,
+     "cc": 2,
+     "params": 4
+    },
+    {
+     "name": "checkValueShape",
+     "line": 698,
+     "endLine": 705,
+     "cc": 4,
+     "params": 3
+    },
+    {
+     "name": "createStandalone",
+     "line": 708,
+     "endLine": 722,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "normalizeDestructionReportContext",
+     "line": 730,
+     "endLine": 755,
+     "cc": 15,
+     "params": 1
+    },
+    {
+     "name": "requireConfiguredSelection",
+     "line": 758,
+     "endLine": 775,
+     "cc": 7,
+     "params": 3
+    },
+    {
+     "name": "resolveProcessKey",
+     "line": 777,
+     "endLine": 787,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "withCategoryAttr",
+     "line": 793,
+     "endLine": 803,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "processNotFound",
+     "line": 805,
+     "endLine": 807,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "create",
+     "line": 809,
+     "endLine": 811,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "create",
+     "line": 814,
+     "endLine": 816,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "create",
+     "line": 819,
+     "endLine": 940,
+     "cc": 9,
+     "params": 4
+    },
+    {
+     "name": "applyCreateNumbering",
+     "line": 946,
+     "endLine": 968,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "fillMissingDocNo",
+     "line": 974,
+     "endLine": 989,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "updateMinutes",
+     "line": 995,
+     "endLine": 1122,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "renumberOnSymbolChange",
+     "line": 1128,
+     "endLine": 1139,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "overlaid",
+     "line": 1142,
+     "endLine": 1148,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "applyImportSerialRulesOnUpdate",
+     "line": 1150,
+     "endLine": 1159,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "applyBusinessFields",
+     "line": 1161,
+     "endLine": 1196,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "applyQualityProcessKey",
+     "line": 1198,
+     "endLine": 1207,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "saveUpdatedChildren",
+     "line": 1209,
+     "endLine": 1234,
+     "cc": 5,
+     "params": 4
+    },
+    {
+     "name": "withDerivedPlanYear",
+     "line": 1240,
+     "endLine": 1242,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "syncQualityImportLink",
+     "line": 1244,
+     "endLine": 1273,
+     "cc": 11,
+     "params": 2
+    },
+    {
+     "name": "getMinutesById",
+     "line": 1277,
+     "endLine": 1279,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "getMinutesById",
+     "line": 1283,
+     "endLine": 1285,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "loadMinutes",
+     "line": 1287,
+     "endLine": 1315,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "deleteMinutes",
+     "line": 1321,
+     "endLine": 1373,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "activeDecisionChildIds",
+     "line": 1376,
+     "endLine": 1383,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "submit",
+     "line": 1389,
+     "endLine": 1420,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "reloadSourceGridsOfDraft",
+     "line": 1423,
+     "endLine": 1436,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "noMatchingBranchOrOriginal",
+     "line": 1443,
+     "endLine": 1453,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "dispatchSubmit",
+     "line": 1459,
+     "endLine": 1493,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "saveAndSubmit",
+     "line": 1501,
+     "endLine": 1530,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "checkUniqueScoped",
+     "line": 1534,
+     "endLine": 1555,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "requireSubmitterIsRepresentative",
+     "line": 1563,
+     "endLine": 1577,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "validateStoredForSubmit",
+     "line": 1586,
+     "endLine": 1639,
+     "cc": 10,
+     "params": 2
+    },
+    {
+     "name": "submitExternal",
+     "line": 1647,
+     "endLine": 1691,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "fixedExternalDocNo",
+     "line": 1694,
+     "endLine": 1697,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "listWithLabels",
+     "line": 1700,
+     "endLine": 1703,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireExternalApproval",
+     "line": 1706,
+     "endLine": 1744,
+     "cc": 13,
+     "params": 2
+    },
+    {
+     "name": "submitExternalThenInternal",
+     "line": 1752,
+     "endLine": 1766,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "endWorkflowForExternalApprovalTolerant",
+     "line": 1787,
+     "endLine": 1797,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "noOutgoingFlow",
+     "line": 1800,
+     "endLine": 1807,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "endWorkflowForExternalApproval",
+     "line": 1809,
+     "endLine": 1819,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "submitInternal",
+     "line": 1829,
+     "endLine": 1831,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "submitInternal",
+     "line": 1833,
+     "endLine": 1886,
+     "cc": 17,
+     "params": 3
+    },
+    {
+     "name": "completeHandSigned",
+     "line": 1894,
+     "endLine": 1922,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "holdForHandSigned",
+     "line": 1924,
+     "endLine": 1926,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "handSignUser",
+     "line": 1928,
+     "endLine": 1930,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "requireHandSignUser",
+     "line": 1932,
+     "endLine": 1936,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "isPinExempt",
+     "line": 1942,
+     "endLine": 1944,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireExportApprovalAllowed",
+     "line": 1946,
+     "endLine": 1951,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "requireDecisionActorAllowed",
+     "line": 1953,
+     "endLine": 1957,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "approve",
+     "line": 1960,
+     "endLine": 2016,
+     "cc": 11,
+     "params": 3
+    },
+    {
+     "name": "reject",
+     "line": 2025,
+     "endLine": 2067,
+     "cc": 7,
+     "params": 2
+    },
+    {
+     "name": "requireApprovalStatusForChange",
+     "line": 2074,
+     "endLine": 2087,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "requireEditableIfRejected",
+     "line": 2093,
+     "endLine": 2100,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "rejectedNotEditableKey",
+     "line": 2106,
+     "endLine": 2109,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "businessKey",
+     "line": 2112,
+     "endLine": 2114,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancel",
+     "line": 2120,
+     "endLine": 2122,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "cancel",
+     "line": 2125,
+     "endLine": 2191,
+     "cc": 11,
+     "params": 3
+    },
+    {
+     "name": "clone",
+     "line": 2194,
+     "endLine": 2235,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "getLinks",
+     "line": 2239,
+     "endLine": 2242,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "replaceLinks",
+     "line": 2245,
+     "endLine": 2260,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "getDecisionTree",
+     "line": 2264,
+     "endLine": 2267,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "finishExecution",
+     "line": 2270,
+     "endLine": 2275,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "reopenExecution",
+     "line": 2278,
+     "endLine": 2283,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "checkFinishExecution",
+     "line": 2287,
+     "endLine": 2290,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "requireRecordWriteAccess",
+     "line": 2293,
+     "endLine": 2296,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "createdOrSignedByCurrentUser",
+     "line": 2299,
+     "endLine": 2309,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "setSignatureRepository",
+     "line": 2315,
+     "endLine": 2317,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "requireRecordAccessBeforeEngine",
+     "line": 2324,
+     "endLine": 2327,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancelOfferedIds",
+     "line": 2333,
+     "endLine": 2351,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "startBranchExecution",
+     "line": 2354,
+     "endLine": 2360,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "validateCrossRefs",
+     "line": 2363,
+     "endLine": 2373,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "loadOrThrow",
+     "line": 2375,
+     "endLine": 2380,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "loadForUpdateOrThrow",
+     "line": 2389,
+     "endLine": 2397,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "touchAndSave",
+     "line": 2399,
+     "endLine": 2403,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "toDetailDto",
+     "line": 2406,
+     "endLine": 2427,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "mergeDuplicateRows",
+     "line": 2430,
+     "endLine": 2435,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "stripHiddenIfConfigured",
+     "line": 2441,
+     "endLine": 2446,
+     "cc": 1,
+     "params": 5
+    },
+    {
+     "name": "validateDynamicFields",
+     "line": 2452,
+     "endLine": 2502,
+     "cc": 18,
+     "params": 2
+    },
+    {
+     "name": "withStoredDocNoForSource",
+     "line": 2508,
+     "endLine": 2516,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "validateGridRules",
+     "line": 2522,
+     "endLine": 2533,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "applyQualityDocuments",
+     "line": 2536,
+     "endLine": 2568,
+     "cc": 10,
+     "params": 5
+    },
+    {
+     "name": "mergeStoredForValidation",
+     "line": 2571,
+     "endLine": 2595,
+     "cc": 5,
+     "params": 4
+    },
+    {
+     "name": "countByApprovalStatus",
+     "line": 2599,
+     "endLine": 2618,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "countByStatusGroup",
+     "line": 2621,
+     "endLine": 2639,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "searchMinutes",
+     "line": 2646,
+     "endLine": 2648,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "searchMinutesInPass",
+     "line": 2650,
+     "endLine": 2709,
+     "cc": 14,
+     "params": 1
+    },
+    {
+     "name": "pageIndexOf",
+     "line": 2718,
+     "endLine": 2720,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "pageSizeOf",
+     "line": 2722,
+     "endLine": 2731,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "searchConfiguredList",
+     "line": 2733,
+     "endLine": 2742,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "decorateMinutesPage",
+     "line": 2745,
+     "endLine": 2832,
+     "cc": 12,
+     "params": 3
+    },
+    {
+     "name": "applySubmitBlockedReasons",
+     "line": 2839,
+     "endLine": 2844,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "applySerialEditable",
+     "line": 2847,
+     "endLine": 2858,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "applyPolicyFlags",
+     "line": 2861,
+     "endLine": 2866,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "applyFinishedDraftDelete",
+     "line": 2876,
+     "endLine": 2888,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "applyBranchViewOnly",
+     "line": 2890,
+     "endLine": 2907,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "applyStatusReasons",
+     "line": 2913,
+     "endLine": 2935,
+     "cc": 17,
+     "params": 2
+    },
+    {
+     "name": "applyCancelFlags",
+     "line": 2941,
+     "endLine": 2956,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "applyApprovedSignerFlags",
+     "line": 2962,
+     "endLine": 2973,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "applyCancelUserAdmin",
+     "line": 2976,
+     "endLine": 2985,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "rowFlags",
+     "line": 2992,
+     "endLine": 3014,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "lap",
+     "line": 3026,
+     "endLine": 3030,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "logIfSlow",
+     "line": 3032,
+     "endLine": 3037,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "exportMinutes",
+     "line": 3048,
+     "endLine": 3050,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "exportMinutesInPass",
+     "line": 3052,
+     "endLine": 3061,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "listOrder",
+     "line": 3069,
+     "endLine": 3086,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "isDateOrderedExportList",
+     "line": 3089,
+     "endLine": 3091,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "exportListFileName",
+     "line": 3094,
+     "endLine": 3102,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "requireRecordEditingAllowed",
+     "line": 3104,
+     "endLine": 3108,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "validateMinutes",
+     "line": 3111,
+     "endLine": 3121,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "requireUniqueDocNo",
+     "line": 3124,
+     "endLine": 3133,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "directionLabel",
+     "line": 3136,
+     "endLine": 3140,
+     "cc": 2,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+   "lines": 2387,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 161,
+     "rule": "java:S1168",
+     "detail": "cachedTemplate trả null thay collection rỗng",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 1467,
+     "rule": "java:S107",
+     "detail": "putUnitTotals: 9 tham số > 7",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 1897,
+     "rule": "java:S3776",
+     "detail": "signatureFieldValue: cognitive complexity ước lượng 34 > 15",
+     "confidence": "estimate"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 1018,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 2259,
+     "rule": "java:S1643?",
+     "detail": "nối chuỗi bằng += (kiểm có trong vòng lặp)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 373,
+     "rule": "java:S1192",
+     "detail": "literal \"docRender.render.failed\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 642,
+     "rule": "java:S1192",
+     "detail": "literal \".docx\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 752,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_RICH_\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 1048,
+     "rule": "java:S1192",
+     "detail": "literal \"docRender.draftWord.missing\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceImpl.java",
+     "line": 1250,
+     "rule": "java:S1192",
+     "detail": "literal \"_HISTORY\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setHandSigned",
+     "line": 110,
+     "endLine": 113,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setPlannedSigners",
+     "line": 119,
+     "endLine": 122,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setWeighingPrintData",
+     "line": 130,
+     "endLine": 132,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cachedTemplate",
+     "line": 156,
+     "endLine": 166,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "copyOf",
+     "line": 168,
+     "endLine": 170,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "viewCacheKey",
+     "line": 179,
+     "endLine": 214,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "usesCurrentDateTime",
+     "line": 216,
+     "endLine": 220,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "feedColumns",
+     "line": 223,
+     "endLine": 242,
+     "cc": 13,
+     "params": 2
+    },
+    {
+     "name": "generate",
+     "line": 286,
+     "endLine": 296,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "generateForView",
+     "line": 304,
+     "endLine": 306,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "generateForView",
+     "line": 311,
+     "endLine": 321,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "renderForView",
+     "line": 323,
+     "endLine": 357,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "renderForView",
+     "line": 359,
+     "endLine": 375,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "generateCurrentTemplateForView",
+     "line": 379,
+     "endLine": 382,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "renderUnsignedTemplate",
+     "line": 384,
+     "endLine": 388,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setWeighingSignedView",
+     "line": 398,
+     "endLine": 400,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setSignedNameView",
+     "line": 403,
+     "endLine": 405,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "setRejectedViewStamp",
+     "line": 408,
+     "endLine": 410,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "rejectedView",
+     "line": 416,
+     "endLine": 431,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "resolve",
+     "line": 438,
+     "endLine": 461,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "requireTemplateFallbackAllowed",
+     "line": 464,
+     "endLine": 474,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "isRegenerable",
+     "line": 477,
+     "endLine": 481,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "findFrozen",
+     "line": 487,
+     "endLine": 499,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "loadExternalApprovalFile",
+     "line": 509,
+     "endLine": 538,
+     "cc": 11,
+     "params": 1
+    },
+    {
+     "name": "loadLinkedFile",
+     "line": 540,
+     "endLine": 556,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "loadCurrentFile",
+     "line": 563,
+     "endLine": 579,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "isPdf",
+     "line": 581,
+     "endLine": 583,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "isImage",
+     "line": 585,
+     "endLine": 588,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "toPdfFileName",
+     "line": 590,
+     "endLine": 596,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "loadHeader",
+     "line": 598,
+     "endLine": 601,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "renderFromTemplate",
+     "line": 609,
+     "endLine": 611,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "renderFromTemplate",
+     "line": 613,
+     "endLine": 644,
+     "cc": 8,
+     "params": 4
+    },
+    {
+     "name": "configuredOutputFormat",
+     "line": 646,
+     "endLine": 648,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "templateContext",
+     "line": 657,
+     "endLine": 666,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "putRejectReason",
+     "line": 682,
+     "endLine": 692,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "templateMapsRejectReason",
+     "line": 694,
+     "endLine": 697,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "renderBytes",
+     "line": 700,
+     "endLine": 731,
+     "cc": 13,
+     "params": 6
+    },
+    {
+     "name": "renderDocx",
+     "line": 733,
+     "endLine": 773,
+     "cc": 14,
+     "params": 5
+    },
+    {
+     "name": "richTextForPrint",
+     "line": 776,
+     "endLine": 782,
+     "cc": 2,
+     "params": 3
+    },
+    {
+     "name": "loadPrintData",
+     "line": 797,
+     "endLine": 812,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "qlvbSignatureLabels",
+     "line": 818,
+     "endLine": 839,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "payloadPrintData",
+     "line": 846,
+     "endLine": 878,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "withDocHeaderId",
+     "line": 889,
+     "endLine": 893,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "payloadGridAttrMap",
+     "line": 896,
+     "endLine": 910,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "withoutNulls",
+     "line": 912,
+     "endLine": 920,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "previewFromPayload",
+     "line": 924,
+     "endLine": 947,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "requireTemplateMatchesEngine",
+     "line": 954,
+     "endLine": 965,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "renderAndStore",
+     "line": 968,
+     "endLine": 994,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "isDraft",
+     "line": 997,
+     "endLine": 1000,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "findDraftWordFile",
+     "line": 1003,
+     "endLine": 1010,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "discardDraftWord",
+     "line": 1013,
+     "endLine": 1021,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "hasDraftWord",
+     "line": 1025,
+     "endLine": 1028,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "draftWordView",
+     "line": 1031,
+     "endLine": 1059,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "draftWordForSubmit",
+     "line": 1062,
+     "endLine": 1080,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "generateDraftWord",
+     "line": 1084,
+     "endLine": 1102,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "uploadedDraftWord",
+     "line": 1105,
+     "endLine": 1118,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "storeDraftWord",
+     "line": 1126,
+     "endLine": 1141,
+     "cc": 1,
+     "params": 3
+    },
+    {
+     "name": "addDraftWordVersion",
+     "line": 1144,
+     "endLine": 1175,
+     "cc": 1,
+     "params": 5
+    },
+    {
+     "name": "requireDraftForWord",
+     "line": 1177,
+     "endLine": 1181,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "draftWordFileName",
+     "line": 1184,
+     "endLine": 1192,
+     "cc": 8,
+     "params": 2
+    },
+    {
+     "name": "requireValidDocx",
+     "line": 1195,
+     "endLine": 1221,
+     "cc": 13,
+     "params": 2
+    },
+    {
+     "name": "refreshPendingPreview",
+     "line": 1228,
+     "endLine": 1239,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "archivePreviewFiles",
+     "line": 1241,
+     "endLine": 1269,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "replaceLinked",
+     "line": 1271,
+     "endLine": 1282,
+     "cc": 1,
+     "params": 4
+    },
+    {
+     "name": "discardGenerated",
+     "line": 1285,
+     "endLine": 1295,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "currentFileKey",
+     "line": 1298,
+     "endLine": 1306,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "storeFrozen",
+     "line": 1308,
+     "endLine": 1359,
+     "cc": 1,
+     "params": 4
+    },
+    {
+     "name": "archiveFrozen",
+     "line": 1362,
+     "endLine": 1369,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "deleteQuietly",
+     "line": 1371,
+     "endLine": 1378,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "onRollback",
+     "line": 1381,
+     "endLine": 1393,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "buildFillData",
+     "line": 1396,
+     "endLine": 1398,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "buildFillData",
+     "line": 1404,
+     "endLine": 1409,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "buildFillData",
+     "line": 1411,
+     "endLine": 1461,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "putUnitTotals",
+     "line": 1467,
+     "endLine": 1495,
+     "cc": 9,
+     "params": 9
+    },
+    {
+     "name": "addGridRows",
+     "line": 1498,
+     "endLine": 1515,
+     "cc": 5,
+     "params": 6
+    },
+    {
+     "name": "putJoinedAndKeepRepeating",
+     "line": 1522,
+     "endLine": 1537,
+     "cc": 4,
+     "params": 5
+    },
+    {
+     "name": "resolveGridCellValue",
+     "line": 1540,
+     "endLine": 1552,
+     "cc": 3,
+     "params": 5
+    },
+    {
+     "name": "toAttrMap",
+     "line": 1558,
+     "endLine": 1566,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "toGridAttrMap",
+     "line": 1569,
+     "endLine": 1583,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "rosterByRole",
+     "line": 1597,
+     "endLine": 1604,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "renderJasper",
+     "line": 1609,
+     "endLine": 1664,
+     "cc": 14,
+     "params": 4
+    },
+    {
+     "name": "buildJasperGridDataSource",
+     "line": 1666,
+     "endLine": 1683,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "jasperName",
+     "line": 1691,
+     "endLine": 1697,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "emptyDroppable",
+     "line": 1700,
+     "endLine": 1716,
+     "cc": 10,
+     "params": 2
+    },
+    {
+     "name": "linesToHtml",
+     "line": 1722,
+     "endLine": 1728,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "legalLinesToHtml",
+     "line": 1734,
+     "endLine": 1741,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "hasTransform",
+     "line": 1744,
+     "endLine": 1755,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "resolvePrintHeaderField",
+     "line": 1757,
+     "endLine": 1767,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "optionLookupContext",
+     "line": 1776,
+     "endLine": 1780,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "withOptionLabel",
+     "line": 1782,
+     "endLine": 1815,
+     "cc": 14,
+     "params": 5
+    },
+    {
+     "name": "resolveHeaderValue",
+     "line": 1822,
+     "endLine": 1834,
+     "cc": 5,
+     "params": 5
+    },
+    {
+     "name": "hasVerdictStep",
+     "line": 1836,
+     "endLine": 1842,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "firstAttrValue",
+     "line": 1849,
+     "endLine": 1860,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "resolveFieldValue",
+     "line": 1862,
+     "endLine": 1888,
+     "cc": 6,
+     "params": 4
+    },
+    {
+     "name": "signatureFieldValue",
+     "line": 1897,
+     "endLine": 1955,
+     "cc": 34,
+     "params": 4
+    },
+    {
+     "name": "unissuedExternalDocNo",
+     "line": 1969,
+     "endLine": 1980,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "provisionalDocNo",
+     "line": 1991,
+     "endLine": 2021,
+     "cc": 12,
+     "params": 1
+    },
+    {
+     "name": "autoDocNoOf",
+     "line": 2024,
+     "endLine": 2031,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "extSystemOnly",
+     "line": 2034,
+     "endLine": 2041,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "getHeaderFieldValue",
+     "line": 2047,
+     "endLine": 2072,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "withPlannedSigners",
+     "line": 2081,
+     "endLine": 2103,
+     "cc": 5,
+     "params": 3
+    },
+    {
+     "name": "getSystemValue",
+     "line": 2105,
+     "endLine": 2116,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "applyTransformStep",
+     "line": 2119,
+     "endLine": 2142,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "applyTransform",
+     "line": 2144,
+     "endLine": 2161,
+     "cc": 10,
+     "params": 2
+    },
+    {
+     "name": "valueSteps",
+     "line": 2167,
+     "endLine": 2174,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "markIfEquals",
+     "line": 2177,
+     "endLine": 2179,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "formatIsoDateIfApplicable",
+     "line": 2181,
+     "endLine": 2193,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "formatNumber",
+     "line": 2199,
+     "endLine": 2203,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "applyFormatPattern",
+     "line": 2205,
+     "endLine": 2224,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "convertNumberToWords",
+     "line": 2232,
+     "endLine": 2234,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "convertNumberToWords",
+     "line": 2237,
+     "endLine": 2249,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "convertQuantityToWords",
+     "line": 2252,
+     "endLine": 2267,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "readDecimalPartAsWords",
+     "line": 2274,
+     "endLine": 2291,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "readIntegerAsWords",
+     "line": 2293,
+     "endLine": 2295,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "readIntegerAsWords",
+     "line": 2298,
+     "endLine": 2318,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "readGroupOfThree",
+     "line": 2321,
+     "endLine": 2335,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "readTensAndUnit",
+     "line": 2338,
+     "endLine": 2350,
+     "cc": 9,
+     "params": 3
+    },
+    {
+     "name": "readUnitAfterTens",
+     "line": 2353,
+     "endLine": 2360,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "convertDateToVietnamese",
+     "line": 2362,
+     "endLine": 2371,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "toCamelCase",
+     "line": 2373,
+     "endLine": 2385,
+     "cc": 7,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTransferOrigin.java",
+   "lines": 101,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTransferOrigin.java",
+     "line": 97,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTransferOrigin.java",
+     "line": 46,
+     "rule": "java:S6353",
+     "detail": "regex có thể viết gọn: \" JOIN DOC_GRID_ATTR d ON d.DOC_HEADER_ID = TO_NUMBER(REGEXP_\"",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTransferOrigin.java",
+     "line": 51,
+     "rule": "java:S6353",
+     "detail": "regex có thể viết gọn: \" AND REGEXP_LIKE(TRIM(TO_CHAR(b.VALUE)), '^[0-9]{1,18}$')\"",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "branchesOf",
+     "line": 61,
+     "endLine": 64,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "pendingBranches",
+     "line": 67,
+     "endLine": 69,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "collect",
+     "line": 71,
+     "endLine": 80,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "branchesOf",
+     "line": 83,
+     "endLine": 85,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "isOriginRole",
+     "line": 88,
+     "endLine": 90,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "branchNames",
+     "line": 93,
+     "endLine": 99,
+     "cc": 2,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImpl.java",
+   "lines": 675,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImpl.java",
+     "line": 258,
+     "rule": "java:S1192",
+     "detail": "literal \"docActionPolicy.invalid\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setReadCache",
+     "line": 43,
+     "endLine": 45,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "editingScreens",
+     "line": 128,
+     "endLine": 130,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "readOnlyRecord",
+     "line": 133,
+     "endLine": 135,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "fromEditingScreen",
+     "line": 138,
+     "endLine": 145,
+     "cc": 2,
+     "params": 0
+    },
+    {
+     "name": "previewFields",
+     "line": 148,
+     "endLine": 150,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "allowEditOnReject",
+     "line": 153,
+     "endLine": 155,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "allowEditOnReject",
+     "line": 157,
+     "endLine": 157,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "allowCancelWhilePending",
+     "line": 159,
+     "endLine": 159,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cancelApproverRequired",
+     "line": 162,
+     "endLine": 173,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "releaseDocNoOnRollback",
+     "line": 180,
+     "endLine": 182,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "qualityDocType",
+     "line": 185,
+     "endLine": 187,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "numberingChiCucOfCreator",
+     "line": 190,
+     "endLine": 192,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "isQualityDocType",
+     "line": 195,
+     "endLine": 201,
+     "cc": 3,
+     "params": 1
+    },
+    {
+     "name": "externalApprovalDateFutureAllowed",
+     "line": 204,
+     "endLine": 218,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "approvalMethodConfig",
+     "line": 221,
+     "endLine": 224,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "approvalMethodConfig",
+     "line": 227,
+     "endLine": 230,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "inGroup",
+     "line": 238,
+     "endLine": 240,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "setting",
+     "line": 243,
+     "endLine": 262,
+     "cc": 11,
+     "params": 3
+    },
+    {
+     "name": "policy",
+     "line": 264,
+     "endLine": 273,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "lenient",
+     "line": 279,
+     "endLine": 286,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "policy",
+     "line": 288,
+     "endLine": 303,
+     "cc": 6,
+     "params": 2
+    },
+    {
+     "name": "parse",
+     "line": 306,
+     "endLine": 316,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "merge",
+     "line": 319,
+     "endLine": 379,
+     "cc": 12,
+     "params": 2
+    },
+    {
+     "name": "pick",
+     "line": 381,
+     "endLine": 383,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "normalizeMethods",
+     "line": 386,
+     "endLine": 396,
+     "cc": 6,
+     "params": 1
+    },
+    {
+     "name": "normalizeDefault",
+     "line": 398,
+     "endLine": 407,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "externalStaysPending",
+     "line": 410,
+     "endLine": 412,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "externalStaysPending",
+     "line": 415,
+     "endLine": 417,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "handSignedFinal",
+     "line": 420,
+     "endLine": 422,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "listDateFilterByDay",
+     "line": 425,
+     "endLine": 427,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "pinExempt",
+     "line": 430,
+     "endLine": 432,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "creatorCannotDecide",
+     "line": 435,
+     "endLine": 438,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "listColOverrides",
+     "line": 441,
+     "endLine": 443,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "listLocationCols",
+     "line": 446,
+     "endLine": 448,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "listValueFields",
+     "line": 451,
+     "endLine": 453,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "listFallbackFields",
+     "line": 456,
+     "endLine": 467,
+     "cc": 11,
+     "params": 2
+    },
+    {
+     "name": "listUnitFields",
+     "line": 470,
+     "endLine": 472,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "fieldKeyMap",
+     "line": 474,
+     "endLine": 483,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "listGoodsNameLabeled",
+     "line": 486,
+     "endLine": 488,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "clearHiddenOnSave",
+     "line": 491,
+     "endLine": 493,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "saveVisibleOnly",
+     "line": 496,
+     "endLine": 498,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "externalDocNo",
+     "line": 501,
+     "endLine": 503,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "extSystemOnly",
+     "line": 506,
+     "endLine": 511,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "listWithLabels",
+     "line": 514,
+     "endLine": 516,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "cloneStatuses",
+     "line": 519,
+     "endLine": 522,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "cloneEnabled",
+     "line": 525,
+     "endLine": 528,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "signerRules",
+     "line": 531,
+     "endLine": 533,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "signerRules",
+     "line": 536,
+     "endLine": 538,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "signerGrids",
+     "line": 541,
+     "endLine": 544,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "upperGrids",
+     "line": 546,
+     "endLine": 549,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "rulesOf",
+     "line": 551,
+     "endLine": 553,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "submitterMustBe",
+     "line": 556,
+     "endLine": 560,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "submitterMustBe",
+     "line": 563,
+     "endLine": 566,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "reloadSourceOnDraft",
+     "line": 569,
+     "endLine": 571,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "autoDocNo",
+     "line": 574,
+     "endLine": 576,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "reserveDocNo",
+     "line": 579,
+     "endLine": 581,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "numberingRule",
+     "line": 584,
+     "endLine": 586,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "numberingDocType",
+     "line": 589,
+     "endLine": 596,
+     "cc": 2,
+     "params": 2
+    },
+    {
+     "name": "serialDownload",
+     "line": 599,
+     "endLine": 601,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "requireSerialDownload",
+     "line": 604,
+     "endLine": 608,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "headerKindInTemplate",
+     "line": 611,
+     "endLine": 613,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "derivedRefDocTypes",
+     "line": 616,
+     "endLine": 623,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "exportPolicy",
+     "line": 626,
+     "endLine": 637,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "joinCols",
+     "line": 644,
+     "endLine": 660,
+     "cc": 8,
+     "params": 1
+    },
+    {
+     "name": "upperKeys",
+     "line": 662,
+     "endLine": 669,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "safe",
+     "line": 671,
+     "endLine": 673,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImpl.java",
+   "lines": 372,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImpl.java",
+     "line": 129,
+     "rule": "java:S1168",
+     "detail": "myTasks trả null thay collection rỗng",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "summary",
+     "line": 75,
+     "endLine": 77,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "summary",
+     "line": 80,
+     "endLine": 115,
+     "cc": 10,
+     "params": 3
+    },
+    {
+     "name": "myTasks",
+     "line": 122,
+     "endLine": 131,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "submittedAt",
+     "line": 139,
+     "endLine": 141,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "pending",
+     "line": 143,
+     "endLine": 170,
+     "cc": 5,
+     "params": 2
+    },
+    {
+     "name": "setOriginWork",
+     "line": 178,
+     "endLine": 185,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "withOriginWork",
+     "line": 192,
+     "endLine": 209,
+     "cc": 4,
+     "params": 2
+    },
+    {
+     "name": "originSteps",
+     "line": 212,
+     "endLine": 237,
+     "cc": 7,
+     "params": 1
+    },
+    {
+     "name": "originItem",
+     "line": 239,
+     "endLine": 253,
+     "cc": 3,
+     "params": 4
+    },
+    {
+     "name": "openTask",
+     "line": 255,
+     "endLine": 259,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "markDetailHidden",
+     "line": 262,
+     "endLine": 281,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "done",
+     "line": 283,
+     "endLine": 297,
+     "cc": 4,
+     "params": 1
+    },
+    {
+     "name": "lookup",
+     "line": 299,
+     "endLine": 304,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "withDirectionName",
+     "line": 307,
+     "endLine": 322,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "idsOf",
+     "line": 324,
+     "endLine": 328,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "inRange",
+     "line": 331,
+     "endLine": 333,
+     "cc": 3,
+     "params": 3
+    },
+    {
+     "name": "toLocal",
+     "line": 335,
+     "endLine": 337,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "parse",
+     "line": 341,
+     "endLine": 359,
+     "cc": 5,
+     "params": 1
+    },
+    {
+     "name": "get",
+     "line": 363,
+     "endLine": 369,
+     "cc": 2,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocAssignedSignerAccessTest.java",
+   "lines": 217,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocAssignedSignerAccessTest.java",
+     "line": 126,
+     "rule": "java:S1192",
+     "detail": "literal \"demo.ktv.hn02\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 34,
+     "endLine": 39,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "visible",
+     "line": 42,
+     "endLine": 44,
+     "cc": 1,
+     "params": 2
+    },
+    {
+     "name": "documentInScopeRunsWithScope",
+     "line": 47,
+     "endLine": 56,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "inScopeButConfiguredReadRuleDeniesAssignedSignerRetriesWithReadGrant",
+     "line": 59,
+     "endLine": 73,
+     "cc": 2,
+     "params": 0
+    },
+    {
+     "name": "inScopeConfiguredDenialForOtherUserIsRethrown",
+     "line": 76,
+     "endLine": 84,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "assignedSignerOfTheOpenStepSeesTheDocumentOutsideTheScope",
+     "line": 87,
+     "endLine": 101,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "otherUserOutsideTheScopeStaysScoped",
+     "line": 104,
+     "endLine": 113,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "missingDocumentDoesNotAskBpm",
+     "line": 116,
+     "endLine": 120,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "pastSignerCanReadButNotSignAgain",
+     "line": 123,
+     "endLine": 149,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "originBranchViewerOpensForChangeSignerButNotForApproval",
+     "line": 156,
+     "endLine": 185,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "pastSignerOutsideTheScopeReachesCancel",
+     "line": 192,
+     "endLine": 215,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+   "lines": 486,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+     "line": 92,
+     "rule": "java:S1192",
+     "detail": "literal \"tdk.b\" lặp 12 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+     "line": 149,
+     "rule": "java:S1192",
+     "detail": "literal \"businessMinutes.signerAdmin.forbidden\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+     "line": 186,
+     "rule": "java:S1192",
+     "detail": "literal \"PKTCL\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocSignerAdminServiceTest.java",
+     "line": 280,
+     "rule": "java:S1192",
+     "detail": "literal \"BKCH_k0\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "DocSignerAdminServiceTest",
+     "line": 47,
+     "endLine": 52,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "doc",
+     "line": 54,
+     "endLine": 62,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "pendingImport",
+     "line": 64,
+     "endLine": 66,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "userIsAdmin",
+     "line": 68,
+     "endLine": 71,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "administer",
+     "line": 73,
+     "endLine": 85,
+     "cc": 3,
+     "params": 2
+    },
+    {
+     "name": "quanTriKhoChungTuNhapChoDuyetDuocDoiNguoiKy",
+     "line": 88,
+     "endLine": 95,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1DoiNguoiKyBiChanKhiThangDaChot",
+     "line": 98,
+     "endLine": 110,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1DoiNguoiKyChayKhiThangChuaChot",
+     "line": 113,
+     "endLine": 125,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "chonTrungNguoiDangGiuBuocBiChan",
+     "line": 129,
+     "endLine": 141,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongPhaiQuanTriKhoBiChanKhongDoiNguoiKy",
+     "line": 144,
+     "endLine": 151,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongPhaiChoDuyetTrinhKyTrongHeThongBiChan",
+     "line": 154,
+     "endLine": 168,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "coFlagCanChangeSignerChiKhiNhapChoDuyetVaLaQuanTriKho",
+     "line": 171,
+     "endLine": 177,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "bienBanQuanLyChatLuongKhongCoDoiNguoiKy",
+     "line": 180,
+     "endLine": 205,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "quanTriKhoDaKyMotCapVanDoiDuocNguoiKy",
+     "line": 212,
+     "endLine": 219,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongPhaiQuanTriKhoKhongCoNutDoiNguoiKy",
+     "line": 222,
+     "endLine": 226,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "nguoiDuocGiaoBuocKhongPhaiQuanTriKhoKhongDoiDuocNguoiKy",
+     "line": 230,
+     "endLine": 237,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "optionsVaChangeDiQuaCuaNguoiKy",
+     "line": 241,
+     "endLine": 256,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "formSigners",
+     "line": 263,
+     "endLine": 269,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "capLayNguoiTuFormDanhSachTheoOFormKhongQuaPopup",
+     "line": 272,
+     "endLine": 284,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "capLayNguoiTuFormGhiOFormRoiChuyenBuocTheoForm",
+     "line": 287,
+     "endLine": 297,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "origin",
+     "line": 303,
+     "endLine": 309,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "pendingBkch",
+     "line": 311,
+     "endLine": 315,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "adminOf",
+     "line": 318,
+     "endLine": 332,
+     "cc": 1,
+     "params": 1
+    },
+    {
+     "name": "d3Ac1QuanTriKhoDonViDenKhongDoiDuocChanDonViDi",
+     "line": 335,
+     "endLine": 347,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "d3Ac1QuanTriKhoDonViDiDoiDuocChanDonViDi",
+     "line": 350,
+     "endLine": 364,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "quanTriKhoChiCucKhoDiLayDanhSachVaGhiNguoiGiaoKhongLocPhamVi",
+     "line": 371,
+     "endLine": 394,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "capLayNguoiTuFormKhongPhaiKhoDiVanLocPhamVi",
+     "line": 397,
+     "endLine": 409,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "d3Ac1QuanTriKhoDonViDiKhongDoiDuocChanDonViDen",
+     "line": 412,
+     "endLine": 423,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "viecDoiNguoiKyChiChoQuanTriKhoChiCucDiOBuocNguoiGiao",
+     "line": 430,
+     "endLine": 443,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "tenBuocChoCauBao",
+     "line": 446,
+     "endLine": 449,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "doiNguoiKyThuongXongThiDungLaiBanTrinhKyNeuChuaAiKy",
+     "line": 453,
+     "endLine": 465,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "capLayNguoiTuFormChonTrungNguoiDangGiuBiChanKhongGhiForm",
+     "line": 468,
+     "endLine": 476,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongSuyDuocChiCucKhongPhaiQuanTri",
+     "line": 479,
+     "endLine": 484,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocCancellationApproverPolicyTest.java",
+   "lines": 190,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocCancellationApproverPolicyTest.java",
+     "line": 43,
+     "rule": "java:S1192",
+     "detail": "literal \"PKNCL\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocCancellationApproverPolicyTest.java",
+     "line": 43,
+     "rule": "java:S1192",
+     "detail": "literal \"{\\\"kind\\\":\\\"LAB\\\",\\\"processKey\\\":\\\"QLCL_LAB\\\"}\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocCancellationApproverPolicyTest.java",
+     "line": 56,
+     "rule": "java:S1192",
+     "detail": "literal \"CUSTOM_QC\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocCancellationApproverPolicyTest.java",
+     "line": 143,
+     "rule": "java:S1192",
+     "detail": "literal \"external-updater\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "approved",
+     "line": 27,
+     "endLine": 30,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "quality",
+     "line": 32,
+     "endLine": 39,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "approvedLabDoesNotReserveCancellationForTheLastSignerOrExternalUpdater",
+     "line": 42,
+     "endLine": 52,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "futureExternalApprovalDateIsAllowedOnlyForDocTypesDeclaringQualityPolicy",
+     "line": 55,
+     "endLine": 63,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1ActionPolicyAllowFutureDateOpensFutureApprovalDateForLnkOnly",
+     "line": 66,
+     "endLine": 84,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "docNoIsReleasedOnRollbackForEveryDocType",
+     "line": 87,
+     "endLine": 95,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "qualityDocTypeStillFollowsQualityPolicyOnly",
+     "line": 98,
+     "endLine": 108,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "labExceptionComesFromConfigurationRatherThanTheDocumentCode",
+     "line": 111,
+     "endLine": 115,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "everyQualityDocumentIsExemptNotOnlyLab",
+     "line": 118,
+     "endLine": 128,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "importDocumentWithoutQualityPolicyKeepsRestrictionEvenWhenOtherRulesExist",
+     "line": 131,
+     "endLine": 138,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "regularApprovedImportsKeepTheSameOwnerAndApiRestrictions",
+     "line": 141,
+     "endLine": 153,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "pendingAndExportDocumentsKeepTheirExistingCancellationPolicy",
+     "line": 156,
+     "endLine": 166,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "labExceptionDoesNotRemoveFinishedBranchOrExternalSystemLocks",
+     "line": 169,
+     "endLine": 180,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "invalidQualityPolicyDoesNotSilentlyRemoveTheApproverRestriction",
+     "line": 183,
+     "endLine": 188,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+   "lines": 256,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 126,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 138,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 148,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 158,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 159,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 176,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 188,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 201,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 202,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 204,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 205,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 215,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 223,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 232,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 242,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 243,
+     "rule": "java:S8688",
+     "detail": ".now() không truyền ZoneId/Clock",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 58,
+     "rule": "java:S1192",
+     "detail": "literal \"SIGN_DATE\" lặp 17 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 58,
+     "rule": "java:S1192",
+     "detail": "literal \"RECEIVE_DATE\" lặp 8 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 58,
+     "rule": "java:S1192",
+     "detail": "literal \"DEADLINE_DATE\" lặp 9 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 75,
+     "rule": "java:S1192",
+     "detail": "literal \"EXTERNAL\" lặp 18 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 104,
+     "rule": "java:S1192",
+     "detail": "literal \"TODAY\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocExternalSignDateRulesTest.java",
+     "line": 114,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_DATE\" lặp 11 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "compare",
+     "line": 42,
+     "endLine": 52,
+     "cc": 0,
+     "params": 4
+    },
+    {
+     "name": "pnk",
+     "line": 54,
+     "endLine": 68,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "approvalDateBeforeReceiveDateIsBlocked",
+     "line": 72,
+     "endLine": 78,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "approvalDateOnOrAfterReceiveDatePasses",
+     "line": 82,
+     "endLine": 87,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ruleComparingAgainstSignDateApplies",
+     "line": 91,
+     "endLine": 96,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "unrelatedRulesAreIgnored",
+     "line": 100,
+     "endLine": 109,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "bkch",
+     "line": 113,
+     "endLine": 131,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac3BkchApprovalDateBeforeDocDateIsBlocked",
+     "line": 135,
+     "endLine": 141,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac3BkchApprovalDateAfterTodayIsBlocked",
+     "line": 145,
+     "endLine": 151,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac3BkchApprovalDateInRangePasses",
+     "line": 155,
+     "endLine": 160,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "lnk",
+     "line": 162,
+     "endLine": 181,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "lnkBlankMaxMessageIsSkippedForFutureDate",
+     "line": 185,
+     "endLine": 189,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1LnkFutureDateBoundedByDeadlineDate",
+     "line": 193,
+     "endLine": 207,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "lnkNullMaxMessageIsSkipped",
+     "line": 211,
+     "endLine": 216,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "lnkCompareStillApplies",
+     "line": 220,
+     "endLine": 225,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "upperBoundBkchFutureUsesRuleMessage",
+     "line": 229,
+     "endLine": 235,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "upperBoundLnkIgnoresBlankMaxAndCompare",
+     "line": 239,
+     "endLine": 244,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "noRuleNoAttrRead",
+     "line": 248,
+     "endLine": 254,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotalsTest.java",
+   "lines": 51,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotalsTest.java",
+     "line": 43,
+     "rule": "java:S112",
+     "detail": "printSpecDocDuBonKhoa khai throws Exception/Throwable chung",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocGridUnitTotalsTest.java",
+     "line": 16,
+     "rule": "java:S1192",
+     "detail": "literal \"ACTUAL_QTY\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "row",
+     "line": 15,
+     "endLine": 17,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "haiDvtThiHaiDongTheoThuTuXuatHien",
+     "line": 20,
+     "endLine": 28,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "motDvtMotDong",
+     "line": 31,
+     "endLine": 35,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongCoSoThiNull",
+     "line": 38,
+     "endLine": 40,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "printSpecDocDuBonKhoa",
+     "line": 43,
+     "endLine": 49,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderExternalApprovalDateTest.java",
+   "lines": 109,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderExternalApprovalDateTest.java",
+     "line": 48,
+     "rule": "java:S1192",
+     "detail": "literal \"requireExternalApproval\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 31,
+     "endLine": 36,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "request",
+     "line": 38,
+     "endLine": 45,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "check",
+     "line": 47,
+     "endLine": 50,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "futureDateIsRejected",
+     "line": 54,
+     "endLine": 59,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "futureDateIsAcceptedWhenPolicyAllows",
+     "line": 63,
+     "endLine": 70,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac2BkchAndPnkFutureDateStillRejected",
+     "line": 74,
+     "endLine": 82,
+     "cc": 1,
+     "params": 0
+    },
+    {
+     "name": "approvalNumberLongerThan500CharactersIsRejected",
+     "line": 86,
+     "endLine": 99,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "todayAndPastAreAccepted",
+     "line": 103,
+     "endLine": 107,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocListApprovedSignerFlagTest.java",
+   "lines": 69,
+   "findings": [],
+   "methods": [
+    {
+     "name": "header",
+     "line": 21,
+     "endLine": 27,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "dto",
+     "line": 29,
+     "endLine": 33,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac2_flagsOnlyImportApprovedRowsByCanChange",
+     "line": 36,
+     "endLine": 56,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac2_noApprovedSignerAdminBean_leavesFlagNull",
+     "line": 59,
+     "endLine": 67,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+   "lines": 338,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 85,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_HEADER\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 98,
+     "rule": "java:S1192",
+     "detail": "literal \"PNK-018\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 125,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_HEADER:1\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 128,
+     "rule": "java:S1192",
+     "detail": "literal \"DOC_HEADER:2\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 187,
+     "rule": "java:S1192",
+     "detail": "literal \"SIGNED\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/MyWorkServiceImplTest.java",
+     "line": 248,
+     "rule": "java:S1192",
+     "detail": "literal \"Duyệt\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 52,
+     "endLine": 65,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "tasksAre",
+     "line": 67,
+     "endLine": 72,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "task",
+     "line": 74,
+     "endLine": 82,
+     "cc": 0,
+     "params": 4
+    },
+    {
+     "name": "doc",
+     "line": 84,
+     "endLine": 87,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "choDuyetGomChungTuVaBaoCaoMoiNhatTruocBoKhoaLaVaHoSoDaXoa",
+     "line": 90,
+     "endLine": 113,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "local",
+     "line": 114,
+     "endLine": 116,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac1ChoDuyetNgayCuaViecLaNgayGuiDuyetKhongPhaiLucGiao",
+     "line": 123,
+     "endLine": 141,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1LocNgayNhomChoDuyetTheoNgayGuiDuyet",
+     "line": 145,
+     "endLine": 162,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "sapHetHanKhiQuaHanHoacConDuoi24Gio",
+     "line": 166,
+     "endLine": 180,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "daThucHienMoiHoSoMotTheTongSoLayTuSql",
+     "line": 183,
+     "endLine": 201,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "soNgayMacDinh7KepTrong1Den90",
+     "line": 204,
+     "endLine": 209,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "bpmLoiVanTraNhomDaThucHienVaBaoNhomChoDuyetKhongTaiDuoc",
+     "line": 212,
+     "endLine": 223,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "khongCoNguoiDangNhapTraRongKhongGoiBpm",
+     "line": 226,
+     "endLine": 235,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "summaryRejectsFromDateAfterToDate",
+     "line": 238,
+     "endLine": 243,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "tenLoaiChungTuLayTheoChieuKhiAPDomainCoKhai",
+     "line": 246,
+     "endLine": 259,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "chuaKhaiTenTheoChieuHoacLoiDocCauHinhThiGiuTenLoaiChungTu",
+     "line": 262,
+     "endLine": 269,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "quanTriKhoChiCucDiThayBangKeChoNguoiGiaoVaAnXemChiTiet",
+     "line": 276,
+     "endLine": 316,
+     "cc": 2,
+     "params": 0
+    },
+    {
+     "name": "daThucHienChungTuDonViKhacAnXemChiTiet",
+     "line": 320,
+     "endLine": 336,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "VBTT_cc141": {
+  "http": 200,
+  "kq": [
+   "07/QĐ-CC-HN"
+  ]
+ },
+ "VBTT_cc142": {
+  "http": 200,
+  "kq": [
+   "09/QĐ-CC-HN"
+  ]
+ },
+ "VBTT_chuoi_thay_the": {
+  "http": 200,
+  "kq": [
+   "E2E261013-DTHAULT-NK2/QĐ-CCHN",
+   "E2E261013-DTHAULT-NK/QĐ-CCHN"
+  ]
+ },
+ "VBTT_nhanh_da_ket_thuc": {
+  "http": 200,
+  "kq": [
+   "1490/QĐ-CC-HN"
+  ]
+ },
+ "VBTT_KV3_391_da_bi_thay": {
+  "http": 200,
+  "kq": [
+   "27/QĐ-CC-KV3"
+  ]
+ },
+ "SoVBCanCu_KV3": [],
+ "BKCH": {
+  "30037": {
+   "tuongLai": "Ngày ký phải lớn hơn hoặc bằng Ngày lập.",
+   "truocNgayLap": "Ngày ký phải lớn hơn hoặc bằng Ngày lập.",
+   "hopLe_khongTep": "Please attach at least one signed document when signing outside the system."
+  },
+  "30070": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "30217": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "30378": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "30432": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "30886": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "30919": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "31481": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "31483": {
+   "tuongLai": "Ngày ký phải lớn hơn hoặc bằng Ngày lập.",
+   "truocNgayLap": "Ngày ký phải lớn hơn hoặc bằng Ngày lập.",
+   "hopLe_khongTep": "Please attach at least one signed document when signing outside the system."
+  },
+  "31495": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "31880": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "31890": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "32099": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "32102": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "32103": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "32105": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "32107": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "33503": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "34060": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "34064": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "34080": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "34086": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "35706": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "35809": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "35824": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "35883": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "35902": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "37320": {
+   "tuongLai": "Field Tên hàng DTQG is outside the configured source."
+  },
+  "37385": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "37781": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  },
+  "37787": {
+   "tuongLai": "Bảng kê cân hàng (nhập) was rejected and can no longer be edited or resubmitted. Please create a new one with the Add button."
+  }
+ }
+}

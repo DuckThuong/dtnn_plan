@@ -1,0 +1,14 @@
+﻿URL http://localhost:4400/document-dynamic/import/38200?docCode=BKCH
+BUTTONS ["18","LL","LL\nluong_chicuc3 luong_chicuc3","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Mua trực tiếp rộng rãi cho mọi đối tượng","Điều chuyển nội bộ","Nhập chênh lệch kiểm kê","Nhập khác","Hủy","Xem văn bản","Lưu và gửi trình","Lưu","Thêm dòng","Thêm dòng"]
+click Chỉnh sửa false
+sua-38200 {"found":true,"label":"Ngày ký bảng kê","required":false,"input":{"readOnly":false,"disabled":true,"attrReadonly":null,"attrDisabled":"","value":"","placeholder":"","pickerClass":null,"outer":"<input pinputtext=\"\" data-p-maskable=\"\" type=\"text\" role=\"combobox\" aria-autocomplete=\"none\" aria-haspopup=\"dialog\" autocomplete=\"off\" class=\"p-datepicker-input p-component p-inputtext\" id=\"cmm-dpk-8tpvo1zw2cc\" aria-expanded=\"false\" disabled=\"\" placeholder=\"\" tabindex=\"0\" autofocus=\"true\" data-p=\"\" pc540=\"\" pc541=\"\" data-pc-name=\"pcinputtext\" data-pc-extend=\"inputtext\" data-pc-section=\"root\">"}}
+URL http://localhost:4400/document-dynamic/import/create?docCode=BKCH
+them-moi {"found":true,"label":"Ngày ký bảng kê","required":false,"input":{"readOnly":false,"disabled":true,"attrReadonly":null,"attrDisabled":"","value":"","placeholder":"","pickerClass":null,"outer":"<input pinputtext=\"\" data-p-maskable=\"\" type=\"text\" role=\"combobox\" aria-autocomplete=\"none\" aria-haspopup=\"dialog\" autocomplete=\"off\" class=\"p-datepicker-input p-component p-inputtext\" id=\"cmm-dpk-9guw40vnpzi\" aria-expanded=\"false\" disabled=\"\" placeholder=\"\" tabindex=\"0\" autofocus=\"true\" data-p=\"\" pc543=\"\" pc544=\"\" data-pc-name=\"pcinputtext\" data-pc-extend=\"inputtext\" data-pc-section=\"root\">"}}
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=38200',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

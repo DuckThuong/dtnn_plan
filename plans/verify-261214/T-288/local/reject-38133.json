@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-15T07:46:12.056Z",
+  "docHeaderId": 38133,
+  "who": "thukho_kv3",
+  "http": 404,
+  "message": "HTTP 404 Not Found | Body: <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.31.11</center>\r\n</body>\r\n</html>",
+  "traceId": "ec58b3ba-c2e0-4d8e-9900-861c8a6b7c44",
+  "planSteps": []
+}

@@ -1,0 +1,17 @@
+﻿ĐIỂM KHO dòng 1: Điểm kho Vũ Thư
+OPT Tên hàng ["Gạo trắng thơm","Gạo trắng thơm - Hạt dài","Gạo trắng thơm - Hạt dài - Tỷ lệ tấm 10%","Gạo trắng thơm - Hạt dài - Tỷ lệ tấm 15%","Gạo trắng thơm - Hạt dài - Tỷ lệ tấm 20%","Gạo trắng thơm - Hạt dài - Tỷ lệ tấm 25%","Gạo trắng thơm - Hạt dài - Tỷ lệ tấm 5%","Gạo trắng thơm - Hạt ngắn","Gạo trắng thơm - Hạt ngắn - Tỷ lệ tấm 10%","Gạo trắng thơm - Hạt ngắn - Tỷ lệ tấm 15%","Gạo trắng thơm - Hạt ngắn - Tỷ lệ tấm 20%","Gạo trắng thơm - Hạt ngắn - Tỷ lệ tấm 25%"]
+OPT Đi/Đến ["Đi","Đến"]
+FORM {"sel":["Nhập hàng","Lương thực","Điều chuyển nội bộ","Quyết định","Cấp Chi Cục","QĐ điều chuyển nội bộ Chi cục","Chi cục DTNN khu vực III","","","","","Gạo trắng thơm","Đến"],"row":"1 Điểm kho Vũ Thư Gạo trắng thơm Đến Kg "}
+NÚT Lưu: số= 1 disabled= false
+URL sau Lưu /document-management/38296/view
+TOAST/ERR Lưu chứng từ thành công.
+POSTS ["POST /config-engine/api/business-minutes/create 200 {\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38296,\"direction\":\"IMPORT\",\"docNo\":\"30/QĐ-CC-KV3\",\"planYear\":2026,\"method\":\"NHAP_DCNB\",\"abstractText\":\"[T447-A] E2E D9 ca A: QĐ ĐCNB Lương thực, đơn vị ban hành = Chi cục KV3\",\"approvalStatus\":\"DuThao\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH"]
+GHI tao-moi.tsv id 38296
+BLOCKED []
+CE_LOCAL hits 13 [
+  'POST http://localhost:8115/api/business-minutes/field-options/batch',
+  'POST http://localhost:8115/api/business-minutes/field-options/batch',
+  'POST http://localhost:8115/api/business-minutes/create',
+  'GET http://localhost:8115/api/business-minutes/render?code=QDNH&id=38296',
+  'POST http://localhost:8115/api/business-minutes/field-options/batch'
+]

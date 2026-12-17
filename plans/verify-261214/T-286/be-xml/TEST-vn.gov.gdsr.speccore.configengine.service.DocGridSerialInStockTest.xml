@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:11.175Z" hostname="ES-THUONGTD6" time="1.304">
+  <properties/>
+  <testcase name="returnedSerialIsInStockButOutForServiceAndHeldByOthersAreNot()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.516"/>
+  <testcase name="dsdtqgHidesSerialsHeldByAnotherActiveList()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.067"/>
+  <testcase name="serialHeldByTheOpenVoucherStillShowsForThatVoucher()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.074"/>
+  <testcase name="listAndFileImportReturnRegisteredLotTypeAndRemainingQuantity()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.226"/>
+  <testcase name="noLocationDoesNotReturnSerialsFromOtherLotsWhileTheFormIsLoading()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.04"/>
+  <testcase name="activeDtqgListReservesSerialsAgainstExportPickingImportAndDirectSaveUntilRemoved()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.288"/>
+  <testcase name="approvedExportKeepsExclusiveSerialOwnershipUntilTheVoucherReleasesIt()" classname="vn.gov.gdsr.speccore.configengine.service.DocGridSerialInStockTest" time="0.079"/>
+  <system-out><![CDATA[11:42:09.108 [Test worker] INFO org.hibernate.orm.core -- HHH000001: Hibernate ORM core version 7.2.25.Final
+11:42:09.778 [Test worker] WARN org.hibernate.orm.connections.pooling -- HHH10001002: Using built-in connection pool (not intended for production use)
+11:42:10.300 [Test worker] INFO org.hibernate.orm.connections.pooling -- HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:doc_grid_serial;MODE=Oracle;DB_CLOSE_DELAY=-1;NON_KEYWORDS=VALUE]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DOC_GRID_SERIAL/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+11:42:11.159 [Test worker] INFO org.hibernate.orm.core -- HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

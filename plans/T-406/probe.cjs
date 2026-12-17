@@ -1,0 +1,1 @@
+﻿module.exports = async ({ api, log }) => { const d = ((await api('GET','/config-engine/api/business-minutes/37593')).body||{}).data; log(JSON.stringify(d.attrs)); log(JSON.stringify(d.gridAttrs.STOCKTAKE_RESULT)); log(Object.keys(d.gridAttrs)); };

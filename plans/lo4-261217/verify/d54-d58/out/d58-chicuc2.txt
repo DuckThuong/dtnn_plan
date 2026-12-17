@@ -1,0 +1,81 @@
+﻿
+### chicuc2 cây 38255 HTTP 400 {"title":"Validation failed","status":400,"detail":"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.","code":"BUSINESS_VALIDATION_FAILED","traceId":"0dac2234-cda4-4a0c-8cb2-f7e7fadb132b"}
+  DOM không có cây
+  DOM ⊕ = 0 / 22 node
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+
+### chicuc2 cây 37875 HTTP 400 {"title":"Validation failed","status":400,"detail":"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.","code":"BUSINESS_VALIDATION_FAILED","traceId":"1de41305-17c8-4f1c-beef-7c2693d4f916"}
+  DOM ⊕ = 0 / 22 node
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+
+### chicuc2 cây 38204 HTTP 400 {"title":"Validation failed","status":400,"detail":"Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.","code":"BUSINESS_VALIDATION_FAILED","traceId":"19772d90-db81-4d52-853e-b9dbb97c851d"}
+  DOM ⊕ = 0 / 22 node
+   - Quyết định/công văn nhập hàng (QDNH)  {không bấm được}
+   - Biên bản bàn giao kho (BBBGK)  {không bấm được}
+   - Biên bản nghiệm thu bảo quản lần đầu (BBNTBQ)  {không bấm được}
+   - Lệnh nhập kho (LNK)  {không bấm được}
+   - Thông báo giao hàng (TBNH)  {không bấm được}
+   - Biên bản bàn giao hồ sơ (BBBGHSO)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm tra chất lượng (PKTCL)  {không bấm được}
+   - Bảng kê cân hàng (BKCH)  {không bấm được}
+   - Phiếu nhập kho (PNK)  {không bấm được}
+   - Biên bản nhập đầy kho (BBNDK_CL)  {không bấm được}
+   - Biên bản kết thúc nhập kho (BBKTNK_CL)  {không bấm được}
+   - Biên bản lấy mẫu (BBLM)  {không bấm được}
+   - Biên bản bàn giao mẫu (BBBGM)  {không bấm được}
+   - Phiếu kiểm nghiệm chất lượng (PKNCL)  {không bấm được}
+   - BB giao nhận (BBGN)  {không bấm được}
+   - Biên bản kiểm tra độ kín lô hàng (BBKTDK)  {không bấm được}
+   - BB đối chiếu (BBDC)  {không bấm được}
+   - BB xác nhận KL CVHT (BBXNKL)  {không bấm được}
+   - Bảng kê phiếu nhập kho (BKPN)  {không bấm được}
+   - Báo cáo kết quả (BCKQ)  {không bấm được}
+  POST 38255/start-execution branch 6 ⇒ 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+  POST 38255/finish-execution branch 6 ⇒ 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+  POST 38255/start-execution branch 90055 ⇒ 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+  POST 38255/finish-execution branch 90055 ⇒ 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+BLOCKED []

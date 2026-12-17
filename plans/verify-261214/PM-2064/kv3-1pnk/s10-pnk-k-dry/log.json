@@ -1,0 +1,203 @@
+{
+  "step": "s10-pnk-k-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T06:25:59.928Z",
+      "st": "btn:Thêm mới Phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:03.457Z",
+      "st": "wait:3500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:04.355Z",
+      "st": "date:^Ngày nhập kho$=14/12/2026",
+      "r": "14/12/2026",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:09.408Z",
+      "st": "node:Chọn Đơn vị/vị trí lưu kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:10.942Z",
+      "st": "css:.p-tree-node-toggle-button@2",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:12.487Z",
+      "st": "css:.p-tree-node-toggle-button@3",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:14.025Z",
+      "st": "css:.p-tree-node-toggle-button@4",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:19.122Z",
+      "st": "node:VT.N_Lô 2",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:19.672Z",
+      "st": "fill:^Tích lượng kho sử dụng=100",
+      "r": {
+        "ok": true
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:20.636Z",
+      "st": "date:^Thời gian giao, nhận hàng$=14/12/2026",
+      "r": "14/12/2026 00:00",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:21.492Z",
+      "st": "grid:5=10",
+      "r": "10",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:25.521Z",
+      "st": "btn:^Lưu$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [
+        "Lỗi\nHttp failure response for /config-engine/api/business-minutes/create: 0 Unknown Error"
+      ],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:28.039Z",
+      "st": "wait:2500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:26:28.191Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Năm kế hoạch",
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ giao NV nhập hàng",
+        "Số hợp đồng",
+        "Ngày ký hợp đồng",
+        "Mã QHNS",
+        "Biên bản lấy mẫu",
+        "Số phiếu nhập kho",
+        "Ngày nhập kho",
+        "Ngày ký phiếu",
+        "Nợ",
+        "Có",
+        "Đơn vị cung cấp hàng",
+        "Đơn vị/vị trí lưu kho",
+        "Tích lượng kho sử dụng (kg)",
+        "Thời gian giao, nhận hàng",
+        "Họ và tên người giao hàng",
+        "Số CMT/CCCD",
+        "Đơn vị/Công ty (của người giao hàng)",
+        "Địa chỉ",
+        "Giấy ủy quyền số",
+        "Ngày giấy ủy quyền",
+        "Người ủy quyền",
+        "Ghi chú"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:26:28.194Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n7.1\nPhiếu nhập kho\n8\nNhập hàng vào kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T06:26:21.511Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"PNK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"NH_SUM_GOODS_ACTUAL_QTY\":\"10\",\"NH_SUM_GOODS_DOC_QTY\":\"10\",\"NH_SUM_GOODS_AMOUNT\":\"0\",\"PLAN_YEAR\":\"2026\",\"DECISION_NO\":\"23/QĐ-CC-KV3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"CONTRACT_NO\":\"E2E-261214-396/HĐMB\",\"CONTRACT_SIGN_DATE\":\"2026-12-14\",\"BUDGET_REL_CODE\":\"\",\"SAMPLING_MINUTES_NO\":\"\",\"DOC_NO\":\"\",\"RECEIVE_DATE\":\"2026-12-14\",\"SIGN_DATE\":\"\",\"DEBIT_ACCOUNT\":\"\",\"CREDIT_ACCOUNT\":\"\",\"SUPPLIER_NAME\":\"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO\",\"WAREHOUSE_ID\":\"92272\",\"WH_REMAINING_CAPACITY\":\"\",\"WH_USED_AREA\":\"100\",\"HANDOVER_TIME\":\"2026-12-14T00:00\",\"STOREHOUSE_ID\":\"91889\",\"COMPARTMENT_ID\":\"91890\",\"LOT_ID\":\"92272\",\"NH_SELECTED_LOCATION\":\"92272\",\"ORDER_DEADLINE_DATE\":\"2026-12-31\",\"NH_CONTRACT_SITE_KEY\":\"E2E-261214-396/HĐMB#90056\",\"NH_TRANSFER_SITE_KEY\":\"23/QĐ-CC-KV3#90056\",\"ORG_UNIT_ID\":\"12\",\"DELIVERER_NAME\":\"\",\"DELIVERER_ID_NO\":\"\",\"DELIVERER_ORG\":\"\",\"DELIVERER_ADDRESS\":\"\",\"AUTH_LETTER_NO\":\"\",\"AUTH_LETTER_DATE\":\"\",\"AUTH_LETTER_SIGNER\":\"\",\"NOTE\":\"\"},\"gridAttrs\":{\"ATTACHMENT\":[],\"ATTACH_DOC\":[],\"GOODS\":[{\"GOODS_ID\":\"28\",\"TRANSFER_PRICE\":\"\",\"GOODS_CODE\":\"MRXCAHKD30kVA_1\",\"UOM\":\"2\",\"DOC_QTY\":\"10\",\"ACTUAL_QTY\":\"10\",\"TRANSFER_QUOTA_QTY\":\"\",\"UNIT_PRICE\":\"0\",\"AMOUNT\":\"0\",\"GOODS_NAME\":\"Máy phát điện 30kVA\",\"WAREHOUSE_ID\":\"92272\"}]},\"treeBranchKey\":\"38008:90055\"}"
+    }
+  ],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

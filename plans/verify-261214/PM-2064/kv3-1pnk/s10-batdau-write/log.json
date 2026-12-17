@@ -1,0 +1,106 @@
+{
+  "step": "s10-batdau-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/start-execution$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T05:24:58.392Z",
+      "st": "btn:Bắt đầu thực hiện",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38008?docCode=QDNH&mode=view&goods=VT&method=NHAP_KHAC&tab=grp_KHU_VUC",
+      "toasts": [],
+      "dlg": [
+        "Bắt đầu thực hiện nhập hàng\n\nBắt đầu thực hiện nhập hàng cho DTNN khu vực III?\n\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:25:03.434Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38008?docCode=QDNH&mode=view&goods=VT&method=NHAP_KHAC&tab=grp_KHU_VUC",
+      "toasts": [
+        "Đã bắt đầu thực hiện nhập hàng."
+      ],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T05:25:06.451Z",
+      "st": "wait:3000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38008?docCode=QDNH&mode=view&goods=VT&method=NHAP_KHAC&tab=grp_KHU_VUC",
+      "toasts": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T05:25:06.622Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38008?docCode=QDNH&mode=view&goods=VT&method=NHAP_KHAC&tab=grp_KHU_VUC",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Xem văn bản",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị"
+      ],
+      "labels": [
+        "Số văn bản",
+        "Cấp đơn vị ban hành",
+        "Loại văn bản",
+        "Ngày ban hành",
+        "Đơn vị ban hành",
+        "Trích yếu",
+        "Lý do nhập",
+        "Số văn bản căn cứ",
+        "Cấp văn bản căn cứ",
+        "Ngày ban hành văn bản căn cứ",
+        "Văn bản bị thay thế",
+        "Căn cứ pháp lý",
+        "Căn cứ thực tiễn",
+        "Tình trạng, lý do, nguyên nhân thực hiện nhiệm vụ",
+        "Đề xuất phương án, tổ chức thực hiện",
+        "Đánh giá tình trạng kho hàng",
+        "Nội dung khác"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:25:06.625Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n8\nNhập hàng vào kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [
+    {
+      "at": "2026-12-14T05:24:58.417Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/38008/start-execution",
+      "body": "{\"branchUnitId\":90055}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T05:24:59.204Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/38008/start-execution",
+      "status": 200,
+      "body": "{\"data\":{\"processKey\":\"NHAP_VT_KHAC\",\"rootDocHeaderId\":38008,\"treeKey\":\"GRID:38008\",\"signerOnly\":false,\"chain\":[{\"docHeaderId\":38008,\"docNo\":\"396/QĐ-CDTNN\",\"docTypeCode\":\"QDNH\",\"executionStatus\":\"DangThucHien\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"ISSUER_LEVEL\":\"3\",\"DECISION_KIND\":\"QĐ nhập hàng (hình thức khác)\",\"ISSUING_ORG_NAME\":\"Cục Dự trữ Nhà nước\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ nhập VT Nhập khác cho CC-KV3 (1 PNK, test node Nhập hàng vào kho) — dữ liệu kiểm thử, xóa sau test\",\"IMPORT_REASON\":\"E2E-261214 kiểm thử PM-2064\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"396/QĐ-CDTNN\",\"EXEC_STARTED_BRANCHES\":\"90055\",\"EXT_APPROVAL_NO\":\"1287/QĐ-QLVB\",\"SIGN_SUBMIT_MODE\":\"EXT_SYSTEM\",\"DOC_DATE\":\"2026-12-14\",\"EXT_APPROVAL_DATE\":\"2026-12-14\"},\"approvalStatus\":\"DaDuyet\",\"approvalStatusName\":\"Đã duyệt\",\"expired\":false,\"branchOpening\":false,\"leading\":false}],\"branches\":[{\"branchUnitId\":90055,\"branchName\":\"DTNN khu vực III\",\"decisions\":[{\"docHeaderId\":38009,\"docNo\":\"23/QĐ-CC-KV3\",\"docTypeCode\":\"QDNH\",\"executionStatus\":\"DangThucHien\",\"attrs\":{\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\",\"ISSUING_ORG_NAME\":\"DTNN khu vực III\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"DECISION_NO\":\"396/QĐ-CDTNN\",\"PARENT_DECISION_LEVEL\":\"3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"23/QĐ-CC-KV3\",\"PHAN_LOAI\":\"QD\",\"EXT_APPROVAL_NO\":\"1288/QĐ-QLVB\",\"SIGN_SUBMIT_MODE\":\"EXT_SYSTEM\",\"DOC_DATE\":\"2026-12-14\",\"EXT_APPROVAL_DATE\":\"2026-12-14\"},\"approvalStatus\":\"DaDuyet\",\"approvalStatusName\":\"Đã duyệt\",\"expired\":false,\"branchOpening\":true,\"leading\":false,\"branchKey\":\"38008:90055\"}],\"docs\":[],\"ended\":false,\"overdue\":false,\"overdueDays\":0,\"started\":true,\"importStarted\":true,\"startDocHeaderId\":38008,\"conditionContext\":{},\"supplementaryDecisions\":[],\"hiddenDocTypes\":[\"BBKTDK\"],\"readOnly\":false,\"viewOnly\":false,\"branchKey\":\"38008:90055\",\"stocktakeStorehouses\":[],\"lockedDocTypes\":[],\"lockedReasons\":{},\"contractNos\":[]}],\"afterFinishDocTypes\":[\"BCKQ\"],\"multiRecordDocTypes\":[\"BBBGHSO\",\"BBBGK\",\"BBBGM\",\"BBBGM_VT\",\"BBDC\",\"BBGN\",\"BBGN_X\",\"BBKK\",\"BBKTCL\",\"BBKTCTCL\",\"BBKTDK\",\"BBKTKT\",\"BBKTNK_CL\",\"BBKTNQ\",\"BBKTSL\",\"BBLDVH\",\"BBLM\",\"BBLM_VT\",\"BBNDK_CL\",\"BBNTBQ\",\"BBTGN_VT\",\"BBXNKL\",\"BCKK_DXXL\",\"BCKK_KCL\",\"BKCH\",\"BKCH_X\",\"BKPN\",\"LNK\",\"LXK\",\"NHVK\",\"PHH\",\"PKNCL\",\"PKTCL\",\"PNK\",\"PXK\",\"TBNH\"],\"singleActiveDocTypes\":[\"BCKQ\"],\"serialReceiptDocTypes\":[\"NHVK\"],\"assignDecisionKinds\":[\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\"],\"letterOpeningKinds\":[\"Công văn nhập hàng\"],\"stockDecisionKinds\":[\"Quyết định nhập kho\"],\"peerRoots\":[]},\"message\":\"Success\",\"meta\":{\"traceId\":\"bf42c91e-f3b9-43d2-b0da-fe739650ece6\",\"timestamp\":\"2026-12-14T12:25:31.429866251+07:00\",\"duration\":729,\"path\":\"/api/business-minutes/38008/start-execution\"}}"
+    }
+  ]
+}

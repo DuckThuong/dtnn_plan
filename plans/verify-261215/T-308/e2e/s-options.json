@@ -1,0 +1,80 @@
+﻿[
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/895/signer-admin/approved/options",
+        "name":  "options-895",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/908/signer-admin/approved/options",
+        "name":  "options-908",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/911/signer-admin/approved/options",
+        "name":  "options-911",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/918/signer-admin/approved/options",
+        "name":  "options-918",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/936/signer-admin/approved/options",
+        "name":  "options-936",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/959/signer-admin/approved/options",
+        "name":  "options-959",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/966/signer-admin/approved/options",
+        "name":  "options-966",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/974/signer-admin/approved/options",
+        "name":  "options-974",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/980/signer-admin/approved/options",
+        "name":  "options-980",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/16336/signer-admin/approved/options",
+        "name":  "options-16336",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/16346/signer-admin/approved/options",
+        "name":  "options-16346",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/1692/signer-admin/approved/options",
+        "name":  "options-1692",
+        "max":  400
+    },
+    {
+        "method":  "GET",
+        "path":  "/business-minutes/1671/signer-admin/approved/options",
+        "name":  "options-1671",
+        "max":  400
+    }
+]

@@ -1,0 +1,11 @@
+﻿DIALOG Xóa chứng từ Bạn có chắc chắn muốn xóa quyết định/công văn nhập hàng này? Hủy Xóa
+URL sau xoá /document-management
+POSTS ["POST /config-engine/api/business-minutes/field-options/batch 200","DELETE /config-engine/api/business-minutes/delete/38296 200","POST /config-engine/api/document-management/search 200"]
+BLOCKED []
+CE_LOCAL hits 10 [
+  'GET http://localhost:8115/api/business-minutes/render?code=QDNH&id=38296',
+  'POST http://localhost:8115/api/business-minutes/field-options/batch',
+  'DELETE http://localhost:8115/api/business-minutes/delete/38296',
+  'GET http://localhost:8115/api/document-management/don-vi',
+  'POST http://localhost:8115/api/document-management/search'
+]

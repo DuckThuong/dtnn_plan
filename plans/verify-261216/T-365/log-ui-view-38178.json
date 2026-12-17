@@ -1,0 +1,56 @@
+{
+  "route": "/document-management/38178",
+  "account": "DTNN_ADMIN",
+  "urlAfterOpen": "http://10.15.24.36:7080/realms/dtnn/protocol/openid-connect/auth",
+  "boundingBox": {
+    "header": {
+      "x": 320,
+      "y": 132,
+      "width": 1260,
+      "height": 61
+    },
+    "headerTitle": {
+      "x": 345,
+      "y": 148,
+      "width": 312.359375,
+      "height": 28
+    },
+    "headerActions": {
+      "x": 1411.828125,
+      "y": 144,
+      "width": 143.171875,
+      "height": 36
+    },
+    "bar": {
+      "x": 320,
+      "y": 193,
+      "width": 1260,
+      "height": 163
+    },
+    "workspace": {
+      "x": 320,
+      "y": 356,
+      "width": 1260,
+      "height": 1049.90625
+    }
+  },
+  "buttons": [
+    {
+      "label": "Xem văn bản",
+      "x": 1412,
+      "right": 1555
+    }
+  ],
+  "headerInsideWorkspace": 0,
+  "checks": {
+    "headerAboveBar": true,
+    "headerAboveWorkspace": true,
+    "actionsRightAligned": true,
+    "headerNotInsideWorkspace": true
+  },
+  "buttonLabels": [
+    "Xem văn bản"
+  ],
+  "previewClicked": true,
+  "dialogs": 1
+}

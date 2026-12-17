@@ -1,0 +1,85 @@
+{
+  "route": "/document-management/create",
+  "account": "DTNN_ADMIN",
+  "urlAfterOpen": "http://10.15.24.36:7080/realms/dtnn/protocol/openid-connect/auth",
+  "boundingBox": {
+    "header": {
+      "x": 320,
+      "y": 132,
+      "width": 1260,
+      "height": 61
+    },
+    "headerTitle": {
+      "x": 345,
+      "y": 148,
+      "width": 312.359375,
+      "height": 28
+    },
+    "headerActions": {
+      "x": 954.71875,
+      "y": 144,
+      "width": 600.28125,
+      "height": 36
+    },
+    "bar": {
+      "x": 320,
+      "y": 193,
+      "width": 1260,
+      "height": 163
+    },
+    "workspace": {
+      "x": 320,
+      "y": 356,
+      "width": 1260,
+      "height": 776.1875
+    }
+  },
+  "buttons": [
+    {
+      "label": "Hủy",
+      "x": 955,
+      "right": 1038
+    },
+    {
+      "label": "Đặt lại",
+      "x": 1046,
+      "right": 1145
+    },
+    {
+      "label": "Xem văn bản",
+      "x": 1153,
+      "right": 1296
+    },
+    {
+      "label": "Lưu và gửi trình",
+      "x": 1304,
+      "right": 1465
+    },
+    {
+      "label": "Lưu",
+      "x": 1473,
+      "right": 1555
+    }
+  ],
+  "headerInsideWorkspace": 0,
+  "checks": {
+    "headerAboveBar": true,
+    "headerAboveWorkspace": true,
+    "actionsRightAligned": true,
+    "headerNotInsideWorkspace": true
+  },
+  "buttonLabels": [
+    "Hủy",
+    "Đặt lại",
+    "Xem văn bản",
+    "Lưu và gửi trình",
+    "Lưu"
+  ],
+  "afterSaveEmpty": {
+    "toast": [
+      "Vui lòng nhập đầy đủ các trường bắt buộc."
+    ],
+    "stillOnAdd": false
+  },
+  "resetClicked": true
+}

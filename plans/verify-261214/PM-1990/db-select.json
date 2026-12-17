@@ -1,0 +1,17 @@
+{
+  "ngay": "2026-12-14",
+  "DOC_HEADER_37537": { "DOC_NO": "BBDC/0002/2026/CC-KV3", "STATUS": 1, "APPROVAL_STATUS": "DaDuyet", "METHOD": "NHAP_DCNB", "SIGN_SUBMIT_MODE": "INTERNAL" },
+  "DOC_SIGNATURE_37537": [
+    { "SIGN_ORDER": 1, "SIGN_ROLE": "BBDC_k1", "SIGNER_NAME": "Thủ kho chi cục 3", "SIGN_RESULT": "SIGNED", "SIGNED_AT": "2026-12-10 11:03" },
+    { "SIGN_ORDER": 2, "SIGN_ROLE": "BBDC_k2", "SIGNER_NAME": "Luong thư ký", "SIGN_RESULT": "SIGNED", "SIGNED_AT": "2026-12-10 11:04" }
+  ],
+  "SYNC_USER_WAREHOUSE_PERMISSION": {
+    "luong_thuky": "STATUS=1; quyền kho 100001 (DK6.KV2) CAN_VIEW=1 STATUS=1",
+    "luong_chicuc3": "STATUS=1; quyền kho 90055 (CC-KV3, BRANCH) CAN_VIEW=1 STATUS=1 => Quản trị kho CC-KV3",
+    "admin_dtnn": "quyền CC-HN (6) STATUS=0 từ 2026-12-11 16:27; chỉ còn Cục (5) STATUS=1 => không còn là Quản trị kho CC-HN",
+    "linhdt101": "STATUS=1; kho 10",
+    "qa1201.lt2a.tdkgiao": "STATUS=1; không có quyền kho",
+    "truongdiemkho.phucly": "STATUS=0 (khóa); kho 9"
+  },
+  "probe_luong_chicuc3": "xem probe-DEV_ACC_LUONG_CHICUC3.json: 37537/37512 cancelLocked=true (nhánh CC-KV3 03/QĐ-CC-KV3 'Hoàn thành'); 37880, 36126 cancelLocked=false, options 400 'still active' (luong_thutruong)"
+}

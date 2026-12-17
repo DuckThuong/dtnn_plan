@@ -1,0 +1,2 @@
+﻿config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java
+inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java

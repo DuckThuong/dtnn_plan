@@ -1,0 +1,67 @@
+[
+  {
+    "code": "BBGN",
+    "id": 21717,
+    "gridKey": "GOODS",
+    "httpRender": 200,
+    "httpDetail": 200,
+    "colLINE_NOTE": true,
+    "rowsRender": 1,
+    "expectedDB": "[QA-AUTO-VT-KH] ghi chú",
+    "renderLINE_NOTE": "[QA-AUTO-VT-KH] ghi chú",
+    "detailLINE_NOTE": "[QA-AUTO-VT-KH] ghi chú",
+    "ketQua": "ĐẠT"
+  },
+  {
+    "code": "BBGN_X",
+    "id": 36960,
+    "gridKey": "GOODS",
+    "httpRender": 200,
+    "httpDetail": 200,
+    "colLINE_NOTE": true,
+    "rowsRender": 1,
+    "expectedDB": "[QA1201] Ghi chú",
+    "renderLINE_NOTE": "[QA1201] Ghi chú",
+    "detailLINE_NOTE": "[QA1201] Ghi chú",
+    "ketQua": "ĐẠT"
+  },
+  {
+    "code": "LNK",
+    "id": 37569,
+    "gridKey": "GOODS",
+    "httpRender": 200,
+    "httpDetail": 200,
+    "colLINE_NOTE": true,
+    "rowsRender": 1,
+    "expectedDB": "LanVT14_Ghi_chu_221.2",
+    "renderLINE_NOTE": "LanVT14_Ghi_chu_221.2",
+    "detailLINE_NOTE": "LanVT14_Ghi_chu_221.2",
+    "ketQua": "ĐẠT"
+  },
+  {
+    "code": "BBLM",
+    "id": 363,
+    "gridKey": "SAMPLES",
+    "httpRender": 200,
+    "httpDetail": 200,
+    "colLINE_NOTE": true,
+    "rowsRender": 1,
+    "expectedDB": null,
+    "renderLINE_NOTE": "(không có khoá)",
+    "detailLINE_NOTE": "(không có khoá)",
+    "ketQua": "ĐẠT"
+  },
+  {
+    "code": "BBKTKHO",
+    "id": 5475,
+    "gridKey": "CRITERIA",
+    "httpRender": 200,
+    "httpDetail": 200,
+    "colLINE_NOTE": true,
+    "rowsRender": 0,
+    "expectedDB": null,
+    "renderLINE_NOTE": "(không có khoá)",
+    "detailLINE_NOTE": "(không có khoá)",
+    "ketQua": "ĐẠT"
+  }
+]

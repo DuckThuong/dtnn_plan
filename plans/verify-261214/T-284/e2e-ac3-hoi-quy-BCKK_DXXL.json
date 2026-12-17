@@ -1,0 +1,42 @@
+{
+  "ca": "ac3-hoi-quy-BCKK_DXXL",
+  "at": "2026-12-15T03:42:04.906Z",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8114/api/business-minutes/grid-rows",
+    "body": {
+      "code": "BCKK_DXXL",
+      "gridKey": "STOCKTAKE_RESULT",
+      "params": {
+        "DECISION_NO": "18/QĐ-CC-HN",
+        "WAREHOUSE_ID": "223"
+      }
+    }
+  },
+  "response": {
+    "http": 200,
+    "rowCount": 1,
+    "body": {
+      "data": [
+        {
+          "LOT_NAME": "E2E Ngăn 03 / E2E Lô 03",
+          "BBKK_DOC_NO": "BBKK/0612/2026/CC-HN",
+          "GOODS_ID": "9",
+          "GOODS_NAME": "Thóc Tẻ",
+          "UOM": "5",
+          "UNIT_PRICE": "25000",
+          "BOOK_QTY": "3",
+          "ACTUAL_QTY": "2",
+          "DIFFERENCE_QTY": "-1"
+        }
+      ],
+      "message": "Success",
+      "meta": {
+        "traceId": "e97ee959-dcfb-4008-9be7-21927812b583",
+        "timestamp": "2026-12-15T10:42:04.9010927+07:00",
+        "duration": 216,
+        "path": "/api/business-minutes/grid-rows"
+      }
+    }
+  }
+}

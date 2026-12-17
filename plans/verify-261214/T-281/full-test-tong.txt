@@ -1,0 +1,5 @@
+﻿:config-engine-service:test --rerun-tasks — 2026-12-15T08:36:25 — HEAD 77dedb325 (cây làm việc sạch, gồm 0621ae6b3 + d92afa025)
+exit=0 (log: full-test-r2.log)
+files=430 (430 tệp ghi mới sau 08:36:25) tests=3264 failures=0 errors=0 skipped=69 (tổng từ build/test-results/test/TEST-*.xml)
+DocImportQuotaServiceDcnbTest 5/0/0 · DocImportQuotaServicePerGoodsTest 3/0/0 · DocImportQuotaServiceStocktakeTest 5/0/0
+(Lần 14/12 17:59 tại 2668a75d0 + sửa chưa commit của việc khác: 3264/0/0/69 — thay bằng lần này.)

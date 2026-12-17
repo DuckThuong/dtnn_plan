@@ -1,0 +1,311 @@
+{
+  "steps": [
+    {
+      "step": "T1-1-menu-VT-DCNB",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /config-engine/api/my-work/summary",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+        "GET /category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_GROUP",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+        "GET /category/api/doc-type/tree",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_LTM_DTHAU",
+        "GET /category/api/doc-type/code/QDNH",
+        "GET /config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=LT",
+        "POST /config-engine/api/business-minutes/search",
+        "POST /config-engine/api/business-minutes/row-flags",
+        "POST /config-engine/api/business-minutes/ref-links",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DTHAU&menuCode=NHAP_HANG_QT&categoryCode=VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DTHAU",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+        "GET /config-engine/api/business-minutes/list-status-options?docTypeCode=QDNH&direction=IMPORT&method=NHAP_DCNB&menuCode=NHAP_HANG_QT&categoryCode=VT"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": false,
+      "soPhieuTrenForm": [],
+      "title": "Quyết định/công văn nhập hàng"
+    },
+    {
+      "step": "T1-2-mo-QD-390",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37570?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=grp_KHU_VUC",
+      "xhr": [
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /config-engine/api/business-minutes/37570/decision-tree",
+        "GET /config-engine/api/business-minutes/render?code=QDNH&id=37570",
+        "GET /category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": false,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T1-3-nhanh-15",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37675?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=QDNH&id=37675",
+        "GET /category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": false,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T1-4-node-5-NHVK",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DCNB&direction=IMPORT",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=15/QĐ-CC-KV3",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T1-5-node-4.1-PNK0008",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "GET /category/api/ap-domain/by-type-active?type=UNIT",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T1-6-F5",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /config-engine/api/business-minutes/37570/decision-tree",
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "GET /category/api/ap-domain/by-type-active?type=UNIT",
+        "POST /config-engine/api/business-minutes/field-options/batch"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T2-1-mo-URL-cu-tester",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37784",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /config-engine/api/business-minutes/37784/decision-tree",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+        "GET /config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DCNB&direction=IMPORT",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=15/QĐ-CC-KV3"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T2-2-bam-PNK0008",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "GET /category/api/ap-domain/by-type-active?type=UNIT",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T2-3-F5",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /config-engine/api/business-minutes/37570/decision-tree",
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "GET /category/api/ap-domain/by-type-active?type=UNIT",
+        "POST /config-engine/api/business-minutes/field-options/batch"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T3-1-danh-sach-NHVK",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=sp_NHVK",
+      "xhr": [
+        "GET /category/api/menu-item/sidebar",
+        "GET /config-engine/api/import-notices/unseen",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+        "GET /category/api/ap-domain/by-type-active?type=IMPORT_NOTICE_STATUS",
+        "GET /category/api/ap-domain/by-type-active?type=GOODS_CATEGORY_QTY_UNIT",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_LIST_TAB_LAYOUT",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_GROUP",
+        "GET /category/api/ap-domain/by-type-active?type=DOC_LOOKUP_HIDDEN",
+        "GET /category/api/doc-type/tree",
+        "GET /category/api/menu-item/tree",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+        "GET /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+        "GET /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+        "GET /category/api/doc-type/code/NHVK",
+        "GET /config-engine/api/business-minutes/list-status-options?docTypeCode=NHVK&direction=IMPORT&method=NHAP_DCNB&menuCode=NHAP_HANG_QT&categoryCode=VT",
+        "POST /config-engine/api/business-minutes/search"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [],
+      "title": "Quyết định/công văn nhập hàng"
+    },
+    {
+      "step": "T3-2-xem-NHVK-dong-PNK0008",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB&returnUrl=/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=sp_NHVK",
+      "xhr": [
+        "GET /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+        "GET /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+        "GET /config-engine/api/business-minutes/37784/decision-tree",
+        "GET /config-engine/api/business-minutes/render?code=NHVK&id=37784",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=15/QĐ-CC-KV3",
+        "POST /config-engine/api/business-minutes/field-options/batch"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T3-3-bam-PNK0008",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "GET /category/api/ap-domain/by-type-active?type=UNIT",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T3-4-node-5-NHVK",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DCNB&direction=IMPORT",
+        "GET /config-engine/api/business-minutes/import-serial/vouchers?decisionNo=15/QĐ-CC-KV3",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    },
+    {
+      "step": "T3-5-bam-PNK0008-lan-2",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570",
+      "xhr": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false",
+        "POST /config-engine/api/business-minutes/field-options/batch",
+        "GET /notify/api/inbox/unread-count?appCode=DTNN_WEB"
+      ],
+      "xhrCo37726": [
+        "GET /config-engine/api/business-minutes/render?code=PNK&id=37726",
+        "GET /config-engine/api/business-minutes/37726?includeDocument=false"
+      ],
+      "hienPNK0008": true,
+      "soPhieuTrenForm": [
+        "PNK/0008/2026/CC-KV3"
+      ],
+      "title": "QĐ điều chuyển giữa các Chi cục"
+    }
+  ],
+  "blocked": []
+}

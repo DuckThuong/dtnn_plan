@@ -1,0 +1,348 @@
+{
+ "perFile": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/model/request/DocumentManagementFilterRequest.java",
+   "base": "DocumentManagementFilterRequest.java",
+   "kind": "main",
+   "total": 40,
+   "added": {
+    "2cc81307c": 7
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImpl.java",
+   "base": "DocumentManagementServiceImpl.java",
+   "kind": "main",
+   "total": 336,
+   "added": {
+    "2cc81307c": 38
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecification.java",
+   "base": "DocumentManagementSpecification.java",
+   "kind": "main",
+   "total": 219,
+   "added": {
+    "2cc81307c": 18
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocumentManagementServiceImplTest.java",
+   "base": "DocumentManagementServiceImplTest.java",
+   "kind": "test",
+   "total": 372,
+   "added": {
+    "2cc81307c": 52
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/specification/DocumentManagementSpecificationIT.java",
+   "base": "DocumentManagementSpecificationIT.java",
+   "kind": "test",
+   "total": 272,
+   "added": {
+    "2cc81307c": 22
+   }
+  }
+ ],
+ "findings": [
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC I\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "38a9b9d54",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC HA NOI\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "38a9b9d54",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 63,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cuc I\" lặp 7 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "740be927a",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 71,
+   "rule": "java:S1192",
+   "detail": "literal \"Cuc A\" lặp 6 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9a1b0b8f9",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 81,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 8 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 85,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cuc A\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 88,
+   "rule": "java:S1192",
+   "detail": "literal \"DuThao\" lặp 4 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 90,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUING_ORG_NAME\" lặp 7 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 10 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9ceeb3f3c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 13 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "9ceeb3f3c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 167,
+   "rule": "java:S1192",
+   "detail": "literal \"DangThucHien\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "91e7ba41c",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 179,
+   "rule": "java:S1192",
+   "detail": "literal \"ChuaThucHien\" lặp 3 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 295,
+   "rule": "java:S1192",
+   "detail": "literal \"Cục Dự trữ Nhà nước\" lặp 5 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 331,
+   "rule": "java:S1192",
+   "detail": "literal \"ownUnit\" lặp 5 lần",
+   "file": "DocumentManagementServiceImplTest.java",
+   "commit": "7a997685a",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 105,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 109,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 112,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 255,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "b7624eb28",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 258,
+   "rule": "SQL-SINK",
+   "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "b7624eb28",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 7 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 62,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 6 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 63,
+   "rule": "java:S1192",
+   "detail": "literal \"GOODS_CATEGORY_CODE\" lặp 6 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 65,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUING_ORG_NAME\" lặp 11 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 66,
+   "rule": "java:S1192",
+   "detail": "literal \"DOC_DATE\" lặp 8 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 68,
+   "rule": "java:S1192",
+   "detail": "literal \"DuThao\" lặp 4 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 73,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 5 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 73,
+   "rule": "java:S1192",
+   "detail": "literal \"ChoDuyet\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 76,
+   "rule": "java:S1192",
+   "detail": "literal \"2026-09-10\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "de30df9f0",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 94,
+   "rule": "java:S1192",
+   "detail": "literal \"ISSUER_LEVEL\" lặp 8 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 98,
+   "rule": "java:S1192",
+   "detail": "literal \"Cuc A\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 107,
+   "rule": "java:S1192",
+   "detail": "literal \"CHI CUC A\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 108,
+   "rule": "java:S1192",
+   "detail": "literal \"docHeaderId\" lặp 3 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "afb8699d7",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 164,
+   "rule": "java:S1192",
+   "detail": "literal \"DECISION_KIND\" lặp 5 lần",
+   "file": "DocumentManagementSpecificationIT.java",
+   "commit": "2cc81307c",
+   "task": "D39",
+   "onAdded": true
+  }
+ ]
+}

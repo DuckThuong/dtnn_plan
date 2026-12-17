@@ -1,0 +1,4 @@
+﻿admin NUT TRUOC ["Thu gọn menu","Tìm kiếm nhanh","Thông báo","AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Mua trực tiếp rộng rãi cho mọi đối tượng","Điều chuyển nội bộ","Nhập chênh lệch kiểm kê","Nhập khác","Xem văn bản","Chọn cột hiển thị","Chọn cột hiển thị"]
+admin NUT SAU ["Thu gọn menu","Tìm kiếm nhanh","Thông báo","AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Mua trực tiếp rộng rãi cho mọi đối tượng","Điều chuyển nội bộ","Nhập chênh lệch kiểm kê","Nhập khác","Xem văn bản","Chọn cột hiển thị","Chọn cột hiển thị"]
+admin URL /document-dynamic/menu/NHAP_HANG_QT/37875?docCode=QDNH&mode=view&goods=LT&method=NHAP_KHAC&treeRoot=37875
+BLOCKED []

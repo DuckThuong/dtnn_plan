@@ -1,0 +1,2 @@
+﻿HTTP 200
+{"data":[{"NH_SOURCE_ROW":"1","STOCKTAKE_ITEM_KEY":"1503|15000","GOODS_ID":"1503","GOODS_NAME":"Gạo tẻ trắng các loại","UOM":"5","UNIT_PRICE":"15000","ROW_LOT_ID":"311","ROW_LOT_NAME":"G1 Ngăn LT 02 / G1 Lô LT 02","BOOK_QTY":"60","ACTUAL_QTY":"60","DIFFERENCE_QTY":"0"}],"message":"Success","meta":{"traceId":"e45917c0-97c9-4745-8f37-c2afb2e3bf85","timestamp":"2026-12-17T14:35:45.909770821+07:00","duration":344,"path":"/api/business-minutes/grid-rows"}}

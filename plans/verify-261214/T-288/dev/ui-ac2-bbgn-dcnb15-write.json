@@ -1,0 +1,106 @@
+{
+  "ca": "ac2-bbgn-dcnb15",
+  "mode": "write",
+  "at": "2026-12-15T07:25:20.217Z",
+  "docHeaderId": 38145,
+  "docNo": "BBGN/0015/2026/CC-KV3",
+  "pinAsked": true,
+  "writes": [
+    "PUT /config-engine/api/business-minutes/38145/signers",
+    "PUT /config-engine/api/business-minutes/38145/submit"
+  ],
+  "blocked": [],
+  "steps": [
+    {
+      "label": "mo-chung-tu",
+      "file": "ui-ac2-bbgn-dcnb15-w-00-mo-chung-tu.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": []
+    },
+    {
+      "label": "sau-bam-gui-duyet",
+      "file": "ui-ac2-bbgn-dcnb15-w-01-sau-bam-gui-duyet.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": [
+        "Hình thức trình ký Hình thức trình ký * Trình duyệt trong hệ thống Trình duyệt bên ngoài Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-0",
+      "file": "ui-ac2-bbgn-dcnb15-w-02-sau-bam-0.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": [
+        "Người ký STT Bước ký Người ký 1 BÊN NHẬN BÀN GIAO Thủ kho chi cục 3 Chân ký cố định — không đổi được người ký. 2 BÊN BÀN GIAO Luong thư ký Người ký đã chọn trên chứng từ — không đổi ở bước này. Hủy Xác nhận"
+      ]
+    },
+    {
+      "label": "sau-bam-1",
+      "file": "ui-ac2-bbgn-dcnb15-w-03-sau-bam-1.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": [
+        "Gửi duyệt — Ký số Vui lòng nhập mã PIN để ký số trước khi gửi duyệt biên bản giao nhận. Loại chữ ký số USB Token HSM – SIM PKI Ký số từ xa (Remote Signing) Chứng thư số Thủ kho chi cục 3 — Chi cục Dự trữ Nhà nước khu vực III = Thủ kho Mã PIN * Hủy Ký số và gửi duyệt"
+      ]
+    },
+    {
+      "label": "popup-pin",
+      "file": "ui-ac2-bbgn-dcnb15-w-04-popup-pin.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": [
+        "Gửi duyệt — Ký số Vui lòng nhập mã PIN để ký số trước khi gửi duyệt biên bản giao nhận. Loại chữ ký số USB Token HSM – SIM PKI Ký số từ xa (Remote Signing) Chứng thư số Thủ kho chi cục 3 — Chi cục Dự trữ Nhà nước khu vực III = Thủ kho Mã PIN * Hủy Ký số và gửi duyệt"
+      ]
+    },
+    {
+      "label": "sau-ky-so-gui-duyet",
+      "file": "ui-ac2-bbgn-dcnb15-w-05-sau-ky-so-gui-duyet.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": [
+        "Gửi duyệt thành công."
+      ]
+    },
+    {
+      "label": "ket-thuc",
+      "file": "ui-ac2-bbgn-dcnb15-w-06-ket-thuc.png",
+      "url": "/document-dynamic/menu/NHAP_HANG_QT/38145?docCode=BBGN&mode=view&goods=VT&method=NHAP_DCNB",
+      "dialogs": []
+    }
+  ],
+  "netlog": [
+    "GET 200 /config-engine/api/import-notices/unseen",
+    "GET 200 /category/api/menu-item/sidebar",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /config-engine/api/my-work/summary",
+    "GET 200 /config-engine/api/import-notices/unseen",
+    "GET 200 /category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "GET 200 /category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "GET 200 /category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "GET 200 /category/api/menu-item/sidebar",
+    "GET 200 /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /category/api/menu-item/tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=MODULE_CODE",
+    "GET 200 /category/api/doc-type/tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "GET 200 /config-engine/api/business-minutes/render?code=BBGN&id=38145",
+    "GET 200 /category/api/bpm/read/flow-definition/NHAP_VT_DCNB",
+    "GET 200 /config-engine/api/business-minutes/38145/decision-tree",
+    "GET 200 /category/api/ap-domain/by-type-active?type=CROP_SEASON",
+    "POST 200 /config-engine/api/business-minutes/grid-rows",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "GET 200 /config-engine/api/business-minutes/38145/submit-channel",
+    "GET 200 /config-engine/api/business-minutes/approval-methods?id=38145",
+    "GET 200 /config-engine/api/business-minutes/38145/signer-plan",
+    "GET 200 /category/api/ap-domain/by-type-active?type=SIGN_ROLE",
+    "GET 200 /config-engine/api/business-minutes/38145/signer-plan",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "PUT 200 /config-engine/api/business-minutes/38145/signers",
+    "GET 200 /config-engine/api/business-minutes/38145/signer-plan",
+    "GET 200 /notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "PUT 200 /config-engine/api/business-minutes/38145/submit",
+    "GET 200 /config-engine/api/business-minutes/render?code=BBGN&id=38145",
+    "GET 200 /config-engine/api/business-minutes/38145/decision-tree",
+    "GET 200 /config-engine/api/business-minutes/38145?includeDocument=false",
+    "POST 200 /config-engine/api/business-minutes/field-options/batch"
+  ]
+}

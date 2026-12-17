@@ -1,0 +1,384 @@
+{
+ "generated": "2026-12-14T10:24:08.658Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/repository/DocAttrRepository.java",
+   "lines": 118,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/repository/DocStocktakeHold.java",
+   "lines": 9,
+   "findings": [],
+   "methods": []
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java",
+   "lines": 111,
+   "findings": [
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java",
+     "line": 85,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java",
+     "line": 93,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    }
+   ],
+   "methods": [
+    {
+     "name": "requireOnePerWarehouse",
+     "line": 60,
+     "endLine": 81,
+     "cc": 9,
+     "params": 4
+    },
+    {
+     "name": "locationName",
+     "line": 84,
+     "endLine": 89,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "overlappingLocations",
+     "line": 92,
+     "endLine": 96,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "parseId",
+     "line": 98,
+     "endLine": 105,
+     "cc": 2,
+     "params": 1
+    },
+    {
+     "name": "trimToEmpty",
+     "line": 107,
+     "endLine": 109,
+     "cc": 1,
+     "params": 1
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+   "lines": 256,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 216,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 220,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 230,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 233,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 73,
+     "rule": "java:S1192",
+     "detail": "literal \"WAREHOUSE_ID\" lặp 7 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 112,
+     "rule": "java:S1192",
+     "detail": "literal \"BKPN-1\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 112,
+     "rule": "java:S1192",
+     "detail": "literal \"DaDuyet\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 113,
+     "rule": "java:S1192",
+     "detail": "literal \"CONTRACT_NO\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 114,
+     "rule": "java:S1192",
+     "detail": "literal \"GOODS_ID\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 115,
+     "rule": "java:S1192",
+     "detail": "literal \"BKPN-2\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 118,
+     "rule": "java:S1192",
+     "detail": "literal \"BKPN-3\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 125,
+     "rule": "java:S1192",
+     "detail": "literal \"IMPORT\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 149,
+     "rule": "java:S1192",
+     "detail": "literal \"cast(\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/repository/DocHeaderNumberToTextNoCastIT.java",
+     "line": 176,
+     "rule": "java:S1192",
+     "detail": "literal \"warehouseId\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "docColumnAttrs",
+     "line": 69,
+     "endLine": 76,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "inspect",
+     "line": 84,
+     "endLine": 87,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "DocHeaderNumberToTextNoCastIT",
+     "line": 98,
+     "endLine": 102,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "seed",
+     "line": 105,
+     "endLine": 121,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "taken",
+     "line": 123,
+     "endLine": 126,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "columnKeyMatchesExactText",
+     "line": 130,
+     "endLine": 141,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "existsWithColumnsSqlHasNoCast",
+     "line": 145,
+     "endLine": 151,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_stocktakeLookupMatchesOverlappingLocations",
+     "line": 155,
+     "endLine": 171,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "likeOnNumericHeaderColumn",
+     "line": 175,
+     "endLine": 191,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "warehouseFilterUsesExistsOnTheMapAndEntityReadsTheFormula",
+     "line": 195,
+     "endLine": 222,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "headerSql",
+     "line": 224,
+     "endLine": 226,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "docNosOf",
+     "line": 228,
+     "endLine": 234,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "header",
+     "line": 236,
+     "endLine": 249,
+     "cc": 1,
+     "params": 6
+    },
+    {
+     "name": "attr",
+     "line": 251,
+     "endLine": 254,
+     "cc": 0,
+     "params": 3
+    }
+   ]
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+   "lines": 151,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+     "line": 52,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+     "line": 54,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+     "line": 93,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java",
+     "line": 118,
+     "rule": "SQL-SINK",
+     "detail": "điểm thực thi SQL — rà tay đối số (S2077)",
+     "confidence": "manual"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 46,
+     "endLine": 60,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "attrs",
+     "line": 62,
+     "endLine": 64,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "heldBy",
+     "line": 66,
+     "endLine": 69,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "lookedUpLocations",
+     "line": 72,
+     "endLine": 77,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "ac1_createUnderOccupiedAncestorIsBlocked",
+     "line": 81,
+     "endLine": 88,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_saveWarehouseLevelWhenDescendantOccupiedIsBlocked",
+     "line": 92,
+     "endLine": 101,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_releasedStatusesDoNotBlockButDraftDoes",
+     "line": 105,
+     "endLine": 113,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac2_exactMatchIsLeftToUniqueScoped",
+     "line": 117,
+     "endLine": 125,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac2_editChecksOverlapExcludingSelfAndSameLocation",
+     "line": 129,
+     "endLine": 136,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "ac1_skipsWhenNotApplicable",
+     "line": 140,
+     "endLine": 149,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

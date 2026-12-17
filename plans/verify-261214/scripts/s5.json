@@ -1,0 +1,1 @@
+﻿[{"goto": "/document-dynamic/menu/NHAP_HANG_QT/37784?docCode=NHVK&mode=view&goods=VT&method=NHAP_DCNB", "after": 12000},{"buttons":"open"},{"click":"Phiếu nhập kho","within":"cdtnn-process-tree-panel","exact":true},{"url":"after-click-node4"},{"shot":"node4","full":true},{"html":"cdtnn-process-tree-panel","name":"tree"}]

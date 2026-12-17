@@ -1,0 +1,97 @@
+{
+ "generated": "2026-12-15T10:26:22.113Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/QdxhChiCucParentDecisionRequiredTest.java",
+   "lines": 116,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/QdxhChiCucParentDecisionRequiredTest.java",
+     "line": 44,
+     "rule": "java:S1192",
+     "detail": "literal \"PARENT_DECISION_NO\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/QdxhChiCucParentDecisionRequiredTest.java",
+     "line": 53,
+     "rule": "java:S1192",
+     "detail": "literal \"ISSUER_LEVEL\" lặp 6 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/validation/QdxhChiCucParentDecisionRequiredTest.java",
+     "line": 53,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT_DIRECTIVE\" lặp 3 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "required",
+     "line": 41,
+     "endLine": 49,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "config",
+     "line": 51,
+     "endLine": 66,
+     "cc": 3,
+     "params": 0
+    },
+    {
+     "name": "dto",
+     "line": 68,
+     "endLine": 76,
+     "cc": 0,
+     "params": 2
+    },
+    {
+     "name": "ParameterizedTest",
+     "line": 78,
+     "endLine": 79,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "chiCucMissingParentIsBlocked",
+     "line": 80,
+     "endLine": 84,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "chiCucWithParentPasses",
+     "line": 88,
+     "endLine": 91,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "reliefWithOtherDirectiveIsExempt",
+     "line": 95,
+     "endLine": 98,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "cucLevelNotAffected",
+     "line": 102,
+     "endLine": 105,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "dcnbKeepsOwnMessage",
+     "line": 109,
+     "endLine": 114,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  }
+ ]
+}

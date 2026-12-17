@@ -1,0 +1,169 @@
+URL: http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37726?docCode=PNK&mode=view&goods=VT&method=NHAP_DCNB&treeRoot=37570
+
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+14
+LL
+luong_chicuc3 luong_chicuc3
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+QĐ điều chuyển giữa các Chi cục
+(390/QĐ-CDTNN)
+Đang thực hiện
+2
+Chi cục DTNN khu vực III
+(15/QĐ-CC-KV3)
+Đang thực hiện
+1
+QĐ điều chuyển nội bộ Chi cục
+(12/QĐ-CC-KV3)
+Đang thực hiện
+2
+Lệnh nhập kho
+3
+Thông báo giao hàng
+Đã gửi
+4
+Phiếu nhập kho
+4.1
+Phiếu nhập kho
+(PNK/0008/2026/CC-KV3)
+Đã duyệt
+4.2
+Phiếu nhập kho
+(PNK/0014/2026/CC-KV3)
+Đã duyệt
+5
+Nhập hàng vào kho
+Hoàn thành
+6
+KNCL sau khi nhập kho
+7
+BB giao nhận
+8
+BB đối chiếu
+9
+BB xác nhận KL CVHT
+10
+Bảng kê phiếu nhập kho
+11
+Kết thúc nhập hàng
+12
+Báo cáo kết quả
+Phiếu nhập kho
+Đã duyệt
+Hủy văn bản
+Xem văn bản
+Năm kế hoạch
+2026
+Số QĐ điều chuyển / giao NV nhập hàng
+15/QĐ-CC-KV3
+Ngày ký QĐ điều chuyển / giao NV nhập hàng
+11/12/2026
+Số hợp đồng
+TEST_390-QĐ-CDTNN/HĐVC
+Ngày ký hợp đồng
+11/12/2026
+Mã QHNS
+Số phiếu nhập kho
+Ngày nhập kho
+Ngày ký phiếu
+Nợ
+Có
+Đơn vị cung cấp hàng
+CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO
+Đơn vị/vị trí lưu kho
+Điểm kho Vũ Thư / Kho Vũ Thư / Nhà kho Vũ Thư / Ngăn 01 - VŨ THƯ / VT.N_Lô 2
+Tích lượng kho sử dụng (kg)
+Thời gian giao, nhận hàng
+Họ và tên người giao hàng
+Số CMT/CCCD
+Đơn vị/Công ty (của người giao hàng)
+Địa chỉ
+Giấy ủy quyền số
+Ngày giấy ủy quyền
+Người ủy quyền
+Chi tiết hàng hóa
+1 dòng
+STT	
+Tên, nhãn hiệu, quy cách phẩm chất hàng hóa (B)
+	
+Mã số (C)
+	
+Đơn vị tính (D)
+	
+Số lượng theo chứng từ (1)
+	
+Số lượng thực nhập (2)
+	
+Đơn giá (3)
+	
+Thành tiền (4)
+	
+
+1	
+Máy phát điện 30kVA
+	
+MRXCAHKD30kVA
+	
+Cái
+	
+5.000
+	
+2.500
+	
+15.000.000
+	
+37.500.000.000
+	
+Tổng				5.000	2.500		37.500.000.000	
+Chứng từ kèm theo
+1 dòng
+STT	
+Nội dung chứng từ
+	
+Tên file
+	
+
+1	
+LNK
+	
+ Lệnh nhập kho LNK_0009_2026_CC-KV3.pdf
+	
+Ghi chú
+Ghi chú
+Tài liệu đính kèm
+1 dòng
+STT	
+Nội dung
+	
+Tên file
+	
+
+1	
+lxk
+	
+ Lệnh xuất kho (1).pdf
+	

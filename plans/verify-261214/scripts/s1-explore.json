@@ -1,0 +1,1 @@
+﻿[{"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB"},{"click": "Quản lý nhập hàng", "exact": true, "nth": -1},{"shot": "01-tab-qlnh"},{"dump": "01-tab-qlnh"},{"url": "tab"}]

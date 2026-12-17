@@ -1,0 +1,2 @@
+## 34454 BBDC bộ=52 ĐỔI=1 | có gốc khác=47 câu cũ lệch=0 câu mới lệch=0 | cũ 1886ms mới 557ms max 5599ms
+   ĐỔI ct=936 QĐ=E2E261013-DCNBLT-DCNB/QĐ-CCHN W=16 G=null U=demo.thukho.hn01 cũ(0)= mới(1)=45~Gạo tẻ hạt dài - tỷ lệ tấm 10% - Đông Xuân - 2026 - xuất xứ trong nước - tỷ lệ tấm 10%% - 0 - 2026 - xuất x

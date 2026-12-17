@@ -1,0 +1,29 @@
+{
+  "steps": [
+    "click tab Nhập hàng vào kho"
+  ],
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DCNB&tab=sp_NHVK",
+  "headers": [
+    "STT",
+    "Số phiếu nhập kho",
+    "Số QĐ mở nhánh",
+    "Kiểu quản lý serial",
+    "Số lượng thực nhập",
+    "Số lượng đã nhập serial",
+    "Trạng thái",
+    "Thao tác"
+  ],
+  "rows": [
+    "1 PNK/0014/2026/CC-KV3 15/QĐ-CC-KV3 Quản lý serial theo lô hàng 2.500 2.500 Hoàn thành",
+    "2 PNK/0008/2026/CC-KV3 15/QĐ-CC-KV3 Quản lý serial theo lô hàng 2.500 2.500 Hoàn thành"
+  ],
+  "export": "C:\\Users\\thuongtd6\\Desktop\\FPT\\DTNN\\plans\\verify-261214\\PM-2065\\export-DANH-SACH-NHAP-HANG-VAO-KHO-2026-12-14-085542.xlsx",
+  "blocked": [],
+  "exportCalls": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/export",
+      "status": 200
+    }
+  ]
+}

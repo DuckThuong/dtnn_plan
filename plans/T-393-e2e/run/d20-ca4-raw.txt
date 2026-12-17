@@ -1,0 +1,9 @@
+﻿> URL http://localhost:4400/document-management/create
+> GRIDOPT 0 [" ĐK3.KV2"," ĐK4.KV2"," ĐK6.KV2"]
+> VALUES Nhập hàng | Muối | Nhập chênh lệch kiểm kê | Quyết định | Cấp Chi Cục | QĐ kiểm kê định kỳ/đột xuất | 17/12/2026 | Chi cục DTNN khu vực II | E2E D20 T-425 ca 4 (Đột xuất + căn cứ) | Đột xuất | 392/QĐ-CDTNN | Cấp Cục | 14/12/2026 | ĐK3.KV2
+> T+1.5s TOASTS ["p-toast-message: Đã có văn bản 13/QĐ-CC-KV2 còn hiệu lực cùng Loại văn bản, Số văn bản căn cứ và Đơn vị ban hành - chọn ô Văn bản bị thay thế để lập văn bản thay thế."]
+> T+3s TOASTS ["p-toast-message: Đã có văn bản 13/QĐ-CC-KV2 còn hiệu lực cùng Loại văn bản, Số văn bản căn cứ và Đơn vị ban hành - chọn ô Văn bản bị thay thế để lập văn bản thay thế."]
+> T+4.5s TOASTS ["p-toast-message: Đã có văn bản 13/QĐ-CC-KV2 còn hiệu lực cùng Loại văn bản, Số văn bản căn cứ và Đơn vị ban hành - chọn ô Văn bản bị thay thế để lập văn bản thay thế."]
+> T+6s TOASTS []
+> SAVES [{"url":"business-minutes/grid-rows","status":200,"body":"{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"9255ba05-8e95-4752-a041-88f67258898f\",\"timestamp\":\"2026-12-17T10:40:53.3064868+07:00\",\"duration\":212,\"path\":\"/api/business-minutes/grid-rows\"}}"},{"url":"business-minutes/create","status":400,"body":"{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Đã có văn bản 13/QĐ-CC-KV2 còn hiệu lực cùng Loại văn bản, Số văn bản căn cứ và Đơn vị ban hành - chọn ô Văn bản bị thay thế để lập văn bản thay thế.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"2a96bedc-3b11-4fd3-9f3b-afdbbf73c7fd\"}"}]
+> URL-END http://localhost:4400/document-management/create

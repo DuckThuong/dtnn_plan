@@ -1,0 +1,2 @@
+﻿VIEW c2b-giua-cc-luu 37125 [["Số QĐ điều chuyển / giao NV nhập hàng","03/QĐ-CC-KV2"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","04/12/2026"],["Số bảng kê","BKCH/0019/2026/CC-KV2"]]
+BLOCKED []

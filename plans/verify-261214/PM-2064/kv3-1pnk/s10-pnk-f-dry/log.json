@@ -1,0 +1,122 @@
+{
+  "step": "s10-pnk-f-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T06:19:27.414Z",
+      "st": "btn:Thêm mới Phiếu nhập kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:19:30.936Z",
+      "st": "wait:3500",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:19:35.973Z",
+      "st": "node:Chọn Đơn vị/vị trí lưu kho",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:20:16.696Z",
+      "st": "probe:^Đơn vị/vị trí lưu kho$",
+      "r": {
+        "m": {
+          "ok": true,
+          "tagName": "INPUT",
+          "cls": ""
+        },
+        "clickErr": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-kv3=\"pb\"]')\u001b[22m\n\u001b[2m    - locator resolved to <input readonly pc1093=\"\" type=\"text\" tabindex=\"0\" data-kv3=\"pb\" rol",
+        "opts": [],
+        "shot": "02-probe.png",
+        "dlgText": ""
+      },
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T06:20:16.883Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=PNK&treeNode=chi-cuc-1-sp_PNK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Thêm dòng",
+        "Chọn cột hiển thị",
+        "Bỏ chọn"
+      ],
+      "labels": [
+        "Năm kế hoạch",
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ giao NV nhập hàng",
+        "Số hợp đồng",
+        "Ngày ký hợp đồng",
+        "Mã QHNS",
+        "Biên bản lấy mẫu",
+        "Số phiếu nhập kho",
+        "Ngày nhập kho",
+        "Ngày ký phiếu",
+        "Nợ",
+        "Có",
+        "Đơn vị cung cấp hàng",
+        "Đơn vị/vị trí lưu kho",
+        "Tích lượng kho sử dụng (kg)",
+        "Thời gian giao, nhận hàng",
+        "Họ và tên người giao hàng",
+        "Số CMT/CCCD",
+        "Đơn vị/Công ty (của người giao hàng)",
+        "Địa chỉ",
+        "Giấy ủy quyền số",
+        "Ngày giấy ủy quyền",
+        "Người ủy quyền",
+        "Ghi chú"
+      ]
+    },
+    {
+      "at": "2026-12-14T06:20:16.887Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n7.1\nPhiếu nhập kho\n8\nNhập hàng vào kho\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

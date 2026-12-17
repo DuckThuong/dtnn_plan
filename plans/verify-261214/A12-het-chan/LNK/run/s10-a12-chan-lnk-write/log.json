@@ -1,0 +1,190 @@
+{
+  "step": "s10-a12-chan-lnk-write",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/\\d+\\/submit$/",
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/save-and-submit$/",
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/update$/"
+  ],
+  "events": [
+    {
+      "at": "2026-12-14T07:33:13.920Z",
+      "st": "btn:^\\s*Gửi duyệt\\s*$",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": []
+    },
+    {
+      "at": "2026-12-14T07:33:15.942Z",
+      "st": "wait:2000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:16.074Z",
+      "st": "shot:sau-bam-gui",
+      "r": "02-sau-bam-gui.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:21.115Z",
+      "st": "node:Trình duyệt trong hệ thống",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "*"
+      ],
+      "dlg": [
+        "Hình thức trình ký\nHình thức trình ký\n*\nTrình duyệt trong hệ thống\nTrình duyệt bên ngoài\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:26.162Z",
+      "st": "ok:Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nĐang tải các bước ký…\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:30.184Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nChọn người ký\nChưa có tài khoản ký khả dụng trong phòng ban của bước này.\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:30.336Z",
+      "st": "shot:chon-nguoi-ky",
+      "r": "03-chon-nguoi-ky.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nChọn người ký\nChưa có tài khoản ký khả dụng trong phòng ban của bước này.\nNgười ký vắng — ủy quyền cho người khác\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:35.388Z",
+      "st": "ok:Tiếp tục|Xác nhận",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nChọn người ký\nChưa có tài khoản ký khả dụng trong phòng ban của bước này.\nNgười ký vắng — ủy quyền cho người khác\nBước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được.\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:39.410Z",
+      "st": "wait:4000",
+      "r": "ok",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nChọn người ký\nChưa có tài khoản ký khả dụng trong phòng ban của bước này.\nNgười ký vắng — ủy quyền cho người khác\nBước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được.\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:39.559Z",
+      "st": "shot:sau-tiep-tuc",
+      "r": "04-sau-tiep-tuc.png",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "toasts": [],
+      "errs": [
+        "Bước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được."
+      ],
+      "dlg": [
+        "Người ký\nSTT\t\nBước ký\n\t\nNgười ký\n\n1\t\nNgười viết\n\t\nluong_chicuc3\nChân ký cố định — không đổi được người ký.\n\n2\t\nPhòng TCKT\n\t\nChọn người ký\nChưa có tài khoản ký khả dụng trong phòng ban của bước này.\nNgười ký vắng — ủy quyền cho người khác\nBước ký \"Phòng TCKT\" chưa có người giữ vai — không gửi duyệt được.\n\n3\t\nThủ trưởng\n\t\nLương Thủ trưởng — Thủ trưởng đơn vị (DTNN khu vực III)\nNgười ký vắng — ủy quyền cho người khác\nHủy\nXác nhận"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:39.683Z",
+      "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38024?docCode=LNK&mode=view&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "16",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Lương thực",
+        "Muối",
+        "Vật tư",
+        "Nhập theo kế hoạch",
+        "Điều chuyển nội bộ",
+        "Nhập khác",
+        "Thêm mới Lệnh nhập kho",
+        "Thêm mới Thông báo giao hàng",
+        "Thêm mới Phiếu nhập kho",
+        "Thêm mới BB giao nhận",
+        "Thêm mới BB đối chiếu",
+        "Thêm mới BB xác nhận KL CVHT",
+        "Thêm mới Bảng kê phiếu nhập kho",
+        "Gửi duyệt",
+        "Xem văn bản",
+        "Xóa",
+        "Chỉnh sửa",
+        "Chọn cột hiển thị",
+        "Chọn cột hiển thị",
+        "close",
+        "Hủy",
+        "Xác nhận"
+      ],
+      "labels": [
+        "Số QĐ giao NV nhập hàng",
+        "Ngày ký QĐ",
+        "Số hợp đồng",
+        "Ngày ký HĐ",
+        "Số lệnh",
+        "Ngày lập",
+        "Ngày ký lệnh nhập kho",
+        "Có giá trị đến hết ngày",
+        "Hình thức thanh toán",
+        "Căn cứ",
+        "Đơn vị/vị trí lưu kho",
+        "Nhà cung cấp",
+        "Địa chỉ nhà cung cấp",
+        "Người ký vắng — ủy quyền cho người khác",
+        "Người ký vắng — ủy quyền cho người khác"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:33:39.687Z",
+      "tree": "TIẾN TRÌNH NHẬP HÀNG\n1\nQĐ nhập hàng (hình thức khác)\n(396/QĐ-CDTNN)\nĐang thực hiện\n2\nDTNN khu vực III\n(23/QĐ-CC-KV3)\nĐang thực hiện\n1\nKiểm tra kho\n2\nLệnh nhập kho\n3\nThông báo giao hàng\n4\nKTCL định kỳ (VTTB)\n5\nKTCL đột xuất (VTTB)\n6\nKTCL trước khi nhập kho\n7\nPhiếu nhập kho\n8\nNhập hàng vào kho\nĐang nhập\n9\nKNCL sau khi nhập kho\n10\nBB giao nhận\n11\nBB đối chiếu\n12\nBB xác nhận KL CVHT\n13\nBảng kê phiếu nhập kho\n14\nKết thúc nhập hàng\n15\nBáo cáo kết quả"
+    }
+  ],
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

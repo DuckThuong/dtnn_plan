@@ -1,0 +1,88 @@
+{
+    "//":  [
+               "T-288 vòng 3: BPM DEV không mở cổng ra ngoài (bpm-service-api chỉ nội bộ container) =\u003e API cần BPM của 1 chứng từ đi BE DEV; còn lại (render, chi tiết, lưới) đi BE local :8114."
+           ],
+    "^/config-engine/api/business-minutes/\\d+/(submit|signers|signer-plan|submit-channel|reject|approve)":  {
+                                                                                                                 "target":  "http://10.15.24.72:8095",
+                                                                                                                 "secure":  false,
+                                                                                                                 "changeOrigin":  true
+                                                                                                             },
+    "/category/api/":  {
+                           "target":  "http://10.15.24.72:8091",
+                           "secure":  false,
+                           "changeOrigin":  true,
+                           "logLevel":  "debug",
+                           "pathRewrite":  {
+                                               "^/category":  ""
+                                           }
+                       },
+    "/report/api/":  {
+                         "target":  "http://10.15.24.72:8001",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "logLevel":  "debug"
+                     },
+    "/config-engine/api/":  {
+                                "target":  "http://localhost:8114",
+                                "secure":  false,
+                                "changeOrigin":  true,
+                                "pathRewrite":  {
+                                                    "^/config-engine":  ""
+                                                }
+                            },
+    "/import/api/":  {
+                         "target":  "http://localhost:8114",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "pathRewrite":  {
+                                             "^/import":  ""
+                                         }
+                     },
+    "/export/api/":  {
+                         "target":  "http://localhost:8114",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "pathRewrite":  {
+                                             "^/export":  ""
+                                         }
+                     },
+    "/inventory/api/":  {
+                            "target":  "http://10.15.24.72:8001",
+                            "secure":  false,
+                            "changeOrigin":  true,
+                            "logLevel":  "debug"
+                        },
+    "/notify/api/":  {
+                         "target":  "http://10.15.24.72:8097",
+                         "secure":  false,
+                         "changeOrigin":  true,
+                         "pathRewrite":  {
+                                             "^/notify":  ""
+                                         },
+                         "logLevel":  "debug"
+                     },
+    "/data-api/api/":  {
+                           "target":  "http://10.15.24.72:8001",
+                           "secure":  false,
+                           "changeOrigin":  true,
+                           "logLevel":  "debug"
+                       },
+    "/jobrunr/api/":  {
+                          "target":  "http://10.15.24.72:8001",
+                          "secure":  false,
+                          "changeOrigin":  true,
+                          "logLevel":  "debug"
+                      },
+    "/audit-config/api/":  {
+                               "target":  "http://10.15.24.72:8001",
+                               "secure":  false,
+                               "changeOrigin":  true,
+                               "logLevel":  "debug"
+                           },
+    "/manager-service/":  {
+                              "target":  "http://10.15.24.72:8001",
+                              "secure":  false,
+                              "changeOrigin":  true,
+                              "logLevel":  "debug"
+                          }
+}

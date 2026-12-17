@@ -1,0 +1,57 @@
+
+
+Đơn vị: DTNN khu vực I
+Mã QHNS:
+Bộ phận: Điểm kho Điểm kho Phúc Lý
+Mẫu số C20a-HD
+PHIẾU NHẬP KHO
+Ngày 14 tháng 12 năm 2026
+Số: PNK/11348/2026/CC-HN
+- Họ, tên người giao hàng:Địa chỉ:
+- Giấy ủy quyền số ... ngày ... tháng ... năm ... của ....
+- Theo hợp đồng số: QA1127R-RT-C-DCNB-01/HĐVC ký ngày 22 tháng 11 năm 2026 giữa
+DTNN   khu   vực   I   với   Công   ty   CP   Thiết   bị   cứu   hộ   QA1127;   Lệnh   nhập   kho   số
+LNK/2850/2026/CC-HN/QLHDT ngày 27 tháng 11 năm 2026 của DTNN khu vực I.
+- Thời gian giao, nhận hàng: ngày 14 tháng 12 năm 2026.
+- Nhập tại kho (ngăn kho): E2E1114BLK Ngăn
+BG lt-dcnb - E2E1114BLK Lô BG lt-dcnb
+Địa điểm: Điểm kho Phúc Lý (E2E1114BLK 
+NK BG lt-dcnb)
+- Tích lượng kho sử dụng: 2 kg.
+STT
+Tên, nhãn hiệu, quy cách, phẩm
+chất vật tư, dụng cụ, sản phẩm,
+hàng hoá
+Mã số
+Đơn vị
+tính
+Số lượng
+Đơn
+giá
+Thành
+tiền
+Theo
+chứng từ
+Thực
+nhập
+ABCD1234
+1Phao tròn cứu sinhTESTPROT
+O-VT-001
+Chiếc21.500.0
+00
+3.000.000
+Cộngx02x3.000.000
+- Tổng số lượng (bằng chữ): Hai Chiếc
+- Tổng số tiền (viết bằng chữ): Ba triệu đồng
+- Phiếu nhập kho được lập thành 04 bản: 01 bản lưu; 01 bản lưu hồ sơ kho; 01 bản kế toán; 01
+bản gửi người giao hàng để thanh toán.
+NGƯỜI LẬPNGƯỜI GIAO
+HÀNG
+THỦ KHOKẾ TOÁN
+TRƯỞNG
+KT.CHI CỤC
+TRƯỞNG / PHÓ
+CHI CỤC
+TRƯỞNG
+admin dtnn
+BẢN IN THEO MẪU HIỆN TẠI - CHƯA KÝ SỐ

@@ -1,0 +1,35 @@
+﻿CREATE 200 {"data":{"overdue":false,"superseded":false,"docHeaderId":38263,"direction":"IMPORT","docNo":"402/QĐ-CDTNN","planYear":2026,"method":"NHAP_KHAC","abstractText":"E2E T-439 go Word","approvalStatus":"DuThao","executionStatus":"ChuaThucHien","readOnlyRecord":false,"cancelLocked":false,"cloneLocked":fal
+ID TỰ TẠO 38263
+
+# 1. Bản dựng theo mẫu
+  API GET 200 /config-engine/api/business-minutes/38263/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38263/render?attachment=false&view=true&hideUnissuedDocNo=true
+1-mau PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+  API GET 200 /config-engine/api/business-minutes/38263/draft-word?hideUnissuedDocNo=true
+1-mau TẢI 402-QĐ-CDTNN.docx 47586 byte sha 4d1f835afc08 có dấu = False
+Tệp sẽ tải lên sha 5feda4ccaf52 có dấu = True
+
+# 2. Tải lên
+  API POST 400 /config-engine/api/business-minutes/38263/draft-word
+2-sau-tai-len KHÔNG bắt được PDF
+  API GET 200 /config-engine/api/business-minutes/38263/draft-word?hideUnissuedDocNo=true
+2-sau-tai-len TẢI 402-QĐ-CDTNN.docx 47586 byte sha f9195938c1d7 có dấu = False
+
+# 2b. Mở lại trang
+  API GET 200 /config-engine/api/business-minutes/38263/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38263/render?attachment=false&view=true&hideUnissuedDocNo=true
+2b-mo-lai PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+
+# 3. Gỡ
+LỖI locator.click: Timeout 30000ms exceeded. Call log: [2m  - waiting for locator('.doc-print-dialog').last().getByTestId('preview-remove-word')[22m
+TOAST []
+
+XOÁ 38263 400 "Chứng từ này chỉ được xem tại màn nhập hàng. Vui lòng soạn thảo và phê duyệt tại màn Căn cứ quản lý hàng."
+BLOCKED []
+CE_LOCAL hits 33 [
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=38263',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/38263/render?attachment=false&view=true&hideUnissuedDocNo=true',
+  'GET http://localhost:8104/api/business-minutes/38263/draft-word/status',
+  'GET http://localhost:8104/api/documents/by-object?objectType=DOC_HEADER&objectId=38263&role=ATTACHMENT'
+]

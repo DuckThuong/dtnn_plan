@@ -1,0 +1,178 @@
+{
+ "blocked": [
+  "POST /config-engine/api/business-minutes/row-flags",
+  "POST /config-engine/api/business-minutes/ref-links"
+ ],
+ "PM2530": {
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT?goods=LT&method=NHAP_DTHAU",
+  "btn1": [
+   "Close",
+   "Thu gọn menu",
+   "Tìm kiếm nhanh",
+   "Thông báo",
+   "AD\nadmin dtnn",
+   "Lương thực",
+   "Muối",
+   "Vật tư",
+   "Nhập theo kế hoạch",
+   "Mua trực tiếp rộng rãi cho mọi đối tượng",
+   "Điều chuyển nội bộ",
+   "Nhập chênh lệch kiểm kê",
+   "Nhập khác",
+   "Tìm kiếm",
+   "Lọc nâng cao",
+   "Xuất danh sách",
+   "Chọn cột hiển thị",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Xem",
+   "Trang trước",
+   "1",
+   "2",
+   "3",
+   "39",
+   "40",
+   "41",
+   "Trang tiếp"
+  ],
+  "soLich": 2,
+  "lich": [
+   {
+    "ph": "Chọn năm",
+    "namNay": true,
+    "homNay": false,
+    "sauBam": "2026"
+   },
+   {
+    "ph": "Chọn năm",
+    "namNay": true,
+    "homNay": false,
+    "sauBam": "2026"
+   }
+  ]
+ },
+ "PM2550_PM2546_QLVB": {
+  "h": {
+   "x": 320,
+   "y": 132,
+   "width": 1360,
+   "height": 61
+  },
+  "a": {
+   "x": 1054.71875,
+   "y": 144,
+   "width": 600.28125,
+   "height": 36
+  },
+  "b": {
+   "x": 320,
+   "y": 193,
+   "width": 1360,
+   "height": 163
+  },
+  "trenThanh": true,
+  "canPhai": true,
+  "nut": [
+   "Thu gọn menu",
+   "Tìm kiếm nhanh",
+   "Thông báo",
+   "AD\nadmin dtnn",
+   "Quay lại",
+   "Hủy",
+   "Đặt lại",
+   "Xem văn bản",
+   "Lưu và gửi trình",
+   "Lưu"
+  ]
+ },
+ "BKCH_37389": {
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37389?docCode=BKCH&mode=edit&goods=LT&method=NHAP_DTHAU",
+  "SIGN_DATE": {
+   "label": "Ngày ký bảng kê",
+   "disabled": true,
+   "value": "08/12/2026"
+  },
+  "DOC_DATE": {
+   "label": "Ngày lập bảng kê",
+   "disabled": false,
+   "value": "08/12/2026"
+  },
+  "labels": [
+   "DECISION_SIGN_DATE=Ngày ký QĐ giao NV nhập hàng",
+   "CONTRACT_SIGN_DATE=Ngày ký hợp đồng",
+   "DOC_DATE=Ngày lập bảng kê",
+   "SIGN_DATE=Ngày ký bảng kê"
+  ],
+  "nut": [
+   "Lưu và gửi trình",
+   "Lưu"
+  ]
+ },
+ "BKCH_37888": {
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/37888?docCode=BKCH&mode=edit&goods=LT&method=NHAP_DTHAU",
+  "SIGN_DATE": {
+   "label": "Ngày ký bảng kê",
+   "disabled": true,
+   "value": ""
+  },
+  "DOC_DATE": {
+   "label": "Ngày lập bảng kê",
+   "disabled": false,
+   "value": "10/12/2026"
+  },
+  "labels": [
+   "DECISION_SIGN_DATE=Ngày ký QĐ giao NV nhập hàng",
+   "CONTRACT_SIGN_DATE=Ngày ký hợp đồng",
+   "DOC_DATE=Ngày lập bảng kê",
+   "SIGN_DATE=Ngày ký bảng kê"
+  ],
+  "nut": [
+   "Lưu và gửi trình",
+   "Lưu"
+  ]
+ },
+ "BKCH_38199_daduyet": {
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38199?docCode=BKCH&mode=view&goods=LT&method=NHAP_DTHAU",
+  "SIGN_DATE": {
+   "label": "Ngày ký bảng kê",
+   "disabled": true,
+   "value": "16/12/2026"
+  },
+  "DOC_DATE": {
+   "label": "Ngày lập bảng kê",
+   "disabled": true,
+   "value": "16/12/2026"
+  },
+  "labels": [
+   "DECISION_SIGN_DATE=Ngày ký QĐ giao NV nhập hàng",
+   "CONTRACT_SIGN_DATE=Ngày ký hợp đồng",
+   "DOC_DATE=Ngày lập bảng kê",
+   "SIGN_DATE=Ngày ký bảng kê"
+  ],
+  "nut": []
+ },
+ "LNK_38214": {
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/38214?docCode=LNK&mode=edit&goods=LT&method=NHAP_DTHAU",
+  "SIGN_DATE": {
+   "label": "Ngày ký lệnh nhập kho",
+   "disabled": true,
+   "value": ""
+  },
+  "DOC_DATE": {
+   "label": "Ngày lập",
+   "disabled": false,
+   "value": "16/12/2026"
+  },
+  "nut": [
+   "Lưu và gửi trình",
+   "Lưu"
+  ]
+ }
+}

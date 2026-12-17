@@ -1,0 +1,23 @@
+GOTO /document-dynamic/menu/NHAP_HANG_QT/34062?docCode=NHVK&mode=view&goods=VT&method=NHAP_DTHAU
+URL[C1-NHVK-34062-PNK2322-DuThao] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/34062?docCode=NHVK&mode=view&goods=VT&method=NHAP_DTHAU
+SHOT C1-NHVK-PNK-du-thao
+DUMP C1-NHVK-PNK-du-thao
+BUTTONS[C1] ["AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Tải file mẫu","Nhập từ Excel","Lưu","Chọn cột hiển thị","Xóa dòng này","Thêm thiết bị"]
+GOTO /document-dynamic/menu/NHAP_HANG_QT/34061?docCode=PNK&mode=view&goods=VT&method=NHAP_DTHAU
+URL[C2-PNK-34061-DuThao] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/34061?docCode=PNK&mode=view&goods=VT&method=NHAP_DTHAU
+SHOT C2-PNK-du-thao
+BUTTONS[C2] ["AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Xem văn bản","dropdown trigger","dropdown trigger","dropdown trigger","Chọn cột hiển thị","Chọn cột hiển thị","Chọn cột hiển thị"]
+GOTO /document-dynamic/menu/NHAP_HANG_QT/36103?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB
+URL[D1-QD-35-cay-nhanh-1-PNK] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/36103?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB
+SHOT D1-cay
+CLICK "Nhập hàng vào kho" (1 khớp, bấm #0)
+URL[D2-node-5-nhanh-1-PNK] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/36103?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB
+SHOT D2-node-5
+DUMP D2-node-5
+BUTTONS[D2] ["AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Xem văn bản","dropdown trigger","dropdown trigger","dropdown trigger","dropdown trigger","dropdown trigger","Chọn cột hiển thị"]
+F5
+URL[D3-F5] http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/36103?docCode=QDNH&mode=view&goods=VT&method=NHAP_DCNB
+SHOT D3-F5
+DUMP D3-F5
+BUTTONS[D3] ["AD admin dtnn","Quay lại","Lương thực","Muối","Vật tư","Nhập theo kế hoạch","Điều chuyển nội bộ","Nhập khác","Xem văn bản","dropdown trigger","dropdown trigger","dropdown trigger","dropdown trigger","dropdown trigger","Chọn cột hiển thị"]
+BLOCKED []

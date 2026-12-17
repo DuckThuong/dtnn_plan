@@ -1,0 +1,43 @@
+{
+  "id": "4046",
+  "pnk": "PNK/0283/2026/CC-HN",
+  "url": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/4046?docCode=NHVK&mode=view&goods=VT",
+  "rowClicked": true,
+  "radios": [
+    {
+      "checked": false,
+      "dis": true
+    },
+    {
+      "checked": false,
+      "dis": true
+    },
+    {
+      "checked": true,
+      "dis": true
+    }
+  ],
+  "buttons": [
+    {
+      "t": "Tải file mẫu",
+      "dis": false
+    },
+    {
+      "t": "Nhập từ Excel",
+      "dis": true
+    },
+    {
+      "t": "Lưu",
+      "dis": true
+    }
+  ],
+  "template": "C:\\Users\\thuongtd6\\Desktop\\FPT\\DTNN\\plans\\verify-261214\\PM-2039\\template-4046-Mau_serial_tb_bp.xlsx",
+  "blocked": [],
+  "templateCalls": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-template",
+      "status": 200
+    }
+  ]
+}

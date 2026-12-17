@@ -1,0 +1,7 @@
+﻿## 34477 BBDC bộ=50 ĐỔI=0 | có gốc khác=45 câu cũ lệch=16 câu mới lệch=3 | cũ 529ms mới 542ms max 3229ms
+   GỐC ct=16817 E2E1114-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1114-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=16 G=null U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+   GỐC ct=18379 E2E1114R2-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1114R2-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=16 G=null U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+   GỐC ct=19889 E2E1117N-VT-vt-dcnb-GNV/QĐ-CCHN->E2E1117N-VT-vt-dcnb-CUC/QĐ-CDTKV1 W=16 G=null U=demo.thukho.hn01 nhánh(0)= cũ-gốc(0)= mới-gốc(1)=10~DK-HN-02 - Điểm kho Đông Anh
+## 27694 BBGN bộ=55 ĐỔI=- | có gốc khác=54 câu cũ lệch=0 câu mới lệch=- | cũ 3ms mới 0ms max 0ms
+## 27693 BBGN bộ=55 ĐỔI=- | có gốc khác=54 câu cũ lệch=0 câu mới lệch=- | cũ 12ms mới 0ms max 0ms
+## 27705 BBGN bộ=46 ĐỔI=- | có gốc khác=45 câu cũ lệch=0 câu mới lệch=- | cũ 2ms mới 0ms max 0ms

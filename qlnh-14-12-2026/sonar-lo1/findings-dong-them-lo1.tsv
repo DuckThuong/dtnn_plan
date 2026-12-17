@@ -1,0 +1,27 @@
+﻿sha	file	line	rule	detail
+09335686a	config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java	119	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+c2ca12d35	config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java	141	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+09335686a	config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuard.java	47	java:S6353	regex cÃ³ thá»ƒ viáº¿t gá»n: " WITH t AS (SELECT CASE WHEN REGEXP_LIKE(:docDat"
+ea6cdb5e7	config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java	85	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+ea6cdb5e7	config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuard.java	93	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	45	java:S1192	literal "QDDCNB" láº·p 3 láº§n
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	46	java:S1192	literal "QDGNV" láº·p 3 láº§n
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	84	java:S1192	literal "GOODS_ID" láº·p 7 láº§n
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	84	java:S1192	literal "DOC_QTY" láº·p 6 láº§n
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	86	java:S1192	literal "WH_ASSIGN" láº·p 3 láº§n
+0621ae6b3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocImportQuotaServiceDcnbTest.java	87	java:S1192	literal "WAREHOUSE_ID" láº·p 5 láº§n
+3390d66c1	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocPeriodLockGuardTest.java	130	java:S1192	literal "periodLock.validation.docLocked|10/2026" láº·p 5 láº§n
+c2ca12d35	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	41	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+c2ca12d35	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	87	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+09335686a	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	113	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+09335686a	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	148	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+c2ca12d35	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	43	java:S1192	literal "required 2" láº·p 4 láº§n
+c2ca12d35	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	58	java:S1192	literal "ACTUAL_QTY" láº·p 4 láº§n
+09335686a	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	123	java:S1192	literal "goodsNotInLot 2" láº·p 3 láº§n
+09335686a	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeRowLotGuardTest.java	126	java:S1192	literal "GOODS_ID" láº·p 3 láº§n
+ea6cdb5e7	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java	52	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+ea6cdb5e7	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java	54	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+ea6cdb5e7	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java	93	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+ea6cdb5e7	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocStocktakeUniqueGuardTest.java	118	SQL-SINK	Ä‘iá»ƒm thá»±c thi SQL â€” rÃ tay Ä‘á»‘i sá»‘ (S2077)
+6c98a4bb3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceBbkkRowLotTest.java	91	java:S1192	literal "${NGAN_LO}" láº·p 6 láº§n
+6c98a4bb3	config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTemplateRenderServiceBbkkRowLotTest.java	115	java:S1192	literal "LÃ´ 01" láº·p 3 láº§n

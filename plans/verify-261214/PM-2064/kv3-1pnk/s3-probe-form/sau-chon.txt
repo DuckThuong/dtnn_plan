@@ -1,0 +1,95 @@
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+Home
+/
+Căn cứ quản lý hàng
+/
+Thêm mới
+1
+CD
+Cán bộ cục DTN
+Thêm mới văn bản
+Nhập/Xuất *
+Nhập hàng
+Loại hàng *
+Vật tư
+Hình thức *
+Nhập khác
+Phân loại *
+Quyết định
+Quyết định/công văn nhập hàng
+Hủy
+Đặt lại
+Xem văn bản
+Lưu và gửi duyệt
+Lưu
+Đơn vị thực hiện
+Số văn bản
+Cấp đơn vị ban hành
+Cấp Cục
+Loại văn bản
+QĐ nhập hàng (hình thức khác)
+Ngày ban hành
+Đơn vị ban hành
+Cục Dự trữ Nhà nước
+Trích yếu
+Lý do nhập
+Căn cứ thực hiện
+Số văn bản căn cứ
+ 
+Cấp văn bản căn cứ
+ 
+Ngày ban hành văn bản căn cứ
+ 
+Văn bản bị thay thế
+ 
+Chi tiết nhập hàng hình thức khác
+0 dòng
+Thêm dòng
+STT	
+Chi cục
+	
+Tên hàng
+	
+Số lượng được giao
+	
+Đơn vị tính
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.
+Thông tin bổ sung
+Căn cứ pháp lý
+Căn cứ thực tiễn
+Tình trạng, lý do, nguyên nhân thực hiện nhiệm vụ
+Đề xuất phương án, tổ chức thực hiện
+Đánh giá tình trạng kho hàng
+Nội dung khác
+File đính kèm
+0 dòng
+Thêm dòng
+STT	
+Nội dung
+	
+Tên file
+	
+Thao tác
+	
+
+
+Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ liệu cho lưới này.

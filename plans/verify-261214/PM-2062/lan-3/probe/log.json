@@ -1,0 +1,78 @@
+{
+  "mode": "probe",
+  "allowWrites": [],
+  "steps": [],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T03:19:49.853Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"NHVK\",\"menuCode\":\"NHAP_HANG_QT\",\"categoryCode\":\"VT\",\"method\":\"NHAP_DTHAU\",\"attrs\":{\"VOUCHER_NO\":\"PNK/ZZT1968-01/2026/CC-HN\",\"ACTUAL_QTY\":\"1\",\"GOODS_ID\":\"26\",\"SERIAL_TYPE\":\"2\",\"DECISION_NO\":\"QDNH/1968/2026/KV1\",\"SERIAL_ENTERED_QTY\":\"1\",\"SERIAL_PROGRESS\":\"\",\"PLAN_YEAR\":\"2026\",\"STOREHOUSE_ID\":\"16\"},\"gridAttrs\":{\"SERIAL\":[{\"SERIAL_NO\":\"E2E-261214-SN-2062-1\",\"WARRANTY_START_DATE\":\"\",\"WARRANTY_END_DATE\":\"\"}],\"SERIAL_LOT\":[],\"SERIAL_PART\":[]}}"
+    }
+  ],
+  "gridInputs": [
+    {
+      "i": 0,
+      "type": "text",
+      "ph": "Nhập số serial",
+      "name": "",
+      "v": "",
+      "cls": "p-component p-inputtext"
+    },
+    {
+      "i": 1,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-apb46tuua7t",
+      "v": "",
+      "cls": "p-datepicker-input p-component p-inputtext"
+    },
+    {
+      "i": 2,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-5mclwdkos5w",
+      "v": "",
+      "cls": "p-datepicker-input p-component p-inputtext"
+    }
+  ],
+  "saveClickAt": "2026-12-14T03:19:49.821Z",
+  "xhrAfterSave": [
+    {
+      "at": "2026-12-14T03:19:49.853Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/create"
+    },
+    {
+      "at": "2026-12-14T03:19:53.366Z",
+      "m": "GET",
+      "u": "/notify/api/inbox/unread-count?appCode=DTNN_WEB"
+    }
+  ],
+  "toasts": [],
+  "urlAfter": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=3937",
+  "inputsAfter": [
+    {
+      "name": "",
+      "v": "1"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "false"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "true"
+    },
+    {
+      "name": "SERIAL_TYPE",
+      "v": "false"
+    },
+    {
+      "name": "",
+      "v": "E2E-261214-SN-2062-1"
+    }
+  ],
+  "blocked": [],
+  "allowed": []
+}

@@ -1,0 +1,48 @@
+Đơn vị: Chi cục DTNN khu vực III Mẫu số: S21-H
+Mã QHNS: ................
+Điểm kho: DK-KV3-VT — Điểm kho Vũ Thư
+THẺ KHO
+Kho Vũ Thư › Nhà kho Vũ Thư · Ngăn 01 - VŨ THƯ · VT.N_Lô 3
+Điểm kho Vũ Thư
+Ngày lập thẻ: 14/12/2026 Số tờ: 01
+- Tên vật liệu, dụng cụ (hàng hóa): Gạo tẻ — Ký hiệu: 6968 — Năm sản xuất: 2026
+- Quy cách, phẩm chất: Đúng quy định tại HĐ số TEST1_391-QĐ-CDTNN/HĐMB ngày 12/12/2026, phụ lục hợp đồng kèm theo. Đơn vị tính: Kg
+Ngày
+tháng ghi
+sổ
+(A)
+Chứng từ
+Diễn giải
+(E)
+Ngày nhập,
+xuất
+(F)
+Số lượng
+Ký xác nhận
+của kế toán (G)
+Ngày tháng
+(B)
+Nhập
+(C)
+Xuất
+(D)
+Nhập
+(1)
+Xuất
+(2)
+Tồn
+(3)
+Tồn đầu kỳ 0
+10/12/2026 PNK/0015/2026/CC-
+KV3
+Nhập kho theo phiếu
+PNK/0015/2026/CC-KV3 10/12/2026 10.000 10.000
+Cộng phát sinh 10.000 0 10.000
+Kiểm kê cuối kỳ
+- Thẻ này có 01 trang
+- Ngày lập thẻ: 14/12/2026
+- Sổ không in dòng ghi giảm chênh lệch kiểm kê; tồn trên sổ có thể lệch tồn trên màn trong ca kiểm kê
+Ngày …… tháng …… năm 2026
+THỦ KHO KẾ TOÁN TRƯỞNG PHÓ CHI CỤC TRƯỞNG
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)Thủ kho ký Kế toán trưởng ký Phó Chi cục trưởng ký
+--- trang 1 ---

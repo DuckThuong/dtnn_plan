@@ -1,0 +1,90 @@
+﻿
+###### AC1-36754-mo-phong-cho-bat-dau (MÔ PHỎNG importStarted=false) /document-dynamic/menu/NHAP_HANG_QT/36754?docCode=QDNH&mode=view&method=NHAP_CLKK_DK&treeRoot=36754
+REAL BE: unit=6 started=true importStarted=true startDocHeaderId=36770
+MÔ PHỎNG: importStarted=false (còn lại nguyên JSON BE local)
+ 0 QĐ kiểm kê từ Cục (313/QĐ-DTNN) [Đang thực hiện] 
+ 1 Chi cục DTNN khu vực I (18/QĐ-CC-HN) [Đang thực hiện] 
+ 2   Biên bản kiểm kê   
+ 3     Biên bản kiểm kê (BBKK/0612/2026/CC-HN) [Đã duyệt] 
+ 4   BC KK đề xuất xử lý CL   
+ 5     Nhà kho A2   
+ 6       Nhà kho A2 (BCDX/0069/2026/CC-HN) [Đã duyệt] 
+ 7   QĐ xử lý chênh lệch kiểm kê (314/QĐ-DTNN) [Đang thực hiện]   ⊕
+ 8   Báo cáo kết quả   
+ 9 Quyết định/công văn nhập hàng (QDNH)  
+10 Biên bản kiểm kê (BBKK)  
+11 BC KK đề xuất xử lý CL (BCKK_DXXL)  
+12 BC KK không chênh lệch (BCKK_KCL)  
+13 Lệnh nhập kho (LNK)  
+14 Thông báo giao hàng (TBNH)  
+15 Biên bản bàn giao hồ sơ (BBBGHSO)  
+16 Biên bản lấy mẫu (BBLM)  
+17 Biên bản bàn giao mẫu (BBBGM)  
+18 Phiếu kiểm tra chất lượng (PKTCL)  
+19 Bảng kê cân hàng (BKCH)  
+20 Phiếu nhập kho (PNK)  
+21 Biên bản nhập đầy kho (BBNDK_CL)  
+22 Biên bản kết thúc nhập kho (BBKTNK_CL)  
+23 Biên bản lấy mẫu (BBLM)  
+24 Biên bản bàn giao mẫu (BBBGM)  
+25 Phiếu kiểm nghiệm chất lượng (PKNCL)  
+26 BB giao nhận (BBGN)  
+27 Biên bản kiểm tra độ kín lô hàng (BBKTDK)  
+28 BB đối chiếu (BBDC)  
+29 BB xác nhận KL CVHT (BBXNKL)  
+30 Bảng kê phiếu nhập kho (BKPN)  
+31 Báo cáo kết quả (BCKQ)  
+SỐ ⊕ = 1 → QĐ xử lý chênh lệch kiểm kê (314/QĐ-DTNN)
+IDX BB giao nhận: [26] | KNCL sau khi nhập kho: [] | độ kín: [27] | BB đối chiếu: [28] | Lấy mẫu/Bàn giao mẫu/PKNCL: [16,17,23,24,25]
+STEPDEF sp_BBGN @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"Biên bản giao nhận","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+STEPDEF grp_KTCL_SAU2 @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"KNCL sau khi nhập kho (độ kín)","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+
+###### AC1-36176-mo-phong-cho-bat-dau (MÔ PHỎNG importStarted=false) /document-dynamic/menu/NHAP_HANG_QT/36176?docCode=QDNH&mode=view&method=NHAP_CLKK_DK&treeRoot=36176
+REAL BE: unit=6 started=true importStarted=true startDocHeaderId=36621
+MÔ PHỎNG: importStarted=false (còn lại nguyên JSON BE local)
+ 0 QĐ kiểm kê từ Cục (37/QĐ-DTNN) [Đang thực hiện] 
+ 1 Chi cục DTNN khu vực I (1539/QĐ-CC-HN) [Đang thực hiện] 
+ 2   Biên bản kiểm kê   
+ 3     Biên bản kiểm kê (BBKK/0600/2026/CC-HN) [Từ chối] 
+ 4     Biên bản kiểm kê (BBKK/0601/2026/CC-HN) [Đã duyệt] 
+ 5   BC KK đề xuất xử lý CL   
+ 6     Nhà kho A2   
+ 7       Nhà kho A2 (BCDX/0066/2026/CC-HN) [Đã duyệt] 
+ 8   QĐ xử lý chênh lệch kiểm kê (308/QĐ-DTNN) [Đang thực hiện]   ⊕
+ 9   Báo cáo kết quả   
+10 Quyết định/công văn nhập hàng (QDNH)  
+11 Biên bản kiểm kê (BBKK)  
+12 BC KK đề xuất xử lý CL (BCKK_DXXL)  
+13 BC KK không chênh lệch (BCKK_KCL)  
+14 Lệnh nhập kho (LNK)  
+15 Thông báo giao hàng (TBNH)  
+16 Biên bản bàn giao hồ sơ (BBBGHSO)  
+17 Biên bản lấy mẫu (BBLM)  
+18 Biên bản bàn giao mẫu (BBBGM)  
+19 Phiếu kiểm tra chất lượng (PKTCL)  
+20 Bảng kê cân hàng (BKCH)  
+21 Phiếu nhập kho (PNK)  
+22 Biên bản nhập đầy kho (BBNDK_CL)  
+23 Biên bản kết thúc nhập kho (BBKTNK_CL)  
+24 Biên bản lấy mẫu (BBLM)  
+25 Biên bản bàn giao mẫu (BBBGM)  
+26 Phiếu kiểm nghiệm chất lượng (PKNCL)  
+27 BB giao nhận (BBGN)  
+28 Biên bản kiểm tra độ kín lô hàng (BBKTDK)  
+29 BB đối chiếu (BBDC)  
+30 BB xác nhận KL CVHT (BBXNKL)  
+31 Bảng kê phiếu nhập kho (BKPN)  
+32 Báo cáo kết quả (BCKQ)  
+SỐ ⊕ = 1 → QĐ xử lý chênh lệch kiểm kê (308/QĐ-DTNN)
+IDX BB giao nhận: [27] | KNCL sau khi nhập kho: [] | độ kín: [28] | BB đối chiếu: [29] | Lấy mẫu/Bàn giao mẫu/PKNCL: [17,18,24,25,26]
+STEPDEF sp_BBGN @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"Biên bản giao nhận","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+STEPDEF grp_KTCL_SAU2 @ /category/api/bpm/read/flow-definition/NHAP_LTM_CLKK_DK {"name":"KNCL sau khi nhập kho (độ kín)","treeWhen":"STOCKTAKE_HAS_DIFFERENCE='true' AND STOCKTAKE_RESOLUTION_APPROVED='true'"}
+NON-GET đã đi qua (đọc): ["POST /config-engine/api/business-minutes/field-options/batch"]
+BLOCKED []
+CE_LOCAL hits 8 [
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=36754',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=36176',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

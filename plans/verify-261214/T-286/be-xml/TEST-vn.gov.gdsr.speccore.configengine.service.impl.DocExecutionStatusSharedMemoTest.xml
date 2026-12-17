@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusSharedMemoTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:21.208Z" hostname="ES-THUONGTD6" time="0.394">
+  <properties/>
+  <testcase name="cyclicChainIsNotSharedButKeepsFreshResult()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusSharedMemoTest" time="0.258"/>
+  <testcase name="voucherListDoesNotReadGlobalExecutionStatusToken()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusSharedMemoTest" time="0.06"/>
+  <testcase name="sharedPassGivesSameStatusesAsFreshComputationInAnyOrder()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusSharedMemoTest" time="0.03"/>
+  <testcase name="storeAcrossRequestsReusesStatusesWhileTheDbTokenIsUnchanged()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocExecutionStatusSharedMemoTest" time="0.045"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

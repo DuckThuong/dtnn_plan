@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.gov.gdsr.speccore.configengine.service.impl.DocTypePolicyServiceImplTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-15T04:42:24.077Z" hostname="ES-THUONGTD6" time="0.081">
+  <properties/>
+  <testcase name="listDateFilterAndSerialDownloadAndHeaderKindAreReadFromTheRule()" classname="vn.gov.gdsr.speccore.configengine.service.impl.DocTypePolicyServiceImplTest" time="0.081"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

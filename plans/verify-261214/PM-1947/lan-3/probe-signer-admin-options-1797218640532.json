@@ -1,0 +1,93 @@
+{
+  "out": {
+    "35872": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "35968": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "36356": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "36491": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "36495": {
+      "http": 200,
+      "stepKey": "LNK_k5",
+      "stepName": "Thủ trưởng",
+      "current": "qa9.hn.cct",
+      "candidates": 7,
+      "adminIn": false,
+      "knownIn": []
+    },
+    "36512": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "36537": {
+      "http": 200,
+      "stepKey": "LNK_k5",
+      "stepName": "Thủ trưởng",
+      "current": "qa9.hn.cct",
+      "candidates": 7,
+      "adminIn": false,
+      "knownIn": []
+    },
+    "36715": {
+      "http": 200,
+      "stepKey": "LNK_k5",
+      "stepName": "Thủ trưởng",
+      "current": "qa9.hn.cct",
+      "candidates": 7,
+      "adminIn": false,
+      "knownIn": []
+    },
+    "37030": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37038": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37075": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37333": {
+      "http": 200,
+      "stepKey": "LNK_k2",
+      "stepName": "Phòng TCKT",
+      "current": "ab27v1t2_test8_ketoantruong",
+      "candidates": 36,
+      "adminIn": false,
+      "knownIn": []
+    },
+    "37424": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37441": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37611": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37619": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    },
+    "37626": {
+      "http": 400,
+      "detail": "Document not found. It may have been deleted, or you do not have permission to view it."
+    }
+  },
+  "blocked": []
+}

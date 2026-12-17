@@ -1,0 +1,40 @@
+﻿CREATE 200 {"data":{"overdue":false,"superseded":false,"docHeaderId":38291,"direction":"IMPORT","docNo":"404/QĐ-CDTNN","planYear":2026,"method":"NHAP_KHAC","abstractText":"E2E T-439 go Word","approvalStatus":"DuThao","executionStatus":"ChuaThucHien","readOnlyRecord":false,"cancelLocked":false,"cloneLocked":fal
+ID TỰ TẠO 38291
+
+# 1. Bản dựng theo mẫu
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38291/render?attachment=false&view=true&hideUnissuedDocNo=true
+1-mau PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word?hideUnissuedDocNo=true
+1-mau TẢI 404-QĐ-CDTNN.docx 47575 byte sha 6c47fc33e0ea có dấu = False
+Tệp sẽ tải lên sha 56e2f659017d có dấu = True
+
+# 2. Tải lên
+  API POST 200 /config-engine/api/business-minutes/38291/draft-word
+  API GET 200 /config-engine/api/business-minutes/38291/render?attachment=false&view=true&hideUnissuedDocNo=true
+2-sau-tai-len PDF 103810 byte, có dấu tải lên = true | nút ["Gửi trình","Tải file Word","Tải lên file Word","Gỡ file Word","Đóng","Đính kèm"]
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word?hideUnissuedDocNo=true
+2-sau-tai-len TẢI 2-da-sua.docx 40492 byte sha 56e2f659017d có dấu = True
+
+# 2b. Mở lại trang
+  API GET 200 /config-engine/api/business-minutes/38291/render?attachment=false&view=true&hideUnissuedDocNo=true
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word/status
+2b-mo-lai PDF 103810 byte, có dấu tải lên = true | nút ["Gửi trình","Tải file Word","Tải lên file Word","Gỡ file Word","Đóng","Đính kèm"]
+
+# 3. Gỡ
+  API DELETE 200 /config-engine/api/business-minutes/38291/draft-word
+  API GET 200 /config-engine/api/business-minutes/38291/render?attachment=false&view=true&hideUnissuedDocNo=true
+3-sau-go PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+số nút Gỡ 0
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word?hideUnissuedDocNo=true
+3-sau-go TẢI 404-QĐ-CDTNN.docx 47575 byte sha a27ef9bfcec5 có dấu = False
+
+# 3b. Mở lại trang
+  API GET 200 /config-engine/api/business-minutes/38291/draft-word/status
+  API GET 200 /config-engine/api/business-minutes/38291/render?attachment=false&view=true&hideUnissuedDocNo=true
+3b-mo-lai PDF 102712 byte, có dấu tải lên = false | nút ["Gửi trình","Tải file Word","Tải lên file Word","Đóng","Đính kèm"]
+số nút Gỡ 0
+trạng thái "DuThao" draft-word/status {"uploaded":false}
+
+XOÁ 38291 200 {"message":"Xóa biên bản thành công","meta":{"traceId":"f2d29945-c567-48d5-ad33-801b4de1ac96","timestamp":"2026-12-17T15:44:02.821592344+07:00","duration":716,"path":"/api/business-minutes/delete/3829
+BLOCKED []

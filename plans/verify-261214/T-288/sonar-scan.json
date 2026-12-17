@@ -1,0 +1,1153 @@
+{
+ "generated": "2026-12-15T05:30:09.739Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+   "lines": 540,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 17,
+     "rule": "java:S1192",
+     "detail": "literal \"DIRECTION='EXPORT'\" lặp 8 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 18,
+     "rule": "java:S1192",
+     "detail": "literal \"CUSTOM\" lặp 100 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 18,
+     "rule": "java:S1192",
+     "detail": "literal \"rejectOnlyUnsigned\" lặp 4 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 18,
+     "rule": "java:S1192",
+     "detail": "literal \"DIRECTION\" lặp 30 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 18,
+     "rule": "java:S1192",
+     "detail": "literal \"EXPORT\" lặp 24 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 19,
+     "rule": "java:S1192",
+     "detail": "literal \"IMPORT\" lặp 32 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-06",
+     "commit": "5da0ac65"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 64,
+     "rule": "java:S1192",
+     "detail": "literal \"METHOD\" lặp 7 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-11-29",
+     "commit": "ea7a89b1"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 80,
+     "rule": "java:S1192",
+     "detail": "literal \"ACTION_POLICY\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-10-21",
+     "commit": "96a33707"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 147,
+     "rule": "java:S1192",
+     "detail": "literal \"REMOTE\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-27",
+     "commit": "19b1b488"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 219,
+     "rule": "java:S1192",
+     "detail": "literal \"{\\\"readOnlyRecord\\\":true}\" lặp 5 lần",
+     "confidence": "heuristic",
+     "author": "tuyenc211",
+     "date": "2026-11-02",
+     "commit": "8d0aab12"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 240,
+     "rule": "java:S1192",
+     "detail": "literal \"DIRECTION = 'IMPORT'\" lặp 7 lần",
+     "confidence": "heuristic",
+     "author": "tuyenc211",
+     "date": "2026-11-04",
+     "commit": "3a49c3d1"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 246,
+     "rule": "java:S1192",
+     "detail": "literal \"{\\\"pinExempt\\\":true}\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-30",
+     "commit": "773152bc"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 423,
+     "rule": "java:S1192",
+     "detail": "literal \"not json\" lặp 5 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-30",
+     "commit": "5d598f6a"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 475,
+     "rule": "java:S1192",
+     "detail": "literal \"{\\\"listClone\\\":true}\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-06",
+     "commit": "7e16f6cf"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 532,
+     "rule": "java:S1192",
+     "detail": "literal \"numberingOnSave\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-03",
+     "commit": "e61aa16e"
+    },
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocTypePolicyServiceImplTest.java",
+     "line": 535,
+     "rule": "java:S1192",
+     "detail": "literal \"lossNormGrids\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-12-03",
+     "commit": "e61aa16e"
+    }
+   ],
+   "methods": [
+    {
+     "name": "unsignedRejectionIsAnOptionalScopedBooleanSetting",
+     "line": 16,
+     "endLine": 25,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "exportOrderFollowsApplicableRulesAndLaterRulesOverrideEarlierOrders",
+     "line": 26,
+     "endLine": 36,
+     "cc": 0,
+     "params": 0,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "creatorDecisionRestrictionFollowsConfigurationDirectionAndAccountIdentity",
+     "line": 37,
+     "endLine": 47,
+     "cc": 0,
+     "params": 0,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "listLookupKeysFollowContextAndMergeAcrossRules",
+     "line": 48,
+     "endLine": 54,
+     "cc": 0,
+     "params": 0,
+     "author": "TruongVT3"
+    },
+    {
+     "name": "listFallbackFieldsReadsSingleKeyOrOrderedListInContext",
+     "line": 55,
+     "endLine": 61,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "numberingCatalogIsSelectedOnlyInItsConfiguredContext",
+     "line": 62,
+     "endLine": 68,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "numberingOverrideIsScopedToTheConfiguredDirection",
+     "line": 70,
+     "endLine": 75,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "readOnlyAndPreviewFieldsAreConfiguredForAnyDocumentCode",
+     "line": 76,
+     "endLine": 91,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "anyDocumentCodeUsesEditableConfiguration",
+     "line": 92,
+     "endLine": 108,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "numberingChiCucOfCreatorOnlyForDocTypesDeclaringQualityPolicy",
+     "line": 110,
+     "endLine": 125,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "rule",
+     "line": 127,
+     "endLine": 133,
+     "cc": 0,
+     "params": 2,
+     "author": "hanx4"
+    },
+    {
+     "name": "policyOf",
+     "line": 135,
+     "endLine": 142,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "approvalMethodsAreParsedNormalizedAndKeepConfiguredOrder",
+     "line": 144,
+     "endLine": 149,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approvalMethodsAbsentMeansUnsetAndOtherKeysStillWork",
+     "line": 151,
+     "endLine": 156,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approvalMethodsHonourApplyWhenAndLaterRuleOverrides",
+     "line": 158,
+     "endLine": 165,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approvalMethodsApplyWhenCanTestADynamicFieldOfTheDocument",
+     "line": 167,
+     "endLine": 181,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "invalidApprovalMethodsFailAsInvalidPolicy",
+     "line": 187,
+     "endLine": 191,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "header",
+     "line": 195,
+     "endLine": 198,
+     "cc": 0,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "externalStaysPendingFollowsTheRuleAndTheProcessKeyOfTheDocument",
+     "line": 200,
+     "endLine": 206,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "flagsAreOffWhenTheDocTypeDeclaresNoRule",
+     "line": 208,
+     "endLine": 216,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "clearHiddenOnSaveIsOffByDefaultAndReadFromTheRule",
+     "line": 218,
+     "endLine": 221,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "externalDocNoIsOffByDefaultAndReadFromTheRule",
+     "line": 223,
+     "endLine": 226,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "listWithLabelsIsOffByDefaultAndReadFromTheRule",
+     "line": 228,
+     "endLine": 231,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "autoDocNoIsOffByDefaultAndReadFromTheRule",
+     "line": 233,
+     "endLine": 236,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "autoDocNoOnlyForTheDirectionTheRuleNames",
+     "line": 239,
+     "endLine": 243,
+     "cc": 0,
+     "params": 0,
+     "author": "tuyenc211"
+    },
+    {
+     "name": "pinExemptOnlyForTheDirectionTheRuleNames",
+     "line": 245,
+     "endLine": 249,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "listDateFilterAndSerialDownloadAndHeaderKindAreReadFromTheRule",
+     "line": 251,
+     "endLine": 257,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "derivedRefDocTypesAreReadAndALaterRuleOverridesAnEarlierOne",
+     "line": 259,
+     "endLine": 268,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "frontendOnlyKeysAreAcceptedAndUnknownKeysAreIgnored",
+     "line": 270,
+     "endLine": 282,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "unknownKeysAreIgnoredAndKnownKeysOfTheSameRuleStillApply",
+     "line": 286,
+     "endLine": 295,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "anUnknownKeyNeverLoosensAnyFlag",
+     "line": 297,
+     "endLine": 308,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "knownKeysWithWrongCaseOrTypeAndNonObjectJsonStillFail",
+     "line": 314,
+     "endLine": 317,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "unknownKeyIsLoggedOncePerDocTypeAndKeyWithoutTheValue",
+     "line": 319,
+     "endLine": 336,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "feOnlyConfirmManualRowsOnChangeIsKnownAndNotWarned",
+     "line": 338,
+     "endLine": 351,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "feOnlySignerRadioGridsIsKnownAndNotWarned",
+     "line": 353,
+     "endLine": 366,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signerGridsAreReadFromBothKeysUppercasedAndLaterRuleWins",
+     "line": 368,
+     "endLine": 377,
+     "cc": 0,
+     "params": 0,
+     "author": "Tuyen Ho Duc"
+    },
+    {
+     "name": "loggedNamesCannotInjectLogLines",
+     "line": 379,
+     "endLine": 383,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "readOnlyRecordStillAppliesOutsideAnEditingScreenRequest",
+     "line": 385,
+     "endLine": 394,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "brokenApplyWhenNeverMatchesSoAMistypedRuleCannotLoosenPinExempt",
+     "line": 398,
+     "endLine": 403,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "readOnlyFlagsGetTheRealContextSoApplyWhenCanMatch",
+     "line": 405,
+     "endLine": 414,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "readPathsFallBackToTheDefaultWhenTheDocTypeOrItsJsonIsBroken",
+     "line": 416,
+     "endLine": 428,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "writePathsStillFailOnBrokenPolicy",
+     "line": 430,
+     "endLine": 435,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "exportPolicyIsOffByDefaultAndReadsTheTwoFlagsAndPlainKeys",
+     "line": 437,
+     "endLine": 450,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "exportCanOmitIndexAndOverrideLabelsWithoutChangingListLabels",
+     "line": 452,
+     "endLine": 458,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "exportPolicyFallsBackToOffWhenTheRuleJsonIsBroken",
+     "line": 460,
+     "endLine": 464,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "header",
+     "line": 466,
+     "endLine": 469,
+     "cc": 0,
+     "params": 1,
+     "author": "hanx4"
+    },
+    {
+     "name": "cloneIsOffByDefaultAndOnlyEnabledByListCloneOrCloneOnDetailPerDirection",
+     "line": 472,
+     "endLine": 481,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signerRulesAreOffByDefaultAndEnabledPerDirection",
+     "line": 484,
+     "endLine": 495,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "ac1SkipSubmitSigningOnlyForOtherImportMethodsAndAc2DcnbDcgccUnchanged",
+     "line": 501,
+     "endLine": 515,
+     "cc": 1,
+     "params": 0,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "documentTypeCodeIsTrimmedBeforeTheLookup",
+     "line": 517,
+     "endLine": 525,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "behaviorSettingsUseOrderAndConditionsAndDoNotRecognizeDocumentCodes",
+     "line": 526,
+     "endLine": 538,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    }
+   ]
+  },
+  {
+   "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+   "lines": 726,
+   "findings": [
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 55,
+     "rule": "java:S1192",
+     "detail": "literal \"REPORT_INSTANCE\" lặp 6 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 56,
+     "rule": "java:S1192",
+     "detail": "literal \"bc-cl-site\" lặp 13 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 56,
+     "rule": "java:S1192",
+     "detail": "literal \"thukho.nhakhoa2\" lặp 39 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 56,
+     "rule": "java:S1192",
+     "detail": "literal \"v0.pdf\" lặp 4 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 79,
+     "rule": "java:S1192",
+     "detail": "literal \"REPORT_INSTANCE:51\" lặp 45 lần",
+     "confidence": "heuristic",
+     "author": "Vu Thanh Truong",
+     "date": "2026-11-22",
+     "commit": "fddbf885"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 118,
+     "rule": "java:S1192",
+     "detail": "literal \"nguoiLap\" lặp 14 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 118,
+     "rule": "java:S1192",
+     "detail": "literal \"Người lập biểu\" lặp 6 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 119,
+     "rule": "java:S1192",
+     "detail": "literal \"truongDiemKho\" lặp 25 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 119,
+     "rule": "java:S1192",
+     "detail": "literal \"tdk.phucly\" lặp 24 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 121,
+     "rule": "java:S1192",
+     "detail": "literal \"v1.pdf\" lặp 11 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 128,
+     "rule": "java:S1192",
+     "detail": "literal \"approved\" lặp 11 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 140,
+     "rule": "java:S1192",
+     "detail": "literal \"giamSat\" lặp 12 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-06",
+     "commit": "7e16f6cf"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 157,
+     "rule": "java:S1192",
+     "detail": "literal \"NGƯỜI LẬP\" lặp 5 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-06",
+     "commit": "7e16f6cf"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 178,
+     "rule": "java:S1192",
+     "detail": "literal \"TRƯỞNG ĐIỂM KHO\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-08",
+     "commit": "59478cbe"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 240,
+     "rule": "java:S1192",
+     "detail": "literal \"nguoi.khac\" lặp 4 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-11-09",
+     "commit": "dddcdd11"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 311,
+     "rule": "java:S1192",
+     "detail": "literal \"approval.roleScopeEmpty\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 333,
+     "rule": "java:S1192",
+     "detail": "literal \"TDK.PhucLy\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 342,
+     "rule": "java:S1192",
+     "detail": "literal \"sai số liệu\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-08",
+     "commit": "4c6623e6"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 379,
+     "rule": "java:S1192",
+     "detail": "literal \"lanhDao\" lặp 11 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-12",
+     "commit": "cad89c67"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 379,
+     "rule": "java:S1192",
+     "detail": "literal \"ld.cuc\" lặp 14 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-12",
+     "commit": "cad89c67"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 380,
+     "rule": "java:S1192",
+     "detail": "literal \"v2.pdf\" lặp 3 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-12",
+     "commit": "cad89c67"
+    },
+    {
+     "file": "library/lib-approval/src/test/java/vn/gov/gdsr/speccore/approval/engine/ApprovalEngineTest.java",
+     "line": 617,
+     "rule": "java:S1192",
+     "detail": "literal \"REMOTE\" lặp 5 lần",
+     "confidence": "heuristic",
+     "author": "hanx4",
+     "date": "2026-10-27",
+     "commit": "19b1b488"
+    }
+   ],
+   "methods": [
+    {
+     "name": "ApprovalEngineTest",
+     "line": 60,
+     "endLine": 65,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "task",
+     "line": 67,
+     "endLine": 74,
+     "cc": 0,
+     "params": 3,
+     "author": "hanx4"
+    },
+    {
+     "name": "submittedReportWaitsForApprovalEvenWhenTheSubmitterIsTheSelectedSigner",
+     "line": 77,
+     "endLine": 89,
+     "cc": 0,
+     "params": 0,
+     "author": "Vu Thanh Truong"
+    },
+    {
+     "name": "ac1SkipSubmitSigningKhoiNguoiLapKhongKyLucGuiDuyetBenNhanLaCapChoDuyetDuyNhat",
+     "line": 97,
+     "endLine": 113,
+     "cc": 0,
+     "params": 0,
+     "author": "thuongtd6"
+    },
+    {
+     "name": "guiDuyetNguoiLapKyLuonRoiGiaoVaBaoBuocKe",
+     "line": 116,
+     "endLine": 130,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signCreatorBlockOnlyBuocKhongPhaiCuaNguoiLapTrungNguoiGuiKhongKyLucGuiDuyet",
+     "line": 137,
+     "endLine": 151,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signCreatorBlockOnlyKhoiCuaNguoiLapVanKyLucGuiDuyet",
+     "line": 154,
+     "endLine": 167,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signCreatorBlockOnlyNguoiLapTrungNguoiKyCapDuyetKyMotLanTatCaKhoiDaDuyet",
+     "line": 174,
+     "endLine": 189,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "signCreatorBlockOnlyKhoiKeLaNguoiKhacDungSauKhoiNguoiLap",
+     "line": 193,
+     "endLine": 209,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "q2NguoiLapTrungCapOGiuaChuoiChoToiLuotKhongKyLucGuiDuyet",
+     "line": 216,
+     "endLine": 229,
+     "cc": 1,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "q2CapTrungSauMotCapNguoiKhacKhongKyTruocLuot",
+     "line": 236,
+     "endLine": 252,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "macDinhBuocGiaoSauTrungNguoiGuiKhongKyThemLucGuiDuyet",
+     "line": 256,
+     "endLine": 269,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "macDinhBuocKhongPhaiCuaNguoiLapNhungTrungNguoiGuiVanKyLucGuiDuyet",
+     "line": 273,
+     "endLine": 283,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "simSignRequiredSignCreatorBlockOnlyChiMoKyNgayKhiBuocLaKhoiNguoiLap",
+     "line": 288,
+     "endLine": 306,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetLoiSauKhiStartThiKetThucInstance",
+     "line": 309,
+     "endLine": 315,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "nguoiKhongDuocGiaoKhongKyKhongTuChoiDuoc",
+     "line": 318,
+     "endLine": 328,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiGhiDongKyRejectedKemLyDoKhongGoiKySo",
+     "line": 331,
+     "endLine": 346,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiTraNguoiKyDaChuyenVeNhuCuTruocKhiKetThucBuoc",
+     "line": 349,
+     "endLine": 362,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiBaoNguoiLapKemLyDo",
+     "line": 365,
+     "endLine": 373,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "kyBuocGiuaBaoNguoiLapKyXongBuocKhongBaoDuyetXong",
+     "line": 376,
+     "endLine": 388,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "kyBuocCuoiChiBaoDuyetXong",
+     "line": 391,
+     "endLine": 403,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiThieuLyDoThiChan",
+     "line": 406,
+     "endLine": 408,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiLyDoQua1000KyTuThiChanCaHaiNhanh",
+     "line": 411,
+     "endLine": 417,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "tuChoiLyDoDung1000KyTuCoDauSauKhiCatKhoangTrangThiLuu",
+     "line": 420,
+     "endLine": 430,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "kyXongNhungGiaoBuocKeLoiVanBaoKyXongBuocDungMotLanKhongBaoDuyetXong",
+     "line": 433,
+     "endLine": 444,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "kySimBatDuongPheDuyetCuBiChan409KhongKyKhongHoanThanhBuoc",
+     "line": 447,
+     "endLine": 454,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approveWithSignedFileGhiDongKyCoExtRefHoanThanhBuocGiuFileDaKyKhongGoiKySo",
+     "line": 457,
+     "endLine": 484,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approveWithSignedFileVanBanDoiFile409DocumentChangedKhongGhiGi",
+     "line": 487,
+     "endLine": 504,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approveWithSignedFileBuocDaChuyenSangBuocKhac409DocumentChanged",
+     "line": 507,
+     "endLine": 519,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "approveWithSignedFileNguoiKhongDuocGiaoKhongGhiGi",
+     "line": 522,
+     "endLine": 532,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "currentStepNguoiDuocGiaoTraBuocNguoiKhac403KhongCoBuoc409",
+     "line": 535,
+     "endLine": 559,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetSimBatBuocCuaNguoiGuiKhongTuKyVaoDanhSachMoKhongGoiKySo",
+     "line": 564,
+     "endLine": 580,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetSimBatKhongPhuThuocApiKySoKyThatBaiKhongBiGoi",
+     "line": 583,
+     "endLine": 594,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetMotBuoc",
+     "line": 598,
+     "endLine": 604,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetPolicyRemoteTuKyDuSimToanHeThongBatGhiCertTypeRemote",
+     "line": 607,
+     "endLine": 618,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetCertTypeDoMayChuChonKhongTinGiaTriBenKyTraVe",
+     "line": 621,
+     "endLine": 633,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "policyKhongKhaiCertTypeMacDinhRemote",
+     "line": 636,
+     "endLine": 641,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetPolicySimHoanKyDuSimToanHeThongTat",
+     "line": 644,
+     "endLine": 656,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "pheDuyetPolicyChoPhepKyDuSimToanHeThongBat",
+     "line": 659,
+     "endLine": 672,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "pheDuyetPolicyTuChoi400KhongKy",
+     "line": 675,
+     "endLine": 683,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "guiDuyetSimTatNguoiGuiVanTuKyNhuCu",
+     "line": 686,
+     "endLine": 698,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "simSignRequiredChiTrueKhiSimBatVaNguoiGoiCoBuocMo",
+     "line": 701,
+     "endLine": 716,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    },
+    {
+     "name": "simSignRequiredBpmLoiTraFalseKhongNem",
+     "line": 719,
+     "endLine": 724,
+     "cc": 0,
+     "params": 0,
+     "author": "hanx4"
+    }
+   ]
+  }
+ ]
+}

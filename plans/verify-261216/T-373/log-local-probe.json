@@ -1,0 +1,104 @@
+[
+  {
+    "t": "2026-12-16T07:22:44.394Z",
+    "kind": "response",
+    "status": 200,
+    "url": "/config-engine/api/business-minutes/render?code=LNK&id=38148",
+    "GOODS_rows": [
+      {
+        "AMOUNT": "25000",
+        "CONTRACT_QTY": "2000",
+        "DOC_QTY": "1",
+        "GOODS_ID": "16",
+        "GOODS_NAME": "",
+        "TRANSFER_QUOTA_QTY": "2000",
+        "TRANSFER_REMAIN_QTY": "1999",
+        "UNIT_PRICE": "25000",
+        "UOM": "5"
+      }
+    ]
+  },
+  {
+    "t": "2026-12-16T07:22:49.016Z",
+    "kind": "headers",
+    "headers": [
+      "STT",
+      "Tên, quy cách hàng hóa",
+      "Đơn vị tính",
+      "Số lượng",
+      "Đơn giá",
+      "Thành tiền",
+      "Ghi chú",
+      "STT",
+      "Nội dung",
+      "Tên file",
+      "Thao tác"
+    ]
+  },
+  {
+    "t": "2026-12-16T07:22:49.021Z",
+    "kind": "row1-before",
+    "cells": [
+      {
+        "text": "1",
+        "tag": null,
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "-- Chọn --",
+        "tag": "P-SELECT",
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "Kg",
+        "tag": null,
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "",
+        "tag": "INPUT",
+        "val": "1",
+        "aria": null
+      },
+      {
+        "text": "25.000",
+        "tag": null,
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "25.000",
+        "tag": null,
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "",
+        "tag": "INPUT",
+        "val": "",
+        "aria": "Ghi chú"
+      },
+      {
+        "text": "",
+        "tag": null,
+        "val": null,
+        "aria": null
+      },
+      {
+        "text": "Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li",
+        "tag": null,
+        "val": null,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "t": "2026-12-16T07:22:49.026Z",
+    "kind": "step",
+    "step": "Ghi chú trước khi thao tác",
+    "value": ""
+  }
+]

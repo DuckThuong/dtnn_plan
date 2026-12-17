@@ -1,0 +1,123 @@
+{
+ "perFile": [
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/CancelDelegatedNotifier.java",
+   "base": "CancelDelegatedNotifier.java",
+   "kind": "main",
+   "total": 154,
+   "added": {
+    "cd800c83f": 153
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdmin.java",
+   "base": "DocApprovedSignerAdmin.java",
+   "kind": "main",
+   "total": 293,
+   "added": {
+    "cd800c83f": 20
+   }
+  },
+  {
+   "file": "config-engine-service/src/main/java/vn/gov/gdsr/speccore/configengine/service/impl/DocHeaderGuards.java",
+   "base": "DocHeaderGuards.java",
+   "kind": "main",
+   "total": 427,
+   "added": {
+    "cd800c83f": 8
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/approval/DocApprovedSignerAdminEndBranchTest.java",
+   "base": "DocApprovedSignerAdminEndBranchTest.java",
+   "kind": "test",
+   "total": 204,
+   "added": {
+    "cd800c83f": 203
+   }
+  },
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/DocBranchCancelLockTest.java",
+   "base": "DocBranchCancelLockTest.java",
+   "kind": "test",
+   "total": 339,
+   "added": {
+    "cd800c83f": 30
+   }
+  }
+ ],
+ "findings": [
+  {
+   "line": 223,
+   "rule": "java:S3358",
+   "detail": "ternary lồng trên cùng biểu thức (heuristic)",
+   "file": "DocApprovedSignerAdmin.java",
+   "commit": "3e1383a70",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 223,
+   "rule": "java:S3358 (stmt.js)",
+   "detail": "ternary lồng (câu bắt đầu dòng 220)",
+   "file": "DocApprovedSignerAdmin.java",
+   "commit": "3e1383a70",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 96,
+   "rule": "java:S1192",
+   "detail": "literal \"tp.moi\" lặp 7 lần",
+   "file": "DocApprovedSignerAdminEndBranchTest.java",
+   "commit": "cd800c83f",
+   "task": "D2",
+   "onAdded": true
+  },
+  {
+   "line": 168,
+   "rule": "java:S1192",
+   "detail": "literal \"Người cũ nghỉ việc\" lặp 3 lần",
+   "file": "DocApprovedSignerAdminEndBranchTest.java",
+   "commit": "cd800c83f",
+   "task": "D2",
+   "onAdded": true
+  },
+  {
+   "line": 40,
+   "rule": "java:S1192",
+   "detail": "literal \"IMPORT\" lặp 5 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 42,
+   "rule": "java:S1192",
+   "detail": "literal \"DaDuyet\" lặp 11 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 125,
+   "rule": "java:S1192",
+   "detail": "literal \"EXPORT\" lặp 5 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "0426da149",
+   "task": null,
+   "onAdded": false
+  },
+  {
+   "line": 150,
+   "rule": "java:S1192",
+   "detail": "literal \"ChoDuyet\" lặp 4 lần",
+   "file": "DocBranchCancelLockTest.java",
+   "commit": "c8df9fa7a",
+   "task": null,
+   "onAdded": false
+  }
+ ]
+}

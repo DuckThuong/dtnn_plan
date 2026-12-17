@@ -1,0 +1,14 @@
+﻿loai	id	ma	trang_thai_cuoi	don	ghi_chu
+GOODS_ID chot	1537 "Gạo trắng trong - Hạt ngắn" (anh OK 16/12, thay 16)	-	DA DOI 16 -> 1537 bang 03-doi-goods.sql (4cccdf7dfe3f) 16/12 LEAD, COMMIT; kiem: JOIN GOODS 1 dong, UOM 5; V_LNK_HANG_HD.UOM = 5	98-rollback-doi-goods.sql (b58936b14e27, can anh OK)	GOODS 16 khong co tren DEV; 1537 = hang la ma 01.02.01.02.01, category 77
+QD goc SYNC (cap Cuc) + HD mua ban	DOC_HEADER 38204 ; SYNC_CONTRACT 9500000000003711 / GOODS 3712 / SITE 3713	T371-PM2543-NH-LT-01/QĐ-CDTNN ; T371-PM2543-LT-01/HĐMB	DA CHAY 01 (486db6d2a7e5) 16/12 LEAD, COMMIT; 03 doi DOC_GRID_ATTR 2655347 + SYNC_CONTRACT_GOODS 3712 GOODS_ID 16 -> 1537	99-rollback.sql (5a35fc95c8ce) + 98-rollback-doi-goods.sql (b58936b14e27), can anh OK	QD SYNC 35272 bi loc vi cap Nha nuoc + thieu Loai van ban
+QDNH giao NV CC KV I (UI luong_chicuc1, T-372)	DOC_HEADER 38206	1558/QĐ-CC-HN	DaDuyet (Du thao 14:59 -> Gui QLVB EXT_SYSTEM QLVB-20261216-0001 -> tu duyet); BRANCH_KEY 38204:6	can anh OK moi don	WH_ASSIGN: kho 9 Diem kho Phuc Ly, GOODS_ID 1537, DOC_QTY 500000, UOM 5
+HD mua ban	-	T371-PM2543-LT-01/HĐMB	khong tao them, LNK tu dien tu SYNC_CONTRACT 9500000000003711	-	-
+LNK Du thao (UI luong_chicuc1, T-372)	DOC_HEADER 38208	LNK/3144/2026/CC-HN	DuThao 16/12 15:12; BRANCH_KEY 38204:6	can anh OK moi don	GOODS dong 1: 1537, UOM 5, 500000/250000, 11312, 2828000000; LINE_NOTE 'GC-T372 ghi chu dong hang LNK PM-2543' LUU DUOC (LEAD SELECT kiem 16/12)
+LNK Du thao (UI) T-381	38209	LNK/3145/2026/CC-HN	DuThao	FE local :4400 -> BE DEV	E1	16/12/2026 15:15
+LNK Du thao (UI) T-381	38210	LNK/3146/2026/CC-HN	DuThao	FE local :4400 -> BE DEV	E3	16/12/2026 15:16
+LNK Du thao (UI) T-381	38211	LNK/3147/2026/CC-HN	DuThao	FE local :4400 -> BE DEV	E6	16/12/2026 15:19
+LNK Du thao (UI) T-381	38213	LNK/3148/2026/CC-HN	DuThao	web DEV :8095	E1	16/12/2026 15:20
+LNK Du thao (UI) T-381	38214	LNK/3149/2026/CC-HN	DuThao	web DEV :8095	E3	16/12/2026 15:22
+LNK Du thao (UI) T-381	38215	LNK/3150/2026/CC-HN	DuThao	web DEV :8095	E6	16/12/2026 15:23
+Cau hinh DOC_TYPE_FIELD (LEAD chay 05)	32262	LNK GOODS.LINE_NOTE	CLEAR_ON_PARENT_CHANGE 1 -> 0, COMMIT 16/12 16:00:22 (206b04ac2085)	95-rollback-line-note.sql (2f6e2a38fe9f), chua chay	khong phai ban ghi moi; ghi de theo doi
+Sua LNK (UI, T-371 E3R/E9R)	38210 ; 38214	LNK/3146 ; LNK/3149	van DuThao; 38210 CONTRACT_NO QA1201-QL-LT1-02, LINE_NOTE GC-T371-E9R-959137 ; 38214 CONTRACT_NO QA1201-QL-LT1-01, LINE_NOTE GC-T371-E9R-209417	don cung 38210/38214	khong tao ban ghi moi; HD -01/-02 doi qua lai giua 2 LNK

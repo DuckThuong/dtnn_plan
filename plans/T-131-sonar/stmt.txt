@@ -1,0 +1,4 @@
+﻿DocApprovalEngineAdapter.java:164	java:S3358	ternary lồng (câu bắt đầu dòng 157)
+DocApprovalEngineAdapter.java:168	java:S3358	ternary lồng (câu bắt đầu dòng 157)
+DocApprovalEngineAdapter.java:198	java:S3358	ternary lồng (câu bắt đầu dòng 186)
+DocApprovalEngineAdapter.java:210	java:S3358	ternary lồng (câu bắt đầu dòng 186)

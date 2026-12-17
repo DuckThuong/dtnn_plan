@@ -1,0 +1,8 @@
+[
+  {"goto": "/document-dynamic/menu/NHAP_HANG_QT?goods=VT&method=NHAP_DTHAU"},
+  {"click": "Quản lý nhập hàng", "exact": true, "nth": -1},
+  {"click": "Nhập hàng vào kho", "exact": true, "nth": -1, "after": 8000},
+  {"shot": "F1-danh-sach-NHVK-admin"},
+  {"dump": "F1-danh-sach-NHVK-admin"},
+  {"html": "tbody tr td.cdtnn-td--action", "name": "F1-row-actions"}
+]

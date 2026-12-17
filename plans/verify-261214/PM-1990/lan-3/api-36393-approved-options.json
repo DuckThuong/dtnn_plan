@@ -1,0 +1,28 @@
+{
+  "http": 200,
+  "data": {
+    "currentUser": "qa1201.lt2a.tdkgiao",
+    "currentName": "QA1201 LT2A Trưởng điểm kho giao",
+    "standing": "LEFT_UNIT",
+    "external": false,
+    "candidates": [
+      "qa-r2-lta-truongdiem",
+      "xh1118muoi_truongdk",
+      "xh1118muoi_truongdk28",
+      "qa1201.lt1a.tdk",
+      "qa1201.lt1b.tdk",
+      "qa1201.lt2a.tdk",
+      "qa20.muoi.truongdk",
+      "qa20.muoi.truongdk28",
+      "qa20.ltb.truongdk",
+      "qa20.r2a.truongdk",
+      "qa9.hn.tdk",
+      "bm26_test7_tdk",
+      "bm26_test8_tdk",
+      "bm26_test9_tdk",
+      "demo.thukho.hn01"
+    ],
+    "history": [],
+    "candidatesCount": 42
+  }
+}

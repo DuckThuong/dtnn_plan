@@ -1,0 +1,225 @@
+[
+  {
+    "at": "2026-12-14T05:20:35.194Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:35.209Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:35.249Z",
+    "method": "GET",
+    "url": "/config-engine/api/my-work/summary",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:35.326Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.049Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_NHAP_HINH_THUC",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.050Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_NHAP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.079Z",
+    "method": "GET",
+    "url": "/config-engine/api/import-notices/unseen",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.090Z",
+    "method": "GET",
+    "url": "/category/api/menu-item/sidebar",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.145Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLVB_METHOD_HIDDEN",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.145Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=VB_PHAN_LOAI_XUAT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.145Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLVB_MENU_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.146Z",
+    "method": "POST",
+    "url": "/category/api/goods-category/search",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.146Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.174Z",
+    "method": "GET",
+    "url": "/config-engine/api/document-management/38009",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.232Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.238Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_CATEGORY_CODE",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.332Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.333Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_MUOI",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.336Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.337Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=XUAT_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.337Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_LT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.346Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=NHAP_HANG_QT_METHOD_VT",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.607Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38009?includeDocument=false",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.657Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=GRID_SOURCE_ROW_KEY",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.659Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=QLCL_INSPECTION_FILTER_GROUP",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.686Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=DOC_EXECUTION_CONFIG",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:36.774Z",
+    "method": "GET",
+    "url": "/category/api/doc-type/tree",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:37.034Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=QDNH&id=38009",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:37.382Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:37.579Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:42.009Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38009/submit-channel",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:46.056Z",
+    "method": "GET",
+    "url": "/notify/api/inbox/unread-count?appCode=DTNN_WEB",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:46.793Z",
+    "method": "PUT",
+    "url": "/config-engine/api/business-minutes/38009/submit",
+    "status": 200,
+    "body": "{\"data\":{\"overdue\":false,\"superseded\":false,\"docHeaderId\":38009,\"direction\":\"IMPORT\",\"docNo\":\"23/QĐ-CC-KV3\",\"planYear\":2026,\"signSubmitMode\":\"EXT_SYSTEM\",\"extSendRef\":\"QLVB-20261214-1288\",\"extSentAt\":\"2026-12-14T12:21:18.6561879+07:00\",\"method\":\"NHAP_KHAC\",\"abstractText\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"approvalStatus\":\"ChoDuyet\",\"executionStatus\":\"ChuaThucHien\",\"readOnlyRecord\":false,\"cancelLocked\":false,\"cloneLocked\":false,\"simSignRequired\":false,\"docTypeCode\":\"QDNH\",\"processKey\":\"NHAP_VT_KHAC\",\"createdBy\":\"luong_chicuc3\",\"createdAt\":\"2026-12-14T12:20:23+07:00\",\"updatedBy\":\"luong_chicuc3\",\"updatedAt\":\"2026-12-14T12:21:18.656260781+07:00\",\"status\":1,\"signatures\":[],\"crossRefs\":[{\"crossRefId\":43826,\"docHeaderId\":38009,\"linkDocHeaderId\":38008,\"linkDocNo\":\"396/QĐ-CDTNN\",\"linkType\":\"DECISION\",\"seqNo\":1,\"createdAt\":\"2026-12-14T12:20:23+07:00\",\"createdBy\":\"luong_chicuc3\"}],\"attrs\":{\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\",\"ISSUING_ORG_NAME\":\"DTNN khu vực III\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"DECISION_NO\":\"396/QĐ-CDTNN\",\"PARENT_DECISION_LEVEL\":\"3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"GOODS_CATEGORY_CODE\":\"VT\",\"DOC_NO\":\"23/QĐ-CC-KV3\",\"PHAN_LOAI\":\"QD\",\"DOC_DATE\":\"2026-12-14\"},\"gridAttrs\":{\"WH_ASSIGN\":[{\"DECISION_QTY\":\"10\",\"DOC_QTY\":\"10\",\"GOODS_ID\":\"28\",\"UOM\":\"2\",\"WAREHOUSE_ID\":\"90056\"}]}},\"message\":\"Success\",\"meta\":{\"traceId\":\"f0cf675b-7452-443d-8c47-9b194ba68c90\",\"timestamp\":\"2026-12-14T12:21:19.041792706+07:00\",\"duration\":1911,\"path\":\"/api/business-minutes/38009/submit\"}}"
+  },
+  {
+    "at": "2026-12-14T05:20:47.995Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/render?code=QDNH&id=38009",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:48.210Z",
+    "method": "GET",
+    "url": "/category/api/ap-domain/by-type-active?type=IMP_BATCH_PARAM",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:48.444Z",
+    "method": "POST",
+    "url": "/config-engine/api/business-minutes/field-options/batch",
+    "status": 200
+  },
+  {
+    "at": "2026-12-14T05:20:48.462Z",
+    "method": "GET",
+    "url": "/config-engine/api/business-minutes/38009?includeDocument=false",
+    "status": 200
+  }
+]

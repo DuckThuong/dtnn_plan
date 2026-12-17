@@ -1,0 +1,71 @@
+﻿=== PAGE 1 ===
+ĐƠN VỊ: CHI CỤC DTNN KHU VỰC III
+MÃ QHNS: …
+ BẢNG KÊ CÂN HÀNG
+ (Dùng cho nhập)
+ Số: BKCH/0001/2026/CC-KV3
+- Họ và tên thủ kho: Thủ kho chi cục 3
+- Loại kho: Kho Bán Kiên Cố   Ngăn kho: Ngăn 01 - VŨ THƯ - VT.N_Lô
+- Địa điểm: Vũ Thư, Thái Bình
+- Tên hàng: Muoi Iot   Đơn vị tính: Kg
+- Tên, địa chỉ người giao: Luong thư ký - …, …
+Theo hợp đồng số TEST_03-QĐ-CC-KV3/HĐVC ngày 07 tháng 12 năm 2026
+- Ngày tháng nhập: ngày … tháng … năm …   Số xe: ………… Rơ moóc: …………
+ Phương pháp cân: Cân giám định
+Số TT mã cân   Số bao bì   Trọng lượng cả bì (kg)
+ A1   1.213   1.313
+ Cộng   1.213   1.313
+- Ấn định:
+ 1 - Tổng trọng lượng kể cả bao bì: 1.313 kg
+2 - Trọng lượng 01 vỏ bao bì: 1 kg
+3 - Tổng trọng lượng vỏ bao bì: 1.213 kg
+4 - Tổng trọng lượng hàng đã trừ bì bằng số: 100 kg — viết bằng chữ:   Một trăm kilogam
+ Phương pháp cân: Không qua cân
+ STT lần
+đếm
+(A)
+Số bao
+(1)
+Trọng
+lượng vỏ
+1 bao bì
+(2)
+Tổng trọng
+lượng vỏ
+bao bì
+(3)=(1)x(2)
+Trọng
+lượng
+1 bao cả bì
+(4)
+Tổng trọng
+lượng
+hàng cả bì
+(5)=(1)x(4)
+Trọng lượng
+hàng đã trừ bì
+(6)=(5)-(3)
+ 01   121   3   363   1.213   146.773   146.410
+ Cộng   121   363   146.773   146.410
+ Thái Bình, ngày 07 tháng 12 năm 2026
+ NGƯỜI GIAO
+ (Ký, ghi rõ họ tên)
+ Luong thư ký
+GIÁM SÁT
+ (Ký, ghi rõ họ tên)
+ Thưởng Trưởng điểm kho
+THỦ KHO
+ (Ký, ghi rõ họ tên)
+ Thủ kho chi cục 3
+ Đã ký
+ Luong thư ký
+Trưởng kho
+Ngày ký: 09/12/2026 17:08:48
+ Đã ký
+ Thưởng Trưởng điểm kho
+Trưởng điểm kho
+Ngày ký: 09/12/2026 17:09:39
+ Đã ký
+ Thủ kho chi cục 3
+Thủ kho
+Ngày ký: 09/12/2026 17:20:28

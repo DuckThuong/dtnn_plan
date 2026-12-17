@@ -1,0 +1,8 @@
+[
+  {
+    "at": "2026-12-14T02:35:12.071Z",
+    "method": "PUT",
+    "url": "/config-engine/api/business-minutes/update",
+    "body": "{\"docNo\":\"BBXNKL/0522/2026/CC-HN\",\"planYear\":2026,\"method\":\"NHAP_KHAC\",\"contractSignDate\":\"2026-10-20\",\"startDate\":\"2026-10-29\",\"endDate\":\"2026-10-29\",\"abstractText\":\"TESTUC-C3-case-BBXNKL-LT-cho\",\"attrs\":{\"NH_SUM_WORKLOAD_LINES_WORK_QTY\":\"102\",\"PLAN_YEAR\":\"2026\",\"DECISION_NO\":\"G1-261029-KHACLT-GNV/QĐ-CCHN\",\"CONTRACT_NO\":\"HD-DV-T107L3-01/2026\",\"CONTRACT_SIGN_DATE\":\"2026-10-20\",\"BUDGET_REL_CODE\":\"song-xuan-test-g1-261029\",\"WORK_CONTENT\":\"Điều chuyển nội bộ hàng DTQG và CCDC phục vụ bảo quản\",\"DOC_NO\":\"BBXNKL/0522/2026/CC-HN\",\"DOC_DATE\":\"2026-11-10\",\"WAREHOUSE_ID\":\"16\",\"STOREHOUSE_ID\":\"16\",\"WORK_LOCATION\":\"song-xuan-test-g1-261029\",\"NH_SELECTED_SITE\":\"9\",\"PARTY_A_ORG\":\"Chi cục DTNN khu vực I\",\"PARTY_A_REP_NAME\":\"T123 Duyệt\",\"PARTY_A_REP_POSITION\":\"Phó Chi cục trưởng\",\"PARTNER_ORG\":\"song-xuan-test-g1-261029\",\"PARTY_B_REP_NAME\":\"song-xuan-test-g1-261029\",\"PARTY_B_REP_POSITION\":\"song-xuan-test-g1-261029\",\"START_DATE\":\"2026-10-29\",\"END_DATE\":\"2026-10-29\",\"CONFIRM_START_TIME\":\"2026-10-06T00:00\",\"CONFIRM_END_TIME\":\"2026-10-07T00:00\",\"CONFIRM_LOCATION\":\"song-xuan-test-g1-261029\",\"WORKLOAD_DESC\":\"song-xuan-test-g1-261029\",\"TOTAL_QTY\":\"102\"},\"gridAttrs\":{\"WORKLOAD_LINES\":[{\"UOM\":\"Công\",\"WORK_CONTENT\":\"E2E\",\"WORK_QTY\":\"100\"},{\"UOM\":\"Chuyến\",\"WORK_CONTENT\":\"Thử ĐVT dạng chữ (sẽ xoá)\",\"WORK_QTY\":\"2\"}],\"ATTACHMENT\":[]},\"docHeaderId\":14093}"
+  }
+]

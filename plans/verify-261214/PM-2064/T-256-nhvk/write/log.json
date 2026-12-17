@@ -1,0 +1,74 @@
+{
+  "mode": "write",
+  "allowWrites": [
+    "POST /^\\/config-engine\\/api\\/business-minutes\\/create$/"
+  ],
+  "steps": [],
+  "strictBlocked": [],
+  "gridInputs": [
+    {
+      "i": 0,
+      "type": "text",
+      "ph": "Nhập số serial",
+      "name": "",
+      "v": ""
+    },
+    {
+      "i": 1,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-e10ac7e9f9c",
+      "v": ""
+    },
+    {
+      "i": 2,
+      "type": "text",
+      "ph": "dd/mm/yyyy",
+      "name": "cmm-dpk-kt3nez7fex",
+      "v": ""
+    }
+  ],
+  "saveClickAt": "2026-12-14T06:38:56.158Z",
+  "xhrAfterSave": [
+    {
+      "at": "2026-12-14T06:38:56.195Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/create"
+    },
+    {
+      "at": "2026-12-14T06:38:57.424Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/38008/decision-tree"
+    },
+    {
+      "at": "2026-12-14T06:38:57.424Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/render?code=NHVK&id=38018"
+    },
+    {
+      "at": "2026-12-14T06:38:57.708Z",
+      "m": "GET",
+      "u": "/config-engine/api/business-minutes/import-serial/vouchers?decisionNo=23/QĐ-CC-KV3"
+    },
+    {
+      "at": "2026-12-14T06:38:57.787Z",
+      "m": "POST",
+      "u": "/config-engine/api/business-minutes/field-options/batch"
+    },
+    {
+      "at": "2026-12-14T06:38:59.699Z",
+      "m": "GET",
+      "u": "/notify/api/inbox/unread-count?appCode=DTNN_WEB"
+    }
+  ],
+  "toasts": [],
+  "urlAfter": "http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_KHAC&treeRoot=38008",
+  "blocked": [],
+  "allowed": [
+    {
+      "at": "2026-12-14T06:38:56.195Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create"
+    }
+  ]
+}

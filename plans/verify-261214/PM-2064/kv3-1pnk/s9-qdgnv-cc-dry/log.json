@@ -1,0 +1,139 @@
+{
+  "step": "s9-qdgnv-cc-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [
+    {
+      "at": "2026-12-14T05:18:39.467Z",
+      "k": "loai-hang",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Lương thực",
+          "Muối",
+          "Vật tư"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:18:42.274Z",
+      "k": "hinh-thuc",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Điều chuyển nội bộ",
+          "Nhập theo kế hoạch",
+          "Nhập khác"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:18:47.134Z",
+      "k": "loai-vb",
+      "r": {
+        "ok": true,
+        "opts": [
+          "Quyết định giao nhiệm vụ nhập hàng cho các điểm kho",
+          "Quyết định nhập kho"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:18:53.471Z",
+      "k": "can-cu",
+      "r": {
+        "ok": true,
+        "opts": [
+          "396/QĐ-CDTNN"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-14T05:18:57.697Z",
+      "labels": [
+        "Nhập/Xuất *",
+        "Loại hàng *",
+        "Hình thức *",
+        "Phân loại *",
+        "Số văn bản",
+        "Cấp đơn vị ban hành",
+        "Loại văn bản",
+        "Ngày ban hành",
+        "Đơn vị ban hành",
+        "Trích yếu",
+        "Lý do nhập",
+        "Số văn bản căn cứ",
+        "Cấp văn bản căn cứ",
+        "Ngày ban hành văn bản căn cứ",
+        "Văn bản bị thay thế"
+      ],
+      "buttons": [
+        "Thu gọn menu",
+        "Tìm kiếm nhanh",
+        "15",
+        "LL\nluong_chicuc3 luong_chicuc3",
+        "Quay lại",
+        "Hủy",
+        "Đặt lại",
+        "Xem văn bản",
+        "Lưu và gửi duyệt",
+        "Lưu",
+        "Thêm dòng",
+        "Chọn cột hiển thị"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:18:58.558Z",
+      "k": "ngay",
+      "dm": {
+        "ok": true,
+        "tagName": "P-DATEPICKER",
+        "cls": "p-component p-datepicker p-inputwrapper ng-untouched ng-pristine ng-valid"
+      },
+      "v": "14/12/2026"
+    },
+    {
+      "at": "2026-12-14T05:18:59.096Z",
+      "k": "trich-yeu",
+      "r": {
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-14T05:19:01.188Z",
+      "k": "diem-kho",
+      "r": {
+        "ok": true,
+        "fixed": "Điểm kho Vũ Thư"
+      }
+    },
+    {
+      "at": "2026-12-14T05:19:01.189Z",
+      "k": "ten-hang",
+      "r": {
+        "ok": true,
+        "fixed": "Máy phát điện 30kVA"
+      }
+    },
+    {
+      "at": "2026-12-14T05:19:06.506Z",
+      "k": "sau-luu",
+      "url": "http://10.15.24.72:8095/document-management/create",
+      "toasts": [
+        "Lỗi\nHttp failure response for /config-engine/api/business-minutes/create: 0 Unknown Error"
+      ],
+      "dlg": []
+    }
+  ],
+  "strictBlocked": [
+    {
+      "at": "2026-12-14T05:19:02.489Z",
+      "method": "POST",
+      "url": "/config-engine/api/business-minutes/create",
+      "body": "{\"direction\":\"IMPORT\",\"docTypeCode\":\"QDNH\",\"menuCode\":\"NHAP_HANG_QT\",\"entrySource\":\"QLVB\",\"categoryCode\":\"VT\",\"method\":\"NHAP_KHAC\",\"attrs\":{\"PHAN_LOAI\":\"QD\",\"DOC_NO\":\"\",\"ISSUER_LEVEL\":\"4\",\"DECISION_KIND\":\"Quyết định giao nhiệm vụ nhập hàng cho các điểm kho\",\"DOC_DATE\":\"2026-12-14\",\"ISSUING_ORG_NAME\":\"DTNN khu vực III\",\"ABSTRACT\":\"E2E-261214 PM-2064 QĐ giao NV nhập VT cho điểm kho (căn cứ 396/QĐ-CDTNN) — dữ liệu kiểm thử, xóa sau test\",\"FUND_SOURCE\":\"\",\"IMPORT_ROUND\":\"\",\"DEADLINE_DATE\":\"\",\"BID_OPEN_DATE\":\"\",\"BID_CLOSE_DATE\":\"\",\"STOCKTAKE_KIND\":\"\",\"PROCESSING_CONTENT\":\"\",\"IMPORT_REASON\":\"\",\"DECISION_NO\":\"396/QĐ-CDTNN\",\"PARENT_DECISION_LEVEL\":\"3\",\"DECISION_SIGN_DATE\":\"2026-12-14\",\"REPLACED_DOC_NO\":\"\",\"LEGAL_BASIS\":\"\",\"PRACTICAL_BASIS\":\"\",\"CURRENT_CONDITION\":\"\",\"IMPLEMENTATION_PROPOSAL\":\"\",\"WAREHOUSE_ASSESSMENT\":\"\",\"OTHER_CONTENT\":\"\"},\"gridAttrs\":{\"ALLOCATION\":[],\"IMPORT_PACKAGE\":[],\"WH_ASSIGN\":[{\"WAREHOUSE_ID\":\"90056\",\"GOODS_ID\":\"28\",\"DOC_QTY\":\"10\",\"UOM\":\"2\",\"DECISION_QTY\":\"10\"}],\"OTHER_IMPORT\":[],\"TRANSFER_ALLOCATION\":[],\"STOCKTAKE_ALLOCATION\":[],\"ADJUST_ALLOCATION\":[],\"INTERNAL_TRANSFER\":[],\"PERIODIC_STOCKTAKE\":[],\"IMPORT_EXTRA_FILES\":[],\"CV_ALLOCATION\":[]}}"
+    }
+  ],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

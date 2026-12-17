@@ -1,0 +1,4 @@
+### AC-1a
+GET /config-engine/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&p.DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&p.ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&p.DECISION_NO=141%2FCV-DTNN&p.METHOD=NHAP_DTHAU&p.GOODS_CATEGORY_CODE=LT
+HTTP 200
+{"data":[{"value":"07/QĐ-CC-HN","label":"07/QĐ-CC-HN"}],"message":"Success","meta":{"traceId":"9d2a4046-93c0-4d5c-ad52-ab053c19eaf5","timestamp":"2026-12-16T11:38:30.452602131+07:00","duration":151}}

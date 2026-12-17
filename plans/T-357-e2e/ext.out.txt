@@ -1,0 +1,17 @@
+﻿TRƯỚC BKCH 37585 {"no":"BKCH/0792/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-10","SIGN_DATE":null}
+TRƯỚC LNK 38148 {"no":"LNK/3143/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-15","SIGN_DATE":null}
+upload 200 → documentId 33630
+CA AC3-a (< Ngày lập) | PUT /business-minutes/37585/submit extApprovalDate=2026-12-09 ⇒ HTTP 400 | message: "Ngày ký phải lớn hơn hoặc bằng Ngày lập."
+  sau ca a {"no":"BKCH/0792/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-10","SIGN_DATE":null}
+CA AC3-b (> hôm nay) | PUT /business-minutes/37585/submit extApprovalDate=2026-12-17 ⇒ HTTP 400 | message: "Ngày ký phải lớn hơn hoặc bằng Ngày lập."
+  sau ca b {"no":"BKCH/0792/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-10","SIGN_DATE":null}
+upload 200 → documentId 33631
+CA LNK (tương lai) | PUT /business-minutes/38148/submit extApprovalDate=2026-12-20 ⇒ HTTP 400 | message: "Trường Tên, quy cách hàng hóa, lưới Chi tiết hàng hóa, dòng 1 không thuộc nguồn dữ liệu đã cấu hình."
+  sau ca LNK {"no":"LNK/3143/2026/CC-HN","st":"DuThao","DOC_DATE":"2026-12-15","SIGN_DATE":null}
+CA AC3-c (hợp lệ) | PUT /business-minutes/37585/submit extApprovalDate=2026-12-12 ⇒ HTTP 200 | message: "Success"
+  sau ca c {"no":"BKCH/0792/2026/CC-HN","st":"DaDuyet","mode":"EXTERNAL","DOC_DATE":"2026-12-10","SIGN_DATE":"2026-12-12"}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,85 @@
+{
+    "ca":  "R3-kv3-lo-truoc-roi-nha-kho",
+    "label":  "Case 2: QĐ04 có 3 BB Lô 91891 Dự thảo (38051/38052/38059) → lưu BB NHÀ KHO 91889 → 400",
+    "at":  "2026-12-14T11:03:01.202Z",
+    "unit":  "KV3",
+    "expectHttp":  400,
+    "request":  {
+                    "method":  "POST",
+                    "url":  "http://localhost:8104/api/business-minutes/create",
+                    "body":  {
+                                 "direction":  "IMPORT",
+                                 "docTypeCode":  "BBKK",
+                                 "method":  "NHAP_CLKK_DK",
+                                 "warehouseId":  91889,
+                                 "approvalStatus":  "DuThao",
+                                 "attrs":  {
+                                               "DECISION_NO":  "04/QĐ-CC-KV3",
+                                               "BRANCH_UNIT_ID":  "90055",
+                                               "NH_SELECTED_SITE":  "90056",
+                                               "STOREHOUSE_ID":  "91889",
+                                               "NH_TEAM_LEADER_COUNT":  "1",
+                                               "NH_TEAM_SECRETARY_COUNT":  "1",
+                                               "GOODS_CATEGORY_CODE":  "MUOI",
+                                               "STOCKTAKE_KIND":  "DinhKy",
+                                               "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY":  "15000",
+                                               "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY":  "10000",
+                                               "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY":  "-5000",
+                                               "DOC_DATE":  "2026-12-14T10:00",
+                                               "WAREHOUSE_ID":  "91889"
+                                           },
+                                 "gridAttrs":  {
+                                                   "STOCKTAKE_RESULT":  [
+                                                                            {
+                                                                                "ACTUAL_QTY":  "10000",
+                                                                                "BOOK_QTY":  "15000",
+                                                                                "DIFFERENCE_QTY":  "-5000",
+                                                                                "GOODS_ID":  "52",
+                                                                                "GOODS_NAME":  "Muoi Iot",
+                                                                                "NH_SOURCE_ROW":  "1",
+                                                                                "STOCKTAKE_ITEM_KEY":  "52|10000",
+                                                                                "UNIT_PRICE":  "10000",
+                                                                                "UOM":  "5"
+                                                                            }
+                                                                        ],
+                                                   "STOCKTAKE_TEAM":  [
+                                                                          {
+                                                                              "MEMBER_NAME":  "luong_qlh_cc3",
+                                                                              "MEMBER_POSITION":  "Trưởng phòng KH\u0026QLHDT (demo)",
+                                                                              "MEMBER_ROLE":  "Tổ trưởng"
+                                                                          },
+                                                                          {
+                                                                              "MEMBER_NAME":  "thuong_test",
+                                                                              "MEMBER_POSITION":  "Trưởng điểm kho",
+                                                                              "MEMBER_ROLE":  "Thư ký"
+                                                                          }
+                                                                      ]
+                                               },
+                                 "crossRefs":  [
+                                                   {
+                                                       "linkDocHeaderId":  37367,
+                                                       "linkType":  "DECISION",
+                                                       "seqNo":  1
+                                                   }
+                                               ]
+                             }
+                },
+    "response":  {
+                     "http":  400,
+                     "body":  {
+                                  "title":  "Validation failed",
+                                  "status":  400,
+                                  "detail":  "Field Đơn vị/vị trí lưu kho is outside the configured source.",
+                                  "code":  "BUSINESS_VALIDATION_FAILED",
+                                  "traceId":  "71678e32-4ec3-4a45-a0a5-76c46516655d"
+                              }
+                 },
+    "traceId":  "71678e32-4ec3-4a45-a0a5-76c46516655d",
+    "docHeaderId":  null,
+    "docNo":  null,
+    "approvalStatus":  null,
+    "message":  "Field Đơn vị/vị trí lưu kho is outside the configured source.",
+    "pass":  false,
+    "soCauWarehouseTaken":  0,
+    "ketLuan":  "KHÔNG đánh giá được guard: 400 do ô WAREHOUSE_ID chỉ chọn được cấp LOT (D22 chưa áp lên DEV), không phải warehouseTaken. Dừng theo chỉ đạo."
+}

@@ -1,0 +1,2 @@
+bang	id	ma	hanh_dong	truoc	sau	ghi_chu
+-	-	-	KHONG TAO/SUA DU LIEU	-	-	T-348 chi chay SELECT doc tren DEV qua MCP oracle; script update chua duoc chay. Bo du lieu dung de thu: DOC_HEADER QDNH IMPORT DaDuyet, DECISION_KIND='Quyết định nhập kho', ISSUING_ORG_NAME='Chi cục DTNN khu vực I', METHOD=NHAP_TTIEP, GOODS_CATEGORY_CODE=LT (doi chung NHAP_DTHAU, VT); QD mau 15/QĐ-CC-HN, 11/QĐ-CC-HN, 17/QĐ-CC-HN

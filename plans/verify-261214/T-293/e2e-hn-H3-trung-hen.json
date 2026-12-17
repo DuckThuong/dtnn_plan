@@ -1,0 +1,82 @@
+{
+  "ca": "H3-trung-hen",
+  "label": "Đối chứng: lưu BB đúng Lô 1223 (trùng hẳn) → luật UNIQUE_SCOPED, không phải guard",
+  "at": "2026-12-15T01:41:41.594Z",
+  "expect": "400 (UNIQUE_SCOPED)",
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8104/api/business-minutes/create",
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBKK",
+      "method": "NHAP_CLKK_DK",
+      "warehouseId": 1223,
+      "approvalStatus": "DuThao",
+      "attrs": {
+        "DECISION_NO": "910/QĐ-CC-HN",
+        "BRANCH_UNIT_ID": "6",
+        "NH_SELECTED_SITE": "9",
+        "STOREHOUSE_ID": "1221",
+        "NH_TEAM_LEADER_COUNT": "1",
+        "NH_TEAM_SECRETARY_COUNT": "1",
+        "GOODS_CATEGORY_CODE": "LT",
+        "STOCKTAKE_KIND": "DinhKy",
+        "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "0",
+        "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "10",
+        "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+        "DOC_DATE": "2026-12-14T10:00",
+        "WAREHOUSE_ID": "1223",
+        "COMPARTMENT_ID": "1222",
+        "LOT_ID": "1223"
+      },
+      "gridAttrs": {
+        "STOCKTAKE_RESULT": [
+          {
+            "ACTUAL_QTY": "10",
+            "BOOK_QTY": "0",
+            "DIFFERENCE_QTY": "0",
+            "GOODS_ID": "49",
+            "GOODS_NAME": "Gao te",
+            "NH_SOURCE_ROW": "1",
+            "STOCKTAKE_ITEM_KEY": "49|0",
+            "UNIT_PRICE": "0",
+            "UOM": "5"
+          }
+        ],
+        "STOCKTAKE_TEAM": [
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_ketoantruong",
+            "MEMBER_POSITION": "Kế toán trưởng (demo)",
+            "MEMBER_ROLE": "Tổ trưởng"
+          },
+          {
+            "MEMBER_NAME": "ab27v1t2_test8_thukho",
+            "MEMBER_POSITION": "Thủ kho",
+            "MEMBER_ROLE": "Thư ký"
+          }
+        ]
+      },
+      "crossRefs": [
+        {
+          "linkDocHeaderId": 21922,
+          "linkType": "DECISION",
+          "seqNo": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "http": 400,
+    "body": {
+      "title": "Validation failed",
+      "status": 400,
+      "detail": "Đơn vị/vị trí lưu kho: Ngăn/Lô này đã có Biên bản kiểm kê khác (chưa hủy, chưa từ chối) trong cùng quyết định kiểm kê.",
+      "code": "BUSINESS_VALIDATION_FAILED",
+      "traceId": "430d7bb1-e1e8-43dc-85d1-70c7fc781882"
+    }
+  },
+  "traceId": "430d7bb1-e1e8-43dc-85d1-70c7fc781882",
+  "docHeaderId": null,
+  "docNo": null,
+  "message": "Đơn vị/vị trí lưu kho: Ngăn/Lô này đã có Biên bản kiểm kê khác (chưa hủy, chưa từ chối) trong cùng quyết định kiểm kê."
+}

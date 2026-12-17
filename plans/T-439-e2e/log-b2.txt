@@ -1,0 +1,26 @@
+﻿
+### CHỨNG TỪ DuThao BBGN/0010/2026/CC-KV3 37493
+URL /document-dynamic/import/37493
+LỖI locator.waitFor: Timeout 90000ms exceeded. Call log: [2m  - waiting for locator('button').filter({ hasText: /^\s*Xem văn bản\s*$/ }).first() to be visible[22m
+
+### CHỨNG TỪ ChoDuyet BBGN/0014/2026/CC-KV3 38133
+URL /document-dynamic/import/38133
+LỖI locator.waitFor: Timeout 90000ms exceeded. Call log: [2m  - waiting for locator('button').filter({ hasText: /^\s*Xem văn bản\s*$/ }).first() to be visible[22m
+
+### CHỨNG TỪ DaDuyet BBGN/0013/2026/CC-KV3 38033
+URL /document-dynamic/import/38033
+NÚT POPUP ["Tải file","In","Đóng","Bản in theo mẫu hiện tại","Văn bản đã ký gốc"]
+preview-export-pdf → Biên bản giao nhận BBGN_0013_2026_CC-KV3.pdf | 459685 byte | đầu tệp "%PDF"
+
+### CHỨNG TỪ TuChoi BBGN/0001/2026/CC-KV3 37398
+URL /document-dynamic/import/37398
+NÚT POPUP ["Tải file","Đóng"]
+preview-export-pdf → Biên bản giao nhận BBGN_0001_2026_CC-KV3.pdf | 468549 byte | đầu tệp "%PDF"
+BLOCKED []
+CE_LOCAL hits 23 [
+  'GET http://localhost:8104/api/business-minutes/render?code=BBGN&id=37398',
+  'GET http://localhost:8104/api/business-minutes/37398?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/37398/signer-plan',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/37398/render?attachment=false&view=true'
+]

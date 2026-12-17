@@ -1,0 +1,77 @@
+{
+  "mode": "to-admin",
+  "to": "admin_dtnn",
+  "allowWrites": [
+    "PUT /^\\/config-engine\\/api\\/business-minutes\\/19273\\/signer-admin$/"
+  ],
+  "truoc": {
+    "at": "2026-12-14T03:58:13.784Z",
+    "http": 200,
+    "pendingCount": 11,
+    "hit": []
+  },
+  "optionsBefore": {
+    "stepKey": "BKCH_k1",
+    "stepName": "GIÁM SÁT",
+    "current": "thukho_luong",
+    "candidates": 297,
+    "toIn": true
+  },
+  "dialogText": "Đổi người ký\n\nCấp đang chờ: GIÁM SÁT — người ký hiện tại: thukho_luong.\n\nNgười ký mới *\n-- Chọn người ký --\nHủy\nXác nhận",
+  "optionCount": 1,
+  "confirmAt": "2026-12-14T03:58:37.017Z",
+  "toasts": [
+    "Đã đổi người ký."
+  ],
+  "sau": {
+    "at": "2026-12-14T03:58:45.371Z",
+    "http": 200,
+    "pendingCount": 12,
+    "hit": [
+      {
+        "ownerTable": "DOC_HEADER",
+        "ownerId": 19273,
+        "code": "BKCH/0556/2026/CC-HN",
+        "typeName": "Bảng kê cân hàng (nhập)",
+        "docTypeCode": "BKCH",
+        "direction": "IMPORT",
+        "menuCode": "NHAP_HANG_QT",
+        "categoryCode": "MUOI",
+        "method": "NHAP_DCNB",
+        "stepName": "GIÁM SÁT",
+        "creatorName": "admin dtnn",
+        "approvalStatus": "ChoDuyet",
+        "actionAt": "2026-12-14T10:59:12.475+07:00",
+        "dueSoon": false,
+        "detailHidden": false
+      }
+    ]
+  },
+  "cardCount": 1,
+  "cardText": "Bảng kê cân hàng (nhập) BKCH/0556/2026/CC-HN\nGIÁM SÁTadmin dtnnvừa được giao\nChờ duyệt",
+  "optionsAfter": {
+    "stepKey": "BKCH_k1",
+    "current": "admin_dtnn",
+    "candidates": 297,
+    "thukhoIn": false
+  },
+  "strictBlocked": [],
+  "blocked": [],
+  "allowed": [
+    {
+      "at": "2026-12-14T03:58:37.200Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/19273/signer-admin",
+      "body": "{\"username\":\"admin_dtnn\"}"
+    }
+  ],
+  "writeResponses": [
+    {
+      "at": "2026-12-14T03:58:40.514Z",
+      "method": "PUT",
+      "url": "/config-engine/api/business-minutes/19273/signer-admin",
+      "status": 200,
+      "body": "{\"data\":{\"stepKey\":\"BKCH_k1\",\"stepName\":\"GIÁM SÁT\",\"toUsername\":\"admin_dtnn\",\"toName\":\"admin dtnn\"},\"message\":\"Success\",\"meta\":{\"traceId\":\"9674a2e0-a646-4a46-a40e-11af074d65d3\",\"timestamp\":\"2026-12-14T10:59:12.560248746+07:00\",\"duration\":3274,\"path\":\"/api/business-minutes/19273/signer-admin\"}}"
+    }
+  ]
+}

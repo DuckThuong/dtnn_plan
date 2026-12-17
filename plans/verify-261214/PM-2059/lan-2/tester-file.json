@@ -1,0 +1,75 @@
+{
+  "file": "Mau_serial_tb_bp.xlsx",
+  "nhvk": "29556",
+  "pnk": "PNK/2153/2026/CC-HN",
+  "api": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-rows",
+      "status": 200,
+      "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"c700ac5e-aee5-4f4c-96c8-8b4cbf4c9cab\",\"timestamp\":\"2026-12-14T09:46:45.41510129+07:00\",\"duration\":117,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-rows",
+      "status": 200,
+      "body": "{\"data\":[],\"message\":\"Success\",\"meta\":{\"traceId\":\"64e834a6-a1be-4707-93cb-f905e6c177f0\",\"timestamp\":\"2026-12-14T09:46:52.18602308+07:00\",\"duration\":40,\"path\":\"/api/business-minutes/grid-rows\"}}"
+    }
+  ],
+  "importResponses": [
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"},{\"SERIAL_NO\":\"MRXCAHKD30kVA\",\"WARRANTY_START_DATE\":\"2026-11-12\",\"WARRANTY_END_DATE\":\"31/12/2026\"}],\"ignoredColumns\":[\"Mã bộ phận\",\"Serial bộ phận\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"047c2691-9754-4ebe-9ab2-87019fe8c68e\",\"timestamp\":\"2026-12-14T09:46:59.10729168+07:00\",\"duration\":104,\"path\":\"/api/business-minutes/grid-import\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://10.15.24.72:8095/config-engine/api/business-minutes/grid-import",
+      "status": 200,
+      "body": "{\"data\":{\"rows\":[{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-01\",\"SERIAL_NO\":\"1\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-02\",\"SERIAL_NO\":\"2\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-03\",\"SERIAL_NO\":\"3\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"BP-MF-04\",\"SERIAL_NO\":\"4\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-01\",\"SERIAL_NO\":\"5\"},{\"DEVICE_SERIAL_NO\":\"MRXCAHKD30kVA\",\"PART_CODE\":\"PK-MF-01\",\"SERIAL_NO\":\"6\"}],\"ignoredColumns\":[\"Bảo hành từ ngày\",\"Bảo hành đến ngày\"]},\"message\":\"Success\",\"meta\":{\"traceId\":\"b5882330-98f8-47fe-b83e-c310031e949f\",\"timestamp\":\"2026-12-14T09:46:59.242832067+07:00\",\"duration\":92,\"path\":\"/api/business-minutes/grid-import\"}}"
+    }
+  ],
+  "row": "6 PNK/2153/2026/CC-HN 26/11/2026 Điểm kho Phúc Lý E2E1114BLK NK BG vt-dthau E2E1114BLK Ngăn BG vt-dthau / E2E1114BLK Lô BG vt-dthau Máy phát điện 30kVA - 2026 - xuất xứ Trong nước 1 0 1 Dự thảo",
+  "radiosTruoc": [
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "true",
+      "checked": true,
+      "dis": false
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    }
+  ],
+  "radiosSau": [
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "false",
+      "checked": false,
+      "dis": false
+    },
+    {
+      "v": "true",
+      "checked": true,
+      "dis": false
+    }
+  ],
+  "bangTruocNhap": [],
+  "importBtnEnabled": true,
+  "toasts": [
+    "Tệp có dòng trùng, chưa nhập dữ liệu. Dòng 6, 7: Mã bộ phận PK-MF-01 bị trùng (MRXCAHKD30kVA)."
+  ],
+  "bangSauNhap": [],
+  "blocked": []
+}

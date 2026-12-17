@@ -1,0 +1,17 @@
+# 2026-12-15 — DB DEV dtnn_business (MCP oracle, chỉ SELECT)
+## Q1: cấu hình PLAN_YEAR của BBDC/LNK
+SELECT t.DOC_TYPE_CODE, f.DOC_TYPE_FIELD_ID, f.SECTION_CODE, f.SORT_ORDER, f.WIDGET, f.READONLY_WHEN, f.DEFAULT_EXPR, f.DEPENDS_ON, f.SOURCE_KIND, f.STATUS, f.CREATED_BY, f.UPDATED_BY
+  FROM DOC_TYPE_FIELD f JOIN DOC_TYPE t ON t.DOC_TYPE_ID=f.DOC_TYPE_ID
+ WHERE t.DOC_TYPE_CODE IN ('BBDC','LNK') AND f.FIELD_KEY='PLAN_YEAR' AND f.GRID_KEY IS NULL;
+BBDC | 34455 | S01_BASIS | 2 | LABEL | ALWAYS | SOURCE_VALUE() | DECISION_NO | SQL | 1 | admin_dtnn | nhap-hang-261215-v85-bbdc-nam-kh-goc-cay-khoa
+LNK  | 35402 | S01_INFO  | 0 | LABEL | ALWAYS | SOURCE_VALUE() | DECISION_NO | SQL | 1 | nhap-hang-261215-d45-lnk-them-plan-year | (null)
+SOURCE_REF hai dòng GIỐNG HỆT nhau (câu SQL năm văn bản cấp Cục LVL='3' gốc cây theo :DECISION_NO, CONNECT BY PRIOR PNO=DNO; nhánh CLKK lấy năm QĐ xử lý).
+
+## Q2: cây quyết định dữ liệu kiểm (START WITH DOC_NO='20/QĐ-CC-KV3' CONNECT BY PRIOR PNO=DOC_NO)
+LV1 | 37878 | QDNH | 20/QĐ-CC-KV3  | cha 391/QĐ-CDTNN | ISSUER_LEVEL 4 | năm 2026
+LV2 | 37875 | QDNH | 391/QĐ-CDTNN  | (gốc)            | ISSUER_LEVEL 3 (Cục) | năm 2026
+
+## Q3: chạy chính SOURCE_REF (bind :DECISION_NO='20/QĐ-CC-KV3') -> VALUE = 2026
+(BBDC 38131 BBDC/0004/2026/CC-KV3 tạo ở T-288 trên nhánh này, treeBranchKey 37875:90055, PLAN_YEAR=2026.)
+
+## Q4: tìm gốc cây Cục có năm KHÁC 2026 (để phân biệt với năm hiện tại): 15 cặp gốc/con đầu tiên đều năm 2026 -> không có dữ liệu phân biệt.

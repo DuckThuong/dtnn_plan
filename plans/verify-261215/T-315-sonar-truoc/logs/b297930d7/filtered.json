@@ -1,0 +1,78 @@
+{
+ "perFile": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java",
+   "base": "StocktakeSurplusNoIncreaseTest.java",
+   "kind": "test",
+   "total": 144,
+   "added": {
+    "b297930d7": 143
+   }
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+   "base": "StocktakeDocsRegressionTest.java",
+   "kind": "test",
+   "total": 208,
+   "added": {
+    "b297930d7": 207
+   }
+  }
+ ],
+ "findings": [
+  {
+   "line": 111,
+   "rule": "java:S1192",
+   "detail": "literal \"12000\" lặp 5 lần",
+   "file": "StocktakeSurplusNoIncreaseTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 54,
+   "rule": "java:S1192",
+   "detail": "literal \"Chi cục Hà Nam Ninh\" lặp 5 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 55,
+   "rule": "java:S1192",
+   "detail": "literal \"Điểm kho Nam Định\" lặp 5 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 75,
+   "rule": "java:S1192",
+   "detail": "literal \"${DON_VI}\" lặp 4 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 76,
+   "rule": "java:S1192",
+   "detail": "literal \"${DIEM_KHO}\" lặp 3 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  },
+  {
+   "line": 145,
+   "rule": "java:S1192",
+   "detail": "literal \"12000\" lặp 4 lần",
+   "file": "StocktakeDocsRegressionTest.java",
+   "commit": "b297930d7",
+   "task": "D37 (CHƯA DUYỆT)",
+   "onAdded": true
+  }
+ ]
+}

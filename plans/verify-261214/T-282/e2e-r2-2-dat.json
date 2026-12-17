@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-15T01:35:26.098Z",
+  "account": "DEV_ACC_LUONG_CHICUC2",
+  "method": "POST",
+  "url": "http://localhost:8114/api/business-minutes/create",
+  "status": 400,
+  "body": "{\"title\":\"Validation failed\",\"status\":400,\"detail\":\"Số văn bản căn cứ \\\"04/QĐ-CC-KV2\\\" is not in the list of valid options. Please choose again.\",\"code\":\"BUSINESS_VALIDATION_FAILED\",\"traceId\":\"e548b2f0-63c1-4c85-a962-6f489a737434\"}"
+}

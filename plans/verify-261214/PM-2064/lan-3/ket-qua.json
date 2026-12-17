@@ -1,0 +1,126 @@
+{
+  "result": [
+    {
+      "tag": "1pnk-1535",
+      "root": 36114,
+      "qd": 36125,
+      "expect": "PNK/2404/2026/CC-HN",
+      "hasNode": 1,
+      "vao": {
+        "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=36114",
+        "chuaChon": true,
+        "nhacChon": true,
+        "coSoPhieu": false,
+        "inputs": []
+      },
+      "f5": {
+        "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/create?docCode=NHVK&treeNode=chi-cuc-1-sp_NHVK&goods=VT&method=NHAP_DTHAU&treeRoot=36114",
+        "chuaChon": true,
+        "nhacChon": true,
+        "coSoPhieu": false,
+        "inputs": []
+      },
+      "api": [
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/36125/decision-tree",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/render?code=QDNH&id=36125",
+          "s": 200
+        },
+        {
+          "m": "POST",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DTHAU&direction=IMPORT",
+          "s": 200
+        },
+        {
+          "m": "POST",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/36114/decision-tree",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/render?code=NHVK&method=NHAP_DTHAU&direction=IMPORT",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/36114/decision-tree",
+          "s": 200
+        },
+        {
+          "m": "POST",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+          "s": 200
+        }
+      ]
+    },
+    {
+      "tag": "2pnk-1360",
+      "root": null,
+      "qd": 31388,
+      "expect": null,
+      "hasNode": 1,
+      "vao": {
+        "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/31388?docCode=QDNH&mode=view&goods=VT&method=NHAP_DTHAU",
+        "chuaChon": false,
+        "nhacChon": false,
+        "coSoPhieu": null,
+        "inputs": []
+      },
+      "f5": {
+        "url": "http://localhost:4400/document-dynamic/menu/NHAP_HANG_QT/31388?docCode=QDNH&mode=view&goods=VT&method=NHAP_DTHAU",
+        "chuaChon": false,
+        "nhacChon": false,
+        "coSoPhieu": null,
+        "inputs": []
+      },
+      "api": [
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/render?code=QDNH&id=31388",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/31388/decision-tree",
+          "s": 200
+        },
+        {
+          "m": "POST",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/31388/decision-tree",
+          "s": 200
+        },
+        {
+          "m": "GET",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/render?code=QDNH&id=31388",
+          "s": 200
+        },
+        {
+          "m": "POST",
+          "u": "http://localhost:4400/config-engine/api/business-minutes/field-options/batch",
+          "s": 200
+        }
+      ]
+    }
+  ],
+  "blocked": []
+}

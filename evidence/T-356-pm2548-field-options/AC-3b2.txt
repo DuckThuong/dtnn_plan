@@ -1,0 +1,5 @@
+﻿### AC-3b2
+GET /config-engine/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&p.DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&p.ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&p.DECISION_NO=E2E1114R2-LTKH-lt-dthau-CUC%2FQ%C4%90-CDTKV1
+HTTP 200
+{"data":[{"value":"601/Q─É-CC-HN","label":"601/Q─É-CC-HN"}],"message":"Success","meta":{"traceId":"9e3678ad-bb40-4dc3-a237-e264e2f96926","timestamp":"2026-12-16T11:39:20.778761595+07:00","duration":248,"path":"/api/business-minutes/field-options?code=QDNH&fieldKey=REPLACED_DOC_NO&p.DECISION_KIND=Quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20giao%20nhi%E1%BB%87m%20v%E1%BB%A5%20nh%E1%BA%ADp%20h%C3%A0ng%20cho%20c%C3%A1c%20%C4%91i%E1%BB%83m%20kho&p.ISSUING_ORG_NAME=Chi%20c%E1%BB%A5c%20DTNN%20khu%20v%E1%BB%B1c%20I&p.DECISION_NO=E2E1114R2-LTKH-lt-dthau-CUC%2FQ%C4%90-CDTKV1"}}
+

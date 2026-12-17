@@ -1,0 +1,122 @@
+URL: http://10.15.24.72:8095/document-dynamic/menu/NHAP_HANG_QT/34062?docCode=NHVK&mode=view&goods=VT&method=NHAP_DTHAU
+
+CỤC DỰ TRỮ NHÀ NƯỚC - BỘ TÀI CHÍNH
+HỆ THỐNG QUẢN LÝ DỰ TRỮ QUỐC GIA
+Quản lý Dự trữ
+Việc của tôi
+Danh mục
+Tra cứu
+Hệ thống
+Căn cứ quản lý hàng
+Quản lý nhập hàng
+Lưu kho
+Quản lý xuất hàng
+Quản lý chất lượng hàng
+Bộ/Ngành
+Báo cáo
+Tiến trình
+99+
+AD
+admin dtnn
+Nhập hàng
+LOẠI HÀNG
+Lương thực
+Muối
+Vật tư
+HÌNH THỨC
+Nhập theo kế hoạch
+Điều chuyển nội bộ
+Nhập khác
+TIẾN TRÌNH NHẬP HÀNG
+1
+Công văn nhập hàng
+(138/CV-CUC-TEST)
+Đang thực hiện
+2
+Chi cục DTNN khu vực I
+(1421/QĐ-CC-HN)
+Đang thực hiện
+1
+Quyết định nhập kho
+(1426/QĐ-CC-HN)
+Đang thực hiện
+2
+Kiểm tra kho
+3
+Lệnh nhập kho
+4
+Thông báo giao hàng
+Đã gửi
+5
+KTCL định kỳ (VTTB)
+6
+KTCL đột xuất (VTTB)
+7
+KTCL trước khi nhập kho
+8
+Phiếu nhập kho
+9
+Nhập hàng vào kho
+Đang nhập
+10
+KNCL sau khi nhập kho
+11
+BB giao nhận
+12
+BB đối chiếu
+13
+BB xác nhận KL CVHT
+14
+Bảng kê phiếu nhập kho
+15
+Kết thúc nhập hàng
+16
+Báo cáo kết quả
+Nhập hàng vào kho
+Đang nhập
+Tải file mẫu
+Nhập từ Excel
+Lưu
+DANH SÁCH PHIẾU NHẬP KHO
+STT	Số PNK	Ngày nhập	Điểm kho	Kho	Nhà kho	Ngăn/Lô	Hàng hóa	Số lượng theo phiếu	Serial đã nhập	Tồn kho tại vị trí	Trạng thái
+1	PNK/2278/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	Kho Phúc Lý	Nhà kho A2	QA1129-NHAP-VT1 Ngăn 1 / QA1129-NHAP-VT1 Lô 1	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	100	0	100	Dự thảo
+2	PNK/2319/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	1	5	Đã duyệt
+3	PNK/2320/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	3	2	5	Dự thảo
+4	PNK/2321/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	3	2	5	Dự thảo
+5	PNK/2322/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	3	1	5	Dự thảo
+6	PNK/2341/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	0	5	Dự thảo
+7	PNK/2342/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	1	5	Đã hủy
+8	PNK/2345/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	1	5	Đã duyệt
+9	PNK/2348/2026/CC-HN	30/11/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	1	5	Đã duyệt
+10	PNK/11322/2026/CC-HN	09/12/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	2	0	5	Dự thảo
+11	PNK/11324/2026/CC-HN	09/12/2026	Điểm kho Phúc Lý	QA1129-NHAP-VT1 Kho	QA1129-NHAP-VT1 Nhà kho	QA1129-NHAP-VT1 Ngăn 3 / QA1129-NHAP-VT1 Lô 3	Phao tròn cứu sinh - 2026 - xuất xứ trong nước	1	0	5	Dự thảo
+QUẢN LÝ SERIAL
+Số phiếu nhập kho
+PNK/2322/2026/CC-HN
+Số lượng thực nhập (theo phiếu NK)
+Mặt hàng (theo phiếu NK)
+Phao tròn cứu sinh
+Kiểu quản lý serial
+Quản lý serial theo lô hàng
+Quản lý serial theo thiết bị
+Quản lý serial theo thiết bị và bộ phận
+STT	
+Thao tác
+	
+Serial thiết bị
+	
+Bảo hành từ ngày
+	
+Bảo hành đến ngày
+	
+
+1	
+	
+	
+	
+	
+Thêm thiết bị
+
+Serial ở cấp thiết bị; mỗi thiết bị một serial (mặt hàng tự theo phiếu). Tổng số thiết bị không được vượt Số lượng thực nhập.
+
+Tổng số thiết bị: 1 / 3

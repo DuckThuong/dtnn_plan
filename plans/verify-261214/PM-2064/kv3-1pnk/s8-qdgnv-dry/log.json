@@ -1,0 +1,11 @@
+{
+  "step": "s8-qdgnv-dry",
+  "user": "DEV_ACC_LUONG_CHICUC3_USER",
+  "allow": [],
+  "events": [],
+  "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:visible').filter({ hasText: /Thêm mới Bắt đầu thực hiện/ }).first()\u001b[22m\n",
+  "strictBlocked": [],
+  "helperBlocked": [],
+  "passedWrites": [],
+  "writeResponses": []
+}

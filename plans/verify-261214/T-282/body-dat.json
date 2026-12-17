@@ -1,0 +1,38 @@
+﻿{
+    "direction":  "IMPORT",
+    "docTypeCode":  "QDNH",
+    "method":  "NHAP_DCNB",
+    "processKey":  "NHAP_LTM_DCNB",
+    "abstractText":  "E2E-261214 T-282 tong 1000 khac diem kho",
+    "planYear":  2026,
+    "attrs":  {
+                  "PHAN_LOAI":  "QD",
+                  "ISSUER_LEVEL":  "4",
+                  "DECISION_KIND":  "Quyết định giao nhiệm vụ nhập hàng cho các điểm kho",
+                  "ISSUING_ORG_NAME":  "Chi cục DTNN khu vực II",
+                  "ABSTRACT":  "E2E-261214 T-282 tong 1000 khac diem kho",
+                  "DECISION_NO":  "04/QĐ-CC-KV2",
+                  "PARENT_DECISION_LEVEL":  "4",
+                  "DECISION_SIGN_DATE":  "2026-12-04",
+                  "GOODS_CATEGORY_CODE":  "MUOI",
+                  "DOC_DATE":  "2026-12-14"
+              },
+    "gridAttrs":  {
+                      "WH_ASSIGN":  [
+                                        {
+                                            "GOODS_ID":  "52",
+                                            "UOM":  "5",
+                                            "WAREHOUSE_ID":  "100016",
+                                            "DECISION_QTY":  "500",
+                                            "DOC_QTY":  "500"
+                                        },
+                                        {
+                                            "GOODS_ID":  "52",
+                                            "UOM":  "5",
+                                            "WAREHOUSE_ID":  "100030",
+                                            "DECISION_QTY":  "500",
+                                            "DOC_QTY":  "500"
+                                        }
+                                    ]
+                  }
+}

@@ -1,0 +1,13 @@
+﻿
+###### c1b-trong-cc-chi-co-qd-dcnb gốc 29943
+TREE 200 [{"key":"29943:6","unit":"DTNN khu vực I","viewOnly":false,"decisions":[["1237/QĐ-CC-HN","QĐ điều chuyển nội bộ Chi cục","leading=false","opening=true"]],"sup":[]}]
+CÂY 1 DTNN khu vực I (1237/QĐ-CC-HN) Hoàn thành | 1 Lệnh nhập kho | 2 Thông báo giao hàng Đã gửi | 3 Bảng kê cân hàng | 4 Phiếu nhập kho | 5 Biên bản nhập đầy kho | 6 Biên bản kết thúc nhập kho | 7 KNCL sau khi nhập kho | 8 BB giao nhận | 9 KNCL sau khi nhập kho | 10 BB đối chiếu | 11 BB xác nhận KL CVHT | 12 Bảng kê phiếu nhập kho | 13 Kết thúc nhập hàng Hoàn thành | 14 Báo cáo kết quả (BCKQ/1132/2026/CC-HN/QLHDT) Đã duyệt | 1 Quyết định/công văn nhập hàng(QDNH) | 2 Lệnh nhập kho(LNK) | 3 Thông báo giao hàng(TBNH) | 4 Bảng kê cân hàng(BKCH) | 5 Phiếu nhập kho(PNK) | 6 Biên bản nhập đầy kho(BBNDK_CL) | 7 Biên bản kết thúc nhập kho(BBKTNK_CL) | 8 Biên bản lấy mẫu(BBLM) | 9 Biên bản bàn giao mẫu(BBBGM) | 10 Phiếu kiểm nghiệm chất lượng(PKNCL) | 11 BB giao nhận(BBGN) | 12 Biên bản kiểm tra độ kín lô hàng(BBKTDK) | 13 BB đối chiếu(BBDC) | 14 BB xác nhận KL CVHT(BBXNKL) | 15 Bảng kê phiếu nhập kho(BKPN) | 16 Báo cáo kết quả(BCKQ)
+CÓ NODE BẢNG KÊ CÂN HÀNG: true
+NÚT ⊕ Bảng kê cân hàng 0
+
+###### c1b2-trong-cc-chi-co-qd-dcnb gốc 28390
+TREE 200 [{"key":"28390:6","unit":"DTNN khu vực I","viewOnly":false,"decisions":[["1113/QĐ-CC-HN","QĐ điều chuyển nội bộ Chi cục","leading=false","opening=true"]],"sup":[]}]
+CÂY 1 DTNN khu vực I (1113/QĐ-CC-HN) Hoàn thành | 1 Lệnh nhập kho | 2 Thông báo giao hàng Đã gửi | 3 Bảng kê cân hàng | 4 Phiếu nhập kho | 5 Biên bản nhập đầy kho | 6 Biên bản kết thúc nhập kho | 7 KNCL sau khi nhập kho | 8 BB giao nhận | 9 KNCL sau khi nhập kho | 10 BB đối chiếu | 11 BB xác nhận KL CVHT | 12 Bảng kê phiếu nhập kho | 13 Kết thúc nhập hàng Hoàn thành | 14 Báo cáo kết quả (BCKQ/1112/2026/CC-HN/QLHDT) Đã duyệt | 1 Quyết định/công văn nhập hàng(QDNH) | 2 Lệnh nhập kho(LNK) | 3 Thông báo giao hàng(TBNH) | 4 Bảng kê cân hàng(BKCH) | 5 Phiếu nhập kho(PNK) | 6 Biên bản nhập đầy kho(BBNDK_CL) | 7 Biên bản kết thúc nhập kho(BBKTNK_CL) | 8 Biên bản lấy mẫu(BBLM) | 9 Biên bản bàn giao mẫu(BBBGM) | 10 Phiếu kiểm nghiệm chất lượng(PKNCL) | 11 BB giao nhận(BBGN) | 12 Biên bản kiểm tra độ kín lô hàng(BBKTDK) | 13 BB đối chiếu(BBDC) | 14 BB xác nhận KL CVHT(BBXNKL) | 15 Bảng kê phiếu nhập kho(BKPN) | 16 Báo cáo kết quả(BCKQ)
+CÓ NODE BẢNG KÊ CÂN HÀNG: true
+NÚT ⊕ Bảng kê cân hàng 0
+BLOCKED []

@@ -1,0 +1,231 @@
+{
+ "generated": "2026-12-15T10:10:01.024Z",
+ "files": [
+  {
+   "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java",
+   "lines": 144,
+   "findings": [
+    {
+     "file": "config-engine-service/src/test/java/vn/gov/gdsr/speccore/configengine/service/impl/StocktakeSurplusNoIncreaseTest.java",
+     "line": 111,
+     "rule": "java:S1192",
+     "detail": "literal \"12000\" lặp 5 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "setUp",
+     "line": 51,
+     "endLine": 75,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "minutes",
+     "line": 77,
+     "endLine": 81,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "decision",
+     "line": 83,
+     "endLine": 86,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "manualSurplusRow",
+     "line": 89,
+     "endLine": 91,
+     "cc": 0,
+     "params": 1
+    },
+    {
+     "name": "sourceRow",
+     "line": 93,
+     "endLine": 95,
+     "cc": 0,
+     "params": 3
+    },
+    {
+     "name": "H3_hangThuaDonGiaKhongKhongGhiBienDongNaoCaTangLanGiam",
+     "line": 98,
+     "endLine": 107,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "H3_dongThucTeLonHonSoSachCoDonGiaDuongCungKhongTangTon",
+     "line": 110,
+     "endLine": 117,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "T4_chiDongThieuGhiBienDongAmCongThucTonKhongCoSoHangHangThua",
+     "line": 120,
+     "endLine": 134,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "T4_phanThieuChiXetDongThieuDongThuaKhongBuTru",
+     "line": 137,
+     "endLine": 142,
+     "cc": 0,
+     "params": 0
+    }
+   ]
+  },
+  {
+   "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+   "lines": 208,
+   "findings": [
+    {
+     "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+     "line": 54,
+     "rule": "java:S1192",
+     "detail": "literal \"Chi cục Hà Nam Ninh\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+     "line": 55,
+     "rule": "java:S1192",
+     "detail": "literal \"Điểm kho Nam Định\" lặp 5 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+     "line": 75,
+     "rule": "java:S1192",
+     "detail": "literal \"${DON_VI}\" lặp 4 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+     "line": 76,
+     "rule": "java:S1192",
+     "detail": "literal \"${DIEM_KHO}\" lặp 3 lần",
+     "confidence": "heuristic"
+    },
+    {
+     "file": "inventory-service/src/test/java/vn/gov/gdsr/speccore/inventory/service/impl/StocktakeDocsRegressionTest.java",
+     "line": 145,
+     "rule": "java:S1192",
+     "detail": "literal \"12000\" lặp 4 lần",
+     "confidence": "heuristic"
+    }
+   ],
+   "methods": [
+    {
+     "name": "messages",
+     "line": 41,
+     "endLine": 45,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "node",
+     "line": 47,
+     "endLine": 49,
+     "cc": 0,
+     "params": 5
+    },
+    {
+     "name": "chain",
+     "line": 52,
+     "endLine": 59,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K3a_donViThoKhoLaTenChiCucCuaDiemKhoCuaThe",
+     "line": 64,
+     "endLine": 77,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K3a_thieuChiCucThiInDongCham",
+     "line": 80,
+     "endLine": 84,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "T5_donViTheKiemKeLaChiCucVaKhongPhaiTenDiemKho",
+     "line": 89,
+     "endLine": 103,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K3c_quyCachLaCauCoDinhKemSoVaNgayHopDong",
+     "line": 108,
+     "endLine": 117,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K3c_chuaCoHopDongThiInDongCham",
+     "line": 120,
+     "endLine": 125,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_truyVanLayTonThucTeTheKiemKeDaDuyetKhopDonGiaTheoDong",
+     "line": 130,
+     "endLine": 138,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_moiDonGiaMotSoKiemKeRiengVaChiLayThePhuDaDuyet",
+     "line": 141,
+     "endLine": 162,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_khongCoDonGiaHoacHangThiKhongTruyVan",
+     "line": 165,
+     "endLine": 171,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_banInKiemKeCuoiKyLaSoThucTeCuaTheKiemKe",
+     "line": 174,
+     "endLine": 184,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_khongCoTheKiemKeThiKiemKeCuoiKyDeTrong",
+     "line": 187,
+     "endLine": 191,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "K4_thieuKhoaKhoNullThiKhongTruyVan",
+     "line": 194,
+     "endLine": 199,
+     "cc": 0,
+     "params": 0
+    },
+    {
+     "name": "sql",
+     "line": 201,
+     "endLine": 206,
+     "cc": 0,
+     "params": 1
+    }
+   ]
+  }
+ ]
+}

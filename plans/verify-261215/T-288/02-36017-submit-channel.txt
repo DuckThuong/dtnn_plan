@@ -1,0 +1,2 @@
+2026-12-15T05:04:57.184Z DEV_ACC_GIAMSAT_LUONG_USER GET /config-engine/api/business-minutes/36017/submit-channel -> HTTP 200
+{"data":{"extSignEndpoint":"","endpointName":""},"message":"Success","meta":{"traceId":"879572ec-296c-47c8-9adb-101cc5cb92d0","timestamp":"2026-12-15T12:05:31.345768876+07:00","duration":35,"path":"/api/business-minutes/36017/submit-channel"}}

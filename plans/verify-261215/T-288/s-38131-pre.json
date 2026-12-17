@@ -1,0 +1,1 @@
+[{"name":"plan","method":"GET","path":"/config-engine/api/business-minutes/38131/signer-plan","max":2500},{"name":"channel","method":"GET","path":"/config-engine/api/business-minutes/38131/submit-channel","max":300}]

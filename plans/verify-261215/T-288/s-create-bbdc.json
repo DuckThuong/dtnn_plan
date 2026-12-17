@@ -1,0 +1,46 @@
+[
+  {
+    "name": "create BBDC NHAP_KHAC KV3",
+    "method": "POST",
+    "path": "/config-engine/api/business-minutes/create",
+    "max": 1500,
+    "body": {
+      "direction": "IMPORT",
+      "docTypeCode": "BBDC",
+      "method": "NHAP_KHAC",
+      "categoryCode": "LT",
+      "treeBranchKey": "37875:90055",
+      "planYear": 2026,
+      "attrs": {
+        "PLAN_YEAR": "2026",
+        "DECISION_NO": "20/QĐ-CC-KV3",
+        "CONTRACT_NO": "TEST1_391-QĐ-CDTNN/HĐMB",
+        "CONTRACT_SIGN_DATE": "2026-12-12",
+        "STOREHOUSE_ID": "91889",
+        "WAREHOUSE_ID": "91889",
+        "RECEIVER_WAREHOUSE_ID": "90056",
+        "START_DATE": "2026-12-15",
+        "END_DATE": "2026-12-15",
+        "DOC_DATE": "2026-12-15",
+        "RECEIVER_NAME": "Thủ kho chi cục 3",
+        "RECEIVER_POSITION": "Thủ kho",
+        "DELIVERER_NAME": "Đại diện TEST1_",
+        "DELIVERER_POSITION": "Đại diện bên giao",
+        "CONTRACT_GOODS_ID": "4510",
+        "GOODS_ID": "8",
+        "GOODS_NAME": "Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước",
+        "UOM": "5",
+        "TOTAL_QTY": "10000",
+        "UNIT_PRICE": "12000",
+        "AMOUNT": "120000000",
+        "GOODS_CATEGORY_CODE": "LT",
+        "ORG_UNIT_ID": "12"
+      },
+      "gridAttrs": {
+        "RECONCILE_LINES": [
+          { "IMPORT_VOUCHER_NO": "PNK/0015/2026/CC-KV3", "ACTUAL_QTY": "10000" }
+        ]
+      }
+    }
+  }
+]
