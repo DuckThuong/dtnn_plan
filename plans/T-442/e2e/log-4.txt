@@ -1,0 +1,40 @@
+﻿CHECK 36097:6 200 {"shortfalls":[{"goodsId":1503,"goodsName":"Gạo tẻ trắng các loại","uom":"5","quota":2000,"imported":1503,"missing":497}],"blockedReason":"Chi cục không có trong danh sách Chi cục được giao của quyết định — không kết thúc nhập hàng được.","openDocs":[{"docHeaderId":36424,"docNo":"BBNĐK-0457-2026-CCKVI","docTypeCode":"BBNDK_CL","approvalStatus":"ChoDuyet"},{"docHeaderId":37560,"docNo":"LNK/3126/2026/CC-HN","docTypeCode":"LNK","approvalStatus":"DuThao"},{"docHeaderId":38148,"docNo":"LNK/3143/2026/CC-HN","docTypeCode":"LNK","approvalStatus":"DuThao"},{"docHeaderId":36614,"docNo":"BKPN/0357/2026/CC-HN","docTypeCode":"BKPN","approvalStatus":"DuThao"}]}
+CHECK 35672:6 200 {"shortfalls":[],"blockedReason":"Chi cục đã có Quyết định 1511/QĐ-CC-HN — Kết thúc nhập hàng ở chính quyết định đó, không Kết thúc ở quyết định sinh nhánh.","openDocs":[{"docHeaderId":35785,"docNo":"BBLM-1464-2026-KV1","docTypeCode":"BBLM_VT","approvalStatus":"ChoDuyet"},{"docHeaderId":35773,"docNo":"BBKSL-0309-2026-KV1","docTypeCode":"BBKTSL","approvalStatus":"DuThao"},{"docHeaderId":35928,"docNo":"BBCT-0233-2026-CCKVI-KTBQ","docTypeCode":"BBKTCTCL","approvalStatus":"DuThao"}]}
+CHECK 18673:6 200 {"shortfalls":[{"goodsId":1515,"goodsName":"Muối ăn","uom":"5","quota":100,"imported":0,"missing":100}],"blockedReason":"Chi cục đã có Quyết định 727/QĐ-CC-HN — Kết thúc nhập hàng ở chính quyết định đó, không Kết thúc ở quyết định sinh nhánh.","openDocs":[{"docHeaderId":19273,"docNo":"BKCH/0556/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"ChoDuyet"},{"docHeaderId":19273,"docNo":"BKCH/0556/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"ChoDuyet"},{"docHeaderId":19273,"docNo":"BKCH/0556/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"ChoDuyet"},{"docHeaderId":19066,"docNo":"LNK/2414/2026/CC-HN","docTypeCode":"LNK","approvalStatus":"DuThao"},{"docHeaderId":19282,"docNo":"BKCH/0559/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"DuThao"},{"docHeaderId":19066,"docNo":"LNK/2414/2026/CC-HN","docTypeCode":"LNK","approvalStatus":"DuThao"},{"docHeaderId":19282,"docNo":"BKCH/0559/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"DuThao"},{"docHeaderId":19066,"docNo":"LNK/2414/2026/CC-HN","docTypeCode":"LNK","approvalStatus":"DuThao"},{"docHeaderId":19282,"docNo":"BKCH/0559/2026/CC-HN","docTypeCode":"BKCH","approvalStatus":"DuThao"}]}
+BLOCKED []
+CE_LOCAL fail http://localhost:8117/api/my-work/summary route.fetch: Request context disposed.
+Call log:
+[2m  - → GET http://localhost:8117/api/my-work/summary[22m
+[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36[22m
+[2m    - accept: application/json, text/plain, */*[22m
+[2m    - accept-encoding: gzip,deflate,br[22m
+[2m    - accept-language: vi[22m
+[2m    - referer: http://localhost:4400/[22m
+[2m    - sec-ch-ua: "Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"[22m
+[2m    - sec-ch-ua-mobile: ?0[22m
+[2m    - sec-ch-ua-platform: "Windows"[22m
+
+CE_LOCAL hits 2 [
+  'GET http://localhost:8117/api/import-notices/unseen',
+  'GET http://localhost:8117/api/my-work/summary'
+]
+
+###### kt-lt gốc 339
+TREE 339 200 []
+KHÔNG CÓ ⊕ Báo cáo kết quả | đang có: []
+
+###### kt-muoi gốc 339
+TREE 339 200 []
+KHÔNG CÓ ⊕ Báo cáo kết quả | đang có: []
+
+###### kt-vt gốc 339
+TREE 339 200 []
+KHÔNG CÓ ⊕ Báo cáo kết quả | đang có: []
+BLOCKED []
+CE_LOCAL hits 17 [
+  'GET http://localhost:8117/api/import-notices/unseen',
+  'GET http://localhost:8117/api/business-minutes/339/decision-tree',
+  'GET http://localhost:8117/api/business-minutes/render?code=QDNH&id=339',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

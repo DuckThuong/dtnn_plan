@@ -1,0 +1,5 @@
+﻿const { chromium } = require(String.raw`C:\Users\thuongtd6\AppData\Local\npm-cache\_npx\70c625cde90c18a8\node_modules\playwright-core`);
+(async () => { const b = await chromium.launch({ headless: true, executablePath: String.raw`C:\Program Files\Google\Chrome\Application\chrome.exe` }); const p = await b.newPage();
+ const fails = []; p.on('response', async (r) => { if (r.status() >= 400) { let t = ''; try { t = (await r.text()).slice(0, 200); } catch {} fails.push(r.status() + ' ' + r.request().method() + ' ' + r.url().replace(/code=[^&]+/, 'code=*').slice(0, 140) + ' ' + t); } }); p.on('requestfailed', (r) => fails.push(r.url().slice(0, 120) + ' ' + (r.failure() || {}).errorText)); p.on('console', (m) => { if (m.type() === 'error') fails.push('console: ' + m.text().slice(0, 150)); });
+ await p.goto('http://localhost:4400/'); await p.waitForTimeout(15000); console.log('URL', p.url()); console.log((await p.innerText('body')).slice(0, 300)); console.log(fails.slice(0, 8).join('\n')); await p.screenshot({ path: 'out/diag.png' }); await b.close(); })();
+

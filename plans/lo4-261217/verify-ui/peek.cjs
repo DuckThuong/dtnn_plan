@@ -1,0 +1,1 @@
+﻿module.exports = async ({ api, log }) => { const d = (await api('GET','/config-engine/api/business-minutes/37371')).body.data; log(JSON.stringify({ branchKey: d.branchKey, wh: d.warehouseId, attrs: Object.fromEntries(Object.entries(d.attrs).filter(([k]) => /DECISION|BRANCH|WAREHOUSE|GOODS|LOT|CONTRACT|STORE/.test(k))) })); log(Object.keys(d).join(',')); };

@@ -1,0 +1,36 @@
+﻿OPT lt-1cc-moi/Phiếu nhập kho WAREHOUSE_ID n=0 []
+OPT lt-1cc-moi/Phiếu nhập kho GOODS_ID n=1 [{"value":"1503","label":"Gạo tẻ trắng các loại"}]
+OPT lt-1cc-moi/Phiếu nhập kho WAREHOUSE_ID n=2381 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"250","label":"Lô 01 (test)","parentId":"90","selectable":true},{"value":"251","label":"Lô 01 (test)","parentId":"91","selectable":true},{"value":"9119000011","label":"Lô QL1119-LTB L1","parentId":"9119000002","selectable":true},{"value":"9119000012","label":"Lô QL1119-LTB L2","parentId":"9119000002","selectable":true},{"value":"9119000013","label":"Lô QL1119-LTB L3","parentId":"9119000002","selectable":true}]
+OPT lt-1cc-moi/Phiếu nhập kho GOODS_ID n=1 [{"value":"1503","label":"Gạo tẻ trắng các loại"}]
+OPT lt-1cc-moi/Phiếu nhập kho WAREHOUSE_ID n=2381 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"250","label":"Lô 01 (test)","parentId":"90","selectable":true},{"value":"251","label":"Lô 01 (test)","parentId":"91","selectable":true},{"value":"9119000011","label":"Lô QL1119-LTB L1","parentId":"9119000002","selectable":true},{"value":"9119000012","label":"Lô QL1119-LTB L2","parentId":"9119000002","selectable":true},{"value":"9119000013","label":"Lô QL1119-LTB L3","parentId":"9119000002","selectable":true}]
+OPT lt-1cc-moi/Phiếu nhập kho GOODS_ID n=1 [{"value":"1503","label":"Gạo tẻ trắng các loại"}]
+OPT lt-1cc-moi/Phiếu nhập kho TRANSFER_PRICE n=1 [{"value":"25000","label":"25.000"}]
+OPT lt-1cc-moi/Phiếu nhập kho DOC_QTY n=1 [{"value":"2000","label":"2000"}]
+OPT lt-1cc-moi/Phiếu nhập kho UNIT_PRICE n=1 [{"value":"25000","label":"25.000","defaultChoice":true}]
+Ô lt-1cc-moi/Phiếu nhập kho [["Số QĐ điều chuyển / giao NV nhập hàng","1522/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","02/12/2026"],["Đơn vị cung cấp hàng","Công ty CP Lương thực Kinh Bắc"],["Đơn vị/vị trí lưu kho",""]]
+OPT lt-1cc-moi/Lệnh nhập kho WAREHOUSE_ID n=209 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"9119000001","label":"Nhà kho QL1119-LTB NK1","parentId":"997","selectable":true},{"value":"9","label":"Điểm kho Phúc Lý","parentId":"6","selectable":false},{"value":"16","label":"Nhà kho A2","parentId":"997","selectable":true},{"value":"998","label":"Nhà kho test Kho Phúc Lý","parentId":"997","selectable":true},{"value":"90040","label":"QA9-QLVA2 Nhà kho 1","parentId":"997","selectable":true}]
+OPT lt-1cc-moi/Lệnh nhập kho GOODS_ID n=1 [{"value":"1503","label":"Gạo tẻ trắng các loại"}]
+OPT lt-1cc-moi/Lệnh nhập kho GOODS_ID n=1 [{"value":"1503","label":"Gạo tẻ trắng các loại"}]
+OPT lt-1cc-moi/Lệnh nhập kho TRANSFER_PRICE n=1 [{"value":"25000","label":"25.000"}]
+OPT lt-1cc-moi/Lệnh nhập kho UNIT_PRICE n=1 [{"value":"25000","label":"25.000","defaultChoice":true}]
+OPT lt-1cc-moi/Lệnh nhập kho DOC_QTY n=1 [{}]
+Ô lt-1cc-moi/Lệnh nhập kho [["Số QĐ điều chuyển / giao NV nhập hàng","1522/QĐ-CC-HN"],["Ngày ký QĐ","02/12/2026"],["Đơn vị/vị trí lưu kho",""],["Nhà cung cấp","Công ty CP Lương thực Kinh Bắc"],["Địa chỉ nhà cung cấp","Số 10 Hoàng Văn Thụ, Phường Ngô Quyền, tỉnh Bắc Giang"]]
+OPT vt-cuc-moi/Phiếu nhập kho WAREHOUSE_ID n=2381 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"250","label":"Lô 01 (test)","parentId":"90","selectable":true},{"value":"251","label":"Lô 01 (test)","parentId":"91","selectable":true},{"value":"9119000011","label":"Lô QL1119-LTB L1","parentId":"9119000002","selectable":true},{"value":"9119000012","label":"Lô QL1119-LTB L2","parentId":"9119000002","selectable":true},{"value":"9119000013","label":"Lô QL1119-LTB L3","parentId":"9119000002","selectable":true}]
+OPT vt-cuc-moi/Phiếu nhập kho GOODS_ID n=0 []
+OPT vt-cuc-moi/Phiếu nhập kho WAREHOUSE_ID n=2381 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"250","label":"Lô 01 (test)","parentId":"90","selectable":true},{"value":"251","label":"Lô 01 (test)","parentId":"91","selectable":true},{"value":"9119000011","label":"Lô QL1119-LTB L1","parentId":"9119000002","selectable":true},{"value":"9119000012","label":"Lô QL1119-LTB L2","parentId":"9119000002","selectable":true},{"value":"9119000013","label":"Lô QL1119-LTB L3","parentId":"9119000002","selectable":true}]
+OPT vt-cuc-moi/Phiếu nhập kho GOODS_ID n=0 []
+Ô vt-cuc-moi/Phiếu nhập kho [["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","23/11/2026"],["Đơn vị cung cấp hàng","Công ty CP Thiết bị cứu hộ QA1122"],["Đơn vị/vị trí lưu kho",""]]
+OPT vt-cuc-moi/Lệnh nhập kho WAREHOUSE_ID n=209 [{"value":"6","label":"DTNN khu vực I","parentId":"5","selectable":false},{"value":"9119000001","label":"Nhà kho QL1119-LTB NK1","parentId":"997","selectable":true},{"value":"9","label":"Điểm kho Phúc Lý","parentId":"6","selectable":false},{"value":"16","label":"Nhà kho A2","parentId":"997","selectable":true},{"value":"998","label":"Nhà kho test Kho Phúc Lý","parentId":"997","selectable":true},{"value":"90040","label":"QA9-QLVA2 Nhà kho 1","parentId":"997","selectable":true}]
+OPT vt-cuc-moi/Lệnh nhập kho GOODS_ID n=1 [{"value":"1506","label":"Phao tròn cứu sinh"}]
+OPT vt-cuc-moi/Lệnh nhập kho GOODS_ID n=1 [{"value":"1506","label":"Phao tròn cứu sinh"}]
+OPT vt-cuc-moi/Lệnh nhập kho TRANSFER_PRICE n=0 []
+OPT vt-cuc-moi/Lệnh nhập kho UNIT_PRICE n=0 []
+Ô vt-cuc-moi/Lệnh nhập kho [["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ","23/11/2026"],["Đơn vị/vị trí lưu kho",""],["Nhà cung cấp","Công ty CP Thiết bị cứu hộ QA1122"],["Địa chỉ nhà cung cấp","Số nhà 19/385 phố Bắc Cầu, Phường Bồ Đề, Thành phố Hà Nội"]]
+BLOCKED []
+CE_LOCAL hits 37 [
+  'GET http://localhost:8117/api/business-minutes/render?code=QDNH&id=28692',
+  'GET http://localhost:8117/api/business-minutes/render?code=LNK&method=NHAP_DCNB&direction=IMPORT',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

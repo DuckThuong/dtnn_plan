@@ -1,0 +1,21 @@
+﻿
+###### vt-cuc-moi gốc 28692
+TREE 28692 200 [{"key":"28692:6","unit":"DTNN khu vực I","root":"193/QĐ-CUC-TEST","started":true,"ended":false,"viewOnly":false,"decisions":["1141/QĐ-CC-HN"],"sup":["1143/QĐ-CC-HN"],"docs":0}]
+Ô Phiếu nhập kho | PNK [["Năm kế hoạch","2026"],["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","23/11/2026"]] 
+Ô Lệnh nhập kho | LNK [["Năm kế hoạch","2026"],["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ","23/11/2026"]] 
+
+###### vt-dang-giu gốc 35672
+TREE 35672 200 [{"key":"35672:6","unit":"DTNN khu vực I","root":"18/QĐ-DTNN","current":"1511/QĐ-CC-HN","started":true,"ended":false,"viewOnly":false,"decisions":["1511/QĐ-CC-HN"],"sup":["1508/QĐ-CC-HN"],"docs":8}]
+Ô Phiếu nhập kho | PNK [["Năm kế hoạch","2026"],["Số QĐ điều chuyển / giao NV nhập hàng","1511/QĐ-CC-HN"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","02/12/2026"]] 
+
+###### ket-thuc gốc 22220
+TREE 22220 200 [{"key":"22220:6","unit":"DTNN khu vực I","root":"940/QĐ-CC-HN","started":true,"ended":true,"viewOnly":false,"decisions":["940/QĐ-CC-HN","951/QĐ-CC-HN"],"sup":[],"docs":7}]
+KHÔNG CÓ ⊕ Báo cáo kết quả | đang có: []
+BLOCKED []
+CE_LOCAL hits 34 [
+  'GET http://localhost:8117/api/import-notices/unseen',
+  'GET http://localhost:8117/api/business-minutes/22220/decision-tree',
+  'GET http://localhost:8117/api/business-minutes/render?code=QDNH&id=22220',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

@@ -22,6 +22,9 @@ const S = `S7 AS (SELECT CC,WID,HID,GK,RN FROM (SELECT w.PARENT_ID CC,w.WAREHOUS
 const CELL = (a, f) => `JOIN DOC_GRID_ATTR ${a} ON ${a}.DOC_HEADER_ID=S7.HID AND ${a}.GRID_KEY=S7.GK AND ${a}.ROW_NO=S7.RN AND ${a}.FIELD_KEY='${f}'`;
 const NO_R = 'NOT EXISTS (SELECT 1 FROM R7)';
 const HAS_R = 'EXISTS (SELECT 1 FROM R7)';
+// Nhánh không ra điểm kho nào (QĐ tự là gốc, không xác định được Chi cục, chưa có nguồn) ⇒ lùi về cách lấy cũ thay vì rỗng.
+// QĐ nhiều Chi cục Đến mà không xác định được Chi cục của nhánh thì vẫn rỗng (không hiện kho của mọi Chi cục).
+const NO_NEW = 'NOT EXISTS (SELECT 1 FROM S7 JOIN U7 ON U7.CC=S7.CC) AND (SELECT COUNT(DISTINCT CC) FROM T7)<=1';
 // C: QĐ ĐCNB nội bộ con của số gốc, đúng Chi cục của nhánh.
 const CHILD = (col) => `SELECT ${col} FROM DOC_HEADER h JOIN DOC_ATTR k ON k.DOC_HEADER_ID=h.DOC_HEADER_ID AND k.FIELD_KEY='DECISION_KIND' AND TO_CHAR(k.VALUE)='QĐ điều chuyển nội bộ Chi cục' LEFT JOIN DOC_ATTR b ON b.DOC_HEADER_ID=h.DOC_HEADER_ID AND b.FIELD_KEY='DECISION_NO' WHERE ${QD('h')} AND h.APPROVAL_STATUS='DaDuyet' AND (TO_CHAR(b.VALUE) IN (SELECT DNO FROM R7) OR REGEXP_SUBSTR(h.BRANCH_KEY,'^[0-9]+') IN (SELECT TO_CHAR(ID) FROM R7)) AND EXISTS (SELECT 1 FROM DOC_GRID_ATTR g JOIN WAREHOUSE w ON TO_CHAR(w.WAREHOUSE_ID)=TO_CHAR(g.VALUE) JOIN U7 ON U7.CC=w.PARENT_ID WHERE g.DOC_HEADER_ID=h.DOC_HEADER_ID AND g.GRID_KEY='INTERNAL_TRANSFER' AND g.FIELD_KEY='WAREHOUSE_ID' AND ${DI('g')})`;
 
@@ -32,7 +35,7 @@ function swap(src, from, to, id) {
 
 function kho(id, role) {
   const a0 = `SELECT a.WAREHOUSE_ID FROM V_NH_LOCATION_SOURCE a WHERE a.DOC_NO=:DECISION_NO${role}`;
-  return swap(old(id), `WITH a0 AS (${a0})`, `WITH ${R},${U},${S},a0 AS (${a0} AND ${NO_R} UNION SELECT S7.WID FROM S7 JOIN U7 ON U7.CC=S7.CC)`, id);
+  return swap(old(id), `WITH a0 AS (${a0})`, `WITH ${R},${U},${S},a0 AS (${a0} AND ${NO_NEW} UNION SELECT S7.WID FROM S7 JOIN U7 ON U7.CC=S7.CC)`, id);
 }
 
 const PRICE_FROM = "p.VALUE IN (SELECT v.DOC_NO FROM V_QDNH_INFO v WHERE v.KIND LIKE 'QĐ điều chuyển%' START WITH v.DOC_NO=:DECISION_NO CONNECT BY NOCYCLE v.DOC_NO=PRIOR v.BASIS_NO)";
@@ -53,11 +56,11 @@ function luong(id) {
 function bckq(id) {
   // Tách hai nhánh loại trừ nhau bằng UNION ALL: để CTE dưới OR thì Oracle tính lại theo từng kho.
   let s = swap(old(id), 'SELECT VALUE, LABEL FROM (SELECT w.WAREHOUSE_ID VALUE', `SELECT VALUE, LABEL FROM (SELECT VALUE, LABEL FROM (WITH ${R},${U},${S} SELECT w.WAREHOUSE_ID VALUE,w.NAME LABEL FROM WAREHOUSE w WHERE NVL(:DIRECTION,'IMPORT')='IMPORT' AND w.STATUS=1 AND w.WAREHOUSE_ID IN (SELECT S7.WID FROM S7 JOIN U7 ON U7.CC=S7.CC) ORDER BY w.SORT_ORDER,w.NAME,w.WAREHOUSE_ID) UNION ALL SELECT VALUE, LABEL FROM (SELECT w.WAREHOUSE_ID VALUE`, id);
-  s = swap(s, "WHERE w.WH_LEVEL = 'SITE' AND w.STATUS = '1'", `WHERE (NVL(:DIRECTION,'IMPORT')<>'IMPORT' OR NOT EXISTS (WITH ${R} SELECT 1 FROM R7)) AND w.WH_LEVEL = 'SITE' AND w.STATUS = '1'`, id);
+  s = swap(s, "WHERE w.WH_LEVEL = 'SITE' AND w.STATUS = '1'", `WHERE (NVL(:DIRECTION,'IMPORT')<>'IMPORT' OR EXISTS (WITH ${R},${U},${S} SELECT 1 FROM DUAL WHERE ${NO_NEW})) AND w.WH_LEVEL = 'SITE' AND w.STATUS = '1'`, id);
   return swap(s, 'w.WAREHOUSE_ID) WHERE ROWNUM = 1', 'w.WAREHOUSE_ID)) WHERE ROWNUM = 1', id);
 }
 function tbnh(id) {
-  const s = swap(old(id), "w.STATUS='1' AND w.WAREHOUSE_ID IN (SELECT b.WAREHOUSE_ID", `w.STATUS='1' AND (w.WAREHOUSE_ID IN (WITH ${R},${U} SELECT CC FROM U7) OR NOT EXISTS (WITH ${R} SELECT 1 FROM R7) AND w.WAREHOUSE_ID IN (SELECT b.WAREHOUSE_ID`, id);
+  const s = swap(old(id), "w.STATUS='1' AND w.WAREHOUSE_ID IN (SELECT b.WAREHOUSE_ID", `w.STATUS='1' AND (w.WAREHOUSE_ID IN (WITH ${R},${U} SELECT CC FROM U7) OR EXISTS (WITH ${R},${U} SELECT 1 FROM DUAL WHERE NOT EXISTS (SELECT 1 FROM U7) AND (SELECT COUNT(DISTINCT CC) FROM T7)<=1) AND w.WAREHOUSE_ID IN (SELECT b.WAREHOUSE_ID`, id);
   return swap(s, ') AND ROWNUM=1', ')) AND ROWNUM=1', id);
 }
 

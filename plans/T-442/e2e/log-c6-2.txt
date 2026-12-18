@@ -1,0 +1,20 @@
+﻿OK go "/document-management/38301/view"
+OK click "Gửi trình"
+OK wait 3000
+OK click "Xác nhận"
+RESP POST /config-engine/api/qlvb-sign-chain/first-step 200 {"data":[{"employeeId":610,"employeeCode":"ab27v1t2_test8_giamsat","fullName":"AB27V1T2 TEST8 giamsat","nodeAcceptIds":"","finishAndPublicText":true,"roles":[{"roleId":1,"departmentSignId":9,"departmentName":"Giám sát cân hàng (demo)","positionId":33,"positionName":"Giám sát cân hàng (demo)","defaultRole":true,"actions":[{"actionId":1,"actionName":"Ký (giả lập)"}],"branchName":"Chi cục DTNN khu vực test"}]},{"employeeId":605,"employeeCode":"ab27v1t2_test8_ketoantruong","fullName":"AB27V1T2 TEST8 ketoantruong","nodeAcceptIds":"","finishAndPublicText":true,"roles":[{"roleId":1,"departmentSignId"
+OK wait 6000
+DUMP gui-trinh-2 URL /document-management/38301/view
+ Ô [["Nhập/Xuất","Nhập hàng"],["Loại hàng","Vật tư"],["Hình thức","Điều chuyển nội bộ"],["Phân loại","Quyết định"],["Số văn bản",""],["Cấp đơn vị ban hành","Cấp Cục"],["Loại văn bản","QĐ điều chuyển giữa các Chi cục"],["Ngày ban hành","18/12/2026"],["Đơn vị ban hành","Cục Dự trữ Nhà nước"],["Trích yếu","E2E T-442 ca 6 - QĐ Cục điều chuyển VT tự tạo (không dùng nghiệp vụ)"],["Số văn bản căn cứ",""],["Cấp văn bản căn cứ",""],["Ngày ban hành văn bản căn cứ",""],["Văn bản bị thay thế",""],["Bước 1","Chọn người nhận (tài khoản - họ tên - chức vụ - đơn vị - Chi cục)"]]
+ LƯỚI {"head":["STT","Chi cục","Đi/Đến","Tên hàng","Số lượng được giao","Đơn vị tính",""],"rows":[["1","Chi cục DTNN khu vực III","Đến","Phao tròn cứu sinh","10","Chiếc",""]]}
+ NÚT ["Thu gọn menu","Tìm kiếm nhanh","Thông báo","Mở thông tin cá nhân","Quay lại","Gửi trình","Xem văn bản","Xóa","Chỉnh sửa","Chọn cột hiển thị","Đóng","Hủy","Xác nhận"]
+ HỘP THOẠI ["Chọn người nhận văn bản ở Quản lý văn bản Bước 1 Chọn người nhận (tài khoản - họ tên - chức vụ - đơn vị - Chi cục) Hành động Hủy Xác nhận"]
+OK dump "gui-trinh-2"
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8117/api/document-management/38301',
+  'GET http://localhost:8117/api/business-minutes/render?code=QDNH&id=38301',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'GET http://localhost:8117/api/business-minutes/38301/submit-channel',
+  'POST http://localhost:8117/api/qlvb-sign-chain/first-step'
+]

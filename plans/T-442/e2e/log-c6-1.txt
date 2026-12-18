@@ -1,0 +1,26 @@
+﻿OK go "/document-management/create"
+OK pick ["Loại hàng","Vật tư"]
+OK pick ["Hình thức","Điều chuyển nội bộ"]
+OK click "Thêm dòng"
+OK cellPick ["Chi cục","khu vực III",1]
+OK cellPick ["Đi/Đến","Đến",1]
+OK cellPick ["Tên hàng","Phao tròn cứu sinh",1]
+OK cellType ["Số lượng được giao","10",1]
+OK date ["Ngày ban hành","18/12/2026"]
+OK type ["Trích yếu","E2E T-442 ca 6 - QĐ Cục điều chuyển VT tự tạo (không dùng nghiệp vụ)"]
+RESP POST /config-engine/api/business-minutes/create 200 {"data":{"overdue":false,"superseded":false,"docHeaderId":38301,"direction":"IMPORT","docNo":"407/QĐ-CDTNN","planYear":2026,"method":"NHAP_DCNB","abstractText":"E2E T-442 ca 6 - QĐ Cục điều chuyển VT tự tạo (không dùng nghiệp vụ)","approvalStatus":"DuThao","executionStatus":"ChuaThucHien","readOnlyRecord":false,"cancelLocked":false,"cloneLocked":false,"simSignRequired":false,"docTypeCode":"QDNH","processKey":"NHAP_VT_DCNB","createdBy":"admin_dtnn","createdAt":"2026-12-18T09:13:29.8212373+07:00","status":1,"signatures":[],"crossRefs":[],"attrs":{"PHAN_LOAI":"QD","ISSUER_LEVEL":"3","DECISION_KIN
+OK click "Lưu"
+OK wait 8000
+DUMP tao-5-sau-luu URL /document-management/38301/view
+ Ô [["Nhập/Xuất","Nhập hàng"],["Loại hàng","Vật tư"],["Hình thức","Điều chuyển nội bộ"],["Phân loại","Quyết định"],["Số văn bản",""],["Cấp đơn vị ban hành","Cấp Cục"],["Loại văn bản","QĐ điều chuyển giữa các Chi cục"],["Ngày ban hành","18/12/2026"],["Đơn vị ban hành","Cục Dự trữ Nhà nước"],["Trích yếu","E2E T-442 ca 6 - QĐ Cục điều chuyển VT tự tạo (không dùng nghiệp vụ)"],["Số văn bản căn cứ",""],["Cấp văn bản căn cứ",""],["Ngày ban hành văn bản căn cứ",""],["Văn bản bị thay thế",""]]
+ LƯỚI {"head":["STT","Chi cục","Đi/Đến","Tên hàng","Số lượng được giao","Đơn vị tính",""],"rows":[["1","Chi cục DTNN khu vực III","Đến","Phao tròn cứu sinh","10","Chiếc",""]]}
+ NÚT ["Thu gọn menu","Tìm kiếm nhanh","Thông báo","Mở thông tin cá nhân","Quay lại","Gửi trình","Xem văn bản","Xóa","Chỉnh sửa","Chọn cột hiển thị"]
+OK dump "tao-5-sau-luu"
+BLOCKED []
+CE_LOCAL hits 14 [
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/create',
+  'GET http://localhost:8117/api/business-minutes/render?code=QDNH&id=38301',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

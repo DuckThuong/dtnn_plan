@@ -4,7 +4,7 @@ const fs = require('fs'); const path = require('path');
 const o = require('C:/Users/thuongtd6/.claude/mcp/oracle-mcp/node_modules/oracledb');
 o.fetchAsString = [o.CLOB];
 const { old, NEW, THU } = require('./cau-moi.cjs');
-const ROOT = path.dirname(path.dirname(__dirname));
+const ROOT = path.resolve(__dirname, '../../..');
 const TYPE = { 34136: 'PNK', 34103: 'PNK', 34132: 'PNK', 34133: 'PNK', 34139: 'PNK', 32242: 'LNK', 32254: 'LNK', 32260: 'LNK', 32330: 'LNK', 32688: 'BKCH', 32693: 'BKCH', 27675: 'BBGN', 27656: 'BBGN', 27693: 'BBGN', 27694: 'BBGN', 27705: 'BBGN', 34469: 'BBDC', 34477: 'BBDC', 34454: 'BBDC', 24067: 'BCKQ', 5484: 'BBXNKL', 31596: 'TBNH' };
 const only = process.argv.slice(2);
 

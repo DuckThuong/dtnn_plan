@@ -1,0 +1,26 @@
+﻿
+###### lt-1cc-moi gốc 36018 TREE 200 [{"key":"36018:6","root":"1522/QĐ-CC-HN","decisions":["1522/QĐ-CC-HN","1523/QĐ-CC-HN"]}]
+Ô Phiếu nhập kho | PNK [["Số QĐ điều chuyển / giao NV nhập hàng",""],["Ngày ký QĐ điều chuyển / giao NV nhập hàng",""],["Số phiếu nhập kho",""],["Ngày nhập kho",""],["Đơn vị cung cấp hàng",""],["Đơn vị/vị trí lưu kho",""],["Thời gian giao, nhận hàng",""],["Họ và tên người giao hàng",""],["Đơn vị/Công ty (của người giao hàng)",""]]
+LƯỚI Phiếu nhập kho {"head":["STT","Tên, nhãn hiệu, quy cách phẩm chất hàng hóa (B)","Mã số (C)","Đơn vị tính (D)","Số lượng theo chứng từ (1)","Số lượng thực nhập (2)","Đơn giá (3)","Thành tiền (4)",""],"rows":[["1","-- Chọn --","—","—","—","","-- Chọn --","—",""]]}
+LƯỚI Phiếu nhập kho {"head":["STT","Nội dung chứng từ","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+LƯỚI Phiếu nhập kho {"head":["STT","Nội dung","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+Ô Lệnh nhập kho | LNK [["Số QĐ điều chuyển / giao NV nhập hàng","1522/QĐ-CC-HN"],["Ngày ký QĐ","02/12/2026"],["Ngày ký lệnh nhập kho",""],["Đơn vị/vị trí lưu kho",""]]
+LƯỚI Lệnh nhập kho {"head":["STT","Tên, quy cách hàng hóa","Đơn vị tính","Số lượng","Đơn giá","Thành tiền","Ghi chú",""],"rows":[["1","Gạo tẻ trắng các loại","—","","-- Chọn --","—","",""]]}
+LƯỚI Lệnh nhập kho {"head":["STT","Nội dung","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+
+###### vt-cuc-moi gốc 28692 TREE 200 [{"key":"28692:6","root":"193/QĐ-CUC-TEST","decisions":["1141/QĐ-CC-HN"]}]
+Ô Phiếu nhập kho | PNK [["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ điều chuyển / giao NV nhập hàng","23/11/2026"],["Số phiếu nhập kho",""],["Ngày nhập kho",""],["Đơn vị cung cấp hàng","Công ty CP Thiết bị cứu hộ QA1122"],["Đơn vị/vị trí lưu kho",""],["Tích lượng kho sử dụng (kg)",""],["Thời gian giao, nhận hàng",""],["Họ và tên người giao hàng",""],["Đơn vị/Công ty (của người giao hàng)",""]]
+LƯỚI Phiếu nhập kho {"head":["STT","Tên, nhãn hiệu, quy cách phẩm chất hàng hóa (B)","Mã số (C)","Đơn vị tính (D)","Số lượng theo chứng từ (1)","Số lượng thực nhập (2)","Đơn giá (3)","Thành tiền (4)",""],"rows":[["1","-- Chọn --","—","—","—","","-- Chọn --","—",""]]}
+LƯỚI Phiếu nhập kho {"head":["STT","Nội dung chứng từ","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+LƯỚI Phiếu nhập kho {"head":["STT","Nội dung","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+Ô Lệnh nhập kho | LNK [["Số QĐ điều chuyển / giao NV nhập hàng","193/QĐ-CUC-TEST"],["Ngày ký QĐ","23/11/2026"],["Ngày ký lệnh nhập kho",""],["Đơn vị/vị trí lưu kho",""]]
+LƯỚI Lệnh nhập kho {"head":["STT","Tên, quy cách hàng hóa","Ký hiệu","Đơn vị tính","Số lượng","Đơn giá","Thành tiền","Ghi chú",""],"rows":[["1","Phao tròn cứu sinh","02.03","Chiếc","","-- Chọn --","—","",""]]}
+LƯỚI Lệnh nhập kho {"head":["STT","Nội dung","Tên file","Thao tác",""],"rows":[["Chưa có dòng dữ liệu nào. Bấm Thêm dòng ở trên để nhập dữ li"]]}
+BLOCKED []
+CE_LOCAL hits 30 [
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'GET http://localhost:8117/api/business-minutes/render?code=LNK&method=NHAP_DCNB&direction=IMPORT',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch',
+  'POST http://localhost:8117/api/business-minutes/field-options/batch'
+]

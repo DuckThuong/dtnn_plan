@@ -1,0 +1,16 @@
+﻿AC1 url http://localhost:4400/document-management/38292/view
+AC1 breadcrumb Home / Căn cứ quản lý hàng / Xem chi tiết
+AC1 title Xem văn bản
+AC1 after back: dialog= false list= true http://localhost:4400/document-management
+AC2 edit btn count 1
+AC2 url http://localhost:4400/document-management/38247/view
+AC2 breadcrumb Home / Căn cứ quản lý hàng / Chỉnh sửa
+AC2 title Sửa văn bản
+AC3 after back (no change): dialog= false list= true http://localhost:4400/document-management
+AC2 textarea readonly/disabled false null value= E2E D20 T-425 ca 4 (Đột xuất + căn cứ)
+AC2 value after typing  căn cứ) x
+AC2 after back (dirty): dialog= true url http://localhost:4400/document-management/38247/view
+AC2 dialog text Thoát không lưu Dữ liệu đã thay đổi sẽ không được lưu. Bạn có chắc chắn muốn thoát không? Hủy Xác nhận
+AC2 buttons ["","Hủy","Xác nhận"]
+AC2 after Xac nhan: list= true http://localhost:4400/document-management dialog= false
+BLOCKED []
