@@ -36,6 +36,7 @@ Nguồn: TTD mục *Đã xoá khỏi bảng*. Tiêu chí xoá: đã commit **và
 | QLVB-BC (T-463) | Breadcrumb / tiêu đề Xem chi tiết – Chỉnh sửa; Quay lại hỏi xác nhận | FE `6fef9370`, `8b2f1dd5` | E2E 3/3 đạt, `plans/lo4-261217/verify-qlvb-bc/BAO-CAO.md` | **Hoàn thành** |
 | T-442 / T-435 (D56) | Số QĐ / Ngày ký QĐ theo gốc cây; popup Kết thúc khử trùng chứng từ | BE `46e7c52c6`, `93e9e94ad`, `0a61123df`, `4e4f566d0`; FE `351ec832` | E2E ca 1–5 đạt (`plans/T-442/e2e/BAO-CAO.md`). Anh chốt 18/12 09:35: bỏ phần E2E còn lại, đóng T-442/T-435 | **Hoàn thành (anh chốt)** |
 | Script DEV 18/12 | E3 V83-R02 (08:48) · E8 D56 19 ô T-446 (08:54) · D56 6 ô (17/12 16:13) | Mã script ghi ở `tools/dev-sql-runner/logs/run-log.md` | 19/19 ô, refresh-cache 200 | **Hoàn thành** |
+| **PM-2534** (+ PM-2570 phần chức danh, gạch trích yếu) | Mẫu in QĐ nhập hàng theo mẫu giấy Chi cục (QĐ giao NV điểm kho, DTHAU/TTIEP) + QĐ 59 cấp Cục (QĐ giao chỉ tiêu); tên Chi cục đầy đủ mọi văn bản cấp Chi cục | BE `3d21fa690` (mẫu QDNH-261218, bước `GRID_SUM`, script + ROLLBACK, test) | E2E local FE :4400 + BE local 4 văn bản ĐẠT; `:config-engine-service:test` 3641/0; script đã chạy DEV 18/12 (`b56e4d1959c3`) — `plans/PM-2534-261218/ket-qua.md` | **Hoàn thành (local)** — dòng Tổng cộng phụ lục trên web DEV cần deploy BE; SIT chưa chạy script |
 | Rà docs 18/12 (bản này) | 35 commit `afddf1404` → `71e46da64` | — (chỉ đọc) | QLNH: 2 điểm Lệch (mục 3f), 2 câu BA, 1 task mới | **Hoàn thành rà soát** |
 
 ## 2. Bảng 2 — Công việc còn tồn đọng

@@ -63,6 +63,7 @@ const RPR = ({ b = false, i = false, sz = null } = {}) =>
   `<w:rPr>${b ? '<w:b/>' : '<w:b w:val="0"/>'}${i ? '<w:i/>' : '<w:i w:val="0"/>'}${sz ? `<w:sz w:val="${sz}"/><w:szCs w:val="${sz}"/>` : ''}<w:u w:val="none"/></w:rPr>`;
 const R = (text, o) => `<w:r>${RPR(o)}<w:t xml:space="preserve">${esc(text)}</w:t></w:r>`;
 const BODY = '<w:pPr><w:spacing w:after="40" w:before="0"/><w:ind w:firstLine="720"/><w:jc w:val="both"/></w:pPr>';
+const PL = (after = 0) => `<w:pPr><w:spacing w:after="${after}" w:before="0" w:line="240" w:lineRule="auto"/><w:ind w:left="-340" w:right="-340"/><w:jc w:val="center"/></w:pPr>`;
 const CENTER = (after = 0, before = 0) => `<w:pPr><w:spacing w:after="${after}" w:before="${before}" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>`;
 const P = (ppr, ...runs) => `<w:p>${ppr}${runs.join('')}</w:p>`;
 const canCu = (text) => P(BODY, R(text, { i: true }));
@@ -168,12 +169,12 @@ function transform(xml) {
         put(sdt(OLD, b));
         put(sdt(CC, [
           canCu('Căn cứ Quyết định số 979/QĐ-BTC ngày 07/3/2025 của Bộ trưởng Bộ Tài chính về quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi cục Dự trữ Nhà nước khu vực thuộc Cục Dự trữ Nhà nước;'),
-          canCu('Căn cứ ${QDNH_CC_CHAIN};'),
+          canCu('Căn cứ ${QDNH_CC_VB_TREN}${QDNH_CC_VB};'),
           canCu('Căn cứ ${QDNH_CC_HD};'),
           canCu('Theo đề nghị của Phòng Quản lý hàng dự trữ.'),
         ].join('')));
         put(sdt(CUC, [
-          canCu('Căn cứ ${QDNH_CC_CHAIN};'),
+          canCu('Căn cứ ${QDNH_CC_VB_TREN}${QDNH_CC_VB};'),
           canCu('Căn cứ các Thông tư của Bộ trưởng Bộ Tài chính số 89/2015/TT-BTC ngày 11/6/2015 hướng dẫn nhập, xuất, mua, bán hàng dự trữ quốc gia và số 92/2018/TT-BTC ngày 02/10/2018 về việc sửa đổi, bổ sung một số điều của Thông tư số 89/2015/TT-BTC ngày 11/6/2015;'),
           canCu('Căn cứ Quyết định số 383/QĐ-BTC ngày 26/02/2025 của Bộ trưởng Bộ Tài chính quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Dự trữ Nhà nước;'),
           canCu('Theo đề nghị của Trưởng Ban Tài chính và Quản lý hàng dự trữ.'),
@@ -208,11 +209,11 @@ function transform(xml) {
         const nn = (s) => luu.replace('- Lưu: VT.', esc(s));
         put(b.replace(luu, sdt(OLD, luu) + sdt(CC, nn('- Lưu: VT, HST (07 bản).')) + sdt(CUC, nn('- Lãnh đạo Cục;') + nn('- Lưu: VT, TCQLH.'))));
         // Phụ lục — trang riêng
-        const w7 = [900, 1600, 1500, 1951, 1100, 1000, 1360];
+        const w7 = [850, 1500, 1450, 1861, 1100, 1250, 1400];
         put(sdt(CC, PAGE_BREAK
           + P(CENTER(), R('Phụ lục', { b: true }))
-          + P(CENTER(), R('DANH SÁCH CÁC ĐIỂM KHO DỰ TRỮ NHẬP ${QDNH_HANG_UPPER} DỰ TRỮ QUỐC GIA NĂM ${QDNH_YEAR}', { b: true }))
-          + P(CENTER(120), R('(Kèm theo Quyết định số ${DOC_NO} ngày ${QDNH_DOC_DATE_SHORT} của Chi cục trưởng ${QDNH_ORG_NAME})', { i: true }))
+          + P(PL(), R('DANH SÁCH CÁC ĐIỂM KHO DỰ TRỮ NHẬP ${QDNH_HANG_UPPER} DỰ TRỮ QUỐC GIA NĂM ${QDNH_YEAR}', { b: true, sz: 24 }))
+          + P(PL(120), R('(Kèm theo Quyết định số ${DOC_NO} ngày ${QDNH_DOC_DATE_SHORT} của Chi cục trưởng ${QDNH_ORG_NAME})', { i: true, sz: 24 }))
           + table(w7, [
             row([cell(w7[0], 'Tên gói thầu', { b: true }), cell(w7[1], 'Số hợp đồng', { b: true }), cell(w7[2], 'Tên nhà thầu nhập hàng', { b: true }),
               cell(w7[3], 'Địa điểm nhập hàng', { b: true }), cell(w7[4], 'Số lượng (${WH_UOM_TEXT})', { b: true }),
@@ -227,8 +228,8 @@ function transform(xml) {
         const w5 = [700, 3200, 2700, 1111, 1700];
         put(sdt(CUC, PAGE_BREAK
           + P(CENTER(), R('Phụ lục', { b: true }))
-          + P(CENTER(), R('KẾ HOẠCH DỰ TRỮ QUỐC GIA VỀ ${QDNH_LOAI_HANG_UPPER} NĂM ${QDNH_YEAR}', { b: true }))
-          + P(CENTER(120), R('(Kèm theo Quyết định số ${DOC_NO} ngày ${QDNH_DOC_DATE_SHORT} của Cục Dự trữ Nhà nước)', { i: true }))
+          + P(PL(), R('KẾ HOẠCH DỰ TRỮ QUỐC GIA VỀ ${QDNH_LOAI_HANG_UPPER} NĂM ${QDNH_YEAR}', { b: true, sz: 24 }))
+          + P(PL(120), R('(Kèm theo Quyết định số ${DOC_NO} ngày ${QDNH_DOC_DATE_SHORT} của Cục Dự trữ Nhà nước)', { i: true, sz: 24 }))
           + table(w5, [
             row([cell(w5[0], 'STT', { b: true }), cell(w5[1], 'Chi cục DTNN khu vực', { b: true }), cell(w5[2], 'Tên hàng', { b: true }),
               cell(w5[3], 'ĐVT', { b: true }), cell(w5[4], 'Số lượng', { b: true })], true),
