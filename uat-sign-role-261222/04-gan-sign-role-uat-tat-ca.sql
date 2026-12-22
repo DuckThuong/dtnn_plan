@@ -65,9 +65,10 @@ BEGIN
     ensure_position(910105, 'SEED_TP_TCKT', 'Trưởng phòng TC, HC & KT',          'ADMIN_FIN_HEAD',   'KE_TOAN');
     ensure_position(910106, 'SEED_TP_KHQL', 'Trưởng phòng KH & Quản lý hàng DT', 'GOODS_MGMT_HEAD',  'LANH_DAO');
 
-    -- Ảnh 14:55 Ban QLHDT
-    add_map('CNBQ_LANHDAO1', 'DEPT_LEADER',   'CT');    -- Trưởng ban
-    add_map('CNBQ_LANHDAO2', 'DEPT_LEADER',   'PCT');   -- Phó trưởng ban 1
+    -- Ảnh 14:55 Ban QLHDT: ban đầu DEPT_LEADER; chị Lương báo gửi nhầm (16:13–16:14, anh chốt hướng A) ⇒ CNBQ_LANHDAO1/2
+    -- mang GOODS_MGMT_HEAD, KH_LANHDAO1/2 không gán (05-sua-nham-kh-cnbq-uat.sql trả KH về chức vụ cũ)
+    add_map('CNBQ_LANHDAO1', 'GOODS_MGMT_HEAD', 'SEED_TP_KHQL');
+    add_map('CNBQ_LANHDAO2', 'GOODS_MGMT_HEAD', 'SEED_TP_KHQL');
     -- Ảnh 14:58 Chi cục 1
     add_map('C1_LANHDAO1',   'BRANCH_LEADER', 'CCT');   -- Chi cục trưởng
     add_map('C1_LANHDAO2',   c_pho_cct_role,  CASE c_pho_cct_role WHEN 'DEPUTY_BRANCH_LEADER' THEN 'PCCT' ELSE 'CCT' END); -- Phó CCT 1
@@ -82,8 +83,6 @@ BEGIN
     add_map('C1_KTBQ_PP',    'QUALITY_HEAD',     'SEED_TP_KTBQ');
     add_map('C1_TCKT_TP',    'CHIEF_ACCOUNTANT', 'SEED_KTT');
     add_map('C1_TCKT_PP',    'ADMIN_FIN_HEAD',   'SEED_TP_TCKT');
-    add_map('KH_LANHDAO1',   'GOODS_MGMT_HEAD',  'SEED_TP_KHQL');
-    add_map('KH_LANHDAO2',   'GOODS_MGMT_HEAD',  'SEED_TP_KHQL');
 
     -- 1) Kiểm tra toàn bộ, chưa ghi gì
     FOR i IN 1 .. v_n LOOP
