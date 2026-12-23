@@ -1,0 +1,15 @@
+
+###### c4c-kv3-moi gốc 37390
+TREE 200 [{"key":"37390:90055","unit":"Chi cục DTNN khu vực III","viewOnly":false,"decisions":[["07/QĐ-CC-KV3","QĐ điều chuyển nội bộ Chi cục","leading=false","opening=false"]],"sup":[]}]
+CÂY 1 Chi cục DTNN khu vực III Chưa thực hiện | 1 Quyết định/công văn nhập hàng(QDNH) | 2 Lệnh nhập kho(LNK) | 3 Thông báo giao hàng(TBNH) | 4 Bảng kê cân hàng(BKCH) | 5 Phiếu nhập kho(PNK) | 6 Biên bản nhập đầy kho(BBNDK_CL) | 7 Biên bản kết thúc nhập kho(BBKTNK_CL) | 8 Biên bản lấy mẫu(BBLM) | 9 Biên bản bàn giao mẫu(BBBGM) | 10 Phiếu kiểm nghiệm chất lượng(PKNCL) | 11 BB giao nhận(BBGN) | 12 Biên bản kiểm tra độ kín lô hàng(BBKTDK) | 13 BB đối chiếu(BBDC) | 14 BB xác nhận KL CVHT(BBXNKL) | 15 Bảng kê phiếu nhập kho(BKPN) | 16 Báo cáo kết quả(BCKQ)
+CÓ NODE BẢNG KÊ CÂN HÀNG: true
+NÚT ⊕ Bảng kê cân hàng 0
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 6 [
+  'GET http://localhost:8104/api/my-work/summary',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/37390/decision-tree',
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=37390',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]
