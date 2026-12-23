@@ -1,0 +1,3 @@
+loai	id	so	doc_type	nguoi_tao	thoi_diem	ghi_chu
+DOC_HEADER	38555	LNK/3169/2026/CC-HN	LNK	admin_dtnn	2026-12-23T02:39:06.746Z	PM-2561 E2E chep tu 37466
+DOC_HEADER	38555	LNK/3169/2026/CC-HN	LNK	admin_dtnn	2026-12-23T09:40	DA XOA MEM (DELETE /business-minutes/delete/38555 HTTP 200; DB STATUS=0, DuThao). Khong Gui duyet duoc ca Tu choi: buoc LNK_k2 Phong TCKT khong nhan admin_dtnn (400 khong giu vai ky)

@@ -1,0 +1,103 @@
+{
+  "data": {
+    "overdue": false,
+    "superseded": false,
+    "docHeaderId": 38316,
+    "direction": "IMPORT",
+    "docNo": "408/QĐ-CDTNN",
+    "approvedDate": "2026-12-18",
+    "planYear": 2026,
+    "signSubmitMode": "EXTERNAL",
+    "extApprovalNo": "408/QĐ-CDTNN",
+    "extApprovalDate": "2026-12-18",
+    "method": "NHAP_CLKK_DK",
+    "abstractText": "[E2E-T2] QĐ xử lý chênh lệch kiểm kê: ghi giảm 1 kg Thóc tẻ thiếu tại E2E Lô 03",
+    "approvalStatus": "DaDuyet",
+    "executionStatus": "DangThucHien",
+    "readOnlyRecord": true,
+    "canSign": false,
+    "canReassign": false,
+    "canChangeSigner": false,
+    "canChangeCancelUser": false,
+    "canReject": false,
+    "signedByCurrentUser": true,
+    "cancelLocked": true,
+    "cancelUser": "admin_dtnn",
+    "cloneLocked": false,
+    "simSignRequired": false,
+    "docTypeCode": "QDNH",
+    "processKey": "NHAP_LTM_CLKK_DK",
+    "createdBy": "admin_dtnn",
+    "createdAt": "2026-12-18T19:11:43+07:00",
+    "updatedBy": "admin_dtnn",
+    "updatedAt": "2026-12-18T19:15:25+07:00",
+    "status": 1,
+    "signatures": [
+      {
+        "id": 26657,
+        "signRole": "EXT_SYSTEM",
+        "signOrder": 1,
+        "signerName": "Hệ thống quản lý văn bản",
+        "signSide": "EXTERNAL"
+      }
+    ],
+    "crossRefs": [
+      {
+        "crossRefId": 44151,
+        "docHeaderId": 38316,
+        "linkDocHeaderId": 36754,
+        "linkDocNo": "18/QĐ-CC-HN",
+        "linkType": "DECISION",
+        "seqNo": 1,
+        "createdAt": "2026-12-18T19:11:43+07:00",
+        "createdBy": "admin_dtnn"
+      },
+      {
+        "crossRefId": 44152,
+        "docHeaderId": 38316,
+        "linkDocHeaderId": 36770,
+        "linkDocNo": "314/QĐ-DTNN",
+        "linkType": "REPLACED_DOC",
+        "seqNo": 1,
+        "createdAt": "2026-12-18T19:11:43+07:00",
+        "createdBy": "admin_dtnn"
+      }
+    ],
+    "attrs": {
+      "PHAN_LOAI": "QD",
+      "ISSUER_LEVEL": "3",
+      "DECISION_KIND": "QĐ xử lý chênh lệch kiểm kê",
+      "ISSUING_ORG_NAME": "Cục Dự trữ Nhà nước",
+      "ABSTRACT": "[E2E-T2] QĐ xử lý chênh lệch kiểm kê: ghi giảm 1 kg Thóc tẻ thiếu tại E2E Lô 03",
+      "DECISION_NO": "18/QĐ-CC-HN",
+      "PARENT_DECISION_LEVEL": "4",
+      "GOODS_CATEGORY_CODE": "LT",
+      "REPLACED_DOC_NO": "314/QĐ-DTNN",
+      "DOC_NO": "408/QĐ-CDTNN",
+      "EXT_APPROVAL_UPDATED_BY": "admin_dtnn",
+      "EXT_APPROVAL_NO": "408/QĐ-CDTNN",
+      "EXT_APPROVAL_DATE": "2026-12-18",
+      "DOC_DATE": "2026-12-03",
+      "SIGN_SUBMIT_MODE": "EXTERNAL"
+    },
+    "gridAttrs": {
+      "ADJUST_ALLOCATION": [
+        {
+          "BRANCH_UNIT_ID": "6",
+          "DOC_QTY": "1",
+          "GOODS_ID": "1502",
+          "PROPOSED_QTY": "1",
+          "UOM": "5",
+          "WAREHOUSE_ID": "223"
+        }
+      ]
+    }
+  },
+  "message": "Success",
+  "meta": {
+    "traceId": "be2e92eb-54ec-4d7e-bf40-747a6481b7df",
+    "timestamp": "2026-12-23T09:31:43.1721437+07:00",
+    "duration": 1009,
+    "path": "/api/business-minutes/38316"
+  }
+}

@@ -1,0 +1,20 @@
+> P 1 100 200 n=100 total=595 ids=7252:DuThao,7251:DuThao,7250:DuThao
+> P 4 100 200 n=100 total=595 ids=6577:DuThao,6576:DuThao,6575:DuThao
+> P 5 100 200 n=100 total=595 ids=6440:DuThao,6438:DuThao,6435:DuThao
+> P 6 100 500 {"title":"Error occurred","status":500,"detail":"Lỗi cơ sở dữ liệu ORA-01795","code":"DATABASE_ERROR","traceId":"a2396ff5-14b1-43dd-8a55-259a5a1cccc5"}
+> P 41 10 200 n=10 total=595 ids=6440:DuThao,6438:DuThao,6435:DuThao
+> P 45 10 200 n=10 total=595 ids=6354:DuThao,6353:DuThao,6351:DuThao
+> P 50 10 200 n=10 total=595 ids=6238:DuThao,6236:DuThao,6235:DuThao
+> P 60 10 200 n=5 total=595 ids=244:DuThao,218:TuChoi,215:DaHuy
+> P 1 595 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINESS_VALIDATION_FAILED","traceId":"ab7940cc
+> ST DuThao 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINES
+> ST ChoDuyet 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINES
+> ST DaDuyet 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINES
+> ST TuChoi 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINES
+> ST DaHuy 400 {"title":"Validation failed","status":400,"detail":"Số dòng mỗi trang chỉ được chọn 10, 20, 50 hoặc 100","code":"BUSINES
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

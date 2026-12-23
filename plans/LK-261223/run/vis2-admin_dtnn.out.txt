@@ -1,0 +1,29 @@
+> LIST admin_dtnn-cd Thẻ kiểm kê | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 221 {"ChoDuyet":10,"DuThao":195,"TuChoi":5,"DaHuy":7,"DaDuyet":4}
+> WATCH admin_dtnn-cd Thẻ kiểm kê | Muối trắng 7253 CO (CT-THE-KK/0002/CC-KV3, ChoDuyet, tao: thuong_test) | trang-1-UI: co
+> WATCH admin_dtnn-cd Thẻ kiểm kê | Muối trắng 2935 CO (CT-THE-KK/0001/CC-KV3, DuThao, tao: thukho_kv3) | trang-1-UI: khong
+> PENDING-IDS admin_dtnn-cd Thẻ kiểm kê | Muối trắng [7253,2654,2651,2650,2646,2642,2639,1287,704,630]
+> API-ERR 500 {"title":"Error occurred","status":500,"detail":"Lỗi cơ sở dữ liệu ORA-01795","code":"DATABASE_ERROR","traceId":"d66f3e0a-f8d5-4bd3-88b4-8b7e38f3bf99"}
+> LIST admin_dtnn-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 595 {"DuThao":400}
+> WATCH admin_dtnn-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH admin_dtnn-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS admin_dtnn-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu []
+> LIST admin_dtnn-cd Sổ kho/Thẻ kho | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":null} | total 320 {"DuThao":277,"DaDuyet":5,"DaHuy":29,"ChoDuyet":4,"TuChoi":5}
+> WATCH admin_dtnn-cd Sổ kho/Thẻ kho | Muối trắng 7253 KHONG | trang-1-UI: khong
+> WATCH admin_dtnn-cd Sổ kho/Thẻ kho | Muối trắng 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS admin_dtnn-cd Sổ kho/Thẻ kho | Muối trắng [1344,1349,683,654]
+> LIST admin_dtnn-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":null} | total 407 {"DuThao":292,"TuChoi":19,"DaDuyet":40,"ChoDuyet":16,"DaHuy":40}
+> WATCH admin_dtnn-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH admin_dtnn-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS admin_dtnn-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu [2903,2756,2755,2744,2656,1336,1338,1331,833,810,681,678,677,658,662,610]
+BLOCKED []
+INV_LOCAL hits 8 [
+  'POST http://localhost:8103/api/stock-card/search',
+  'GET http://localhost:8103/api/lot-card/location-scope',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search'
+]
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

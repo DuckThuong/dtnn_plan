@@ -1,0 +1,17 @@
+{
+  "data": {
+    "content": [],
+    "pageNumber": 0,
+    "pageSize": 50,
+    "totalPages": 0,
+    "totalElements": 0,
+    "numberOfElements": 0
+  },
+  "message": "Success",
+  "meta": {
+    "traceId": "6c8b57d5-9739-4437-baf7-9ea879fddfc3",
+    "timestamp": "2026-12-23T09:45:47.9186622+07:00",
+    "duration": 1346,
+    "path": "/api/stock-movement-lookup/search"
+  }
+}

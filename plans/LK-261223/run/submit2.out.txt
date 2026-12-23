@@ -1,0 +1,8 @@
+> TRUOC 200 {"id":7253,"no":"CT-THE-KK/0002/CC-KV3","st":"DuThao","by":"thuong_test"}
+> SUBMIT 200 {"id":7253,"st":"ChoDuyet","mode":"INTERNAL","simSignRequired":false}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,40 @@
+LIST|luong_chicuc2|36093|LNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|35579|LNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38385|PNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38463|PNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|36126|LNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38298|BKCH|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38249|BKCH|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38199|BKCH|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|37885|PNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38035|BCKQ|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38007|BBKK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|38438|LNK|DaHuy|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|12839|LNK|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|12835|LNK|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|12837|LNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|12494|LNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|luong_chicuc2|37255|BKCH|ChoDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|luong_chicuc2|37125|BKCH|ChoDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|luong_chicuc2|37139|BCKQ|ChoDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|luong_chicuc2|37985|BCKQ|DuThao|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|luong_chicuc2|37200|LNK|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|luong_chicuc2|37013|BKCH|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+TREE|luong_chicuc2|35571|status=400|
+TREE|luong_chicuc2|37875|status=400|
+TREE|luong_chicuc2|38434|status=400|
+TREE|luong_chicuc2|38006|status=400|
+TREE|luong_chicuc2|12486|status=400|
+TREE|luong_chicuc2|37142|root|branch=37142:90070|docs=37195:LNK:DaDuyet,37196:LNK:DaDuyet,37200:LNK:DaDuyet,37213:TBNH:DuThao,37214:TBNH:DuThao,37255:BKCH:ChoDuyet,37299:TBNH:DuThao|decisions=
+TREE|luong_chicuc2|30810|root|branch=30810:90070|docs=35527:LNK:DaDuyet,35548:LNK:DaDuyet,36227:TBNH:DuThao,36793:TBNH:DuThao,36819:TBNH:DuThao,36841:TBNH:DuThao,36856:BKCH:DaHuy,36878:TBNH:DuThao,36896:BKCH:TuChoi,36897:BKCH:DaDuyet,36970:BKCH:DaDuyet,37013:BKCH:DaDuyet,37103:BCKQ:DaHuy,37120:BCKQ:DaHuy,37121:BCKQ:DaHuy,37139:BCKQ:ChoDuyet|decisions=
+QLVB|luong_chicuc2|31/QĐ-CC-KV3|38384|search=200:KHONG()|detail=400:
+QLVB|luong_chicuc2|39/QĐ-CC-KV3|38456|search=200:KHONG()|detail=400:
+QLVB|luong_chicuc2|40/QĐ-CC-KV3|38458|search=200:KHONG()|detail=400:
+QLVB|luong_chicuc2|38/QĐ-CC-KV3|38440|search=200:KHONG()|detail=400:
+QLVB|luong_chicuc2|35/QĐ-CC-KV3|38435|search=200:KHONG()|detail=400:
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,96 @@
+{
+  "data": {
+    "overdue": false,
+    "superseded": true,
+    "docHeaderId": 36629,
+    "direction": "IMPORT",
+    "docNo": "309/QĐ-DTNN",
+    "approvedDate": "2026-12-02",
+    "planYear": 2026,
+    "signSubmitMode": "EXT_SYSTEM",
+    "extApprovalNo": "1229/QĐ-QLVB",
+    "extApprovalDate": "2026-12-02",
+    "extSendRef": "QLVB-20261202-1229",
+    "extSentAt": "2026-12-02T16:37:19+07:00",
+    "method": "NHAP_CLKK_DK",
+    "abstractText": "[QA1201-NHAP-MU2B] QĐ xử lý chênh lệch kiểm kê muối",
+    "approvalStatus": "DaDuyet",
+    "executionStatus": "DangThucHien",
+    "readOnlyRecord": true,
+    "canSign": false,
+    "canReassign": false,
+    "canChangeSigner": false,
+    "canChangeCancelUser": false,
+    "canReject": false,
+    "signedByCurrentUser": false,
+    "cancelLocked": true,
+    "cloneLocked": false,
+    "simSignRequired": false,
+    "docTypeCode": "QDNH",
+    "processKey": "NHAP_LTM_CLKK_DK",
+    "createdBy": "qa9.cuc.lanhdao",
+    "createdAt": "2026-12-02T16:37:14+07:00",
+    "updatedBy": "qa9.cuc.lanhdao",
+    "updatedAt": "2026-12-02T16:37:19+07:00",
+    "status": 1,
+    "signatures": [
+      {
+        "id": 25487,
+        "signRole": "EXT_SYSTEM",
+        "signOrder": 1,
+        "signerName": "Hệ thống quản lý văn bản",
+        "signSide": "EXTERNAL",
+        "signResult": "SIGNED",
+        "signedAt": "2026-12-02T16:37:35.006388+07:00"
+      }
+    ],
+    "crossRefs": [
+      {
+        "crossRefId": 42369,
+        "docHeaderId": 36629,
+        "linkDocHeaderId": 36602,
+        "linkDocNo": "08/QĐ-CC-HN",
+        "linkType": "DECISION",
+        "seqNo": 1,
+        "createdAt": "2026-12-02T16:37:14+07:00",
+        "createdBy": "qa9.cuc.lanhdao"
+      }
+    ],
+    "attrs": {
+      "PHAN_LOAI": "QD",
+      "ISSUER_LEVEL": "3",
+      "DECISION_KIND": "QĐ xử lý chênh lệch kiểm kê",
+      "ISSUING_ORG_NAME": "Cục Dự trữ Nhà nước",
+      "ABSTRACT": "[QA1201-NHAP-MU2B] QĐ xử lý chênh lệch kiểm kê muối",
+      "IMPORT_REASON": "[QA1201-NHAP-MU2B] lý do",
+      "DECISION_NO": "08/QĐ-CC-HN",
+      "PARENT_DECISION_LEVEL": "4",
+      "DECISION_SIGN_DATE": "2026-12-02",
+      "GOODS_CATEGORY_CODE": "MUOI",
+      "DOC_NO": "309/QĐ-DTNN",
+      "EXT_APPROVAL_NO": "1229/QĐ-QLVB",
+      "EXT_APPROVAL_DATE": "2026-12-02",
+      "DOC_DATE": "2026-12-02",
+      "SIGN_SUBMIT_MODE": "EXT_SYSTEM"
+    },
+    "gridAttrs": {
+      "ADJUST_ALLOCATION": [
+        {
+          "BRANCH_UNIT_ID": "6",
+          "DOC_QTY": "10",
+          "GOODS_ID": "1515",
+          "PROPOSED_QTY": "10",
+          "UOM": "5",
+          "WAREHOUSE_ID": "92185"
+        }
+      ]
+    }
+  },
+  "message": "Success",
+  "meta": {
+    "traceId": "d20fbd5c-16cc-47c3-ae68-1c22f01db796",
+    "timestamp": "2026-12-23T09:44:13.7392668+07:00",
+    "duration": 338,
+    "path": "/api/business-minutes/36629"
+  }
+}

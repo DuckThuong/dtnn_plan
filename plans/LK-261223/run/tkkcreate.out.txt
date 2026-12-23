@@ -1,0 +1,18 @@
+> TREE ["DK-KV3-VT - Điểm kho Vũ Thư (Điểm kho Vũ Thư, xã Vũ Thư, Thái Bìnhl)","Kho Vũ Thư / Nhà kho Vũ Thư","Ngăn 01 - VŨ THƯ","VT.N_Lô","VT.N_Lô 2","VT.N_Lô 3","VT.N_Lô 4"] 3
+> LOC DK-KV3-VT - Điểm kho Vũ Thư (Điểm kho Vũ Thư, xã Vũ Thư, Thái Bìnhl) / Kho Vũ Thư / Nhà kho Vũ Thư / Ngăn 01 - VŨ THƯ / VT.N_Lô
+> PRICES ["10.000"] GRID [["1","Muối ăn","04.01","Kg","10.000","15.000","INPUT:","INPUT:",""]]
+> SO DONG 1
+> TOAST ["Đã lưu thẻ kiểm kê."]
+> CREATE 200 {"id":7253,"cardNo":"CT-THE-KK/0002/CC-KV3","status":"DuThao","createdBy":"thuong_test","warehouseId":91891}
+BLOCKED []
+INV_LOCAL hits 9 [
+  'GET http://localhost:8103/api/stock-card/lot-prices?warehouseId=91891&goodsCategoryId=79&cutoffTime=2026-12-23T10:15:02',
+  'GET http://localhost:8103/api/stock-card/lot-stock?warehouseId=91891&goodsCategoryId=79&unitPrices=10000&cutoffTime=2026-12-23T10:15:02',
+  'POST http://localhost:8103/api/stock-card/create',
+  'POST http://localhost:8103/api/stock-card/search',
+  'GET http://localhost:8103/api/stock-card/7253'
+]
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

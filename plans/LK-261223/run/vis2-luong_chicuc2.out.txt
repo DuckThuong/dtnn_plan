@@ -1,0 +1,28 @@
+> LIST luong_chicuc2-cd Thẻ kiểm kê | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 0 {}
+> WATCH luong_chicuc2-cd Thẻ kiểm kê | Muối trắng 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc2-cd Thẻ kiểm kê | Muối trắng 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc2-cd Thẻ kiểm kê | Muối trắng []
+> LIST luong_chicuc2-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 0 {}
+> WATCH luong_chicuc2-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc2-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc2-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu []
+> LIST luong_chicuc2-cd Sổ kho/Thẻ kho | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":null} | total 0 {}
+> WATCH luong_chicuc2-cd Sổ kho/Thẻ kho | Muối trắng 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc2-cd Sổ kho/Thẻ kho | Muối trắng 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc2-cd Sổ kho/Thẻ kho | Muối trắng []
+> LIST luong_chicuc2-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":null} | total 0 {}
+> WATCH luong_chicuc2-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc2-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc2-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu []
+BLOCKED []
+INV_LOCAL hits 8 [
+  'POST http://localhost:8103/api/stock-card/search',
+  'GET http://localhost:8103/api/lot-card/location-scope',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search'
+]
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

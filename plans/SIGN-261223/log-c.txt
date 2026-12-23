@@ -1,0 +1,81 @@
+LOGIN FAILED
+INV_LOCAL hits 0 []
+CE_LOCAL hits 0 []
+luong_chicuc2 DETAIL 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc2 DOI-NGUOI-KY 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc2 VIEC-CUA-TOI 23348 LOCAL 200 false | DEV 200 false
+luong_chicuc2 DETAIL 37125 LOCAL 200 {"no":"BKCH/0019/2026/CC-KV2","st":"ChoDuyet","canSign":false,"canChangeSigner":true,"canReassign":false,"readOnly":false} | DEV 200 {"canChangeSigner":true,"readOnly":false}
+luong_chicuc2 DOI-NGUOI-KY 37125 LOCAL 400 "Chỉ Quản trị kho của DTNN khu vực I mới có quyền thay đổi người ký tại bước Người giao" | DEV 400 "Chỉ Quản trị kho của DTNN khu vực I mới có quyền thay đổi người ký tại bước Người giao"
+luong_chicuc2 VIEC-CUA-TOI 37125 LOCAL 200 false | DEV 200 false
+luong_chicuc2 DETAIL 37255 LOCAL 200 {"no":"BKCH/0020/2026/CC-KV2","st":"ChoDuyet","canSign":false,"canChangeSigner":true,"canReassign":false,"readOnly":false} | DEV 200 {"canChangeSigner":true,"readOnly":false}
+luong_chicuc2 DOI-NGUOI-KY 37255 LOCAL 400 "Chỉ Quản trị kho của DTNN khu vực I mới có quyền thay đổi người ký tại bước Người giao" | DEV 400 "Chỉ Quản trị kho của DTNN khu vực I mới có quyền thay đổi người ký tại bước Người giao"
+luong_chicuc2 VIEC-CUA-TOI 37255 LOCAL 200 false | DEV 200 false
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+thuong_test DETAIL 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test DOI-NGUOI-KY 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test VIEC-CUA-TOI 23348 LOCAL 200 false | DEV 200 false
+thuong_test UI 23348 BUTTONS=["1","TK\nThưởng Trưởng điểm kho","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","14","15","16"] TOAST=
+thuong_test DETAIL 37125 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test DOI-NGUOI-KY 37125 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test VIEC-CUA-TOI 37125 LOCAL 200 false | DEV 200 false
+thuong_test UI 37125 BUTTONS=["1","TK\nThưởng Trưởng điểm kho","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","14","15","16"] TOAST=
+thuong_test DETAIL 37255 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test DOI-NGUOI-KY 37255 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+thuong_test VIEC-CUA-TOI 37255 LOCAL 200 false | DEV 200 false
+thuong_test UI 37255 BUTTONS=["1","TK\nThưởng Trưởng điểm kho","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","14","15","16"] TOAST=
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 17 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/document-management/37255',
+  'GET http://localhost:8104/api/business-minutes/37255?includeDocument=false',
+  'GET http://localhost:8104/api/document-management/don-vi',
+  'POST http://localhost:8104/api/document-management/search'
+]
+admin_dtnn DETAIL 23348 LOCAL 200 {"no":"BBGN/0839/2026/CC-HN","st":"ChoDuyet","canSign":false,"canChangeSigner":true,"canReassign":false,"readOnly":false} | DEV 200 {"canChangeSigner":true,"readOnly":false}
+admin_dtnn DOI-NGUOI-KY 23348 LOCAL {"step":"BBGN_k2","stepName":"BÊN BÀN GIAO","current":null,"n":57,"sample":["qa-r2-lta-ktvphong","qa-r2-lta-ktvdk","xh1118muoi_ktvphong27","xh1118muoi_ktvphong"]} | DEV {"step":"BBGN_k2","stepName":"BÊN BÀN GIAO","current":null,"n":57,"sample":["qa-r2-lta-ktvphong","qa-r2-lta-ktvdk","xh1118muoi_ktvphong27","xh1118muoi_ktvphong"]}
+admin_dtnn VIEC-CUA-TOI 23348 LOCAL 200 false | DEV 200 false
+admin_dtnn UI 23348 BUTTONS=["AD\nadmin dtnn","Đổi người ký","Xem văn bản"] TOAST=
+admin_dtnn DETAIL 37125 LOCAL 200 {"no":"BKCH/0019/2026/CC-KV2","st":"ChoDuyet","canSign":false,"canChangeSigner":true,"canReassign":false,"readOnly":false} | DEV 200 {"canChangeSigner":true,"readOnly":false}
+admin_dtnn DOI-NGUOI-KY 37125 LOCAL {"step":"BKCH_k0","stepName":"NGƯỜI GIAO","current":null,"n":0,"sample":[]} | DEV {"step":"BKCH_k0","stepName":"NGƯỜI GIAO","current":null,"n":0,"sample":[]}
+admin_dtnn VIEC-CUA-TOI 37125 LOCAL 200 true | DEV 200 true
+admin_dtnn UI 37125 BUTTONS=["AD\nadmin dtnn","Đổi người ký","Xem văn bản"] TOAST=
+admin_dtnn DETAIL 37255 LOCAL 200 {"no":"BKCH/0020/2026/CC-KV2","st":"ChoDuyet","canSign":false,"canChangeSigner":true,"canReassign":false,"readOnly":false} | DEV 200 {"canChangeSigner":true,"readOnly":false}
+admin_dtnn DOI-NGUOI-KY 37255 LOCAL {"step":"BKCH_k0","stepName":"NGƯỜI GIAO","current":null,"n":304,"sample":["autotest_diemkho","canbo_chicuc","bm26_test10_duyet2","bm26_test10_ktt"]} | DEV {"step":"BKCH_k0","stepName":"NGƯỜI GIAO","current":null,"n":304,"sample":["autotest_diemkho","canbo_chicuc","bm26_test10_duyet2","bm26_test10_ktt"]}
+admin_dtnn VIEC-CUA-TOI 37255 LOCAL 200 true | DEV 200 true
+admin_dtnn UI 37255 BUTTONS=["AD\nadmin dtnn","Đổi người ký","Xem văn bản"] TOAST=
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 23 [
+  'GET http://localhost:8104/api/business-minutes/37255?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=37255',
+  'GET http://localhost:8104/api/business-minutes/37255?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]
+luong_chicuc3 DETAIL 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 DOI-NGUOI-KY 23348 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 VIEC-CUA-TOI 23348 LOCAL 200 false | DEV 200 false
+luong_chicuc3 UI 23348 BUTTONS=["9","LL\nluong_chicuc3 luong_chicuc3","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","11","12","13"] TOAST=
+luong_chicuc3 DETAIL 37125 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 DOI-NGUOI-KY 37125 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 VIEC-CUA-TOI 37125 LOCAL 200 false | DEV 200 false
+luong_chicuc3 UI 37125 BUTTONS=["9","LL\nluong_chicuc3 luong_chicuc3","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","11","12","13"] TOAST=
+luong_chicuc3 DETAIL 37255 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 DOI-NGUOI-KY 37255 LOCAL 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem." | DEV 400 "Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem."
+luong_chicuc3 VIEC-CUA-TOI 37255 LOCAL 200 false | DEV 200 false
+luong_chicuc3 UI 37255 BUTTONS=["9","LL\nluong_chicuc3 luong_chicuc3","Lọc nâng cao","Xuất danh sách","Thêm mới","1","2","3","11","12","13"] TOAST=
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 17 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/document-management/37255',
+  'GET http://localhost:8104/api/business-minutes/37255?includeDocument=false',
+  'GET http://localhost:8104/api/document-management/don-vi',
+  'POST http://localhost:8104/api/document-management/search'
+]

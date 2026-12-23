@@ -1,0 +1,18 @@
+LOCAL 6460 200 {"type":"PNK","no":"PNK/0636/2026/CC-HN","dir":"IMPORT","st":"ChoDuyet","canSign":true,"canReject":true,"signedByCurrentUser":true}
+DEV   6460 200 {"canSign":true,"canReject":true,"signedByCurrentUser":true}
+UI 6460 TuChoi=1 PheDuyet=1 BUTTONS=["AD\nadmin dtnn","Đổi người ký","Từ chối","Phê duyệt","Xem văn bản"]
+LOCAL 11840 200 {"type":"LNK","no":"LNK/1894/2026/CC-HN","dir":"IMPORT","st":"ChoDuyet","canSign":true,"canReject":true,"signedByCurrentUser":true}
+DEV   11840 200 {"canSign":true,"canReject":true,"signedByCurrentUser":true}
+UI 11840 TuChoi=1 PheDuyet=1 BUTTONS=["AD\nadmin dtnn","Đổi người ký","Từ chối","Phê duyệt","Xem văn bản"]
+LOCAL 2201 200 {"type":"BBNDK_CL","no":"BBNDK_CL-0063-2026-CC-HN","dir":"IMPORT","st":"ChoDuyet","canSign":true,"canReject":false,"signedByCurrentUser":true}
+DEV   2201 200 {"canSign":true,"canReject":false,"signedByCurrentUser":true}
+UI 2201 TuChoi=1 PheDuyet=1 BUTTONS=["AD\nadmin dtnn","Từ chối","Phê duyệt","Xem văn bản"]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 22 [
+  'GET http://localhost:8104/api/business-minutes/2201?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/render?code=BBNDK_CL&id=2201',
+  'GET http://localhost:8104/api/business-minutes/2201?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

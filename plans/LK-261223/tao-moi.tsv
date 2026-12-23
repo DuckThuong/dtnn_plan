@@ -1,0 +1,2 @@
+STOCK_CARD_ID	LOAI	SO_THE	KHO	TRANG_THAI	NGUOI_TAO	NGUOI_GUI_DUYET	THOI_DIEM	GHI_CHU
+7253	Thẻ kiểm kê (COUNT_CARD)	CT-THE-KK/0002/CC-KV3	VT.N_Lô (91891) - Điểm kho Vũ Thư, CC-KV3	Chờ duyệt (INTERNAL, PI 8e961cbc-fe7f-11f1-851c-84470964e739)	thuong_test	thukho_kv3	2026-12-23 10:18:44	Gửi duyệt qua PUT /stock-card/7253/submit (BE local); chân Thủ kho chọn thukhocc3 (lần đầu chọn thukho_kv3 lỗi 500 fake-sign-service, DB rollback); KTT luong_kt_cc3, Tổ trưởng luong_thutruong mặc định

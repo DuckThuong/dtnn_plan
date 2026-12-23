@@ -1,0 +1,95 @@
+{
+  "data": {
+    "overdue": false,
+    "superseded": true,
+    "docHeaderId": 36770,
+    "direction": "IMPORT",
+    "docNo": "314/QĐ-DTNN",
+    "approvedDate": "2026-12-03",
+    "planYear": 2026,
+    "signSubmitMode": "EXT_SYSTEM",
+    "extApprovalNo": "1245/QĐ-QLVB",
+    "extApprovalDate": "2026-12-03",
+    "extSendRef": "QLVB-20261203-1245",
+    "extSentAt": "2026-12-03T10:00:53+07:00",
+    "method": "NHAP_CLKK_DK",
+    "abstractText": "[E2E-T2] QĐ xử lý chênh lệch kiểm kê: ghi giảm 1 kg Thóc tẻ thiếu tại E2E Lô 03",
+    "approvalStatus": "DaDuyet",
+    "executionStatus": "DangThucHien",
+    "readOnlyRecord": true,
+    "canSign": false,
+    "canReassign": false,
+    "canChangeSigner": false,
+    "canChangeCancelUser": false,
+    "canReject": false,
+    "signedByCurrentUser": false,
+    "cancelLocked": true,
+    "cloneLocked": false,
+    "simSignRequired": false,
+    "docTypeCode": "QDNH",
+    "processKey": "NHAP_LTM_CLKK_DK",
+    "createdBy": "thuong_test",
+    "createdAt": "2026-12-03T10:00:41+07:00",
+    "updatedBy": "thuong_test",
+    "updatedAt": "2026-12-03T10:00:53+07:00",
+    "status": 1,
+    "signatures": [
+      {
+        "id": 25642,
+        "signRole": "EXT_SYSTEM",
+        "signOrder": 1,
+        "signerName": "Hệ thống quản lý văn bản",
+        "signSide": "EXTERNAL",
+        "signResult": "SIGNED",
+        "signedAt": "2026-12-03T10:01:09.729678+07:00"
+      }
+    ],
+    "crossRefs": [
+      {
+        "crossRefId": 42521,
+        "docHeaderId": 36770,
+        "linkDocHeaderId": 36754,
+        "linkDocNo": "18/QĐ-CC-HN",
+        "linkType": "DECISION",
+        "seqNo": 1,
+        "createdAt": "2026-12-03T10:00:41+07:00",
+        "createdBy": "thuong_test"
+      }
+    ],
+    "attrs": {
+      "PHAN_LOAI": "QD",
+      "ISSUER_LEVEL": "3",
+      "DECISION_KIND": "QĐ xử lý chênh lệch kiểm kê",
+      "ISSUING_ORG_NAME": "Cục Dự trữ Nhà nước",
+      "ABSTRACT": "[E2E-T2] QĐ xử lý chênh lệch kiểm kê: ghi giảm 1 kg Thóc tẻ thiếu tại E2E Lô 03",
+      "DECISION_NO": "18/QĐ-CC-HN",
+      "PARENT_DECISION_LEVEL": "4",
+      "DECISION_SIGN_DATE": "2026-12-03",
+      "GOODS_CATEGORY_CODE": "LT",
+      "DOC_NO": "314/QĐ-DTNN",
+      "EXT_APPROVAL_NO": "1245/QĐ-QLVB",
+      "EXT_APPROVAL_DATE": "2026-12-03",
+      "DOC_DATE": "2026-12-03",
+      "SIGN_SUBMIT_MODE": "EXT_SYSTEM"
+    },
+    "gridAttrs": {
+      "ADJUST_ALLOCATION": [
+        {
+          "BRANCH_UNIT_ID": "6",
+          "DOC_QTY": "1",
+          "GOODS_ID": "1502",
+          "PROPOSED_QTY": "1",
+          "UOM": "5",
+          "WAREHOUSE_ID": "223"
+        }
+      ]
+    }
+  },
+  "message": "Success",
+  "meta": {
+    "traceId": "d25e3cec-f690-4573-9acc-71bec09ec4bc",
+    "timestamp": "2026-12-23T09:31:43.7587231+07:00",
+    "duration": 565,
+    "path": "/api/business-minutes/36770"
+  }
+}

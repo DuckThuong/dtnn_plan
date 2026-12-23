@@ -1,0 +1,21 @@
+> REQ POST lot-card/search {"filter":{"goodsCategoryId":77,"fromDate":"2026-12-01","toDate":"2026-12-23"},"pagination":{"page":1,"size":10}}
+> REQ POST lot-card/search {"filter":{"goodsCategoryId":79,"fromDate":"2026-12-01","toDate":"2026-12-23"},"pagination":{"page":1,"size":10}}
+> TREE-LABELS ["DK-HN-01 - Điểm kho Phúc Lý (Phúc Lý, Bắc Từ Liêm, Hà Nội)","Kho Phúc Lý / Nhà kho A2","E2E1117NDK Ngăn muoi-dcnb","E2E1117NDK Lô muoi-dcnb"]
+> SELECTED "DK-HN-01 - Điểm kho Phúc Lý (Phúc Lý, Bắc Từ Liêm, Hà Nội) / Kho Phúc Lý / Nhà kho A2 / E2E1117NDK Ngăn muoi-dcnb / E2E1117NDK Lô muoi-dcnb"
+> REQ POST lot-card/search {"filter":{"goodsCategoryId":79,"toDate":"2026-12-23","warehouseId":1483},"pagination":{"page":1,"size":10}}
+> RESP-BODY {"data":{"content":[],"pageNumber":0,"pageSize":10,"totalPages":0,"totalElements":0,"numberOfElements":0},"message":"Success","meta":{"traceId":"1262ce77-e661-4b44-a0e6-93ce7a282f50","timestamp":"2026-12-23T09:33:21.4192409+07:00","duration":139,"path":"/api/lot-card/search"}}
+> RESP status 200 rows 0
+> TH ["","STT","Điểm kho","Kho","Nhà kho","Ngăn","Lô","Mặt hàng","Số văn bản mở nhánh","Khối lượng (kg)","Số bao","Ngày bắt đầu nhập","Ngày nhập đầy lô","Phương thức bảo quản","Thủ kho","In thẻ",""]
+> DOM-ROW 0 keeperCell= undefined
+BLOCKED []
+INV_LOCAL hits 4 [
+  'GET http://localhost:8103/api/lot-card/location-scope',
+  'POST http://localhost:8103/api/lot-card/search',
+  'POST http://localhost:8103/api/lot-card/search',
+  'POST http://localhost:8103/api/lot-card/search'
+]
+CE_LOCAL hits 3 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary',
+  'GET http://localhost:8104/api/import-notices/unseen'
+]

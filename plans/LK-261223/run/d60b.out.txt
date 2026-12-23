@@ -1,0 +1,10 @@
+> CAT 77 status 200 total 0 first []
+> CAT 79 status 200 total 0 first []
+> CAT 33 status 200 total 53 first [{"lot":"QA1201-NHAP-VT1-R2 Lô 1"},{"lot":"QA1201-NHAP-VT2-R2 Lô 2"}]
+> LOT1483 MUOI 200 {"content":[],"pageNumber":0,"pageSize":5,"totalPages":0,"totalElements":0,"numberOfElements":0}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

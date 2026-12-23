@@ -1,0 +1,97 @@
+{
+  "data": {
+    "overdue": false,
+    "superseded": false,
+    "docHeaderId": 38554,
+    "direction": "IMPORT",
+    "docNo": "410/QĐ-CDTNN",
+    "approvedDate": "2026-12-23",
+    "planYear": 2026,
+    "signSubmitMode": "EXTERNAL",
+    "extApprovalNo": "410/QĐ-CDTNN",
+    "extApprovalDate": "2026-12-23",
+    "method": "NHAP_CLKK_DK",
+    "abstractText": "[E2E-D59 Claude 23/12] Thay thế 309/QĐ-DTNN — QĐ xử lý chênh lệch kiểm kê (kiểm tra đảo bút toán)",
+    "approvalStatus": "DaDuyet",
+    "executionStatus": "DangThucHien",
+    "readOnlyRecord": true,
+    "canSign": false,
+    "canReassign": false,
+    "canChangeSigner": false,
+    "canChangeCancelUser": false,
+    "canReject": false,
+    "signedByCurrentUser": false,
+    "cancelLocked": true,
+    "cancelUser": "admin_dtnn",
+    "cloneLocked": false,
+    "simSignRequired": false,
+    "docTypeCode": "QDNH",
+    "processKey": "NHAP_LTM_CLKK_DK",
+    "createdBy": "admin_dtnn",
+    "createdAt": "2026-12-23T09:38:03+07:00",
+    "updatedBy": "admin_dtnn",
+    "updatedAt": "2026-12-23T09:38:07+07:00",
+    "status": 1,
+    "signatures": [],
+    "crossRefs": [
+      {
+        "crossRefId": 44326,
+        "docHeaderId": 38554,
+        "linkDocHeaderId": 36602,
+        "linkDocNo": "08/QĐ-CC-HN",
+        "linkType": "DECISION",
+        "seqNo": 1,
+        "createdAt": "2026-12-23T09:38:03+07:00",
+        "createdBy": "admin_dtnn"
+      },
+      {
+        "crossRefId": 44327,
+        "docHeaderId": 38554,
+        "linkDocHeaderId": 36629,
+        "linkDocNo": "309/QĐ-DTNN",
+        "linkType": "REPLACED_DOC",
+        "seqNo": 1,
+        "createdAt": "2026-12-23T09:38:03+07:00",
+        "createdBy": "admin_dtnn"
+      }
+    ],
+    "attrs": {
+      "PHAN_LOAI": "QD",
+      "ISSUER_LEVEL": "3",
+      "DECISION_KIND": "QĐ xử lý chênh lệch kiểm kê",
+      "ISSUING_ORG_NAME": "Cục Dự trữ Nhà nước",
+      "ABSTRACT": "[E2E-D59 Claude 23/12] Thay thế 309/QĐ-DTNN — QĐ xử lý chênh lệch kiểm kê (kiểm tra đảo bút toán)",
+      "IMPORT_REASON": "[QA1201-NHAP-MU2B] lý do",
+      "DECISION_NO": "08/QĐ-CC-HN",
+      "PARENT_DECISION_LEVEL": "4",
+      "DECISION_SIGN_DATE": "2026-12-02",
+      "GOODS_CATEGORY_CODE": "MUOI",
+      "REPLACED_DOC_NO": "309/QĐ-DTNN",
+      "DOC_NO": "410/QĐ-CDTNN",
+      "EXT_APPROVAL_UPDATED_BY": "admin_dtnn",
+      "EXT_APPROVAL_NO": "410/QĐ-CDTNN",
+      "EXT_APPROVAL_DATE": "2026-12-23",
+      "DOC_DATE": "2026-12-23",
+      "SIGN_SUBMIT_MODE": "EXTERNAL"
+    },
+    "gridAttrs": {
+      "ADJUST_ALLOCATION": [
+        {
+          "BRANCH_UNIT_ID": "6",
+          "DOC_QTY": "10",
+          "GOODS_ID": "1515",
+          "PROPOSED_QTY": "10",
+          "UOM": "5",
+          "WAREHOUSE_ID": "92185"
+        }
+      ]
+    }
+  },
+  "message": "Success",
+  "meta": {
+    "traceId": "fc3e9648-3557-44ca-aac9-0fa85b069b1e",
+    "timestamp": "2026-12-23T09:44:13.3920978+07:00",
+    "duration": 495,
+    "path": "/api/business-minutes/38554"
+  }
+}

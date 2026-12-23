@@ -1,0 +1,7 @@
+UNG-VIEN 23348 200 BBGN_k2 n=57 {"16:Nhà kho A2":27,"9:Điểm kho Phúc Lý":19,"6:DTNN khu vực I":11}
+UNG-VIEN 37255 200 BKCH_k0 n=304 {"undefined:undefined":304}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,13 @@
+RESP options 23348 200 {"data":{"stepKey":"BBGN_k2","stepName":"BÊN BÀN GIAO","currentAssignee":"qa10.mudk.thukho.hv","candidates":[{"username":"qa-r2-lta-ktvphong","fullName":"LTA KTV bao quan P.KTBQ","positionName":"Kỹ thuật viên bảo quản","signRole":"PRESERV_TECH","warehouseId":16,"warehouseName":"Nhà kho A2","orgUnitI
+admin_dtnn 23348 DIALOG=Đổi người ký Cấp đang chờ: BÊN BÀN GIAO — người ký hiện tại: qa10.mudk.thukho.hv. Người ký mới * -- Chọn người ký -- Hủy Xác nhận TOAST=
+RESP options 37125 200 {"data":{"stepKey":"BKCH_k0","stepName":"NGƯỜI GIAO","currentAssignee":"ql1119lta.cbp","candidates":[]},"message":"Success","meta":{"traceId":"adb7bcb0-c15d-41f3-9be4-8f7c5461477b","timestamp":"2026-12-23T09:48:07.7423334+07:00","duration":343,"path":"/api/business-minutes/37125/signer-admin/options
+admin_dtnn 37125 DIALOG=Đổi người ký Cấp đang chờ: NGƯỜI GIAO — người ký hiện tại: ql1119lta.cbp. Cấp này chỉ có một người đúng vai trò ký nên chưa có người khác để đổi sang. Người ký mới * -- Chọn người ký -- Hủy Xác nhận TOAST=
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 18 [
+  'GET http://localhost:8104/api/business-minutes/render?code=BKCH&id=37125',
+  'GET http://localhost:8104/api/business-minutes/37125?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/business-minutes/37125/signer-admin/options'
+]

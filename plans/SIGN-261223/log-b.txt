@@ -1,0 +1,77 @@
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Vui lòng nhập Có giá trị đến hết ngày."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Hàng hoá \"Gạo tẻ trắng các loại\" là nhóm hàng — chỉ được chọn hàng hoá cấp cuối."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Hàng hoá \"Thóc tẻ các loại\" là nhóm hàng — chỉ được chọn hàng hoá cấp cuối."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Hàng hoá \"Thóc tẻ các loại\" là nhóm hàng — chỉ được chọn hàng hoá cấp cuối."}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Hàng hoá \"Thóc tẻ các loại\" là nhóm hàng — chỉ được chọn hàng hoá cấp cuối."}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Số lượng nhập kho vượt số lượng còn lại của hợp đồng. Số lượng hợp đồng: 100 Chiếc; đã lập: 100 Chiếc; còn lại tối đa: 0 Chiếc."}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+ERR Cannot read properties of undefined (reading 'attrs')
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Số lượng nhập kho vượt số lượng còn lại của hợp đồng. Số lượng hợp đồng: 2.000 ; đã lập: 2.000 ; còn lại tối đa: 0 ."}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE 200 {"id":38555,"no":"LNK/3169/2026/CC-HN","st":"DuThao"}
+SAU-CREATE {"id":38555,"no":"LNK/3169/2026/CC-HN","type":"LNK","st":"DuThao","canSign":false,"canReject":false,"signedByCurrentUser":false}
+  STEP LNK_k1 Người viết CREATOR default=admin_dtnn sel= n=1 state=
+  STEP LNK_k2 Phòng TCKT CHIEF_ACCOUNTANT default=undefined sel= n=38 state=
+  STEP LNK_k5 Thủ trưởng BRANCH_LEADER default=undefined sel= n=72 state=
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+SIGNERS 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Bước \"Phòng TCKT\": admin_dtnn không thuộc phòng/đơn vị hoặc không giữ vai ký của bước này"}
+SAU-SIGNERS {"id":38555,"no":"LNK/3169/2026/CC-HN","type":"LNK","st":"DuThao","canSign":false,"canReject":false,"signedByCurrentUser":false}
+  STEP LNK_k1 Người viết CREATOR default=admin_dtnn sel= n=1 state=
+  STEP LNK_k2 Phòng TCKT CHIEF_ACCOUNTANT default=undefined sel= n=38 state=
+  STEP LNK_k5 Thủ trưởng BRANCH_LEADER default=undefined sel= n=72 state=
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+DELETE 200 {"msg":"Xóa biên bản thành công"}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

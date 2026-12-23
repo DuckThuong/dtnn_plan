@@ -1,0 +1,28 @@
+> LIST luong_chicuc3-cd Thẻ kiểm kê | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 2 {"ChoDuyet":1,"DuThao":1}
+> WATCH luong_chicuc3-cd Thẻ kiểm kê | Muối trắng 7253 CO (CT-THE-KK/0002/CC-KV3, ChoDuyet, tao: thuong_test) | trang-1-UI: co
+> WATCH luong_chicuc3-cd Thẻ kiểm kê | Muối trắng 2935 CO (CT-THE-KK/0001/CC-KV3, DuThao, tao: thukho_kv3) | trang-1-UI: co
+> PENDING-IDS luong_chicuc3-cd Thẻ kiểm kê | Muối trắng [7253]
+> LIST luong_chicuc3-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"warehouseId":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"cutoffFrom":null,"cutoffTo":null} | total 2 {"DuThao":2}
+> WATCH luong_chicuc3-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc3-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc3-cd Thẻ kiểm kê | Lương thực và thực phẩm thiết yếu []
+> LIST luong_chicuc3-cd Sổ kho/Thẻ kho | Muối trắng | filter {"goodsCategoryId":79,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":90056} | total 3 {"DuThao":3}
+> WATCH luong_chicuc3-cd Sổ kho/Thẻ kho | Muối trắng 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc3-cd Sổ kho/Thẻ kho | Muối trắng 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc3-cd Sổ kho/Thẻ kho | Muối trắng []
+> LIST luong_chicuc3-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu | filter {"goodsCategoryId":77,"keyword":null,"goodsName":null,"voucherDirection":null,"voucherNo":null,"approvalStatus":null,"cardDateFrom":null,"cardDateTo":null,"warehouseId":90056} | total 1 {"TuChoi":1}
+> WATCH luong_chicuc3-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 7253 KHONG | trang-1-UI: khong
+> WATCH luong_chicuc3-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu 2935 KHONG | trang-1-UI: khong
+> PENDING-IDS luong_chicuc3-cd Sổ kho/Thẻ kho | Lương thực và thực phẩm thiết yếu []
+BLOCKED []
+INV_LOCAL hits 8 [
+  'POST http://localhost:8103/api/stock-card/search',
+  'GET http://localhost:8103/api/lot-card/location-scope',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search',
+  'POST http://localhost:8103/api/bin-card/search'
+]
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

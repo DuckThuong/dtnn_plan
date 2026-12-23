@@ -1,0 +1,15 @@
+UILIST|luong_chicuc3|tab=sp_LNK|LT|NHAP_DTHAU|searches=1|totals=5|35579:THAY 36093:THAY 36126:THAY
+UILIST-REQ|luong_chicuc3|{"filter":{"direction":"IMPORT","docTypeCode":"LNK","method":"NHAP_DTHAU","processKey":"NHAP_LTM_DTHAU","goodsCategoryCodes":["LT","01"],"withLabels":true,"deferRowFlags":true},"sorts":[],"pagination":{"page":1,"size":10}}
+UILIST|luong_chicuc3|tab=sp_PNK|LT|NHAP_DTHAU|searches=1|totals=3|38385:THAY 38463:THAY
+UILIST-REQ|luong_chicuc3|{"filter":{"direction":"IMPORT","docTypeCode":"PNK","method":"NHAP_DTHAU","processKey":"NHAP_LTM_DTHAU","goodsCategoryCodes":["LT","01"],"withLabels":true,"deferRowFlags":true},"sorts":[],"pagination":{"page":1,"size":10}}
+UILIST|luong_chicuc3|tab=sp_BKCH|LT|NHAP_KHAC|searches=1|totals=4|38249:THAY 38298:THAY 38199:THAY
+UILIST-REQ|luong_chicuc3|{"filter":{"direction":"IMPORT","docTypeCode":"BKCH","method":"NHAP_KHAC","processKey":"NHAP_LTM_KHAC","goodsCategoryCodes":["LT","01"],"withLabels":true,"deferRowFlags":true},"sorts":[],"pagination":{"page":1,"size":10}}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 16 [
+  'POST http://localhost:8104/api/business-minutes/ref-links',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/list-status-options?docTypeCode=BKCH&direction=IMPORT&method=NHAP_KHAC&menuCode=NHAP_HANG_QT&categoryCode=LT',
+  'POST http://localhost:8104/api/business-minutes/search',
+  'POST http://localhost:8104/api/business-minutes/row-flags'
+]

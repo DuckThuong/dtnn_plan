@@ -1,0 +1,8 @@
+> TRUOC 200 {"id":7253,"no":"CT-THE-KK/0002/CC-KV3","st":"DuThao","by":"thuong_test"}
+> SUBMIT 500 {"title":"Error occurred","status":500,"detail":"Ký số qua ITG_ENDPOINT SIGN_PDF lỗi: CALL_FAILED - I/O error on POST request for \"http://fake-sign-service:8110/api/sign/pdf\": No such host is known (fake-sign-service)","code":"INTERNAL_ERROR","traceId":"e305438d-c90d-44e5-bd9e-55fdc18acc90"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

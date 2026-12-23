@@ -1,0 +1,31 @@
+> API C1 200 budgetRelCode= undefined rows= [["PNK/1925/2026/CC-HN","2026-11-18"]]
+> API C2 200 budgetRelCode= "test" rows= [["PNK/1925/2026/CC-HN","2026-11-18"],["PNK/1993/2026/CC-HN/KTBQ","2026-11-19"]]
+> API C3 200 budgetRelCode= "1135400" rows= [["PNK/1925/2026/CC-HN","2026-11-18"],["PNK/1993/2026/CC-HN/KTBQ","2026-11-19"],["PXK/2783/2026/CC-HN","2026-12-12"],["PXK/2784/2026/CC-HN","2026-12-12"]]
+> API C4 200 budgetRelCode= "1135400" rows= [["PXK/2783/2026/CC-HN","2026-12-12"],["PXK/2784/2026/CC-HN","2026-12-12"]]
+> TREE-LABELS ["DK-HN-01 - Điểm kho Phúc Lý (Phúc Lý, Bắc Từ Liêm, Hà Nội)","Kho Phúc Lý / Nhà kho A2","Ngăn 02","Lô 02-1"]
+> SELECTED "DK-HN-01 - Điểm kho Phúc Lý (Phúc Lý, Bắc Từ Liêm, Hà Nội) / Kho Phúc Lý / Nhà kho A2 / Ngăn 02 / Lô 02-1"
+> PRICE-OPTIONS ["10.000"]
+> UI C1 18/11/2026 - 18/11/2026 REQ bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-18&toDate=2026-11-18&goodsCategoryId=77 status 200
+> UI C1 SHEET-QHNS "Mã QHNS: ................" KY "Từ ngày 18/11/2026 đến ngày 18/11/2026"
+> UI C1 SHEET-ROWS ["\t18/11/2026\tPNK/1925/2026/CC-HN\t\tNhập kho theo phiếu PNK/1925/2026/CC-HN\t18/11/2026\t300\t\t300\t"]
+> UI C2 18/11/2026 - 19/11/2026 REQ bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-18&toDate=2026-11-19&goodsCategoryId=77 status 200
+> UI C2 SHEET-QHNS "Mã QHNS: test" KY "Từ ngày 18/11/2026 đến ngày 19/11/2026"
+> UI C2 SHEET-ROWS ["\t18/11/2026\tPNK/1925/2026/CC-HN\t\tNhập kho theo phiếu PNK/1925/2026/CC-HN\t18/11/2026\t300\t\t300\t","\t19/11/2026\tPNK/1993/2026/CC-HN/KTBQ\t\tNhập kho theo phiếu PNK/1993/2026/CC-HN/KTBQ\t19/11/2026\t978\t\t1.278\t"]
+> UI C3 01/11/2026 - 23/12/2026 REQ bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-01&toDate=2026-12-23&goodsCategoryId=77 status 200
+> UI C3 SHEET-QHNS "Mã QHNS: 1135400" KY "Từ ngày 01/11/2026 đến ngày 23/12/2026"
+> UI C3 SHEET-ROWS ["\t18/11/2026\tPNK/1925/2026/CC-HN\t\tNhập kho theo phiếu PNK/1925/2026/CC-HN\t18/11/2026\t300\t\t300\t","\t19/11/2026\tPNK/1993/2026/CC-HN/KTBQ\t\tNhập kho theo phiếu PNK/1993/2026/CC-HN/KTBQ\t19/11/2026\t978\t\t1.278\t","\t12/12/2026\t\tPXK/2783/2026/CC-HN\tXuất kho theo phiếu PXK/2783/2026/CC-HN\t12/12/2026\t\t1\t1.277\t","\t12/12/2026\t\tPXK/2784/2026/CC-HN\tXuất kho theo phiếu PXK/2784/2026/CC-HN\t12/12/2026\t\t1\t1.276\t"]
+> UI C4 01/12/2026 - 23/12/2026 REQ bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-12-01&toDate=2026-12-23&goodsCategoryId=77 status 200
+> UI C4 SHEET-QHNS "Mã QHNS: 1135400" KY "Từ ngày 01/12/2026 đến ngày 23/12/2026"
+> UI C4 SHEET-ROWS ["\t12/12/2026\t\tPXK/2783/2026/CC-HN\tXuất kho theo phiếu PXK/2783/2026/CC-HN\t12/12/2026\t\t1\t594\t","\t12/12/2026\t\tPXK/2784/2026/CC-HN\tXuất kho theo phiếu PXK/2784/2026/CC-HN\t12/12/2026\t\t1\t593\t"]
+BLOCKED []
+INV_LOCAL hits 7 [
+  'GET http://localhost:8103/api/bin-card/book-prices?warehouseId=35&goodsCategoryId=77',
+  'GET http://localhost:8103/api/bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-18&toDate=2026-11-18&goodsCategoryId=77',
+  'GET http://localhost:8103/api/bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-18&toDate=2026-11-19&goodsCategoryId=77',
+  'GET http://localhost:8103/api/bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-11-01&toDate=2026-12-23&goodsCategoryId=77',
+  'GET http://localhost:8103/api/bin-card/book?warehouseId=35&unitPrice=10000&fromDate=2026-12-01&toDate=2026-12-23&goodsCategoryId=77'
+]
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

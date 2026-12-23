@@ -1,0 +1,102 @@
+LIST|thuong_test|36093|LNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|35579|LNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|38385|PNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|38463|PNK|DuThao|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|36126|LNK|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|thuong_test|38298|BKCH|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|38249|BKCH|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|38199|BKCH|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|thuong_test|37885|PNK|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|thuong_test|38035|BCKQ|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|38007|BBKK|DaDuyet|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|thuong_test|38438|LNK|DaHuy|search=200:THAY|searchNoType=200:THAY|detail=200
+LIST|thuong_test|12839|LNK|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|12835|LNK|ChoDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|12837|LNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+LIST|thuong_test|12494|LNK|DaDuyet|search=200:KHONG|searchNoType=200:KHONG|detail=400:
+TREE|thuong_test|35571|root|branch=35571:90055|docs=36126:LNK:DaDuyet|decisions=35575:DaDuyet,38384:DuThao,38456:DuThao
+TREE|thuong_test|37875|root|branch=37875:90055|docs=37880:LNK:DaDuyet,37882:TBNH:DuThao,37883:BKCH:DaDuyet,37885:PNK:DaDuyet,37976:BKPN:DaDuyet,38199:BKCH:DaDuyet|decisions=37878:DaDuyet,38178:DaDuyet
+TREE|thuong_test|38434|root|branch=38434:90055|docs=38438:LNK:DaHuy|decisions=38435:DaDuyet,38440:DuThao,38458:DuThao
+TREE|thuong_test|38006|root|branch=38006:90055|docs=38007:BBKK:DaDuyet,38019:BCKK_DXXL:DaDuyet,38028:LNK:DaDuyet,38029:PNK:DaDuyet,38030:BBDC:DaDuyet,38033:BBGN:DaDuyet,38034:BKPN:DaDuyet|decisions=38006:DaDuyet
+TREE|thuong_test|12486|status=400|
+QLVB|thuong_test|31/QĐ-CC-KV3|38384|search=200:KHONG()|detail=400:
+QLVB|thuong_test|39/QĐ-CC-KV3|38456|search=200:KHONG()|detail=400:
+QLVB|thuong_test|40/QĐ-CC-KV3|38458|search=200:KHONG()|detail=400:
+QLVB|thuong_test|38/QĐ-CC-KV3|38440|search=200:KHONG()|detail=400:
+QLVB|thuong_test|35/QĐ-CC-KV3|38435|search=200:THAY(38437,38435)|detail=200
+UITREE|thuong_test|35571| 0|[1] Quyết định giao chỉ tiêu kế hoạch nhập hàng|(SYNC-011226-NH-LT-KV3/QĐ-CDTNN)|Đang thực hiện
+UITREE|thuong_test|35571| 1|[2] Chi cục DTNN khu vực III|(01/QĐ-CC-KV3)|Đang thực hiện
+UITREE|thuong_test|35571| 2|  [1] Kiểm tra kho||
+UITREE|thuong_test|35571| 3|    [1] Biên bản bàn giao kho||
+UITREE|thuong_test|35571| 4|    [2] Biên bản nghiệm thu bảo quản lần đầu||
+UITREE|thuong_test|35571| 5|  [2] Lệnh nhập kho||
+UITREE|thuong_test|35571| 6|    [2.1] Lệnh nhập kho|(LNK/0003/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|35571| 7|  [3] Thông báo giao hàng||
+UITREE|thuong_test|35571| 8|  [4] KTCL trước khi nhập kho||
+UITREE|thuong_test|35571| 9|    [1] Biên bản bàn giao hồ sơ||
+UITREE|thuong_test|35571|10|    [2] Biên bản lấy mẫu||
+UITREE|thuong_test|35571|11|    [3] Biên bản bàn giao mẫu||
+UITREE|thuong_test|35571|12|    [4] Phiếu kiểm tra chất lượng||
+UITREE|thuong_test|35571|13|  [5] Bảng kê cân hàng||
+UITREE|thuong_test|35571|14|  [6] Phiếu nhập kho||
+UITREE|thuong_test|35571|15|  [7] Biên bản nhập đầy kho||
+UITREE|thuong_test|35571|16|  [8] Biên bản kết thúc nhập kho||
+UITREE|thuong_test|35571|17|  [9] KNCL sau khi nhập kho||
+UITREE|thuong_test|35571|18|    [1] Biên bản lấy mẫu||
+UITREE|thuong_test|35571|19|    [2] Biên bản bàn giao mẫu||
+UITREE|thuong_test|35571|20|    [3] Phiếu kiểm nghiệm chất lượng||
+UITREE|thuong_test|35571|21|  [10] BB giao nhận||
+UITREE|thuong_test|35571|22|  [11] KNCL sau khi nhập kho||
+UITREE|thuong_test|35571|23|    [1] Biên bản kiểm tra độ kín lô hàng||
+UITREE|thuong_test|35571|24|  [12] BB đối chiếu||
+UITREE|thuong_test|35571|25|  [13] BB xác nhận KL CVHT||
+UITREE|thuong_test|35571|26|  [14] Bảng kê phiếu nhập kho||
+UITREE|thuong_test|35571|27|  [15] Kết thúc nhập hàng||
+UITREE|thuong_test|35571|28|  [16] Báo cáo kết quả||
+UITREE|thuong_test|37875| 0|[1] QĐ nhập hàng (hình thức khác)|(391/QĐ-CDTNN)|Đang thực hiện
+UITREE|thuong_test|37875| 1|[2] Chi cục DTNN khu vực III|(27/QĐ-CC-KV3)|Đang thực hiện
+UITREE|thuong_test|37875| 2|  [1] Quyết định giao nhiệm vụ nhập hàng cho các điểm kho|(20/QĐ-CC-KV3)|Đã thay thế
+UITREE|thuong_test|37875| 3|  [2] Kiểm tra kho||
+UITREE|thuong_test|37875| 4|    [1] Biên bản bàn giao kho||
+UITREE|thuong_test|37875| 5|    [2] Biên bản nghiệm thu bảo quản lần đầu||
+UITREE|thuong_test|37875| 6|  [3] Lệnh nhập kho||
+UITREE|thuong_test|37875| 7|    [3.1] Lệnh nhập kho|(LNK/0015/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|37875| 8|  [4] Thông báo giao hàng||Đã gửi
+UITREE|thuong_test|37875| 9|    [4.1] Thông báo giao hàng|(TB-01)|Đã gửi
+UITREE|thuong_test|37875|10|  [5] KTCL trước khi nhập kho||
+UITREE|thuong_test|37875|11|    [1] Biên bản bàn giao hồ sơ||
+UITREE|thuong_test|37875|12|    [2] Biên bản lấy mẫu||
+UITREE|thuong_test|37875|13|    [3] Biên bản bàn giao mẫu||
+UITREE|thuong_test|37875|14|    [4] Phiếu kiểm tra chất lượng||
+UITREE|thuong_test|37875|15|  [6] Bảng kê cân hàng||
+UITREE|thuong_test|37875|16|    [6.1] Bảng kê cân hàng|(BKCH/0002/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|37875|17|    [6.2] Bảng kê cân hàng|(BKCH/0003/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|37875|18|  [7] Phiếu nhập kho||
+UITREE|thuong_test|37875|19|    [7.1] Phiếu nhập kho|(PNK/0015/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|37875|20|  [8] Biên bản nhập đầy kho||
+UITREE|thuong_test|37875|21|  [9] Biên bản kết thúc nhập kho||
+UITREE|thuong_test|37875|22|  [10] KNCL sau khi nhập kho||
+UITREE|thuong_test|37875|23|    [1] Biên bản lấy mẫu||
+UITREE|thuong_test|37875|24|    [2] Biên bản bàn giao mẫu||
+UITREE|thuong_test|37875|25|    [3] Phiếu kiểm nghiệm chất lượng||
+UITREE|thuong_test|37875|26|  [11] BB giao nhận||
+UITREE|thuong_test|37875|27|  [12] KNCL sau khi nhập kho||
+UITREE|thuong_test|37875|28|    [1] Biên bản kiểm tra độ kín lô hàng||
+UITREE|thuong_test|37875|29|  [13] BB đối chiếu||
+UITREE|thuong_test|37875|30|  [14] BB xác nhận KL CVHT||
+UITREE|thuong_test|37875|31|  [15] Bảng kê phiếu nhập kho||
+UITREE|thuong_test|37875|32|    [15.1] Bảng kê phiếu nhập kho|(BKPN/0002/2026/CC-KV3)|Đã duyệt
+UITREE|thuong_test|37875|33|  [16] Kết thúc nhập hàng||
+UITREE|thuong_test|37875|34|  [17] Báo cáo kết quả||
+UIDETAIL|thuong_test|36093|GET status=[]|toast=Lỗi Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem. | Lỗi Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn |docNoOnPage=
+UIDETAIL|thuong_test|38298|GET status=[]|toast=|docNoOnPage=
+UIDETAIL|thuong_test|36126|GET status=["200 business-minutes/36126?includeDocument=false"]|toast=|docNoOnPage=LNK/0003/2026/CC-KV3
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 27 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/36126/decision-tree',
+  'GET http://localhost:8104/api/business-minutes/render?code=LNK&id=36126',
+  'GET http://localhost:8104/api/business-minutes/36126?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]
