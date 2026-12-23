@@ -28,7 +28,6 @@ Nguồn: `task-ton-dong-261223.md`, báo cáo LinhDt101 `ket-qua-linhdt-261223 (
 |---|---|---|---|---|---|
 | 21 | CHAN-DI phía Quản trị kho Chi cục đi | Anh | Chưa E2E được | Không phải lỗi code. DEV không có cán bộ CC-DN có quyền ở Điểm kho Hòa Vang + vai PRESERV_TECH / SITE_HEAD; không có tài khoản Quản trị kho CC-DN (`plans/CHANDI-DI-261223/`) | Phân quyền kho + vai ký cho cán bộ CC-DN; 1 tài khoản Quản trị kho CC-DN |
 | 15 | D58 + V94/V95/V96: quyền thao tác / Quản trị kho | Anh | Chưa làm | Chưa rõ nguồn chức năng thao tác và *Đổi người ký* ở QTHT | SA trả lời Q88 (`cau-hoi-261223.md`) |
-| PM-2586 | Người lập không có quyền Xem kho có được mở cây gốc không | Anh | Chưa làm | Cần anh chốt (quy ước "người lập luôn thấy chứng từ của mình" ⇒ nên cho, chỉ thấy nhánh có chứng từ của mình) | Anh quyết; nếu cho thì sửa `loadForTree` |
 | 30 | CHOT-THANG: chốt tháng theo ngày nghiệp vụ, áp cả Lưu kho | LinhDt101 | Chưa làm | Chờ BA trả lời câu LK-1 (Thẻ kho tính theo kỳ thẻ hay ngày nào) | BA trả lời LK-1 |
 | 14 | D4-E2E: BBĐC / BBGN hình thức khác, người lập trùng cấp cuối | LinhDt101 | Chưa E2E | Cần dữ liệu sạch | Chuẩn bị dữ liệu |
 | 17 | D60: tồn theo lô 1483 | LinhDt101 | Không chạy được | Chặn bởi #23: màn Thẻ lô trả 0 thẻ cho mọi lô LT / Muối do mã loại hàng cũ | Xong #23 rồi E2E lại lô 1483 |
@@ -36,6 +35,12 @@ Nguồn: `task-ton-dong-261223.md`, báo cáo LinhDt101 `ket-qua-linhdt-261223 (
 | 24 | D15: sửa bước đồng bộ `SYNC_CONTRACT_GOODS → GOODS` | LinhDt101 | Chưa làm | Chưa tới lượt | Sửa job đồng bộ + script bù |
 | 13 | D62-a: 5 mẫu Jasper + bản in PNK không còn Nợ / Có | LinhDt101 | Chưa làm | Cần quyền MinIO để đọc mẫu | Cấp quyền MinIO |
 | 20 | D34: bảng rút gọn tên sheet > 31 ký tự | LinhDt101 | Chưa gửi | Script menu đã chạy DEV; còn soạn bảng gửi BA | Soạn bảng, gửi BA |
+
+## Đã đóng sau khi lập file
+
+| # | Việc | Kết luận |
+|---|---|---|
+| PM-2586 | Người lập không có quyền Xem kho có mở được cây / chứng từ mình lập | **Đóng theo md, không sửa** (anh chốt 23/12): luật "người lập luôn thấy" thuộc lớp trạng thái, không vượt phạm vi kho (`quy-uoc-ql-nk.md:297-305`, `0-thiet-ke-tong-quan.md:595`) |
 
 ## Việc lẻ
 
