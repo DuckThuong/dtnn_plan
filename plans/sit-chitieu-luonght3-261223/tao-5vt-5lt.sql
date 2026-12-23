@@ -5,7 +5,8 @@
 --   · VT: chép nguyên 267 (Xuồng cao tốc loại DT4, 100, 5.000.000 đ, quy trình NHAP_VT_DTHAU).
 --   · LT: cùng khuôn, đổi hàng Gạo trắng trong - Hạt dài - Tỷ lệ tấm 15% (GOODS 1561, như nhánh QĐ 266 chị Lương đang test),
 --         1.000.000 kg × 11.312 đ, quy trình NHAP_LTM_DTHAU, Mã loại hàng LT.
---   · Trích yếu mở đầu "Của LuongHT3, cấm sử dụng dưới mọi hình thức." như QĐ 266.
+--   · Trích yếu viết như văn bản thật, đuôi "(đợt n)". KHÔNG ghi chú kiểu "của ai / cấm dùng" (khách vào SIT xem được).
+--   · Bước 3 làm sạch trích yếu đã lỡ ghi ở 12 QĐ: 268–277 (nhãn dưới) + 265/266 (nhãn thuongtd6-sit-qd265-261216).
 --
 -- CÁCH CHẠY (DBeaver, kết nối SIT): Ctrl+A bôi đen hết → Ctrl+Enter. KHÔNG dùng Alt+X.
 -- Chạy lại vô hại: đếm bộ đã có theo nhãn, chỉ tạo phần còn thiếu cho đủ 5 + 5. Lỗi ở đâu ROLLBACK hết.
@@ -19,7 +20,8 @@ DECLARE
   c_lt_goods CONSTANT NUMBER        := 1561;
   c_lt_qty   CONSTANT NUMBER        := 1000000;
   c_lt_price CONSTANT NUMBER        := 11312;
-  c_prefix   CONSTANT VARCHAR2(200) := 'Của LuongHT3, cấm sử dụng dưới mọi hình thức. ';
+  c_by_265   CONSTANT VARCHAR2(100) := 'thuongtd6-sit-qd265-261216';
+  c_bad      CONSTANT VARCHAR2(200) := 'Của LuongHT3, cấm sử dụng dưới mọi hình thức. ';
   v_now      DATE := SYSDATE;
   v_today    VARCHAR2(10) := TO_CHAR(SYSDATE, 'YYYY-MM-DD');
   v_tpl      NUMBER;
@@ -61,9 +63,9 @@ DECLARE
     END LOOP;
     v_hd_k := v_hd_k + 1;
 
-    v_abs := c_prefix || CASE p_kind
-      WHEN 'VT' THEN 'Quyết định giao chỉ tiêu kế hoạch nhập vật tư, trang thiết bị cứu hộ, cứu nạn (xuồng cao tốc) năm 2026 cho Chi cục DTNN khu vực I (bộ VT ' || p_seq || ')'
-      ELSE 'Quyết định giao chỉ tiêu kế hoạch nhập lương thực (' || LOWER(v_lt_name) || ') năm 2026 cho Chi cục DTNN khu vực I (bộ LT ' || p_seq || ')'
+    v_abs := CASE p_kind
+      WHEN 'VT' THEN 'Quyết định giao chỉ tiêu kế hoạch nhập vật tư, trang thiết bị cứu hộ, cứu nạn (xuồng cao tốc) năm 2026 cho Chi cục DTNN khu vực I (đợt ' || p_seq || ')'
+      ELSE 'Quyết định giao chỉ tiêu kế hoạch nhập lương thực (' || LOWER(v_lt_name) || ') năm 2026 cho Chi cục DTNN khu vực I (đợt ' || p_seq || ')'
     END;
 
     ---------------------------------------------------------------- QĐ: DOC_HEADER
@@ -190,6 +192,26 @@ BEGIN
   FOR i IN v_have + 1 .. c_n LOOP make_one('VT', i); END LOOP;
   SELECT COUNT(*) INTO v_have FROM DOC_HEADER WHERE CREATED_BY = c_by AND PROCESS_KEY = 'NHAP_LTM_DTHAU';
   FOR i IN v_have + 1 .. c_n LOOP make_one('LT', i); END LOOP;
+
+  ---------------------------------------------------------------- 3. Làm sạch trích yếu: bỏ ghi chú nội bộ, "(bộ VT n)" → "(đợt n)"
+  UPDATE DOC_HEADER
+     SET ABSTRACT = REGEXP_REPLACE(REPLACE(ABSTRACT, c_bad), '\(bộ (VT|LT) ([0-9]+)\)$', '(đợt \2)')
+   WHERE CREATED_BY IN (c_by, c_by_265)
+     AND (INSTR(ABSTRACT, c_bad) > 0 OR REGEXP_LIKE(ABSTRACT, '\(bộ (VT|LT) [0-9]+\)$'));
+  UPDATE DOC_ATTR a
+     SET a.VALUE = REGEXP_REPLACE(REPLACE(a.VALUE, c_bad), '\(bộ (VT|LT) ([0-9]+)\)$', '(đợt \2)')
+   WHERE DBMS_LOB.INSTR(a.VALUE, c_bad) > 0   -- kể cả văn bản con chép trích yếu QĐ (vd BBBGK 31447/31496 ô DECISION_ABSTRACT)
+      OR (a.FIELD_KEY = 'ABSTRACT'
+          AND a.DOC_HEADER_ID IN (SELECT DOC_HEADER_ID FROM DOC_HEADER WHERE CREATED_BY IN (c_by, c_by_265))
+          AND REGEXP_LIKE(a.VALUE, '\(bộ (VT|LT) [0-9]+\)$'));
+  SELECT COUNT(*) INTO v_n FROM DOC_HEADER
+   WHERE INSTR(ABSTRACT, c_bad) > 0 OR (CREATED_BY IN (c_by, c_by_265) AND INSTR(ABSTRACT, '(bộ ') > 0);
+  SELECT COUNT(*) + v_n INTO v_n FROM DOC_ATTR a
+   WHERE DBMS_LOB.INSTR(a.VALUE, c_bad) > 0
+      OR (a.FIELD_KEY = 'ABSTRACT'
+          AND a.DOC_HEADER_ID IN (SELECT DOC_HEADER_ID FROM DOC_HEADER WHERE CREATED_BY IN (c_by, c_by_265))
+          AND DBMS_LOB.INSTR(a.VALUE, '(bộ ') > 0);
+  IF v_n <> 0 THEN RAISE_APPLICATION_ERROR(-20014, 'Còn ' || v_n || ' trích yếu chưa sạch'); END IF;
 
   ---------------------------------------------------------------- 2. Kiểm cuối
   SELECT COUNT(*) INTO v_n FROM DOC_HEADER WHERE CREATED_BY = c_by AND STATUS = 1;
