@@ -1,0 +1,114 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 37726,
+  "direction": "IMPORT",
+  "docNo": "PNK/0008/2026/CC-KV3",
+  "approvedDate": "2026-12-11",
+  "planYear": 2026,
+  "orgUnitId": 12,
+  "warehouseId": 92272,
+  "signSubmitMode": "EXTERNAL",
+  "extApprovalNo": "PNK/0008/2026/CC-KV3",
+  "extApprovalDate": "2026-12-11",
+  "method": "NHAP_DCNB",
+  "contractSignDate": "2026-12-11",
+  "note": "Chỉ VẬT TƯ — luồng lương thực/muối ẩn hẳn ô này; bắt buộc, > 0. Tích lượng kho (kg) mà lô hàng này chiếm dụng. Khi phiếu chuyển Đã duyệt, giá trị cộng vào tích lượng kho đang sử dụng của vị trí (giảm khi Phiếu xuất kho vật tư Đã duyệt trừ ô 5; Hủy văn bản thì cộng trả lại — BA chốt vòng 54 R01) — dùng cho giới hạn sức chứa (BA chốt vòng 50 R01) và báo cáo tích lượng kho, không vào công thức tồn (BA chốt vòng 55 T03) (tồn Vật tư tính theo Số lượng × ĐVT — BA chốt vòng 52 R03, thay vòng 50 R02). Hệ thống KHÔNG quy đổi Số lượng → kg: người dùng tự nhập tay khối lượng (kg) vào ô này khi lập phiếu (BA xác nhận 30/11/2026); trường này chỉ xuất hiện ở Phiếu nhập kho vật tư — Tra cứu hàng tồn kho, Lịch sử biến động, Thẻ kho, Thẻ kiểm kê, Biên bản kiểm kê không hiển thị (BA chốt vòng 52). (Số dư khởi tạo nay CÓ cột này cho Vật tư và cộng vào \"đang sử dụng\" như chứng từ đầu sổ — BA chốt 08/12/2026.) Kiểm lại khi phiếu thành Đã duyệt (Phê duyệt cấp cuối, Cập nhật kết quả duyệt ngoài) — xem Quy ước § Ràng buộc số lượng (cập nhật 26/11/2026: đổi đơn vị m² → tấn; bỏ ô Tích lượng kho còn lại). Giới hạn (BA chốt vòng 50): tổng tích lượng đang sử dụng tại vị trí + 12a ≤ Tích lượng kho thực tế sử dụng được theo khối lượng (kg) của vị trí (Danh mục kho); vượt thì chặn, báo cả hai số; vị trí chưa khai thì không so.",
+  "approvalStatus": "DaDuyet",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": false,
+  "canChangeCancelUser": false,
+  "canReject": false,
+  "signedByCurrentUser": false,
+  "cancelLocked": false,
+  "cancelUser": "luong_chicuc3",
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "PNK",
+  "processKey": "NHAP_VT_DCNB",
+  "createdBy": "luong_chicuc3",
+  "createdAt": "2026-12-11T13:50:13+07:00",
+  "updatedBy": "luong_chicuc3",
+  "updatedAt": "2026-12-11T18:12:14+07:00",
+  "status": 1,
+  "signatures": [],
+  "crossRefs": [
+    {
+      "crossRefId": 43454,
+      "docHeaderId": 37726,
+      "linkDocHeaderId": 37675,
+      "linkDocNo": "15/QĐ-CC-KV3",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-12-11T13:50:13+07:00",
+      "createdBy": "luong_chicuc3"
+    }
+  ],
+  "attrs": {
+    "NH_SUM_GOODS_ACTUAL_QTY": "2500",
+    "NH_SUM_GOODS_DOC_QTY": "5000",
+    "NH_SUM_GOODS_AMOUNT": "37500000000",
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "15/QĐ-CC-KV3",
+    "DECISION_SIGN_DATE": "2026-12-11",
+    "CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+    "CONTRACT_SIGN_DATE": "2026-12-11",
+    "RECEIVE_DATE": "2026-12-11",
+    "SIGN_DATE": "2026-12-11",
+    "DEBIT_ACCOUNT": "131",
+    "CREDIT_ACCOUNT": "121",
+    "SUPPLIER_NAME": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO",
+    "WH_USED_AREA": "10000000",
+    "HANDOVER_TIME": "2026-12-12T13:45",
+    "STOREHOUSE_ID": "91889",
+    "COMPARTMENT_ID": "91890",
+    "LOT_ID": "92272",
+    "NH_SELECTED_LOCATION": "92272",
+    "ORDER_DEADLINE_DATE": "2026-12-31",
+    "NH_CONTRACT_SITE_KEY": "TEST_390-QĐ-CDTNN/HĐVC#90056",
+    "NH_TRANSFER_SITE_KEY": "15/QĐ-CC-KV3#90056",
+    "DELIVERER_NAME": "Phương",
+    "NOTE": "Chỉ VẬT TƯ — luồng lương thực/muối ẩn hẳn ô này; bắt buộc, > 0. Tích lượng kho (kg) mà lô hàng này chiếm dụng. Khi phiếu chuyển Đã duyệt, giá trị cộng vào tích lượng kho đang sử dụng của vị trí (giảm khi Phiếu xuất kho vật tư Đã duyệt trừ ô 5; Hủy văn bản thì cộng trả lại — BA chốt vòng 54 R01) — dùng cho giới hạn sức chứa (BA chốt vòng 50 R01) và báo cáo tích lượng kho, không vào công thức tồn (BA chốt vòng 55 T03) (tồn Vật tư tính theo Số lượng × ĐVT — BA chốt vòng 52 R03, thay vòng 50 R02). Hệ thống KHÔNG quy đổi Số lượng → kg: người dùng tự nhập tay khối lượng (kg) vào ô này khi lập phiếu (BA xác nhận 30/11/2026); trường này chỉ xuất hiện ở Phiếu nhập kho vật tư — Tra cứu hàng tồn kho, Lịch sử biến động, Thẻ kho, Thẻ kiểm kê, Biên bản kiểm kê không hiển thị (BA chốt vòng 52). (Số dư khởi tạo nay CÓ cột này cho Vật tư và cộng vào \"đang sử dụng\" như chứng từ đầu sổ — BA chốt 08/12/2026.) Kiểm lại khi phiếu thành Đã duyệt (Phê duyệt cấp cuối, Cập nhật kết quả duyệt ngoài) — xem Quy ước § Ràng buộc số lượng (cập nhật 26/11/2026: đổi đơn vị m² → tấn; bỏ ô Tích lượng kho còn lại). Giới hạn (BA chốt vòng 50): tổng tích lượng đang sử dụng tại vị trí + 12a ≤ Tích lượng kho thực tế sử dụng được theo khối lượng (kg) của vị trí (Danh mục kho); vượt thì chặn, báo cả hai số; vị trí chưa khai thì không so.",
+    "GOODS_CATEGORY_CODE": "VT",
+    "ORG_UNIT_ID": "12",
+    "EXT_APPROVAL_UPDATED_BY": "luong_chicuc3",
+    "EXT_APPROVAL_DATE": "2026-12-11",
+    "EXT_APPROVAL_NO": "PNK/0008/2026/CC-KV3",
+    "SIGN_SUBMIT_MODE": "EXTERNAL",
+    "WAREHOUSE_ID": "92272"
+  },
+  "gridAttrs": {
+    "ATTACHMENT": [
+      {
+        "ATTACH_FILE_NAME": "Lệnh xuất kho (1).pdf",
+        "ATTACH_FILE_PATH": "category/2026/12/11/le_nh_xua_t_kho__1__20261211135007298.pdf",
+        "ATTACH_FILE_SIZE": "49138",
+        "ATTACH_NOTE": "lxk"
+      }
+    ],
+    "ATTACH_DOC": [
+      {
+        "ATTACH_FILE_NAME": "Lệnh nhập kho LNK_0009_2026_CC-KV3.pdf",
+        "ATTACH_FILE_PATH": "category/2026/12/11/le_nh_nha_p_kho_lnk_0009_2026_cc-kv3_20261211134950664.pdf",
+        "ATTACH_FILE_SIZE": "49302",
+        "ATTACH_NOTE": "LNK"
+      }
+    ],
+    "GOODS": [
+      {
+        "ACTUAL_QTY": "2500",
+        "AMOUNT": "37500000000",
+        "DOC_QTY": "5000",
+        "GOODS_CODE": "MRXCAHKD30kVA",
+        "GOODS_ID": "1528",
+        "GOODS_NAME": "Máy phát điện 30kVA",
+        "TRANSFER_QUOTA_QTY": "5000",
+        "UNIT_PRICE": "15000000",
+        "UOM": "2",
+        "WAREHOUSE_ID": "92272"
+      }
+    ]
+  }
+}

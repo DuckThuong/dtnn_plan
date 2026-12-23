@@ -1,0 +1,99 @@
+{
+ "overdue": false,
+ "superseded": false,
+ "docHeaderId": 31773,
+ "direction": "IMPORT",
+ "docNo": "BBGN/1368/2026/CC-HN",
+ "approvedDate": "2026-11-29",
+ "planYear": 2026,
+ "warehouseId": 92272,
+ "signSubmitMode": "EXTERNAL",
+ "extApprovalNo": "BBGN/1368/2026/CC-HN",
+ "extApprovalDate": "2026-11-29",
+ "method": "NHAP_DCNB",
+ "contractSignDate": "2026-12-11",
+ "startDate": "2026-12-11",
+ "endDate": "2026-12-12",
+ "approvalStatus": "DaDuyet",
+ "readOnlyRecord": false,
+ "canSign": false,
+ "canReassign": false,
+ "canChangeSigner": false,
+ "canChangeCancelUser": false,
+ "canReject": false,
+ "signedByCurrentUser": false,
+ "cancelLocked": true,
+ "cancelUser": "qa9.hn.lap",
+ "cloneLocked": false,
+ "simSignRequired": false,
+ "docTypeCode": "BBGN",
+ "processKey": "NHAP_VT_DCNB",
+ "createdBy": "qa9.hn.lap",
+ "createdAt": "2026-11-29T23:16:24+07:00",
+ "updatedBy": "qa9.hn.lap",
+ "updatedAt": "2026-11-29T23:16:47+07:00",
+ "status": 1,
+ "signatures": [],
+ "crossRefs": [
+  {
+   "linkDocHeaderId": 37675,
+   "linkDocNo": "15/QĐ-CC-KV3",
+   "linkType": "DECISION",
+   "seqNo": 1
+  }
+ ],
+ "attrs": {
+  "PLAN_YEAR": "2026",
+  "DECISION_NO": "15/QĐ-CC-KV3",
+  "CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+  "CONTRACT_SIGN_DATE": "2026-12-11",
+  "SUPPLIER_NAME": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO",
+  "WAREHOUSE_ADDRESS": "Vũ Thư, Thái Bình",
+  "STOREHOUSE_ID": "91889",
+  "LOT_ID": "92272",
+  "NH_SELECTED_SITE": "90056",
+  "COMPARTMENT_ID": "91890",
+  "UNIT_PRICE": "0",
+  "NH_GOODS_UOM_COUNT": "1",
+  "START_DATE": "2026-12-11",
+  "END_DATE": "2026-12-12",
+  "TOTAL_QTY": "5000",
+  "UOM": "2",
+  "AMOUNT": "0",
+  "GOODS_CATEGORY_CODE": "VT",
+  "RECEIVER_WAREHOUSE_ID": "90056",
+  "DELIVERER_ORG": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO",
+  "SOURCE_CONTRACT_NO": "TEST_390-QĐ-CDTNN/HĐVC",
+  "DOC_DATE": "2026-12-23",
+  "WAREHOUSE_ID": "92272",
+  "ORG_UNIT_ID": "12",
+  "CONCLUSION": "[E2E DTKHAC 23/12 Claude] Du thao thu - se xoa"
+ },
+ "gridAttrs": {
+  "DELIVERER_MEMBERS": [
+   {
+    "MEMBER_ORG": "E2E DTKHAC ben giao",
+    "MEMBER_POSITION": "Dai dien"
+   }
+  ],
+  "RECEIVER_MEMBERS": [
+   {
+    "MEMBER_ORG": "E2E DTKHAC ben nhan",
+    "MEMBER_POSITION": "Thu kho"
+   }
+  ],
+  "GOODS": [
+   {
+    "ACTUAL_QTY": "5000",
+    "AMOUNT": "75000000000",
+    "GOODS_ID": "1528",
+    "IMPORT_VOUCHER_NO": "PNK/0008/2026/CC-KV3, PNK/0014/2026/CC-KV3",
+    "PNK_QTY": "5000",
+    "UNIT_PRICE": "15000000",
+    "UOM": "1"
+   }
+  ]
+ },
+ "orgUnitId": 12,
+ "conclusion": "[E2E DTKHAC 23/12 Claude] Du thao thu - se xoa"
+}

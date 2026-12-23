@@ -1,0 +1,8 @@
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Đã có Biên bản giao nhận BBGN/0017/2026/CC-KV3 còn hiệu lực cho bộ này. Chỉ lập mới khi bản đó Từ chối hoặc Đã hủy."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

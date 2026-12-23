@@ -1,0 +1,3 @@
+BE DEV-CU ACT create USER thukho_kv3
+CREATE DEV-CU thukho_kv3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Số lượng nhập kho vượt số lượng còn lại của hợp đồng. Số lượng hợp đồng: 5.000 Kg; đã lập: 3.000 Kg; còn lại tối đa: 2.000 Kg."}
+BLOCKED []

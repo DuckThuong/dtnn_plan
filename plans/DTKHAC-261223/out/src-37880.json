@@ -1,0 +1,118 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 37880,
+  "direction": "IMPORT",
+  "docNo": "LNK/0015/2026/CC-KV3",
+  "approvedDate": "2026-12-12",
+  "planYear": 2026,
+  "orgUnitId": 12,
+  "warehouseId": 91889,
+  "signSubmitMode": "INTERNAL",
+  "method": "NHAP_KHAC",
+  "contractSignDate": "2026-12-12",
+  "deadlineDate": "2026-12-31",
+  "approvalStatus": "DaDuyet",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": false,
+  "canChangeCancelUser": false,
+  "canReject": false,
+  "signedByCurrentUser": true,
+  "cancelLocked": false,
+  "cancelUser": "luong_thutruong",
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "LNK",
+  "processKey": "NHAP_LTM_KHAC",
+  "createdBy": "luong_chicuc3",
+  "createdAt": "2026-12-12T12:27:59+07:00",
+  "updatedBy": "luong_thutruong",
+  "updatedAt": "2026-12-12T12:41:50+07:00",
+  "status": 1,
+  "signatures": [
+    {
+      "id": 26392,
+      "signRole": "LNK_k1",
+      "signOrder": 1,
+      "signerName": "luong_chicuc3",
+      "position": "Cán bộ đại diện cơ sở",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-12-12T12:29:22.721787+07:00"
+    },
+    {
+      "id": 26394,
+      "signRole": "LNK_k2",
+      "signOrder": 2,
+      "signerName": "Luong KẾ TOÁN",
+      "position": "Trưởng phòng TC, HC & KT (demo)",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-12-12T12:41:08.65718+07:00"
+    },
+    {
+      "id": 26395,
+      "signRole": "LNK_k5",
+      "signOrder": 3,
+      "signerName": "Lương Thủ trưởng",
+      "position": "Thủ trưởng đơn vị",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-12-12T12:41:50.303744+07:00"
+    }
+  ],
+  "crossRefs": [
+    {
+      "crossRefId": 43631,
+      "docHeaderId": 37880,
+      "linkDocHeaderId": 37878,
+      "linkDocNo": "20/QĐ-CC-KV3",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-12-12T12:27:59+07:00",
+      "createdBy": "luong_chicuc3"
+    }
+  ],
+  "attrs": {
+    "DECISION_NO": "20/QĐ-CC-KV3",
+    "DECISION_SIGN_DATE": "2026-12-12",
+    "CONTRACT_NO": "TEST1_391-QĐ-CDTNN/HĐMB",
+    "CONTRACT_SIGN_DATE": "2026-12-12",
+    "SIGN_DATE": "2026-12-12",
+    "DEADLINE_DATE": "2026-12-31",
+    "PAYMENT_METHOD": "Chuyển khoản",
+    "NH_DECISION_SITE_KEY": "20/QĐ-CC-KV3#91889",
+    "NH_CONTRACT_SITE_KEY": "TEST1_391-QĐ-CDTNN/HĐMB#90056",
+    "NH_TRANSFER_SITE_KEY": "20/QĐ-CC-KV3#90056",
+    "BASIS_CONTENT": "TEST1_ Căn cứ QĐ 20/QĐ-CC-KV3",
+    "STOREHOUSE_ID": "91889",
+    "SUPPLIER_NAME": "Nhà cung cấp TEST1_",
+    "GOODS_ITEM_COUNT_TEXT": "1",
+    "TOTAL_QTY": "10000",
+    "TOTAL_AMOUNT": "120000000",
+    "GOODS_CATEGORY_CODE": "LT",
+    "DOC_NO": "LNK/0015/2026/CC-KV3",
+    "ORG_UNIT_ID": "12",
+    "DOC_DATE": "2026-12-12",
+    "SIGN_SUBMIT_MODE": "INTERNAL",
+    "WAREHOUSE_ID": "91889"
+  },
+  "gridAttrs": {
+    "GOODS": [
+      {
+        "AMOUNT": "120000000",
+        "CONTRACT_QTY": "10000",
+        "DOC_QTY": "10000",
+        "GOODS_ID": "1503",
+        "GOODS_NAME": "Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước",
+        "UNIT_PRICE": "12000",
+        "UOM": "5"
+      }
+    ]
+  }
+}

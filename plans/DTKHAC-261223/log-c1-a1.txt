@@ -1,0 +1,48 @@
+BE LOCAL ACT create USER thukho_kv3
+CREATE LOCAL thukho_kv3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Thông tin hàng hóa chỉ gồm các dòng nạp từ dữ liệu nguồn (vd Phiếu nhập kho Đã duyệt của lô và số hợp đồng đã chọn), không nhập tay. Vui lòng kiểm tra lại."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Hàng hoá \"Gạo tẻ trắng các loại\" là nhóm hàng — chỉ được chọn hàng hoá cấp cuối."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Thông tin hàng hóa chỉ gồm các dòng nạp từ dữ liệu nguồn (vd Phiếu nhập kho Đã duyệt của lô và số hợp đồng đã chọn), không nhập tay. Vui lòng kiểm tra lại."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Ngày bắt đầu nhập \"2026-12-12\" không khớp với dữ liệu theo Lô kho + Số hợp đồng. Vui lòng chọn lại Lô kho + Số hợp đồng để hệ thống tự điền lại."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Đơn vị tính \"1\" không khớp với dữ liệu theo Hợp đồng nguồn + Số QĐ giao NV nhập hàng + Đơn vị/vị trí lưu kho + DIRECTION. Vui lòng chọn lại Hợp đồng nguồn + Số QĐ giao NV nhập hàng + Đơn vị/vị trí lưu kho + DIRECTION để hệ thống tự điền lại."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 200 {"id":38581,"no":"BBGN/0017/2026/CC-KV3","st":"DuThao","by":"luong_chicuc3"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

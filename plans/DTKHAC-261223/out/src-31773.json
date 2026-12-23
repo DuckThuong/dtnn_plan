@@ -1,0 +1,103 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 31773,
+  "direction": "IMPORT",
+  "docNo": "BBGN/1368/2026/CC-HN",
+  "approvedDate": "2026-11-29",
+  "planYear": 2026,
+  "warehouseId": 90415,
+  "signSubmitMode": "EXTERNAL",
+  "extApprovalNo": "BBGN/1368/2026/CC-HN",
+  "extApprovalDate": "2026-11-29",
+  "method": "NHAP_DCNB",
+  "contractSignDate": "2026-11-22",
+  "startDate": "2026-11-29",
+  "endDate": "2026-11-29",
+  "approvalStatus": "DaDuyet",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": false,
+  "canChangeCancelUser": false,
+  "canReject": false,
+  "signedByCurrentUser": false,
+  "cancelLocked": true,
+  "cancelUser": "qa9.hn.lap",
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "BBGN",
+  "processKey": "NHAP_VT_DCNB",
+  "createdBy": "qa9.hn.lap",
+  "createdAt": "2026-11-29T23:16:24+07:00",
+  "updatedBy": "qa9.hn.lap",
+  "updatedAt": "2026-11-29T23:16:47+07:00",
+  "status": 1,
+  "signatures": [],
+  "crossRefs": [
+    {
+      "crossRefId": 39119,
+      "docHeaderId": 31773,
+      "linkDocHeaderId": 31388,
+      "linkDocNo": "1360/QĐ-CC-HN",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-11-29T23:16:24+07:00",
+      "createdBy": "qa9.hn.lap"
+    }
+  ],
+  "attrs": {
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "1360/QĐ-CC-HN",
+    "CONTRACT_NO": "QA1129-NHAP-VT2-DCNB-01/HĐVC",
+    "CONTRACT_SIGN_DATE": "2026-11-22",
+    "SUPPLIER_NAME": "Công ty CP Thiết bị cứu hộ QA1129",
+    "WAREHOUSE_ADDRESS": "Phúc Lý, Bắc Từ Liêm, Hà Nội",
+    "STOREHOUSE_ID": "16",
+    "LOT_ID": "90415",
+    "NH_SELECTED_SITE": "9",
+    "COMPARTMENT_ID": "90414",
+    "UNIT_PRICE": "1500000",
+    "NH_GOODS_UOM_COUNT": "1",
+    "START_DATE": "2026-11-29",
+    "END_DATE": "2026-11-29",
+    "TOTAL_QTY": "100",
+    "UOM": "15",
+    "AMOUNT": "150000000",
+    "GOODS_CATEGORY_CODE": "VT",
+    "RECEIVER_WAREHOUSE_ID": "9",
+    "DELIVERER_ORG": "Công ty CP Thiết bị cứu hộ QA1129",
+    "SOURCE_CONTRACT_NO": "QA1129-NHAP-VT2-DCNB-01/HĐVC",
+    "EXT_APPROVAL_UPDATED_BY": "qa9.hn.lap",
+    "DOC_DATE": "2026-11-29",
+    "EXT_APPROVAL_DATE": "2026-11-29",
+    "EXT_APPROVAL_NO": "BBGN/1368/2026/CC-HN",
+    "SIGN_SUBMIT_MODE": "EXTERNAL",
+    "WAREHOUSE_ID": "90415"
+  },
+  "gridAttrs": {
+    "DELIVERER_MEMBERS": [
+      {
+        "MEMBER_ORG": "Nguyễn Văn Giao QA1129",
+        "MEMBER_POSITION": "Đại diện NCC"
+      }
+    ],
+    "GOODS": [
+      {
+        "ACTUAL_QTY": "100",
+        "AMOUNT": "150000000",
+        "GOODS_ID": "1506",
+        "IMPORT_VOUCHER_NO": "PNK/2267/2026/CC-HN",
+        "PNK_QTY": "100",
+        "UNIT_PRICE": "1500000",
+        "UOM": "15"
+      }
+    ],
+    "RECEIVER_MEMBERS": [
+      {
+        "MEMBER_ORG": "QA9 Thủ kho Phúc Lý",
+        "MEMBER_POSITION": "Đại diện điểm kho"
+      }
+    ]
+  }
+}

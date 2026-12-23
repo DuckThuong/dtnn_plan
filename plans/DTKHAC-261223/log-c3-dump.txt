@@ -1,0 +1,10 @@
+BE LOCAL ACT dump USER luong_chicuc3
+DUMP BCKQ/0004/2026/CC-KV3 BCKQ TuChoi NHAP_DTHAU NHAP_LTM_DTHAU attrs {"GOVERNING_AGENCY":"CỤC DỰ TRỮ NHÀ NƯỚC","ISSUE_PLACE":"Thái Bình","REPORT_RECIPIENT":"- CDT (để b/c);\n- Lãnh đạo Chi cục;\n- Lưu: VT, QLH (03 bản).","DECISION_NO":"34/QĐ-CC-KV3","ABSTRACT":"TEST1_ Báo cáo kết quả nhập gạo theo 34/QĐ-CC-KV3","GOODS_CATEGORY_CODE":"LT","DOC_NO":"BCKQ/0004/2026/CC-KV3","ORG_UNIT_NAME":"Chi cục Dự trữ Nhà nước khu vực III","REPORT_CONTENT":"<p><strong>TEST1_ Kết quả nhập hàng:</strong></p><ul><li><p>Đã nhập 10.000 kg gạo trắng trong hạt dài tấm 10% vào VT.N_Lô 4, Điểm kho Vũ Thư (đạt 100% chỉ tiêu).</p></li><li><p>- Ký tự đặc biệt: &lt;b&gt;&amp;\"' % # @ ; 1 &lt; 2 [SUA_TRONG_POPUP]</p></li></ul>","DOC_DATE":"2026-12-19","SIGN_SUBMIT_MODE":"INTERNAL","WAREHOUSE_ID":"90056"}
+GRID {}
+XREF [{"crossRefId":44256,"docHeaderId":38397,"linkDocHeaderId":38389,"linkDocNo":"34/QĐ-CC-KV3","linkType":"DECISION","seqNo":1,"createdAt":"2026-12-19T23:26:18+07:00","createdBy":"luong_chicuc3"}]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

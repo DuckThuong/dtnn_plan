@@ -1,0 +1,16 @@
+BE LOCAL ACT delete USER thukho_kv3
+DELETE 38582 200 {"msg":"Xóa biên bản thành công"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT delete USER luong_chicuc3
+DELETE 38581 200 {"msg":"Xóa biên bản thành công"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

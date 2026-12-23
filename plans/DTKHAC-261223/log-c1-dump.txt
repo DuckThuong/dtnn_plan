@@ -1,0 +1,64 @@
+BE LOCAL ACT dump USER thukho_kv3
+DUMP BBGN/0016/2026/CC-KV3 BBGN DaDuyet NHAP_DTHAU NHAP_LTM_DTHAU attrs {"PLAN_YEAR":"2026","DECISION_NO":"34/QĐ-CC-KV3","CONTRACT_NO":"TEST1_148-CV-CDTNN/HĐMB","CONTRACT_SIGN_DATE":"2026-12-19","SUPPLIER_NAME":"Nhà cung cấp TEST1_","WAREHOUSE_ADDRESS":"Vũ Thư, Thái Bình","STOREHOUSE_ID":"91889","LOT_ID":"92274","NH_SELECTED_SITE":"90056","COMPARTMENT_ID":"91890","UNIT_PRICE":"12000","NH_GOODS_UOM_COUNT":"1","START_DATE":"2026-12-19","END_DATE":"2026-12-19","TOTAL_QTY":"10000","UOM":"5","AMOUNT":"120000000","DELIVERER_ORG":"Nhà cung cấp TEST1_","CONCLUSION":"TEST1_ Hàng giao đủ số lượng, đúng chất lượng.","GOODS_CATEGORY_CODE":"LT","RECEIVER_WAREHOUSE_ID":"90056","SOURCE_CONTRACT_NO":"TEST1_148-CV-CDTNN/HĐMB","GOODS_CLASS_TITLE":"Tên hàng hóa","ORG_UNIT_ID":"12","DOC_DATE":"2026-12-19","SIGN_SUBMIT_MODE":"INTERNAL","WAREHOUSE_ID":"92274"}
+GRID {"DELIVERER_MEMBERS":[{"DELIVERER_NAME":"Đại diện TEST1_","MEMBER_ORG":"Bên giao","MEMBER_POSITION":"Giám đốc"}],"GOODS":[{"ACTUAL_QTY":"10000","AMOUNT":"120000000","GOODS_ID":"1555","IMPORT_VOUCHER_NO":"PNK/0019/2026/CC-KV3","PNK_QTY":"10000","UNIT_PRICE":"12000","UOM":"5"}],"RECEIVER_MEMBERS":[{"MEMBER_NAME":"thukho_kv3"}]}
+XREF [{"crossRefId":44254,"docHeaderId":38395,"linkDocHeaderId":38389,"linkDocNo":"34/QĐ-CC-KV3","linkType":"DECISION","seqNo":1,"createdAt":"2026-12-19T23:12:03+07:00","createdBy":"thukho_kv3"}]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT dump USER luong_chicuc3
+DUMP PNK/0015/2026/CC-KV3 PNK DaDuyet NHAP_KHAC NHAP_LTM_KHAC attrs {"EXT_APPROVAL_UPDATED_BY":"luong_chicuc3","NH_SUM_GOODS_ACTUAL_QTY":"10000","NH_SUM_GOODS_DOC_QTY":"10000","NH_SUM_GOODS_AMOUNT":"120000000","PLAN_YEAR":"2026","DECISION_NO":"20/QĐ-CC-KV3","DECISION_SIGN_DATE":"2026-12-12","CONTRACT_NO":"TEST1_391-QĐ-CDTNN/HĐMB","CONTRACT_SIGN_DATE":"2026-12-12","RECEIVE_DATE":"2026-12-10","SIGN_DATE":"2026-12-14","SUPPLIER_NAME":"Nhà cung cấp TEST1_","HANDOVER_TIME":"2026-12-12T12:55","STOREHOUSE_ID":"91889","COMPARTMENT_ID":"91890","LOT_ID":"92273","NH_SELECTED_LOCATION":"92273","ORDER_DEADLINE_DATE":"2026-12-31","NH_CONTRACT_SITE_KEY":"TEST1_391-QĐ-CDTNN/HĐMB#90056","NH_TRANSFER_SITE_KEY":"20/QĐ-CC-KV3#90056","DELIVERER_NAME":"TEST1_ Trần Người Giao","DELIVERER_ID_NO":"001099000123","GOODS_CATEGORY_CODE":"LT","ORG_UNIT_ID":"12","EXT_APPROVAL_DATE":"2026-12-14","EXT_APPROVAL_NO":"PNK/0015/2026/CC-KV3","SIGN_SUBMIT_MODE":"EXTERNAL","WAREHOUSE_ID":"92273"}
+GRID {"GOODS":[{"ACTUAL_QTY":"10000","AMOUNT":"120000000","DOC_QTY":"10000","GOODS_CODE":"6968","GOODS_ID":"1503","GOODS_NAME":"Gạo tẻ - Đông Xuân - 2026 - xuất xứ Trong nước","UNIT_PRICE":"12000","UOM":"5","WAREHOUSE_ID":"92273"}]}
+XREF [{"crossRefId":43636,"docHeaderId":37885,"linkDocHeaderId":37878,"linkDocNo":"20/QĐ-CC-KV3","linkType":"DECISION","seqNo":1,"createdAt":"2026-12-12T12:57:18+07:00","createdBy":"luong_chicuc3"}]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT dump USER admin_dtnn
+DUMP BBGN/1368/2026/CC-HN BBGN DaDuyet NHAP_DCNB NHAP_VT_DCNB attrs {"PLAN_YEAR":"2026","DECISION_NO":"1360/QĐ-CC-HN","CONTRACT_NO":"QA1129-NHAP-VT2-DCNB-01/HĐVC","CONTRACT_SIGN_DATE":"2026-11-22","SUPPLIER_NAME":"Công ty CP Thiết bị cứu hộ QA1129","WAREHOUSE_ADDRESS":"Phúc Lý, Bắc Từ Liêm, Hà Nội","STOREHOUSE_ID":"16","LOT_ID":"90415","NH_SELECTED_SITE":"9","COMPARTMENT_ID":"90414","UNIT_PRICE":"1500000","NH_GOODS_UOM_COUNT":"1","START_DATE":"2026-11-29","END_DATE":"2026-11-29","TOTAL_QTY":"100","UOM":"15","AMOUNT":"150000000","GOODS_CATEGORY_CODE":"VT","RECEIVER_WAREHOUSE_ID":"9","DELIVERER_ORG":"Công ty CP Thiết bị cứu hộ QA1129","SOURCE_CONTRACT_NO":"QA1129-NHAP-VT2-DCNB-01/HĐVC","EXT_APPROVAL_UPDATED_BY":"qa9.hn.lap","DOC_DATE":"2026-11-29","EXT_APPROVAL_DATE":"2026-11-29","EXT_APPROVAL_NO":"BBGN/1368/2026/CC-HN","SIGN_SUBMIT_MODE":"EXTERNAL","WAREHOUSE_ID":"90415"}
+GRID {"DELIVERER_MEMBERS":[{"MEMBER_ORG":"Nguyễn Văn Giao QA1129","MEMBER_POSITION":"Đại diện NCC"}],"GOODS":[{"ACTUAL_QTY":"100","AMOUNT":"150000000","GOODS_ID":"1506","IMPORT_VOUCHER_NO":"PNK/2267/2026/CC-HN","PNK_QTY":"100","UNIT_PRICE":"1500000","UOM":"15"}],"RECEIVER_MEMBERS":[{"MEMBER_ORG":"QA9 Thủ kho Phúc Lý","MEMBER_POSITION":"Đại diện điểm kho"}]}
+XREF [{"crossRefId":39119,"docHeaderId":31773,"linkDocHeaderId":31388,"linkDocNo":"1360/QĐ-CC-HN","linkType":"DECISION","seqNo":1,"createdAt":"2026-11-29T23:16:24+07:00","createdBy":"qa9.hn.lap"}]
+BLOCKED []
+CE_LOCAL fail http://localhost:8104/api/my-work/summary route.fetch: Request context disposed.
+Call log:
+[2m  - → GET http://localhost:8104/api/my-work/summary[22m
+[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36[22m
+[2m    - accept: application/json, text/plain, */*[22m
+[2m    - accept-encoding: gzip,deflate,br[22m
+[2m    - accept-language: vi[22m
+[2m    - authorization: Bearer ***[22m
+[2m    - cookie: SSO_BID=31da8551-7178-4c1f-9dcb-1089c9b129fd; access_token=%22***; refresh_token=%22***; access_token_expire=%22Wed%2C%2023%20Dec%202026%2014%3A28%3A03%20GMT%22; refresh_token_expire=%22Wed%2C%2023%20Dec%202026%2004%3A58%3A03%20GMT%22[22m
+[2m    - referer: http://localhost:4400/[22m
+[2m    - sec-ch-ua: "Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"[22m
+[2m    - sec-ch-ua-mobile: ?0[22m
+[2m    - sec-ch-ua-platform: "Windows"[22m
+
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT dump USER luong_chicuc3
+DUMP PNK/0008/2026/CC-KV3 PNK DaDuyet NHAP_DCNB NHAP_VT_DCNB attrs {"NH_SUM_GOODS_ACTUAL_QTY":"2500","NH_SUM_GOODS_DOC_QTY":"5000","NH_SUM_GOODS_AMOUNT":"37500000000","PLAN_YEAR":"2026","DECISION_NO":"15/QĐ-CC-KV3","DECISION_SIGN_DATE":"2026-12-11","CONTRACT_NO":"TEST_390-QĐ-CDTNN/HĐVC","CONTRACT_SIGN_DATE":"2026-12-11","RECEIVE_DATE":"2026-12-11","SIGN_DATE":"2026-12-11","DEBIT_ACCOUNT":"131","CREDIT_ACCOUNT":"121","SUPPLIER_NAME":"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO","WH_USED_AREA":"10000000","HANDOVER_TIME":"2026-12-12T13:45","STOREHOUSE_ID":"91889","COMPARTMENT_ID":"91890","LOT_ID":"92272","NH_SELECTED_LOCATION":"92272","ORDER_DEADLINE_DATE":"2026-12-31","NH_CONTRACT_SITE_KEY":"TEST_390-QĐ-CDTNN/HĐVC#90056","NH_TRANSFER_SITE_KEY":"15/QĐ-CC-KV3#90056","DELIVERER_NAME":"Phương","NOTE":"Chỉ VẬT TƯ — luồng lương thực/muối ẩn hẳn ô này; bắt buộc, > 0. Tích lượng kho (kg) mà lô hàng này chiếm dụng. Khi phiếu chuyển Đã duyệt, giá trị cộng vào tích lượng kho đang sử dụng của vị trí (giảm khi Phiếu xuất kho vật tư Đã duyệt trừ ô 5; Hủy văn bản thì cộng trả lại — BA chốt vòng 54 R01) — dùng cho giới hạn sức chứa (BA chốt vòng 50 R01) và báo cáo tích lượng kho, không vào công thức tồn (BA chốt vòng 55 T03) (tồn Vật tư tính theo Số lượng × ĐVT — BA chốt vòng 52 R03, thay vòng 50 R02). Hệ thống KHÔNG quy đổi Số lượng → kg: người dùng tự nhập tay khối lượng (kg) vào ô này khi lập phiếu (BA xác nhận 30/11/2026); trường này chỉ xuất hiện ở Phiếu nhập kho vật tư — Tra cứu hàng tồn kho, Lịch sử biến động, Thẻ kho, Thẻ kiểm kê, Biên bản kiểm kê không hiển thị (BA chốt vòng 52). (Số dư khởi tạo nay CÓ cột này cho Vật tư và cộng vào \"đang sử dụng\" như chứng từ đầu sổ — BA chốt 08/12/2026.) Kiểm lại khi phiếu thành Đã duyệt (Phê duyệt cấp cuối, Cập nhật kết quả duyệt ngoài) — xem Quy ước § Ràng buộc số lượng (cập nhật 26/11/2026: đổi đơn vị m² → tấn; bỏ ô Tích lượng kho còn lại). Giới hạn (BA chốt vòng 50): tổng tích lượng đang sử dụng tại vị trí + 12a ≤ Tích lượng kho thực tế sử dụng được theo khối lượng (kg) của vị trí (Danh mục kho); vượt thì chặn, báo cả hai số; vị trí chưa khai thì không so.","GOODS_CATEGORY_CODE":"VT","ORG_UNIT_ID":"12","EXT_APPROVAL_UPDATED_BY":"luong_chicuc3","EXT_APPROVAL_DATE":"2026-12-11","EXT_APPROVAL_NO":"PNK/0008/2026/CC-KV3","SIGN_SUBMIT_MODE":"EXTERNAL","WAREHOUSE_ID":"92272"}
+GRID {"ATTACHMENT":[{"ATTACH_FILE_NAME":"Lệnh xuất kho (1).pdf","ATTACH_FILE_PATH":"category/2026/12/11/le_nh_xua_t_kho__1__20261211135007298.pdf","ATTACH_FILE_SIZE":"49138","ATTACH_NOTE":"lxk"}],"ATTACH_DOC":[{"ATTACH_FILE_NAME":"Lệnh nhập kho LNK_0009_2026_CC-KV3.pdf","ATTACH_FILE_PATH":"category/2026/12/11/le_nh_nha_p_kho_lnk_0009_2026_cc-kv3_20261211134950664.pdf","ATTACH_FILE_SIZE":"49302","ATTACH_NOTE":"LNK"}],"GOODS":[{"ACTUAL_QTY":"2500","AMOUNT":"37500000000","DOC_QTY":"5000","GOODS_CODE":"MRXCAHKD30kVA","GOODS_ID":"1528","GOODS_NAME":"Máy phát điện 30kVA","TRANSFER_QUOTA_QTY":"5000","UNIT_PRICE":"15000000","UOM":"2","WAREHOUSE_ID":"92272"}]}
+XREF [{"crossRefId":43454,"docHeaderId":37726,"linkDocHeaderId":37675,"linkDocNo":"15/QĐ-CC-KV3","linkType":"DECISION","seqNo":1,"createdAt":"2026-12-11T13:50:13+07:00","createdBy":"luong_chicuc3"}]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BE LOCAL ACT dump USER luong_chicuc3
+DUMP PNK/0014/2026/CC-KV3 PNK DaDuyet NHAP_DCNB NHAP_VT_DCNB attrs {"EXT_APPROVAL_UPDATED_BY":"luong_chicuc3","NH_SUM_GOODS_ACTUAL_QTY":"2500","NH_SUM_GOODS_DOC_QTY":"5000","NH_SUM_GOODS_AMOUNT":"37500000000","PLAN_YEAR":"2026","DECISION_NO":"15/QĐ-CC-KV3","DECISION_SIGN_DATE":"2026-12-11","CONTRACT_NO":"TEST_390-QĐ-CDTNN/HĐVC","CONTRACT_SIGN_DATE":"2026-12-11","BUDGET_REL_CODE":"56437","RECEIVE_DATE":"2026-12-11","SIGN_DATE":"2026-12-11","SUPPLIER_NAME":"CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH THẢO","WH_USED_AREA":"35436","HANDOVER_TIME":"2026-12-11T18:22","STOREHOUSE_ID":"91889","COMPARTMENT_ID":"91890","LOT_ID":"92272","NH_SELECTED_LOCATION":"92272","ORDER_DEADLINE_DATE":"2026-12-31","NH_CONTRACT_SITE_KEY":"TEST_390-QĐ-CDTNN/HĐVC#90056","NH_TRANSFER_SITE_KEY":"15/QĐ-CC-KV3#90056","DELIVERER_NAME":"pHUONG","NOTE":"MRXCAHKD30kVAMRXCAHKD30kVAMRXCAHKD30kVAMRXCAHKD30kVA","GOODS_CATEGORY_CODE":"VT","ORG_UNIT_ID":"12","EXT_APPROVAL_DATE":"2026-12-11","EXT_APPROVAL_NO":"PNK/0014/2026/CC-KV3","SIGN_SUBMIT_MODE":"EXTERNAL","WAREHOUSE_ID":"92272"}
+GRID {"ATTACH_DOC":[{"ATTACH_FILE_NAME":"số tiền.png","ATTACH_FILE_PATH":"category/2026/12/11/so__tie_n_20261211182328174.png","ATTACH_FILE_SIZE":"20619","ATTACH_NOTE":"SỐKOASDAf"}],"GOODS":[{"ACTUAL_QTY":"2500","AMOUNT":"37500000000","DOC_QTY":"5000","GOODS_CODE":"MRXCAHKD30kVA_1","GOODS_ID":"1528","GOODS_NAME":"Máy phát điện 30kVA","TRANSFER_QUOTA_QTY":"5000","UNIT_PRICE":"15000000","UOM":"2","WAREHOUSE_ID":"92272"}]}
+XREF [{"crossRefId":43518,"docHeaderId":37785,"linkDocHeaderId":37675,"linkDocNo":"15/QĐ-CC-KV3","linkType":"DECISION","seqNo":1,"createdAt":"2026-12-11T18:23:40+07:00","createdBy":"luong_chicuc3"}]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

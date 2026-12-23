@@ -1,0 +1,8 @@
+BE LOCAL ACT create USER thukho_kv3
+CREATE LOCAL thukho_kv3 200 {"id":38589,"no":"BCKQ/0007/2026/CC-KV3","st":"DuThao","by":"thukho_kv3"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

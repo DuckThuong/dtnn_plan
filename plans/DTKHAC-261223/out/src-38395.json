@@ -1,0 +1,115 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 38395,
+  "direction": "IMPORT",
+  "docNo": "BBGN/0016/2026/CC-KV3",
+  "approvedDate": "2026-12-19",
+  "planYear": 2026,
+  "orgUnitId": 12,
+  "warehouseId": 92274,
+  "signSubmitMode": "INTERNAL",
+  "method": "NHAP_DTHAU",
+  "contractSignDate": "2026-12-19",
+  "startDate": "2026-12-19",
+  "endDate": "2026-12-19",
+  "conclusion": "TEST1_ Hàng giao đủ số lượng, đúng chất lượng.",
+  "approvalStatus": "DaDuyet",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": false,
+  "canChangeCancelUser": false,
+  "canReject": false,
+  "signedByCurrentUser": true,
+  "cancelLocked": true,
+  "cancelUser": "thukho_kv3",
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "BBGN",
+  "processKey": "NHAP_LTM_DTHAU",
+  "createdBy": "thukho_kv3",
+  "createdAt": "2026-12-19T23:12:02+07:00",
+  "updatedBy": "thukho_kv3",
+  "updatedAt": "2026-12-19T23:13:58+07:00",
+  "status": 1,
+  "signatures": [
+    {
+      "id": 26733,
+      "signRole": "BBGN_k1",
+      "signOrder": 1,
+      "signerName": "Thủ kho chi cục 3",
+      "position": "Thủ kho",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-12-19T23:13:56.845594+07:00"
+    }
+  ],
+  "crossRefs": [
+    {
+      "crossRefId": 44254,
+      "docHeaderId": 38395,
+      "linkDocHeaderId": 38389,
+      "linkDocNo": "34/QĐ-CC-KV3",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-12-19T23:12:03+07:00",
+      "createdBy": "thukho_kv3"
+    }
+  ],
+  "attrs": {
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "34/QĐ-CC-KV3",
+    "CONTRACT_NO": "TEST1_148-CV-CDTNN/HĐMB",
+    "CONTRACT_SIGN_DATE": "2026-12-19",
+    "SUPPLIER_NAME": "Nhà cung cấp TEST1_",
+    "WAREHOUSE_ADDRESS": "Vũ Thư, Thái Bình",
+    "STOREHOUSE_ID": "91889",
+    "LOT_ID": "92274",
+    "NH_SELECTED_SITE": "90056",
+    "COMPARTMENT_ID": "91890",
+    "UNIT_PRICE": "12000",
+    "NH_GOODS_UOM_COUNT": "1",
+    "START_DATE": "2026-12-19",
+    "END_DATE": "2026-12-19",
+    "TOTAL_QTY": "10000",
+    "UOM": "5",
+    "AMOUNT": "120000000",
+    "DELIVERER_ORG": "Nhà cung cấp TEST1_",
+    "CONCLUSION": "TEST1_ Hàng giao đủ số lượng, đúng chất lượng.",
+    "GOODS_CATEGORY_CODE": "LT",
+    "RECEIVER_WAREHOUSE_ID": "90056",
+    "SOURCE_CONTRACT_NO": "TEST1_148-CV-CDTNN/HĐMB",
+    "GOODS_CLASS_TITLE": "Tên hàng hóa",
+    "ORG_UNIT_ID": "12",
+    "DOC_DATE": "2026-12-19",
+    "SIGN_SUBMIT_MODE": "INTERNAL",
+    "WAREHOUSE_ID": "92274"
+  },
+  "gridAttrs": {
+    "DELIVERER_MEMBERS": [
+      {
+        "DELIVERER_NAME": "Đại diện TEST1_",
+        "MEMBER_ORG": "Bên giao",
+        "MEMBER_POSITION": "Giám đốc"
+      }
+    ],
+    "GOODS": [
+      {
+        "ACTUAL_QTY": "10000",
+        "AMOUNT": "120000000",
+        "GOODS_ID": "1555",
+        "IMPORT_VOUCHER_NO": "PNK/0019/2026/CC-KV3",
+        "PNK_QTY": "10000",
+        "UNIT_PRICE": "12000",
+        "UOM": "5"
+      }
+    ],
+    "RECEIVER_MEMBERS": [
+      {
+        "MEMBER_NAME": "thukho_kv3"
+      }
+    ]
+  }
+}

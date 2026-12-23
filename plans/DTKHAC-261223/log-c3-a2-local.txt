@@ -1,0 +1,8 @@
+BE LOCAL ACT create USER luong_chicuc3
+CREATE LOCAL luong_chicuc3 400 {"code":"BUSINESS_VALIDATION_FAILED","msg":"Nhánh đã có chứng từ loại này còn hiệu lực (BCKQ/0006/2026/CC-KV3) — mỗi nhánh chỉ một bản."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
