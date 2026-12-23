@@ -1,0 +1,12 @@
+TREE|LOCAL|tt|21922|status=400|Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.
+TREE|LOCAL|tt|29562|status=400|Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.
+UITREE|LOCAL|tt|ERR locator.waitFor: Timeout 120000ms exceeded.
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 6 [
+  'GET http://localhost:8104/api/my-work/summary',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/21922/decision-tree',
+  'GET http://localhost:8104/api/business-minutes/render?code=QDNH&id=21922',
+  'GET http://localhost:8104/api/business-minutes/21922/decision-tree'
+]

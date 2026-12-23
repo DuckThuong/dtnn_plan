@@ -1,0 +1,8 @@
+SEND LOCAL 38750 grid [["BBKK/0545/2026/CC-HN","Ngăn 02 / Lô 02 - 3","2000","999","-1001"]]
+UPDATE LOCAL 38750 200 
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,7 @@
+CREATE LOCAL 200 38750 BCKCL/0050/2026/CC-HN DuThao admin_dtnn 
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

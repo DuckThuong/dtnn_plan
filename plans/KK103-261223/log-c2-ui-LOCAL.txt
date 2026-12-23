@@ -1,0 +1,13 @@
+UIGRID STT | Ngăn/Lô | Tên hàng | Đơn giá | ĐVT | Số lượng sổ sách | Số lượng thực tế
+UIGRID 1 | Ngăn 02 / Lô 02 - 3 | Gạo tẻ tẻ - Đông Xuân - 2026 Xuất xứ: Việt NAM | 12.000 | Tấn | 2.000 | 2.000
+UIGRID Cộng | 2.000 | 2.000
+UIREQ ["POST business-minutes/grid-rows","POST business-minutes/field-options/batch"]
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 7 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/38750/decision-tree',
+  'GET http://localhost:8104/api/business-minutes/render?code=BCKK_KCL&id=38750',
+  'POST http://localhost:8104/api/business-minutes/grid-rows',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

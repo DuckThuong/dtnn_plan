@@ -1,0 +1,12 @@
+TREE|DEV-CU|admin|29562|branch=29562:6|docs=29572:BBKK:DaDuyet,29627:BBKK:TuChoi,29640:BBKK:DaDuyet,29716:BBKK:DaDuyet,29741:BBKK:TuChoi|locked={}|texts={}|HAS_DIFF=true|SH=Nhà kho A2:duyetDu
+TREE|DEV-CU|admin|29886|branch=29886:6|docs=29896:BBKK:DaHuy,29897:BCKK_KCL:DaHuy,29901:BCKK_KCL:TuChoi,29921:BBKK:TuChoi,29926:BBKK:DaDuyet,30232:BCKK_KCL:DaHuy|locked={}|texts={}|HAS_DIFF=false|SH=Nhà kho A2:duyetDu
+DETAIL|DEV-CU|admin|29926|status=200|BBKK/0545/2026/CC-HN|DaDuyet|cancelLocked=true
+DETAIL|DEV-CU|admin|29572|status=200|BBKK/0514/2026/CC-HN|DaDuyet|cancelLocked=false
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+UITREE|DEV-CU|admin|29562|Biên bản kiểm kê|locked=-
+BLOCKED []

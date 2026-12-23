@@ -1,0 +1,14 @@
+GET LOCAL 38750 200 BCKCL/0050/2026/CC-HN DuThao admin_dtnn grid [["BBKK/0545/2026/CC-HN","Ngăn 02 / Lô 02 - 3","2000","2000","0"]] sum 2000
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+GET LOCAL 38750 200 BCKCL/0050/2026/CC-HN DuThao admin_dtnn grid [["BBKK/0545/2026/CC-HN","Ngăn 02 / Lô 02 - 3","2000","2000","0"]] sum 2000
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
