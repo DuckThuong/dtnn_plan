@@ -1,0 +1,12 @@
+== đối chứng QĐ 30594
+  check 200 blocked = Chưa kết thúc được: còn 1 chứng từ đang chờ duyệt (LNK/2850/2026/CC-HN/QLHDT). Cần duyệt hoặc từ chối xong mới kết thúc được. | open = ["LNK:30601:ChoDuyet"]
+  PASS check 30594 ⇒ chặn pendingDocs Chưa kết thúc được: còn 1 chứng từ đang chờ duyệt (LNK/2850/2026/CC-HN/QLHDT). Cần duyệt hoặc từ chối xong mới kết thúc được.
+  PASS popup "Không thể kết thúc" chỉ liệt kê bản Chờ duyệt (Dự thảo không còn) ["ChoDuyet"]
+  PASS finish 30594 ⇒ 400 pendingDocs 400 Chưa kết thúc được: còn 1 chứng từ đang chờ duyệt (LNK/2850/2026/CC-HN/QLHDT). Cần duyệt hoặc từ chối xong mới kết thúc được.
+== KẾT QUẢ đối chứng QĐ 30594: PASS 3 · FAIL 0 · INFO 0 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

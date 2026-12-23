@@ -30,3 +30,19 @@ Docs: vòng 97 R01, 107 R01, 111 R01 (Kết thúc chỉ chặn Chờ duyệt); v
 
 - **① Kết thúc khi còn Dự thảo / serial Đang nhập:** cần tắt 2 cờ trên DEV (script `fc4db7442b3c`). Chạy trước khi deploy BE ⇒ web DEV cho Kết thúc khi còn Dự thảo nhưng Dự thảo đó vẫn Sửa / Gửi duyệt được (BE cũ chỉ khoá TBNH). Nên chạy **sau** khi deploy BE có #26, rồi E2E Kết thúc 1 nhánh có Dự thảo + nhánh kiểm kê có BB Dự thảo.
 - Câu nhắc serial trên giao diện (màn Nhập hàng vào kho) — chỉ kiểm qua spec + API.
+
+## Bổ sung 23/12 11:58 — E2E ① Kết thúc thật (cửa sổ tắt cờ tạm trên DEV, anh duyệt)
+
+- 11:58:03 chạy script tắt cờ `fc4db7442b3c` (2 dòng `IMPORT_BRANCH_RULE` STATUS=0) → chạy `buoc2/chay-buoc2.sh` trên BE local (FE :4400, config-engine :8104) → **11:58:45 chạy ROLLBACK `232e7bbf595b`** (bật lại 2 cờ). Cửa sổ ≈ 42 giây. Kịch bản, log: `buoc2/` (`chuan-bi.md`, `log-*.txt`).
+- Mốc "trước" (cờ bật, bước 1): cả 4 nhánh Kết thúc ⇒ 400 `draftDocs`.
+
+| Ca | Nhánh | Kết quả |
+|---|---|---|
+| ① + ② + Mở lại | QĐ 35575 `01/QĐ-CC-KV3` (LNK 35579, 36093, PNK 38385 Dự thảo; luong_chicuc3) | **ĐẠT 15/15**: Kết thúc 200 (Hoàn thành); 3 Dự thảo `readOnlyRecord=true`, `finishedDeleteAllowed=true`; PUT Sửa và Gửi duyệt LNK 35579, PNK 38385 ⇒ 400 "đã kết thúc thực hiện — toàn nhánh chỉ xem"; Mở lại 200 ⇒ Đang thực hiện, Dự thảo sửa được lại |
+| ③ serial | QĐ 18484 (Vật tư, PNK 18542 Dự thảo; admin_dtnn) | **ĐẠT 5/5**: Kết thúc 200; `serialEditable` true → false sau Kết thúc → true sau Mở lại |
+| BB kiểm kê Dự thảo | QĐ 9111 `T8-QDKK-MU-A` (4 BBKK Dự thảo) | **ĐẠT**: không còn chặn, Kết thúc 200; Mở lại 200 |
+| Đối chứng Chờ duyệt | QĐ 30594 `1294/QĐ-CC-HN` (LNK Chờ duyệt + 2 PNK Dự thảo) | **ĐẠT 3/3**: vẫn 400 `pendingDocs`; popup chỉ liệt kê bản Chờ duyệt (Dự thảo không còn) |
+
+- Sau ROLLBACK (SELECT): 2 cờ STATUS=1; QĐ 35575, 18484, 9111 không còn `EXEC_FINISHED_AT` / lý do thiếu chỉ tiêu, `COMPLETED_AT` null — dữ liệu trở lại như trước.
+- **Chưa thử được:** "serial Đang nhập không chặn Kết thúc" — mọi nhánh có NHVK Đang nhập trên DEV đều còn Chờ duyệt (đã thử 2421, 8698, 12487, 31867, 30594). Luật này chỉ là cờ `FINISH_BLOCK_SERIAL_IN_PROGRESS` (code có sẵn, có unit test).
+- **Còn lại khi deploy:** chạy lại script `fc4db7442b3c` **sau** khi deploy BE (không ROLLBACK).

@@ -1,0 +1,29 @@
+== ca1 QĐ 35575 — chờ BE local nhận cờ đã tắt (cache 60 s)
+  cờ đã tắt trên BE local sau 1 s; blocked = NONE
+  PASS check 35575 ⇒ không còn chặn NONE
+-- trước Kết thúc: Dự thảo vẫn sửa được
+  PASS render LNK 35579 (LNK/0001/2026/CC-KV3, DuThao) ⇒ readOnlyRecord=false, finishedDeleteAllowed=false 200 false/false Success
+  PASS render LNK 36093 (LNK/0002/2026/CC-KV3, DuThao) ⇒ readOnlyRecord=false, finishedDeleteAllowed=false 200 false/false Success
+  PASS render PNK 38385 (PNK/0018/2026/CC-KV3, DuThao) ⇒ readOnlyRecord=false, finishedDeleteAllowed=false 200 false/false Success
+-- a. Kết thúc nhập hàng
+  PASS finish 35575 ⇒ 200 200 executionStatus=HoanThanh
+-- b. Dự thảo còn lại chỉ Xem · Xóa
+  PASS render LNK 35579 ⇒ readOnlyRecord=true, finishedDeleteAllowed=true 200 true/true Success
+  PASS render LNK 36093 ⇒ readOnlyRecord=true, finishedDeleteAllowed=true 200 true/true Success
+  PASS render PNK 38385 ⇒ readOnlyRecord=true, finishedDeleteAllowed=true 200 true/true Success
+  PASS PUT update LNK 35579 ⇒ 400 finishedReadOnly 400 Quyết định 01/QĐ-CC-KV3 đã kết thúc thực hiện — toàn nhánh chỉ xem. Mở lại hồ sơ để tiếp tục.
+  PASS PUT submit LNK 35579 ⇒ 400 (chặn Gửi duyệt) 400 Quyết định 01/QĐ-CC-KV3 đã kết thúc thực hiện — toàn nhánh chỉ xem. Mở lại hồ sơ để tiếp tục.
+  PASS PUT update PNK 38385 ⇒ 400 finishedReadOnly 400 Quyết định 01/QĐ-CC-KV3 đã kết thúc thực hiện — toàn nhánh chỉ xem. Mở lại hồ sơ để tiếp tục.
+  PASS PUT submit PNK 38385 ⇒ 400 (chặn Gửi duyệt) 400 Quyết định 01/QĐ-CC-KV3 đã kết thúc thực hiện — toàn nhánh chỉ xem. Mở lại hồ sơ để tiếp tục.
+-- d. Mở lại
+  INFO reopen 35575 ⇒ 200 executionStatus=DangThucHien
+  PASS sau Mở lại render LNK 35579 ⇒ readOnlyRecord=false 200 false/false
+  PASS sau Mở lại render LNK 36093 ⇒ readOnlyRecord=false 200 false/false
+  PASS sau Mở lại render PNK 38385 ⇒ readOnlyRecord=false 200 false/false
+== KẾT QUẢ ca1 QĐ 35575: PASS 15 · FAIL 0 · INFO 1 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

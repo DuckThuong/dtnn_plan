@@ -1,0 +1,16 @@
+-- QĐ 18484
+  check 200 blocked = Không thể kết thúc nhập hàng. Hiện còn 01 chứng từ ở trạng thái Dự thảo: PNK/1854/2026/CC-HN. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục. | open = ["PNK:18542:DuThao"] | thiếu chỉ tiêu = 1
+  PASS finish 18484 ⇒ 400 draftDocs/serialInProgress (mốc trước) 400 Không thể kết thúc nhập hàng. Hiện còn 01 chứng từ ở trạng thái Dự thảo: PNK/1854/2026/CC-HN. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục.
+-- QĐ 9111
+  check 200 blocked = Không thể kết thúc nhập hàng. Hiện còn 04 chứng từ ở trạng thái Dự thảo: BBKK-0557/2026, BBKK-0558/2026, BBKK-0565/2026, BBKK-0566/2026. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục. | open = ["BBKK:13133:DuThao","BBKK:13136:DuThao","BBKK:13140:DuThao","BBKK:13141:DuThao"] | thiếu chỉ tiêu = 0
+  PASS finish 9111 ⇒ 400 draftDocs/serialInProgress (mốc trước) 400 Không thể kết thúc nhập hàng. Hiện còn 04 chứng từ ở trạng thái Dự thảo: BBKK-0557/2026, BBKK-0558/2026, BBKK-0565/2026, BBKK-0566/2026. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục.
+-- QĐ 30594
+  check 200 blocked = Chưa kết thúc được: còn 1 chứng từ đang chờ duyệt (LNK/2850/2026/CC-HN/QLHDT). Cần duyệt hoặc từ chối xong mới kết thúc được. | open = ["LNK:30601:ChoDuyet","PNK:37986:DuThao","PNK:38000:DuThao"] | thiếu chỉ tiêu = 1
+  INFO QĐ 30594 KHÔNG bị chặn bởi Dự thảo/serial ⇒ không gọi finish
+== KẾT QUẢ 00-moc-truoc: PASS 2 · FAIL 0 · INFO 1 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

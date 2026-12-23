@@ -1,0 +1,13 @@
+-- QĐ 35575
+  check 200 blocked = Không thể kết thúc nhập hàng. Hiện còn 03 chứng từ ở trạng thái Dự thảo: LNK/0001/2026/CC-KV3, LNK/0002/2026/CC-KV3, PNK/0018/2026/CC-KV3. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục. | open = ["LNK:35579:DuThao","LNK:36093:DuThao","PNK:38385:DuThao"] | thiếu chỉ tiêu = 1
+  PASS finish 35575 ⇒ 400 draftDocs/serialInProgress (mốc trước) 400 Không thể kết thúc nhập hàng. Hiện còn 03 chứng từ ở trạng thái Dự thảo: LNK/0001/2026/CC-KV3, LNK/0002/2026/CC-KV3, PNK/0018/2026/CC-KV3. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục.
+-- QĐ 38435
+  check 200 blocked = Không thể kết thúc nhập hàng. Hiện còn 01 chứng từ ở trạng thái Dự thảo: PNK/0020/2026/CC-KV3. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục. | open = ["PNK:38463:DuThao"] | thiếu chỉ tiêu = 1
+  PASS finish 38435 ⇒ 400 draftDocs/serialInProgress (mốc trước) 400 Không thể kết thúc nhập hàng. Hiện còn 01 chứng từ ở trạng thái Dự thảo: PNK/0020/2026/CC-KV3. Vui lòng gửi duyệt hoặc xóa chứng từ trước khi tiếp tục.
+== KẾT QUẢ 00-moc-truoc: PASS 2 · FAIL 0 · INFO 0 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

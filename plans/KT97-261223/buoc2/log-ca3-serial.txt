@@ -1,0 +1,22 @@
+== ca3 QĐ 18484 — chờ BE local nhận cờ đã tắt
+  cờ đã tắt trên BE local sau 0 s; blocked = NONE
+  PASS check 18484 ⇒ không còn chặn NONE
+  vouchers (trước) 200 ["PNK/1854/2026/CC-HN:DuThao:serialEditable=true:entered=2/2"]
+  PASS PNK 18542 Dự thảo trước Kết thúc ⇒ serialEditable=true 
+-- a. Kết thúc nhập hàng
+  PASS finish 18484 ⇒ 200 200 executionStatus=HoanThanh
+-- c. serial PNK Dự thảo chỉ xem
+  vouchers (sau Kết thúc) 200 ["PNK/1854/2026/CC-HN:DuThao:serialEditable=false:entered=2/2"]
+  PASS PNK 18542 Dự thảo sau Kết thúc ⇒ serialEditable=false 
+  INFO render PNK 18542 400 (admin_dtnn không xem được Dự thảo của người khác — bỏ qua) Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.
+-- d. Mở lại
+  INFO reopen 18484 ⇒ 200 
+  vouchers (sau Mở lại) 200 ["PNK/1854/2026/CC-HN:DuThao:serialEditable=true:entered=2/2"]
+  PASS PNK 18542 sau Mở lại ⇒ serialEditable=true 
+== KẾT QUẢ ca3 QĐ 18484: PASS 5 · FAIL 0 · INFO 2 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

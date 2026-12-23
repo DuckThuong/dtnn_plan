@@ -1,0 +1,15 @@
+== ca BBKK QĐ 9111 — chờ BE local nhận cờ đã tắt
+  cờ đã tắt trên BE local sau 0 s; blocked = NONE
+  PASS check 9111 ⇒ không còn chặn (BBKK Dự thảo không chặn) NONE
+-- a. Kết thúc nhập hàng
+  PASS finish 9111 ⇒ 200 200 executionStatus=HoanThanh
+-- d. Mở lại
+  INFO reopen 9111 ⇒ 200 
+  INFO check sau Mở lại: NONE
+== KẾT QUẢ ca BBKK QĐ 9111: PASS 2 · FAIL 0 · INFO 2 · ghi=BẬT
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
