@@ -1,0 +1,11 @@
+DETAIL 13047 200 PNK PNK/1692/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+RENDER 13047 200 {"readOnlyRecord":true,"finishedDeleteAllowed":true,"branchLockedFields":["DECISION_NO"]}
+DETAIL 6210 200 PNK PNK/0600/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+RENDER 6210 200 {"readOnlyRecord":true,"finishedDeleteAllowed":true,"branchLockedFields":["DECISION_NO"]}
+VOUCHER 200 PNK/0479/2026/CC-HN status=DaDuyet serialEditable=false
+VOUCHER 200 PNK/0600/2026/CC-HN status=DuThao serialEditable=false
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

@@ -1,0 +1,5 @@
+DETAIL 13047 200 PNK PNK/1692/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+RENDER 13047 200 {"readOnlyRecord":false,"finishedDeleteAllowed":false,"branchLockedFields":["DECISION_NO"]}
+DETAIL 6210 200 PNK PNK/0600/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+RENDER 6210 200 {"readOnlyRecord":false,"finishedDeleteAllowed":false,"branchLockedFields":["DECISION_NO"]}
+BLOCKED []

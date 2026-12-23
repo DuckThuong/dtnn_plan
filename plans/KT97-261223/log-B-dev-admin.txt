@@ -1,0 +1,5 @@
+DETAIL 13047 200 PNK PNK/1692/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+DETAIL 6210 200 PNK PNK/0600/2026/CC-HN status=DuThao finishedDeleteAllowed=undefined readOnly=false 
+VOUCHER 200 PNK/0479/2026/CC-HN status=DaDuyet serialEditable=false
+VOUCHER 200 PNK/0600/2026/CC-HN status=DuThao serialEditable=true
+BLOCKED []
