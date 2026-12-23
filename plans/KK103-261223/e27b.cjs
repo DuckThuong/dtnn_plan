@@ -7,7 +7,7 @@ module.exports = async ({ api, log }) => {
   if (act === 'get') { const g = await api('GET', `${CE}/business-minutes/${id}`); const d = g.body?.data || {}; log('GET', be, id, g.status, d.docNo, d.approvalStatus, d.createdBy, 'grid', grid(d), 'sum', d.attrs?.NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY); return; }
   if (act === 'delete') { const r = await api('DELETE', `${CE}/business-minutes/delete/${id}`); log('DELETE', be, id, r.status, brief(r)); return; }
   if (act === 'create') {
-    const d = JSON.parse(fs.readFileSync(`${DIR}/../DTKHAC-261223/out/src-${process.env.SRC}.json`, 'utf8'));
+    const d = JSON.parse(fs.readFileSync(`${DIR}/out/src-${process.env.SRC}.json`, 'utf8'));
     const m = { ...d }; for (const k of ['docHeaderId', 'docNo', 'approvalStatus', 'executionStatus', 'approvedDate', 'signatures', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'cancelReason', 'cancelledBy', 'cancelledAt', 'processInstanceId', 'branchKey', 'extSendRef', 'extSentAt', 'signSubmitMode', 'currentFileKey']) delete m[k];
     m.attrs = { ...d.attrs }; delete m.attrs.SIGN_SUBMIT_MODE; delete m.attrs.DOC_NO; m.attrs.DOC_DATE = '2026-12-23';
     m.crossRefs = (d.crossRefs || []).map((c) => ({ linkDocHeaderId: c.linkDocHeaderId, linkDocNo: c.linkDocNo, linkType: c.linkType, seqNo: c.seqNo }));

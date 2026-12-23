@@ -1,0 +1,103 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 30232,
+  "direction": "IMPORT",
+  "docNo": "BCKCL/0044/2026/CC-HN",
+  "approvedDate": "2026-11-27",
+  "planYear": 2026,
+  "warehouseId": 16,
+  "signSubmitMode": "INTERNAL",
+  "method": "NHAP_CLKK_DK",
+  "approvalStatus": "DaHuy",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": false,
+  "canChangeCancelUser": false,
+  "canReject": false,
+  "signedByCurrentUser": false,
+  "cancelLocked": false,
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "BCKK_KCL",
+  "processKey": "NHAP_LTM_CLKK_DK",
+  "createdBy": "truongdonvi",
+  "createdAt": "2026-11-27T13:18:31+07:00",
+  "updatedBy": "thuong_testkho",
+  "updatedAt": "2026-11-28T11:05:27+07:00",
+  "status": 1,
+  "signatures": [
+    {
+      "id": 22523,
+      "signRole": "BCKK_KCL_k1",
+      "signOrder": 1,
+      "signerName": "Trưởng đơn vị",
+      "position": "Trưởng phòng TC, HC & KT (demo)",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-11-27T13:22:36.351706+07:00"
+    },
+    {
+      "id": 22599,
+      "signRole": "BCKK_KCL_k2",
+      "signOrder": 2,
+      "signerName": "DuckThuong Trịnh",
+      "position": "Trưởng điểm kho",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-11-27T14:27:16.961299+07:00"
+    }
+  ],
+  "crossRefs": [
+    {
+      "crossRefId": 37580,
+      "docHeaderId": 30232,
+      "linkDocHeaderId": 29886,
+      "linkDocNo": "1236/QĐ-CC-HN",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-11-27T13:18:31+07:00",
+      "createdBy": "truongdonvi"
+    }
+  ],
+  "attrs": {
+    "NH_SUM_STOCKTAKE_RESULT_BOOK_QTY": "2000",
+    "NH_SUM_STOCKTAKE_RESULT_ACTUAL_QTY": "2000",
+    "NH_SUM_STOCKTAKE_RESULT_DIFFERENCE_QTY": "0",
+    "DECISION_NO": "1236/QĐ-CC-HN",
+    "BRANCH_UNIT_ID": "6",
+    "STOREHOUSE_ID": "16",
+    "NH_SELECTED_SITE": "9",
+    "NH_STOCKTAKE_DATE": "2026-11-27",
+    "BBKK_COVERED_NOS": "BBKK/0545/2026/CC-HN",
+    "GOODS_CATEGORY_CODE": "LT",
+    "DOC_DATE": "2026-11-27",
+    "SIGN_SUBMIT_MODE": "INTERNAL",
+    "WAREHOUSE_ID": "16"
+  },
+  "gridAttrs": {
+    "ATTACHMENT": [
+      {
+        "ATTACH_FILE_NAME": "Ảnh chụp màn hình 2026-10-02 145155.png",
+        "ATTACH_FILE_PATH": "category/2026/11/27/a_nh_chu_p_ma_n_hi_nh_2026-10-02_145155_20261127131921687.png",
+        "ATTACH_FILE_SIZE": "575049"
+      }
+    ],
+    "STOCKTAKE_RESULT": [
+      {
+        "ACTUAL_QTY": "2000",
+        "BBKK_DOC_NO": "BBKK/0545/2026/CC-HN",
+        "BOOK_QTY": "2000",
+        "DIFFERENCE_QTY": "0",
+        "GOODS_ID": "1503",
+        "GOODS_NAME": "Gạo tẻ tẻ - Đông Xuân - 2026 Xuất xứ: Việt NAM",
+        "LOT_NAME": "Ngăn 02 / Lô 02 - 3",
+        "UNIT_PRICE": "12000",
+        "UOM": "11"
+      }
+    ]
+  }
+}
