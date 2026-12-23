@@ -200,8 +200,106 @@ Ghi chú môi trường: LOCAL = FE `:4400` + config-engine local `:8104` + **DB
 
 Regression: in và xem LNK / QĐ / PNK / BBGN các trạng thái; Thẻ kho / tồn kho với số lượng sau quy đổi; LXK (cùng cơ chế `signatureRows`).
 
-## Chờ anh / BA chốt
+## Rà soát mở rộng issue 3: chứng từ khác có số tương tự (DEV, 23/12)
 
-- **Issue 1:** hướng A (quy đổi Tấn → kg ở job đồng bộ) hay B (hiện ĐVT theo hợp đồng). Cần BA.
-- **Issue 2:** hướng A (không tự điền ô LABEL rỗng sau khi trình) hay B (Xem văn bản bản Dự thảo / Từ chối dựng theo form).
-- **Issue 4:** cách (1) `signatureRows` hay (2) sửa mẫu, và có đổi tên bước BPMN `LNK_k2` không.
+Cách kiểm:
+- **(1) Tính:** quét 18 mẫu in DEV (`quet-o-so-mau-in.cjs` → `quet-o-so-mau-in-DEV.tsv`). Với mỗi ô in số, tính số chữ số tối đa vừa một dòng từ độ rộng ô, lề và cỡ chữ. Cách tính khớp với LNK đã thấy thật (Thành tiền tối đa 10 chữ số).
+- **(2) Dựng thật:** `render-current-template` (GET, `BLOCKED []`) cho chứng từ DEV có số lớn nhất từng loại. PDF và ảnh ở `anh-khac/`.
+
+| Chứng từ | Chứng từ DEV đã dựng | Kết quả | Ô gãy | Nguyên nhân |
+|---|---|---|---|---|
+| **PNK** | 37785 (Đã duyệt), 29619 | **CONFIRMED** | Đơn giá `15.000.` / `000`; Thành tiền + Cộng `37.500.000` / `.000` | Đơn giá 8 chữ số tối đa 7; Tổng thành tiền tối đa 8 chữ số |
+| **PXK** | 37699, 2197 (Đã duyệt) | **CONFIRMED** | SL `5.000,00` / `0`; Đơn giá `185.00` / `0.000,` / `000`; Thành tiền + Cộng | Cột hẹp (Đơn giá 907 twip) **và** định dạng `#,##0.000` (mọi số có thêm `,000`) |
+| **LXK** | 3266, 2196 | **CONFIRMED** | Đơn giá `185.000.000,0` / `00`; Thành tiền `925.000.000,00` / `0`; SL | Định dạng `#,##0.000` + cột Thành tiền tối đa 11 ký tự số |
+| **PHH** | 26235 (Đã duyệt) | **CONFIRMED** | Đơn giá `9.800.` / `000,00` / `0`; Thành tiền `9.800.000,0` / `00` (số chỉ 7 chữ số) | Định dạng `#,##0.000` + Đơn giá 907 twip |
+| **BBGN** | 21881, 38370 | **CONFIRMED** | Đơn giá `250.000.` / `000` | Đơn giá tối đa 8 chữ số; Thành tiền tối đa 9 (10 chữ số trở lên sẽ gãy) |
+| **QĐ nhập hàng** (gói thầu) | 820 (Đã duyệt) | **CONFIRMED** | SL `1.500.0` / `00` (kg); Thành tiền + Tổng cộng `20.850.000` / `.000` | Lưới `IMPORT_PACKAGE`: SL tối đa 5, Đơn giá 5, Thành tiền 8 chữ số |
+| QĐ nhập hàng (giao điểm kho) | — (DEV chưa có dòng tiền) | Tính | Thành tiền `WH_ASSIGN_AMOUNT` tối đa 10 chữ số | Giống LNK |
+| **BBĐC** | 1949 (dữ liệu test 333.333.323) | **CONFIRMED**; dữ liệu thật: Tính | SL thực hiện `333.333.` / `323` | Ô SL tối đa 6 chữ số. [Inference] 1.500.000 kg (7 chữ số) cũng gãy |
+| BKPN | — | Tính | Tổng SL tối đa 6 chữ số (DEV lớn nhất 6) | Sát ngưỡng |
+| LNK (biến thể có Ký hiệu) | — | Tính | SL tối đa 6 chữ số (DEV có 7) | Đã nới trong mẫu 261223 |
+| QĐXH, BKCH, Thẻ kho, Thẻ kiểm kê, BBXNKL | — | Không thấy nguy cơ | — | Ô đủ rộng so với số liệu DEV |
+
+Ghi chú:
+- PXK / LXK / PHH thuộc nhóm xuất. `DOC_TEMPLATE_FIELD.FORMAT_PATTERN` = `#,##0.000` cho cả tiền và số lượng, nên "5" in thành "5,000" và "925.000.000" thành "925.000.000,000". Cần BA / nhóm xuất chốt có giữ 3 số lẻ không.
+- Nhóm nhập dùng `#,##0` (tiền) và `#,##0.###` / `#,##0.##` (số lượng), không có đuôi thừa.
+- UAT: có PNK 38733 / 38738 thành tiền 10–11 chữ số. Không dựng PDF được vì màn đăng nhập UAT (23/12 tối) đã thêm bước **OTP** cho "Đăng nhập bằng tài khoản". Mẫu UAT là file khác, chưa kiểm.
+- Hướng sửa giống LNK: chia lại độ rộng cột trong mẫu từng loại. Với nhóm xuất, cần chốt định dạng số trước.
+- **Anh chốt 23/12: sửa luôn PNK, BBGN, QĐ, BBĐC** (xem mục "Issue 3 + 4: đã làm"). Nhóm xuất chờ chốt định dạng.
+
+## Chị Lương xác nhận 23/12
+
+| Issue | Xác nhận | Xử lý |
+|---|---|---|
+| 1. ĐVT | Hệ thống hợp đồng nguồn trả Tấn, chưa biết sửa thế nào | Tạm thời sửa tay ở **nguồn hợp đồng** (xem dưới). Sửa gốc (quy đổi khi đồng bộ) chờ BA |
+| 2. PTTT | LNK lập mới đã hiện hình thức thanh toán | Không sửa. Chỉ lệch ở chứng từ lưu **trước** khi hợp đồng có PTTT |
+| 3. Giá xuống dòng | Sửa được thì sửa | Mẫu `LNK-3chan-261223.docx`: chia lại độ rộng cột |
+| 4. Chân ký | Đã chốt chữ, "nhìn cân đối là ok" | Cùng mẫu 261223: "Phòng Tài chính – Kế toán" (một dòng, cân giữa 3 cột) |
+
+**Issue 1: cách sửa tay để LNK hiện đúng (theo kg)**
+
+- Trên form LNK **không** sửa tay được:
+  - Đơn giá chỉ đọc, lấy theo hợp đồng.
+  - Số lượng bị luật `SUM_SCOPED` chặn không vượt số lượng hợp đồng (1.050).
+- Sửa trực tiếp `SYNC_CONTRACT_GOODS` trong DB **không bền**: `SYNC_JOB` ghi lại dòng 4674 nhiều lần trong ngày (17:14, rồi 17:25).
+- Cách được: bên hệ thống hợp đồng sửa dòng hàng của hợp đồng `HD2600391208_2612081430` theo kg:
+  - ĐVT: kg
+  - Số lượng: 1.050.000
+  - Đơn giá: 11.367
+  - Thành tiền giữ nguyên 11.935.350.000
+- Sau lượt đồng bộ kế tiếp, **lập LNK mới**. LNK 38728 Đã duyệt giữ nguyên.
+- Lưu ý dữ liệu test: QĐ `04/QĐ-CC-HN` giao điểm kho 24.800 kg, còn hợp đồng là 1.050 tấn (= 1.050.000 kg). Hai số không khớp nhau. Luật số lượng của hình thức đấu thầu chỉ so với hợp đồng.
+- Không nên đổi `GOODS.UOM` của hàng 1539 sang Tấn: làm lệch QĐ, phiếu và thẻ kho đã ghi theo kg.
+
+**Issue 3 + 4: đã làm, đã lên DEV 23/12 18:20**
+
+Mẫu mới ở `code/backend/category-service/src/main/resources/doc-templates/`, công cụ dựng ở `plans/MAUIN-COT-SO-261223/`.
+
+| Mẫu mới (SHA12) | Gốc (đang chạy DEV) | Thay đổi |
+|---|---|---|
+| `LNK-3chan-261223.docx` (`7E84D9D5F24B`) | `LNK-3chan-261209` | Không Ký hiệu: STT 550 · Tên 1461 · ĐVT 600 · SL 1100 · Đơn giá 1250 · Thành tiền 1700 · Ghi chú 870. Có Ký hiệu: SL 850→1000, Đơn giá 1200→1250, Thành tiền 1450→1600. Chân ký "Phòng Tài chính – Kế toán" |
+| `PNK-261223.docx` (`23188999B61D`) | `PNK-261218` | SL 1050→1120 (x2), Đơn giá 850→1250, Thành tiền 1150→1650; bớt Tên 3221→2431, Mã số 1250→1100, ĐVT 800→700 |
+| `BBGN-261223.docx` (`BFA760AC8A76`) | `BBGN-261216` | Bảng nhập VT: Đơn giá 1077→1450, SL 1300→1350, Tên bớt. Bảng nhập LT / muối: Đơn giá 1150→1300, SL 1300→1350, Thành tiền 2000→1850. **Bảng chiều xuất giữ nguyên** |
+| `QDNH-261223.docx` (`65E741A431D3`) | `QDNH-261220b` (chỉ có trên DEV, đã đưa bản gốc vào repo) | Gói thầu: SL 845→1120, Đơn giá 845→1220, Thành tiền 1127→1570; bớt các cột chữ. Giao điểm kho: SL 1100→1150, Thành tiền 1400→1650; Địa điểm bớt |
+| `BBDC-261223.docx` (`55190A2F6369`) | `v55so-bbdc-261218-moc-ky` (chỉ có trên DEV, bản gốc đưa vào repo `BBDC-261218-moc-ky.docx`) | SL theo HĐ / thực hiện 1000→1200, Tăng / Giảm 800→900, Số bao bì 711→780; bớt Ngăn kho 1600→1300, Số chứng từ nhập 2250→1881 |
+
+- Chỉ đổi độ rộng cột lưới (`gridCol` / `tcW`). Tổng bề ngang từng bảng giữ nguyên. Không đổi chữ, gộp ô, placeholder (trừ nhãn chân ký LNK). Code ký LNK dò theo mốc `LNK-SIGN-n` nên đổi nhãn không ảnh hưởng.
+- Script gộp (một việc một script): `config-engine-service/.../db/update-nhap-hang-261223-mau-in-cot-so-chan-ky.sql` + `-ROLLBACK.sql`. 5 `UPDATE DOC_TYPE.TEMPLATE_PATH`, mỗi câu chỉ áp khi đang là bản DEV trước đó; SIT / UAT 0 dòng.
+- Unit test `Lnk261223MauInTest` 6/6, `MauInCotSo261223Test` 20/20. Kiểm:
+  - chỉ `document.xml` đổi;
+  - bỏ độ rộng thì hai bản trùng khít;
+  - đúng các bảng theo kế hoạch đổi lưới;
+  - ô số đủ rộng;
+  - SHA trong script khớp tệp.
+- Xem thử (điền số lớn: tiền 123.456.789.012, đơn giá 250.000.000, SL 10.000.000; chuyển PDF qua LibreOffice DEV):
+  - Bản cũ: gãy ở PNK, BBGN, QĐ, BBĐC.
+  - Bản mới: hết gãy, trừ bảng chiều xuất của BBGN (cố ý giữ).
+  - LNK có Ký hiệu chỉ đủ tới 14 ký tự tiền (dưới 100 tỷ).
+- SIT / UAT: mẫu là file khác, phải tải mẫu đang chạy về và dựng bản riêng.
+- Tên bước BPMN `LNK_k2` vẫn là "Phòng TCKT" (hiện ở banner / popup Người ký). Chưa đổi.
+
+**Đã chạy DEV 23/12 (anh đồng ý)**
+
+| Giờ | Việc | Kết quả |
+|---|---|---|
+| 18:19 | Upload 5 tệp (`tools/dev-sql-runner/dev-upload.js`) vào `ims:category/doc-templates/mauin-{lnk-3chan,pnk,bbgn,qdnh,bbdc}-261223/` | HTTP 200 x5; tải ngược về SHA khớp cả 5 |
+| 18:20 | Script `update-nhap-hang-261223-mau-in-cot-so-chan-ky.sql`, mã `efc519b1d80d` | 5 dòng, COMMIT. `TEMPLATE_PATH` 5 loại = khoá 261223, `UPDATED_BY=mau-in-cot-so-261223` |
+| 18:20 | `PUT /category/api/doc-type/refresh-cache` | HTTP 200 |
+
+ROLLBACK: `update-nhap-hang-261223-mau-in-cot-so-chan-ky-ROLLBACK.sql` (trả 5 khoá cũ). Tệp 261223 trên ims giữ lại.
+
+**E2E DEV sau khi đổi** (tài khoản `admin_dtnn`, chặn mọi request ghi, `BLOCKED []`; PDF / ảnh `plans/RV4-261223/anh-sau-sua/`, log `log-DEV-sau-sua.txt`)
+
+| Chứng từ | Trước | Sau |
+|---|---|---|
+| LNK 827 / 935 / 983 (mẫu hiện hành) | `20.850.000.00` / `0`; "Phòng TCKT" | Một dòng; "Phòng Tài chính – Kế toán" |
+| LNK 1979, 12637 (Dự thảo, Xem văn bản `render?view=true`) | — | Một dòng; "Phòng Tài chính – Kế toán" |
+| **Popup web "Xem mẫu in chứng từ"** LNK 1979 (biến thể có Ký hiệu) | — | Ảnh `DEV-LNK-1979-popup-xem-van-ban.png`: Đơn giá, Thành tiền một dòng, chân ký đầy đủ một dòng |
+| PNK 37785 | `15.000.` / `000`; `37.500.000` / `.000` | `15.000.000`, `37.500.000.000` một dòng |
+| PNK 29619 (Dự thảo) + **popup web** | `250.000.00` / `0` | `250.000.000` một dòng (`DEV-PNK-29619-popup-xem-van-ban.png`) |
+| BBGN 21881, 38370 | `250.000.` / `000` | `250.000.000` một dòng |
+| QĐ 820 | `1.500.0` / `00`; `20.850.000` / `.000` | Một dòng. Ô Tổng cộng SL in "1.500.000" rồi "Kg" xuống dòng (số không gãy) |
+| BBĐC 23450 | — | Không gãy |
+| BBĐC 1949 (dữ liệu test 333.333.323, 9 chữ số) | `333.333.` / `323` | Vẫn gãy chữ số cuối: vượt mức thiết kế 8 chữ số (10 triệu kg) |
+
+LNK 11795 / 11806 trả 400 "Không tìm thấy chứng từ… không có quyền xem" do phân quyền dữ liệu của tài khoản test, không phải do mẫu.

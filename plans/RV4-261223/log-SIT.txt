@@ -1,0 +1,10 @@
+LOGIN OK SIT C1_QLH_CV1
+API|SIT|31446|{"s":200,"docNo":"LNK/0017/2026/G12.32.01","st":"DaDuyet","pmSaved":"Chuyển khoản","contract":"266/2026/HĐMB-CDTNN","goods":{"g":"1546","uom":"5","qty":"1000000","price":"11312","amt":"11312000000"},"uomSrc":[{"value":"5","label":"Kg"}],"pmSrc":[{"value":"Chuyển khoản","label":"Chuyển khoản"}]}
+PDF|SIT|31446|OK
+PDF|SIT|31446-mau-hien-hanh|OK
+UI|SIT|31446|{"pm":"Chuyển khoản","grid":["1 | Gạo trắng thơm - Hạt ngắn - Tỷ lệ tấm 15% - Đông Xuân - 2026 - xuất xứ Trong nước | Kg | 1.000.000 | 11.312 | 11.312.000.000 | —"],"banner":""}
+API|SIT|31498|{"s":200,"docNo":"LNK/0019/2026/G12.32.01/G12.32.01.011","st":"DaDuyet","contract":"48/2026/HĐMB-DTKV.I","goods":{"g":"1532","uom":"1","qty":"99","price":"5000000","amt":"495000000"},"uomSrc":[{"value":"1","label":"Bộ"}],"pmSrc":[{"value":"Chuyển khoản","label":"Chuyển khoản"}]}
+PDF|SIT|31498|OK
+PDF|SIT|31498-mau-hien-hanh|OK
+UI|SIT|31498|{"pm":"Chuyển khoản","grid":[],"banner":""}
+BLOCKED []

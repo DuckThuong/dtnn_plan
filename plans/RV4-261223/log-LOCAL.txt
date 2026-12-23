@@ -1,0 +1,43 @@
+API|LOCAL|827|200|LNK/0004/2026/CC-HN|DaDuyet|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=20/2026/DTKV.I-HĐMB|GOODS=[{"g":"1503","uom":"5","qty":"1500000","price":"13900","amt":"20850000000"}]
+SRC-UOM|LOCAL|827|200|[{"value":"5","label":"Kg"}]
+SRC-PM|LOCAL|827|200|[{"value":"Tiền mặt","label":"Tiền mặt"}]
+RENDER|LOCAL|827|200|application/pdf;charset=UTF-8|493560 byte
+UI|LOCAL|827|PM=ChuyenKhoan|GRID=["1 | — | Kg | — | — | — | E2E"]
+BLOCKED []
+CE_LOCAL hits 9 [
+  'GET http://localhost:8104/api/business-minutes/render?code=LNK&id=827',
+  'GET http://localhost:8104/api/business-minutes/827?includeDocument=false',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]
+CURTPL|LOCAL|827|500|application/json|139
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+BODY 500 {"timestamp":"23/12/2026 16:40:25","status":500,"error":"Internal Server Error","path":"/api/business-minutes/827/render-current-template"}
+BLOCKED []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+API|LOCAL|935|200|LNK/0010/2026/CC-HN|TuChoi|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=20/2026/DTKV.I-HĐMB|GOODS=[{"g":"1503","uom":"5","qty":"1500000","price":"13900","amt":"20850000000"}]
+SRC-UOM|LOCAL|935|200|[{"value":"5","label":"Kg"}]
+SRC-PM|LOCAL|935|200|[{"value":"Tiền mặt","label":"Tiền mặt"}]
+RENDER|LOCAL|935|200|application/pdf;charset=UTF-8|459699 byte
+UI|LOCAL|935|PM=Tiền mặt|GRID=["1 | Gạo tẻ hạt dài - tỷ lệ tấm 10% - Đông Xuân - 2026 - xuất xứ trong nước - tỷ lệ tấm 10%% - 0 - 2026 - xuất xứ Trong nước | Kg | 1.500.000 | 13.900 | 20.850.000.000 | E2E"]
+API|LOCAL|983|200|LNK/0011/2026/CC-HN|TuChoi|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=E2E261013-MUOI/HĐMB|GOODS=[{"g":"1515","uom":"5","qty":"1000","price":"10000","amt":"10000000"}]
+SRC-UOM|LOCAL|983|200|[{"value":"5","label":"Kg"}]
+SRC-PM|LOCAL|983|200|[{}]
+RENDER|LOCAL|983|200|application/pdf;charset=UTF-8|458230 byte
+UI|LOCAL|983|PM=|GRID=["1 | Muoi Iot - 2026 - xuất xứ Trong nước | Kg | 1.000 | 10.000 | 10.000.000 | E2E"]
+BLOCKED []
+CE_LOCAL hits 16 [
+  'GET http://localhost:8104/api/business-minutes/render?code=LNK&id=983',
+  'GET http://localhost:8104/api/business-minutes/983?includeDocument=false',
+  'GET http://localhost:8104/api/business-minutes/983/signer-plan',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch'
+]

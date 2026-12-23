@@ -1,0 +1,22 @@
+CURTPL|DEV|LNK|827|200|application/pdf;charset=UTF-8|91207
+CURTPL|DEV|LNK|935|200|application/pdf;charset=UTF-8|92125
+CURTPL|DEV|LNK|983|200|application/pdf;charset=UTF-8|88854
+CURTPL|DEV|LNK|11806|400|application/json;charset=UTF-8|246
+CURTPL|DEV|PNK|37785|200|application/pdf;charset=UTF-8|98333
+CURTPL|DEV|PNK|29619|200|application/pdf;charset=UTF-8|96997
+CURTPL|DEV|BBGN|21881|200|application/pdf;charset=UTF-8|102669
+CURTPL|DEV|BBGN|38370|200|application/pdf;charset=UTF-8|103463
+CURTPL|DEV|QDNH|820|200|application/pdf;charset=UTF-8|118490
+CURTPL|DEV|BBDC|1949|200|application/pdf;charset=UTF-8|131266
+CURTPL|DEV|BBDC|23450|200|application/pdf;charset=UTF-8|128406
+BLOCKED []
+CURTPL|DEV|PNK|29619|200|application/pdf;charset=UTF-8|90140
+CURTPL|DEV|BBDC|1949|200|application/pdf;charset=UTF-8|124117
+CURTPL|DEV|LNK|11795|400|application/json;charset=UTF-8|246
+BLOCKED []
+CURTPL|DEV|LNK|1979|200|application/pdf;charset=UTF-8|83562|
+CURTPL|DEV|LNK|12637|200|application/pdf;charset=UTF-8|87458|
+BLOCKED []
+UIVIEW|DEV|LNK|1979|render=200|attachment=false&view=true
+UIVIEW|DEV|PNK|29619|render=200|attachment=false&view=true
+BLOCKED []

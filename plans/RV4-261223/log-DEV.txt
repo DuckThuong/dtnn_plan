@@ -1,0 +1,28 @@
+API|DEV|827|200|LNK/0004/2026/CC-HN|DaDuyet|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=20/2026/DTKV.I-HĐMB|GOODS=[{"g":"1503","uom":"5","qty":"1500000","price":"13900","amt":"20850000000"}]
+SRC-UOM|DEV|827|200|[{"value":"5","label":"Kg"}]
+SRC-PM|DEV|827|200|[{"value":"Tiền mặt","label":"Tiền mặt"}]
+RENDER|DEV|827|200|application/pdf;charset=UTF-8|493560 byte
+UI|DEV|827|PM=ChuyenKhoan|GRID=["1 | Gạo tẻ hạt dài - tỷ lệ tấm 10% - Đông Xuân - 2026 - xuất xứ trong nước - tỷ lệ tấm 10%% - 0 - 2026 - xuất xứ Trong nước | Kg | — | 13.900 | — | E2E"]
+BLOCKED []
+CURTPL|DEV|827|200|application/pdf;charset=UTF-8|91100
+BLOCKED []
+API|DEV|935|503|undefined|undefined|PAYMENT_METHOD(saved)=undefined|CONTRACT_NO=undefined|GOODS=[]
+SRC-PM|DEV|935|503|{"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"b1898574-0027-4f53-9726-21ffa98713d3"}
+RENDER|DEV|935|503|application/json|211 byte
+UI|DEV|935|PM=NOT_FOUND|GRID=[]
+API|DEV|983|503|undefined|undefined|PAYMENT_METHOD(saved)=undefined|CONTRACT_NO=undefined|GOODS=[]
+SRC-PM|DEV|983|503|{"title":"Error occurred","status":503,"detail":"Hệ thống tạm thời chưa phản hồi. Vui lòng thử lại sau ít phút.","code":"SERVICE_UNAVAILABLE","traceId":"12753496-a5fc-4141-988a-a7b183e49e3c"}
+RENDER|DEV|983|503|application/json|211 byte
+UI|DEV|983|PM=NOT_FOUND|GRID=[]
+BLOCKED []
+API|DEV|935|200|LNK/0010/2026/CC-HN|TuChoi|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=20/2026/DTKV.I-HĐMB|GOODS=[{"g":"1503","uom":"5","qty":"1500000","price":"13900","amt":"20850000000"}]
+SRC-UOM|DEV|935|200|[{"value":"5","label":"Kg"}]
+SRC-PM|DEV|935|200|[{"value":"Tiền mặt","label":"Tiền mặt"}]
+RENDER|DEV|935|200|application/pdf;charset=UTF-8|459699 byte
+UI|DEV|935|PM=Tiền mặt|GRID=["1 | Gạo tẻ hạt dài - tỷ lệ tấm 10% - Đông Xuân - 2026 - xuất xứ trong nước - tỷ lệ tấm 10%% - 0 - 2026 - xuất xứ Trong nước | Kg | 1.500.000 | 13.900 | 20.850.000.000 | E2E"]
+API|DEV|983|200|LNK/0011/2026/CC-HN|TuChoi|PAYMENT_METHOD(saved)="ChuyenKhoan"|CONTRACT_NO=E2E261013-MUOI/HĐMB|GOODS=[{"g":"1515","uom":"5","qty":"1000","price":"10000","amt":"10000000"}]
+SRC-UOM|DEV|983|200|[{"value":"5","label":"Kg"}]
+SRC-PM|DEV|983|200|[{}]
+RENDER|DEV|983|200|application/pdf;charset=UTF-8|458230 byte
+UI|DEV|983|PM=|GRID=["1 | Muoi Iot - 2026 - xuất xứ Trong nước | Kg | 1.000 | 10.000 | 10.000.000 | E2E"]
+BLOCKED []

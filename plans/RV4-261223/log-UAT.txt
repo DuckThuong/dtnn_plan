@@ -1,0 +1,10 @@
+LOGIN OK UAT C1_QLH_CV1
+API|UAT|38727|{"s":200,"docNo":"LNK/0001/2026/G12.32.01/G12.32.01.011","st":"TuChoi","contract":"HD2600391208_2612081430","goods":{"g":"1539","uom":"5","qty":"1050","price":"11367000","amt":"11935350000"},"uomSrc":[{"value":"5","label":"Kg"}],"pmSrc":[{"value":"Chuyển khoản","label":"Chuyển khoản"}]}
+PDF|UAT|38727|OK
+PDF|UAT|38727-mau-hien-hanh|OK
+UI|UAT|38727|{"pm":"Chuyển khoản","grid":["1 | Gạo tẻ hạt dài 15% tấm - 0 - 2026 - xuất xứ Việt Nam | Kg | 1.050 | 11.367.000 | 11.935.350.000 | nhập gạo tẻ cho cc DK1"],"banner":"Từ chối tại khối Thủ trưởng (23/12/2026 16:07:18): TỪ CHỐI - CHƯA CẦN NHẬP"}
+API|UAT|38728|{"s":200,"docNo":"LNK/0002/2026/G12.32.01/G12.32.01.011","st":"DaDuyet","pmSaved":"Chuyển khoản","contract":"HD2600391208_2612081430","goods":{"g":"1539","uom":"5","qty":"1050","price":"11367000","amt":"11935350000"},"uomSrc":[{"value":"5","label":"Kg"}],"pmSrc":[{"value":"Chuyển khoản","label":"Chuyển khoản"}]}
+PDF|UAT|38728|OK
+PDF|UAT|38728-mau-hien-hanh|OK
+UI|UAT|38728|{"pm":"Chuyển khoản","grid":["1 | Gạo tẻ hạt dài 15% tấm - 0 - 2026 - xuất xứ Việt Nam | Kg | 1.050 | 11.367.000 | 11.935.350.000 | Nhập cho chi cục 1"],"banner":""}
+BLOCKED []
