@@ -1,0 +1,112 @@
+{
+  "overdue": false,
+  "superseded": false,
+  "docHeaderId": 23348,
+  "direction": "IMPORT",
+  "docNo": "BBGN/0839/2026/CC-HN",
+  "planYear": 2026,
+  "warehouseId": 2015,
+  "signSubmitMode": "INTERNAL",
+  "method": "NHAP_DCNB",
+  "contractSignDate": "2026-11-18",
+  "startDate": "2026-11-20",
+  "endDate": "2026-11-20",
+  "conclusion": "[QA10-VT-DK] đã giao nhận đủ 60 chiếc",
+  "approvalStatus": "ChoDuyet",
+  "readOnlyRecord": false,
+  "canSign": false,
+  "canReassign": false,
+  "canChangeSigner": true,
+  "canReject": false,
+  "signedByCurrentUser": false,
+  "cancelLocked": false,
+  "cloneLocked": false,
+  "simSignRequired": false,
+  "docTypeCode": "BBGN",
+  "processKey": "NHAP_VT_DCNB",
+  "createdBy": "qa9.hn.thukho",
+  "createdAt": "2026-11-20T08:23:31+07:00",
+  "updatedBy": "qa9.hn.thukho",
+  "updatedAt": "2026-11-20T08:23:53+07:00",
+  "status": 1,
+  "signatures": [
+    {
+      "id": 15939,
+      "signRole": "BBGN_k1",
+      "signOrder": 1,
+      "signerName": "QA9 Thủ kho Phúc Lý",
+      "position": "Thủ kho",
+      "signMode": "PDF",
+      "signSide": "INTERNAL",
+      "signResult": "SIGNED",
+      "signedAt": "2026-11-20T08:23:52.964733+07:00"
+    }
+  ],
+  "crossRefs": [
+    {
+      "crossRefId": 26032,
+      "docHeaderId": 23348,
+      "linkDocHeaderId": 22214,
+      "linkDocNo": "935/QĐ-CC-HN",
+      "linkType": "DECISION",
+      "seqNo": 1,
+      "createdAt": "2026-11-20T08:23:31+07:00",
+      "createdBy": "qa9.hn.thukho"
+    }
+  ],
+  "attrs": {
+    "PLAN_YEAR": "2026",
+    "DECISION_NO": "935/QĐ-CC-HN",
+    "CONTRACT_NO": "QA10-VT-DK-A/HĐVC",
+    "CONTRACT_SIGN_DATE": "2026-11-18",
+    "SUPPLIER_NAME": "CÔNG TY TNHH QA10 VT-DK",
+    "WAREHOUSE_ADDRESS": "Phúc Lý, Bắc Từ Liêm, Hà Nội",
+    "STOREHOUSE_ID": "16",
+    "LOT_ID": "2015",
+    "NH_SELECTED_SITE": "9",
+    "COMPARTMENT_ID": "2014",
+    "UNIT_PRICE": "150000",
+    "NH_GOODS_UOM_COUNT": "1",
+    "START_DATE": "2026-11-20",
+    "END_DATE": "2026-11-20",
+    "TOTAL_QTY": "60",
+    "UOM": "15",
+    "AMOUNT": "9000000",
+    "DELIVERER_WAREHOUSE_ID": "13",
+    "CONCLUSION": "[QA10-VT-DK] đã giao nhận đủ 60 chiếc",
+    "GOODS_CATEGORY_CODE": "VT",
+    "RECEIVER_WAREHOUSE_ID": "9",
+    "DELIVERER_ORG": "CÔNG TY TNHH QA10 VT-DK",
+    "SOURCE_CONTRACT_NO": "QA10-VT-DK-A/HĐVC",
+    "DOC_DATE": "2026-11-20",
+    "SIGN_SUBMIT_MODE": "INTERNAL",
+    "WAREHOUSE_ID": "2015"
+  },
+  "gridAttrs": {
+    "DELIVERER_MEMBERS": [
+      {
+        "MEMBER_NAME": "qa10.mudk.thukho.hv",
+        "MEMBER_ORG": "[QA10-VT-DK] kiem thu",
+        "MEMBER_POSITION": "[QA10-VT-DK] kiem thu"
+      }
+    ],
+    "GOODS": [
+      {
+        "ACTUAL_QTY": "60",
+        "AMOUNT": "9000000",
+        "GOODS_ID": "1505",
+        "IMPORT_VOUCHER_NO": "PNK/2033/2026/CC-HN/QLHDT",
+        "PNK_QTY": "60",
+        "UNIT_PRICE": "150000",
+        "UOM": "15"
+      }
+    ],
+    "RECEIVER_MEMBERS": [
+      {
+        "MEMBER_NAME": "qa9.hn.thukho",
+        "MEMBER_ORG": "[QA10-VT-DK] kiem thu",
+        "MEMBER_POSITION": "[QA10-VT-DK] kiem thu"
+      }
+    ]
+  }
+}

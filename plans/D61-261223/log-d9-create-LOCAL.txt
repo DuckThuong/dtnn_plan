@@ -1,0 +1,35 @@
+CREATE LOCAL 400 undefined undefined undefined undefined deliverer undefined {"msg":"Đã có Biên bản giao nhận BBGN/0839/2026/CC-HN còn hiệu lực cho bộ này. Chỉ lập mới khi bản đó Từ chối hoặc Đã hủy."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE LOCAL 400 undefined undefined undefined undefined deliverer undefined {"msg":"Trường Đơn vị/vị trí lưu kho không thuộc nguồn dữ liệu đã cấu hình."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE LOCAL 400 undefined undefined undefined undefined deliverer undefined {"msg":"Ngày ký phải lớn hơn hoặc bằng Ngày lập."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE LOCAL 400 undefined undefined undefined undefined deliverer undefined {"msg":"Văn bản 952/QĐ-CC-HN đã kết thúc nhập hàng — không lập thêm chứng từ cho nhánh này. Muốn tiếp tục, lập văn bản thay thế cho văn bản mở nhánh."}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
+CREATE LOCAL 400 undefined undefined undefined undefined deliverer undefined {"msg":"Đại diện bên giao — Họ tên không được để trống"}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

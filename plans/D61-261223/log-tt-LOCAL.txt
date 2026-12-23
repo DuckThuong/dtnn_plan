@@ -1,0 +1,8 @@
+PLAN|16343|status=200|BBDC_k1(CREATOR):def=thuong_test cand=1 err=N ; BBDC_k2(SITE_HEAD):def=demo.thukho.hn02 cand=1 err=N
+PLAN|19282|status=200|BKCH_k0(DELIVERER):def=nguoigiao cand=1 err=N ; BKCH_k1(SUPERVISOR):def=giamsat_luong cand=1 err=N ; BKCH_k2(KEEPER):def=- cand=39 err=N
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

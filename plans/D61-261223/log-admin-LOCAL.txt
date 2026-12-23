@@ -1,0 +1,7 @@
+PLAN|6465|status=200|BBGN_k1(CREATOR):def=admin_dtnn cand=1 err=N ; BBGN_k2(PRESERV_TECH):def=demo.ktv.hn02 cand=1 err=N
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]
