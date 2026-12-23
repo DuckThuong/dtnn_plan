@@ -1,0 +1,7 @@
+SERIAL_SAVE|LOCAL|admin-serial|38297|voucher=PNK/11324/2026/CC-HN|update=400:Phiếu nhập kho PNK/11324/2026/CC-HN là bản Dự thảo của người khác — chỉ người lập phiếu mới nhập serial|updatedAt undefined -> undefined
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

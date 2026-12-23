@@ -1,0 +1,9 @@
+UITREE|DEV-CU|ui-admin|37675|Thông báo giao hàng||badge=Đã gửi
+UITREE|DEV-CU|ui-admin|37675|Thông báo giao hàng|(TB-01)|badge=Đã gửi
+UITREE|DEV-CU|ui-admin|37675|Thông báo giao hàng|(Dự thảo)|badge=Dự thảo
+UITREE|DEV-CU|ui-admin|37675|Thông báo giao hàng|(Dự thảo)|badge=Dự thảo
+UITREE|DEV-CU|ui-admin|37675|Thông báo giao hàng|(TBNH)|badge=
+UITREE-API|DEV-CU|ui-admin|37675|TBNH trong response cây: 37722,37724,37725|37722:THAY 37724:THAY 37725:THAY
+UILIST|DEV-CU|ui-admin|tab=sp_TBNH|VT|NHAP_DCNB|searches=1|total=71|trang1=38429,37725,37724,37722,31428,30150,30121,28602,28419,22475|37722:THAY 37724:THAY 37725:THAY
+UILIST-REQ|DEV-CU|ui-admin|{"filter":{"direction":"IMPORT","docTypeCode":"TBNH","method":"NHAP_DCNB","processKey":"NHAP_VT_DCNB","goodsCategoryCodes":["VT","02"],"withLabels":true,"deferRowFlags":true},"sorts":[],"pagination":{"page":1,"size":10}}
+BLOCKED []

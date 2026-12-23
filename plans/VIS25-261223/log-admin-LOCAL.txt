@@ -1,0 +1,12 @@
+TBNH|LOCAL|admin|37725|search=200:KHONG|detail=400:Không tìm thấy chứng từ. Có thể chứng từ đã bị xóa hoặc bạn không có quyền xem.
+TBNH|LOCAL|admin|38391|search=200:THAY|detail=200
+TBNH|LOCAL|admin|37470|search=200:THAY|detail=200
+VOUCHERS|LOCAL|admin|1421/QĐ-CC-HN|status=200|n=4|37496:KHONG|ids=34050,35411,35419,35500
+TREE|LOCAL|admin|38434|status=200|38458:KHONG 38440:KHONG
+TREE|LOCAL|admin|35571|status=200|38456:KHONG 38384:KHONG
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

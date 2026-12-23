@@ -1,0 +1,7 @@
+SERIAL_SAVE|LOCAL|admin-serial-owner|38001|voucher=PNK/11347/2026/CC-HN|update=200:Success|updatedAt undefined -> 2026-12-23T13:34:12+07:00
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 2 [
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/my-work/summary'
+]

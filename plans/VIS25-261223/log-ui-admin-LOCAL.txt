@@ -1,0 +1,15 @@
+UITREE|LOCAL|ui-admin|37675|Thông báo giao hàng||badge=Đã gửi
+UITREE|LOCAL|ui-admin|37675|Thông báo giao hàng|(TB-01)|badge=Đã gửi
+UITREE|LOCAL|ui-admin|37675|Thông báo giao hàng|(TBNH)|badge=
+UITREE-API|LOCAL|ui-admin|37675|TBNH trong response cây: 37722|37722:THAY 37724:KHONG 37725:KHONG
+UILIST|LOCAL|ui-admin|tab=sp_TBNH|VT|NHAP_DCNB|searches=1|total=69|trang1=38429,37722,31428,30150,30121,28602,28419,22475,22432,20341|37722:THAY 37724:KHONG 37725:KHONG
+UILIST-REQ|LOCAL|ui-admin|{"filter":{"direction":"IMPORT","docTypeCode":"TBNH","method":"NHAP_DCNB","processKey":"NHAP_VT_DCNB","goodsCategoryCodes":["VT","02"],"withLabels":true,"deferRowFlags":true},"sorts":[],"pagination":{"page":1,"size":10}}
+BLOCKED []
+INV_LOCAL hits 0 []
+CE_LOCAL hits 10 [
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'POST http://localhost:8104/api/business-minutes/field-options/batch',
+  'GET http://localhost:8104/api/import-notices/unseen',
+  'GET http://localhost:8104/api/business-minutes/list-status-options?docTypeCode=TBNH&direction=IMPORT&method=NHAP_DCNB&menuCode=NHAP_HANG_QT&categoryCode=VT',
+  'POST http://localhost:8104/api/business-minutes/search'
+]
