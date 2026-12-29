@@ -1,0 +1,20 @@
+# Cần metrics-server trong cụm. kubectl apply -f k8s/hpa.yaml
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: lab
+  namespace: lab
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: lab
+  minReplicas: 2
+  maxReplicas: 3               # topic có 3 partition; pod thứ 4 không giúp consumer nhanh hơn
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70   # % của requests.cpu, không phải của cả máy

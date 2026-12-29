@@ -31,10 +31,23 @@ spec:
     metadata:
       labels: { app: lab }
     spec:
+      terminationGracePeriodSeconds: 45   # preStop 5s + tối đa 30s xử lý nốt + dư
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
       containers:
         - name: lab
           image: lab:1.0
           imagePullPolicy: IfNotPresent   # dùng image đã nạp bằng "kind load"
+          lifecycle:
+            preStop:
+              sleep: { seconds: 5 }       # chờ các nơi ngừng gửi request tới pod này rồi mới SIGTERM
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ALL] }
+          volumeMounts:
+            - { name: tmp, mountPath: /tmp }   # Tomcat cần chỗ ghi tạm
           ports:
             - containerPort: 8080
           envFrom:
@@ -52,6 +65,20 @@ spec:
           readinessProbe:                  # hỏng => tạm ngừng nhận request, không khởi động lại
             httpGet: { path: /actuator/health/readiness, port: 8080 }
             periodSeconds: 5
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+# Khi bảo trì node, luôn giữ ít nhất 1 pod phục vụ
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: lab
+  namespace: lab
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: { app: lab }
 ---
 apiVersion: v1
 kind: Service
