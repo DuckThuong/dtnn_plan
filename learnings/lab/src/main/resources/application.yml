@@ -1,0 +1,43 @@
+server:
+  port: 8080
+  shutdown: graceful            # nhận SIGTERM thì xử lý nốt request đang chạy rồi mới tắt
+
+spring:
+  application:
+    name: lab
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 2s
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:localhost:9092}
+    producer:
+      acks: all                 # chờ đủ bản sao xác nhận
+      properties:
+        enable.idempotence: true
+    consumer:
+      group-id: lab.card-cancel-consumer
+      auto-offset-reset: earliest
+      enable-auto-commit: false
+    listener:
+      ack-mode: record          # commit offset sau từng bản tin xử lý xong
+      concurrency: 3            # 3 luồng cho 3 partition
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+lab:
+  topic: lab.voucher.cancelled.v1
+  cache-ttl: 60s
+  rate-limit: 5                 # số lượt
+  rate-window: 10s              # trong mỗi cửa sổ
+
+logging:
+  level:
+    org.apache.kafka: warn
+    kafka: warn
+    state.change.logger: warn

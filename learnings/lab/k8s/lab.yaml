@@ -1,0 +1,137 @@
+# kubectl apply -f k8s/lab.yaml
+# Redis và Kafka ở đây CHỈ để học: 1 bản, không lưu đĩa, không mật khẩu.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: lab
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lab-config
+  namespace: lab
+data:
+  REDIS_HOST: redis          # tên Service = tên DNS trong cụm
+  KAFKA_SERVERS: kafka:19092
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab
+  namespace: lab
+spec:
+  replicas: 2
+  selector:
+    matchLabels: { app: lab }
+  strategy:
+    rollingUpdate:
+      maxUnavailable: 0      # không giảm số pod phục vụ khi lên bản mới
+      maxSurge: 1
+  template:
+    metadata:
+      labels: { app: lab }
+    spec:
+      containers:
+        - name: lab
+          image: lab:1.0
+          imagePullPolicy: IfNotPresent   # dùng image đã nạp bằng "kind load"
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef: { name: lab-config }
+          resources:
+            requests: { cpu: 250m, memory: 384Mi }   # dùng để xếp pod vào node
+            limits: { memory: 768Mi }                # vượt là bị OOMKilled
+          startupProbe:                    # cho tối đa 30 x 5 = 150 giây để khởi động
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 5
+            failureThreshold: 30
+          livenessProbe:                   # hỏng => khởi động lại container
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 10
+          readinessProbe:                  # hỏng => tạm ngừng nhận request, không khởi động lại
+            httpGet: { path: /actuator/health/readiness, port: 8080 }
+            periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lab
+  namespace: lab
+spec:
+  selector: { app: lab }
+  ports:
+    - port: 80
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis
+  namespace: lab
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: redis }
+  template:
+    metadata:
+      labels: { app: redis }
+    spec:
+      containers:
+        - name: redis
+          image: redis:8-alpine
+          ports:
+            - containerPort: 6379
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis
+  namespace: lab
+spec:
+  selector: { app: redis }
+  ports:
+    - port: 6379
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kafka
+  namespace: lab
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: kafka }
+  template:
+    metadata:
+      labels: { app: kafka }
+    spec:
+      # Service tên "kafka" khiến K8s tự bơm biến KAFKA_PORT..., image Kafka lại hiểu mọi biến KAFKA_* là cấu hình
+      enableServiceLinks: false
+      containers:
+        - name: kafka
+          image: apache/kafka:4.1.2
+          ports:
+            - containerPort: 19092
+          env:
+            - { name: KAFKA_NODE_ID, value: "1" }
+            - { name: KAFKA_PROCESS_ROLES, value: "broker,controller" }
+            - { name: KAFKA_CONTROLLER_QUORUM_VOTERS, value: "1@localhost:29093" }
+            - { name: KAFKA_CONTROLLER_LISTENER_NAMES, value: "CONTROLLER" }
+            - { name: KAFKA_LISTENERS, value: "CONTROLLER://:29093,PLAINTEXT://:19092" }
+            - { name: KAFKA_ADVERTISED_LISTENERS, value: "PLAINTEXT://kafka:19092" }
+            - { name: KAFKA_LISTENER_SECURITY_PROTOCOL_MAP, value: "CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT" }
+            - { name: KAFKA_INTER_BROKER_LISTENER_NAME, value: "PLAINTEXT" }
+            - { name: KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR, value: "1" }
+            - { name: KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR, value: "1" }
+            - { name: KAFKA_TRANSACTION_STATE_LOG_MIN_ISR, value: "1" }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka
+  namespace: lab
+spec:
+  selector: { app: kafka }
+  ports:
+    - port: 19092
