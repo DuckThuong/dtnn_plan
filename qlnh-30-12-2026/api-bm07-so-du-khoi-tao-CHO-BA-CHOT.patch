@@ -1,0 +1,78 @@
+diff --git a/category-service/src/main/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepository.java b/category-service/src/main/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepository.java
+index e2a2fc336..a4dfa9178 100644
+--- a/category-service/src/main/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepository.java
++++ b/category-service/src/main/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepository.java
+@@ -47,8 +47,9 @@ public class PartnerReportRepository {
+     /**
+      * Xuất – nhập – tồn theo mặt hàng trong nhánh kho, đến hết ngày {@code to}: [0 GOODS_ID, 1 tồn đầu SL, 2 tồn đầu GT,
+      * 3 nhập SL, 4 nhập GT, 5 xuất SL, 6 xuất GT, 7 tồn cuối SL, 8 tồn cuối GT]. Tồn đầu = trước {@code yearStart} + số dư
+-     * khởi tạo; nhập/xuất = từ {@code yearStart} đến {@code to} (md BM 07: "Nhập/Xuất trong năm"). Giá trị tồn = SL × giá lô
+-     * (giá lúc nhập); giá trị nhập/xuất = SL × đơn giá ghi trên dòng sổ kho (nhập = giá lô, xuất = đơn giá phiếu xuất — md:
++     * khởi tạo khai đến hết ngày {@code yearStart} (hoặc không khai ngày); nhập/xuất = từ {@code yearStart} đến {@code to} (md BM 07:
++     * "Nhập/Xuất trong năm"), gồm cả số dư khởi tạo khai SAU ngày {@code yearStart} — cùng luật BM07-15 của mẫu in
++     * {@code XNTTT}. Giá trị tồn = SL × giá lô (giá lúc nhập); giá trị nhập/xuất = SL × đơn giá ghi trên dòng sổ kho (nhập = giá lô, xuất = đơn giá phiếu xuất — md:
+      * "đơn giá lúc xuất kho", nên giá trị tồn cuối KHÔNG bắt buộc bằng tồn đầu + nhập − xuất khi giá xuất khác giá lô).
+      * Biến động trong năm xếp nhập/xuất theo DẤU số lượng (mọi loại, kể cả điều chuyển / kiểm kê) ⇒ số lượng luôn cân:
+      * tồn cuối = tồn đầu + nhập − xuất.
+@@ -56,6 +57,7 @@ public class PartnerReportRepository {
+     public List<Object[]> stockSummary(Collection<Long> warehouseIds, LocalDate yearStart, LocalDate to) {
+         Map<String, Object> params = new LinkedHashMap<>();
+         params.put("yearStart", yearStart.atStartOfDay());
++        params.put("openingExcl", yearStart.plusDays(1).atStartOfDay());
+         params.put("endExcl", to.plusDays(1).atStartOfDay());
+         String movements = "SELECT m.GOODS_ID, m.MOVEMENT_TYPE, md.QTY,"
+                 + " COALESCE(md.UNIT_PRICE, lp.PRICE, sid.UNIT_PRICE) MOVE_PRICE,"
+@@ -72,8 +74,9 @@ public class PartnerReportRepository {
+                 + " FROM STOCK_INVENTORY_DETAIL d JOIN STOCK_INVENTORY si ON si.STOCK_INVENTORY_ID = d.STOCK_INVENTORY_ID"
+                 + " WHERE d.OPENING_QTY IS NOT NULL AND " + in("si.WAREHOUSE_ID", warehouseIds, "ow", params)
+                 + " AND (d.OPENING_DATE IS NULL OR d.OPENING_DATE < :endExcl)";
+-        String opening = "(v.MOVEMENT_TYPE = 'OPENING' OR v.MV_DAY < :yearStart)";
+-        String inYear = "v.MOVEMENT_TYPE <> 'OPENING' AND v.MV_DAY >= :yearStart AND v.QTY ";
++        String opening = "(v.MV_DAY IS NULL OR v.MV_DAY < :yearStart"
++                + " OR (v.MOVEMENT_TYPE = 'OPENING' AND v.MV_DAY < :openingExcl))";
++        String inYear = "v.MV_DAY >= CASE WHEN v.MOVEMENT_TYPE = 'OPENING' THEN :openingExcl ELSE :yearStart END AND v.QTY ";
+         return rows(entityManager, "SELECT v.GOODS_ID,"
+                 + " SUM(CASE WHEN " + opening + " THEN v.QTY ELSE 0 END),"
+                 + " SUM(CASE WHEN " + opening + " THEN v.QTY * COALESCE(v.LOT_PRICE, 0) ELSE 0 END),"
+diff --git a/category-service/src/test/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepositoryIT.java b/category-service/src/test/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepositoryIT.java
+index 8c51d5d0f..507ac7425 100644
+--- a/category-service/src/test/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepositoryIT.java
++++ b/category-service/src/test/java/vn/gov/gdsr/speccore/category/repository/partner/PartnerReportRepositoryIT.java
+@@ -107,16 +107,32 @@ class PartnerReportRepositoryIT {
+     }
+ 
+     @Test
+-    @DisplayName("BM 07 đến 15/10: tồn đầu = số dư khởi tạo + OPENING; nhập/xuất trong năm; bỏ HOLD/CANCEL và biến động sau kỳ")
++    @DisplayName("BM 07 đến 15/10: số dư khởi tạo + OPENING khai sau 01/01 tính là nhập trong năm; bỏ HOLD/CANCEL và biến động sau kỳ")
+     void stockSummary() {
+         List<Object[]> rows = reportRepository.stockSummary(Set.of(1L, 2L, 3L, 4L), LocalDate.of(2026, 1, 1),
+                 LocalDate.of(2026, 10, 15));
+ 
+         assertThat(rows).hasSize(2);
+-        // Gạo (10): số dư 30×9000 · nhập 100 (không giá) + 50×15000 · xuất 10 lô số dư giá 9000
+-        assertThat(sums(byGoods(rows, 10))).containsExactly("30", "270000", "150", "750000", "10", "90000", "170", "930000");
+-        // Xuồng (11): OPENING 12×7100 tính vào tồn đầu · nhập 7 không giá
+-        assertThat(sums(byGoods(rows, 11))).containsExactly("12", "85200", "7", "0", "0", "0", "19", "85200");
++        // Gạo (10): nhập 100 (không giá) + 50×15000 + số dư khai 01/09 30×9000 · xuất 10 lô số dư giá 9000
++        assertThat(sums(byGoods(rows, 10))).containsExactly("0", "0", "180", "1020000", "10", "90000", "170", "930000");
++        // Xuồng (11): nhập 7 không giá + OPENING khai 03/10 12×7100
++        assertThat(sums(byGoods(rows, 11))).containsExactly("0", "0", "19", "85200", "0", "0", "19", "85200");
++    }
++
++    @Test
++    @DisplayName("BM 07: số dư khai đúng ngày đầu kỳ hoặc trước đó là tồn đầu; khai sau 1 ngày là nhập (luật BM07-15)")
++    void stockSummaryOpeningBoundary() {
++        Set<Long> branch = Set.of(1L, 2L, 3L, 4L);
++        LocalDate to = LocalDate.of(2026, 10, 15);
++
++        // OPENING khai 03/10, nhập thường 02/10
++        assertThat(sums(byGoods(reportRepository.stockSummary(branch, LocalDate.of(2026, 10, 3), to), 11)))
++                .containsExactly("19", "85200", "0", "0", "0", "0", "19", "85200");
++        assertThat(sums(byGoods(reportRepository.stockSummary(branch, LocalDate.of(2026, 10, 2), to), 11)))
++                .containsExactly("0", "0", "19", "85200", "0", "0", "19", "85200");
++        // Số dư OPENING_QTY khai 01/09
++        assertThat(sums(byGoods(reportRepository.stockSummary(branch, LocalDate.of(2026, 9, 1), to), 10)))
++                .containsExactly("30", "270000", "150", "750000", "10", "90000", "170", "930000");
+     }
+ 
+     @Test
